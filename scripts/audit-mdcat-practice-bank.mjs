@@ -58,6 +58,14 @@ while ((chapterMatch = chapterBlock.exec(taxonomyRaw))) {
 const runtimeBankPath = path.join(root, "lib/topicals-bank.ts");
 const runtimeBankRaw = readFileSync(runtimeBankPath, "utf8");
 const normalizeStem = value => String(value ?? "").toLowerCase().normalize("NFKC").replace(/[^a-z0-9]+/g, " ").trim();
+const fingerprintStem = value => {
+  let hash = 2166136261;
+  for (let index = 0; index < value.length; index++) {
+    hash ^= value.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0).toString(16).padStart(8, "0");
+};
 function readSingleQuoted(source, start) {
   let value = "";
   let escaped = false;
@@ -68,7 +76,7 @@ function readSingleQuoted(source, start) {
       escaped = false;
       continue;
     }
-    if (character === "\\\\") { escaped = true; continue; }
+    if (character === "\\") { escaped = true; continue; }
     if (character === "'") return { value, end: index + 1 };
     value += character;
   }
@@ -91,6 +99,7 @@ let subject = null;
 let chapter = null;
 const records = [];
 const stemOccurrenceLines = new Map();
+const stemByOccurrence = new Map();
 
 for (let i = 0; i < lines.length; i++) {
   const subjectMatch = lines[i].match(/^##\s+(Biology|Chemistry|Physics)\b/);
@@ -128,7 +137,7 @@ for (let i = 0; i < lines.length; i++) {
     subject,
     source_chapter: chapter,
     source_question_number: Number(questionMatch[1]),
-    normalized_stem: normalizedStem,
+    stem_fingerprint_fnv1a32: fingerprintStem(normalizedStem),
     existing_topicals_exact_stem_match: runtimeStemSet.has(normalizedStem),
     content_integrity_flags: [
       ...( /want to look through some mcqs|upcoming tests|grammar tests|sign up|login|subscribe|visit our/i.test(questionMatch[2]) ? ["navigation_or_promotion_text"] : [] ),
@@ -147,10 +156,11 @@ for (let i = 0; i < lines.length; i++) {
     mapped_topic: canonicalTopics.length === 1 ? canonicalTopics[0] : null,
     topic_classification_status: canonicalTopics.length === 1 ? "mapped_single_topic_chapter" : canonicalTopics.length > 1 ? "review_multiple_topics" : "not_classified"
   });
+  stemByOccurrence.set(`MDCAT_Practice_Questions.md:L${i + 1}`, normalizedStem);
   i = end - 1;
 }
 for (const record of records) {
-  if ((stemOccurrenceLines.get(record.normalized_stem) ?? []).length > 1 && !record.content_integrity_flags.includes("navigation_or_promotion_text")) {
+  if ((stemOccurrenceLines.get(stemByOccurrence.get(record.source_occurrence_id)) ?? []).length > 1 && !record.content_integrity_flags.includes("navigation_or_promotion_text")) {
     record.content_integrity_flags.push("duplicate_stem_occurrence");
   }
 }
