@@ -84,7 +84,7 @@ const report = {
   generated_at: new Date().toISOString(),
   source_path: "knowledge-base/questions/MDCAT_Practice_Questions.md",
   crosswalk_path: "data/question-bank/mdcat-chapter-crosswalk.json",
-  crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
+  crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
   crosswalk_status: crosswalk.status,
   source_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(raw)}\0`).update(raw).digest("hex"),
   syllabus_context: {
