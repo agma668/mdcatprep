@@ -47,3 +47,10 @@
 
 ## Stop conditions
 If the exact source corpus, source provenance, or rights basis is unavailable, do not invent classifications, claim completion, or publish those records. Continue only with accessible, rights-cleared repository sources and report their scope separately.
+
+
+## Additional progress — source chapter crosswalk pilot (2026-11-28)
+
+Created [MDCAT-CHAPTER-CROSSWALK-PILOT.md](MDCAT-CHAPTER-CROSSWALK-PILOT.md), covering all 50 source chapter headings (17 Biology, 20 Chemistry, 13 Physics). It distinguishes safe deterministic aliases from question-level REVIEW and HOLD buckets. Clear examples include Cell Structure and Function → Cell Biology, Inheritance → Genetics, Gases/Liquids/Solids → Basic Concepts → States of Matter, and Waves → Oscillations and Waves. Broad buckets such as Plants, Force and Motion, and Rotational and Circular Motion are not force-mapped wholesale.
+
+This is a taxonomy crosswalk only; it does not yet assign every source question to a topic, validate answer correctness, or grant republication rights. The current product taxonomy is explicitly approximate, so MAP entries still require syllabus validation before runtime import. The 13K+ private/local corpus remains unavailable on tracked main.
