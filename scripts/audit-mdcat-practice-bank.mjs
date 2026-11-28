@@ -163,6 +163,7 @@ for (let i = 0; i < lines.length; i++) {
     source_question_number: Number(questionMatch[1]),
     stem_fingerprint_fnv1a32: fingerprintStem(normalizedStem),
     existing_topicals_exact_stem_match: runtimeStemSet.has(normalizedStem),
+    comparable_full_record: comparableFullRecord,
     existing_topicals_exact_record_match: exactRecordMatch,
     existing_topicals_same_stem_different_record: sameStemDifferentRecord,
     content_integrity_flags: [
@@ -231,7 +232,7 @@ const report = {
     exact_stem_overlap_with_existing_topicals: records.filter(record => record.existing_topicals_exact_stem_match).length,
     exact_full_record_matches_with_existing_topicals: records.filter(record => record.existing_topicals_exact_record_match).length,
     same_stem_different_record_candidates: records.filter(record => record.existing_topicals_same_stem_different_record || record.content_integrity_flags.includes("same_stem_different_record_review")).length,
-    unique_four_option_marked_candidates_not_in_existing_topicals: records.filter(record => record.option_count === 4 && record.marked_correct_option_letters.length === 1 && !record.existing_topicals_exact_stem_match).length,
+    unique_four_option_marked_candidates_not_in_existing_topicals: records.filter(record => record.comparable_full_record && !record.existing_topicals_exact_stem_match).length,
     navigation_or_promotion_records: records.filter(record => record.content_integrity_flags.includes("navigation_or_promotion_text")).length,
     records_with_duplicate_stem_flag: records.filter(record => record.content_integrity_flags.includes("duplicate_stem_occurrence")).length
   },
@@ -258,7 +259,7 @@ const reconciliation = {
   occurrence_ids: {
     exact_full_record_matches: records.filter(record => record.existing_topicals_exact_record_match).map(record => record.source_occurrence_id),
     same_stem_different_record_review: records.filter(record => record.existing_topicals_same_stem_different_record).map(record => record.source_occurrence_id),
-    four_option_marked_candidates_not_in_runtime_bank: records.filter(record => record.option_count === 4 && record.marked_correct_option_letters.length === 1 && !record.existing_topicals_exact_stem_match).map(record => record.source_occurrence_id),
+    four_option_marked_candidates_not_in_runtime_bank: records.filter(record => record.comparable_full_record && !record.existing_topicals_exact_stem_match).map(record => record.source_occurrence_id),
     navigation_or_promotion_records: records.filter(record => record.content_integrity_flags.includes("navigation_or_promotion_text")).map(record => record.source_occurrence_id),
     duplicate_stem_occurrences: records.filter(record => record.content_integrity_flags.includes("duplicate_stem_occurrence")).map(record => record.source_occurrence_id)
   },
