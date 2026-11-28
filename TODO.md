@@ -231,10 +231,12 @@ This policy governs every public question, explanation, note, flashcard, mock, e
 - [x] Create/update a machine-readable crosswalk for all 50 source chapter headings.
 - [x] Validate that every non-empty crosswalk destination exists in `lib/mdcat-topics.ts` (zero missing destinations).
 - [x] Apply deterministic chapter-level crosswalk rows to individual question occurrences; keep REVIEW/HOLD rows unresolved (2,564 mapped / 949 review / 81 hold).
-- [ ] Classify individual questions to specific topics; chapter mapping is not topic classification.
+- [x] Assign the sole canonical leaf topic for deterministic chapter mappings: 2,564 records now have chapter + topic labels. This is a conservative chapter-derived assignment, not semantic subtopic classification.
+- [x] Reconcile the tracked source against the current runtime Topicals bank; record exact full-record matches, same-stem conflicts, unique MCQ candidates and non-question contamination.
+- [ ] Review the 58 same-stem/different-record candidates and 19 structurally complete MCQs not already in runtime Topicals; check rights and QA before any import.
 - [ ] Add regression tests for taxonomy integrity and occurrence-to-topic coverage.
 
-**Scope note:** This completes taxonomy preparation only. It does not classify all 3,594 questions, inspect the unavailable 13K+ corpus, validate academic answers, or clear source rights.
+**Scope note:** The tracked 3,594-occurrence source now has conservative chapter/topic metadata where the crosswalk is deterministic. It is not yet a complete semantic subtopic classification, answer verification, rights clearance, or approved import. The unavailable 13K+ corpus remains a separate blocker.
 
 
 ### Tracked 3,594-question source inventory — 2026-11-28
@@ -243,11 +245,15 @@ This policy governs every public question, explanation, note, flashcard, mock, e
 - [x] Reconcile declared subject/chapter totals: **3,594 / 3,594** question markers found; Biology **1,439**, Chemistry **939**, Physics **1,216**; all **50** chapter-declared counts match the actual parsed question markers.
 - [x] Add `scripts/audit-mdcat-practice-bank.mjs` and metadata-only output `data/question-bank/audits/mdcat-practice-bank-inventory.json`. It preserves original source content and emits no stems/options/answers into the audit inventory.
 - [x] Add `data/question-bank/syllabus-versions.json`: PMDC 2025 is a provisional current reference; PMDC 2027 is explicitly pending official publication. Never silently overwrite 2025 mappings when 2027 arrives.
-- [ ] Review structural exceptions and then classify individual questions to chapter/topic; this inventory does not claim topical classification or answer correctness.
+- [x] Review structural exceptions and apply conservative chapter/topic labels where unambiguous; no academic answer correctness is claimed.
 
 **Structural inventory:** 1,566 four-option records with exactly one marked option are structural candidates for further review; 7 four-option records have no marked option; 1,980 have answer text but no option rows; 16 have one option, 10 have two, and 15 have three. All 3,594 have an `Answer:` line, but answer text may be explanatory and is not proof of a valid key. No malformed record is deleted or silently repaired.
 
 **Syllabus caveat:** the source labels and provisional crosswalk are not a promise that PMDC 2025 will remain the MDCAT 2027 syllabus. Reconcile against the official 2027 document when published and preserve both versions.
 
 
-**Chapter-level application — 2026-11-28:** Applied the 50-row source crosswalk to all 3,594 occurrences using subject + normalized source-chapter matching. **2,564** occurrences map deterministically to a destination chapter; **949** remain REVIEW; **81** remain HOLD. The inventory records the proposed destination and rationale for review rows but leaves their final mapped chapter null. **0 topics have been assigned**; no stem-level classification or answer verification has been performed.
+**Chapter/topic application — 2026-11-28:** Applied the 50-row crosswalk to all 3,594 occurrences. **2,564** map deterministically to a chapter and its sole canonical leaf topic; **949** remain REVIEW; **81** remain HOLD. These topic labels are inherited from single-topic chapter mappings, not semantic subtopic classification. No stem, option, answer or explanation was changed.
+
+**Existing-bank reconciliation — 2026-11-28:** Compared the source against 3,721 existing runtime Topicals rows. Results: **1,549** exact normalized stem overlaps; **1,485** exact full-record matches (stem + ordered A-D options + marked answer); **58** same-stem/different-record candidates needing review; **19** structurally complete four-option/one-mark candidates with no exact stem match in the existing bank. Also flagged **17** promotional/navigation strings masquerading as question stems and **9** duplicate-stem groups (18 occurrences) after excluding those strings. These are review signals, not deletion instructions. See `data/question-bank/audits/mdcat-existing-bank-reconciliation.json`.
+
+**Runtime integration caveat:** `lib/topicals-bank.ts` currently stores chapter but has no `topic` field, and `lib/topicals.ts` groups public pages by chapter. The audit metadata does not yet create topic-level website navigation or import questions. Add that only after rights, QA, and review gates are complete.
