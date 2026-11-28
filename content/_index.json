@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:06:15.033Z",
+  "generated_at": "2026-11-28T19:25:17.007Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -20,17 +20,17 @@
     "chapter_file": "test, kind, subject, chapter, count, questions[]"
   },
   "totals": {
-    "questions": 17249,
+    "questions": 17329,
     "medical_questions": 16647,
     "medical_chaptered": 7149,
     "medical_unfiled": 6835,
     "medical_past_paper_sets": 2663,
-    "other_bank_questions": 602,
+    "other_bank_questions": 682,
     "flashcards": 343,
     "flashcard_decks": 13,
     "notes_units": 52,
-    "files": 161,
-    "bytes": 9030972
+    "files": 165,
+    "bytes": 9076872
   },
   "banks": [
     {
@@ -72,12 +72,17 @@
       "source": "lib/nums-psych-bank.ts",
       "rows": 3,
       "owner": "content/nums/mcqs"
+    },
+    {
+      "source": "lib/nums-2025-paper.ts",
+      "rows": 80,
+      "owner": "content/nums/past-papers/2025"
     }
   ],
   "reconciliation": {
-    "expected_question_records": 17249,
-    "written_question_records": 17249,
-    "unique_keys": 17249,
+    "expected_question_records": 17329,
+    "written_question_records": 17329,
+    "unique_keys": 17329,
     "ok": true
   },
   "tests": {
@@ -584,6 +589,10 @@
     "mdcat/past-papers/worksheet/physics/questions.json",
     "nums/README.md",
     "nums/mcqs/psychology/psychological-scenarios/scenarios.json",
+    "nums/past-papers/2025/biology/questions.json",
+    "nums/past-papers/2025/chemistry/questions.json",
+    "nums/past-papers/2025/english/questions.json",
+    "nums/past-papers/2025/physics/questions.json",
     "nust-net/README.md",
     "nust-net/mcqs/chemistry/questions.json",
     "nust-net/mcqs/english/questions.json",

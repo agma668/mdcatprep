@@ -10,5 +10,7 @@ two cannot drift apart.
 - Notes: [`content/mdcat/notes/`](../mdcat/notes/)
 - Flashcards: [`content/mdcat/flashcards/`](../mdcat/flashcards/)
 
-NUMS's own content lives in this folder:
+NUMS's own content lives in this folder — it is not a copy of anything in
+`content/mdcat/`, and nothing is duplicated between the two:
 - Psychological scenarios (lib/nums-psych-bank.ts)
+- NUMS 2025 practice set (lib/nums-2025-paper.ts) — `past-papers/2025/`

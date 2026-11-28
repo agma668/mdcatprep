@@ -1,5 +1,42 @@
 # Improvement Log — Apex Pakistan / MED Prep
 
+## 2026-11-28 — The only NUMS 2025 material in hand is a teaser and a recall set, so 80 questions are filed as neither
+
+**The two files the founder pulled from Drive are not the paper.** `NUMS 2025 MCQs With Key.pdf`
+turned out to be a 25-page social-media teaser: 32 items with the answer printed inline, ending in
+"join our group for the whole paper". `NUMS 2025 With Key Explanation.pdf` is a coaching channel's
+"NUMS 2025 Solved Paper", which says of itself that its participants remembered the questions and
+that "errors and omissions are expected", with the answers in a table on pages 6-8. NUMS has
+released no 2025 paper, so `lib/past-papers.ts` no longer calls `nums-2025` official — it is
+`memory-based`, which is exactly what a recall set is.
+
+**What can be read is filed; what cannot was dropped.** An item earns a row only when the file
+prints all four options and an answer for it. That leaves 80 of the 125 items the two documents
+print: 14 print fewer than four options, and 6 more are unusable as printed — superscripts lost in
+the text layer (`SpM-3` for sp³), four option lines merged into one, a stem whose options repeat,
+and bare `10` where the exponents should be. 25 items appear in both files and are kept once, in
+the teaser's wording. Nothing was repaired by guesswork: a mangled option is dropped, never
+reconstructed.
+
+**The printed key is kept as printed, and never as NUMS's.** Each row's `correct_answer` is the
+letter the file that carried it prints. The solved set's table names its option as well as its
+letter, so every row was checked against the question's own options before being trusted. The two
+files are independent recollections and answer 6 of the 25 questions they share differently; the
+row keeps the key of the file it came from, and `lib/nums-2025-paper.ts` says so. Neither file
+prints subject sections, so each row's section is assigned from its topic — a judgement recorded
+in the bank's header, not a printed fact.
+
+**The caveat travels with the files.** `content/nums/past-papers/2025/{biology,chemistry,physics,english}/`
+each state that the set is assembled from a teaser and a memory-based reconstruction, that NUMS has
+released no paper, and that each answer is the source's. `scripts/build-nums-2025-paper.mjs`
+regenerates the bank from the two PDFs and prints every drop with its reason.
+
+**Checked.** The builder re-ran and reconciled by itself: 17,329 records, 17,329 unique keys, 165
+files, 8.7 MB, with the NUMS 2025 set counted as 80 of the 682 non-medical questions (Biology 39,
+Physics 22, Chemistry 16, English 3). `tsc` clean, eslint clean on the new bank, the generator and
+the builder, `next build` green. No route or component changed, so there is no live smoke for this
+commit.
+
 ## 2026-11-28 — The HEC scholarship past papers are a blurred photo scan, so 60 questions are transcribed, not OCR'd
 
 **The 2022 and 2023 HEC FATA/Balochistan papers existed only as one shared CamScanner PDF.** No

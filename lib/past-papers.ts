@@ -110,7 +110,7 @@ export const PAST_PAPERS: PastPaper[] = [
   // compilations. Compilations are deliberately NOT registered here: they are
   // not single sittings, and none of the available kinds describes one, so
   // recording them would mean either inventing a year or overclaiming a kind.
-  { id: 'nums-2025', exam: 'NUMS MDCAT', year: 2025, kind: 'official', hasKey: true, note: 'Two copies held — the paper with its key, and a keyed copy carrying explanations.' },
+  { id: 'nums-2025', exam: 'NUMS MDCAT', year: 2025, kind: 'memory-based', hasKey: true, note: 'No official paper has been released. The two files held are a 32-item teaser sheet and a 93-item recall set from a coaching channel; 80 legible items are filed in content/nums/past-papers/2025/.' },
   { id: 'nums-2024', exam: 'NUMS MDCAT', year: 2024, kind: 'official', hasKey: false, note: 'Two scans of the same sitting held; no key circulates with the file.' },
 ]
 

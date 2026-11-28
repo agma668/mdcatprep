@@ -22,7 +22,7 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **16,647** medical questions: 7,149 chaptered, 6,835 unfiled, 2,663 in past-paper sets
-- **602** questions in the other test banks (USAT-M 417, HEC scholarship past papers 60, NUST NET 81, PMA 41, NUMS psych 3)
+- **682** questions in the other test banks (USAT-M 417, HEC scholarship past papers 60, NUST NET 81, PMA 41, NUMS psych 3, NUMS 2025 past papers 80)
 - **343** flashcards in 13 decks
 - **52** notes units
 

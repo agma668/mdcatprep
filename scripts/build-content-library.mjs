@@ -29,6 +29,7 @@ const { HEC_SCHOLARSHIP_PAPERS } = await import('../lib/hec-scholarship-papers.t
 const { NUST_NET_BANK } = await import('../lib/nust-questions.ts');
 const { PMA_QUESTIONS } = await import('../lib/pma-questions.ts');
 const { NUMS_PSYCH_BANK } = await import('../lib/nums-psych-bank.ts');
+const { NUMS_2025_PAPERS } = await import('../lib/nums-2025-paper.ts');
 const { MCAT_BIOLOGY_NOTES_SECTIONS } = await import('../lib/mcat-biology-notes.ts');
 const { MCAT_CHEMISTRY_NOTES_SECTIONS } = await import('../lib/mcat-chemistry-notes.ts');
 const { MCAT_PHYSICS_NOTES_SECTIONS } = await import('../lib/mcat-physics-notes.ts');
@@ -51,7 +52,10 @@ const TESTS = [
     label: 'NUMS',
     note: 'National University of Medical Sciences',
     bank: 'medical',
-    own: ['Psychological scenarios (lib/nums-psych-bank.ts)'],
+    own: [
+      'Psychological scenarios (lib/nums-psych-bank.ts)',
+      'NUMS 2025 practice set (lib/nums-2025-paper.ts) — `past-papers/2025/`',
+    ],
   },
   {
     slug: 'uhs',
@@ -403,6 +407,32 @@ fileBySection('pma', 'lib/pma-questions.ts', PMA_QUESTIONS, 'category');
   }
 }
 
+// NUMS 2025 — practice set assembled from two third-party documents (a 32-item
+// teaser and a 93-item memory-based reconstruction). Neither is an official
+// paper, so the provenance says so on every folder and the keys stay inside each
+// row's own `source`. See lib/nums-2025-paper.ts for what was dropped and why.
+{
+  const nums2025 = new Map(); // subjectSlug
+  for (const q of NUMS_2025_PAPERS) {
+    const s = subjectSlug(q.subject);
+    if (!nums2025.has(s)) nums2025.set(s, { subject: q.subject, rows: [] });
+    nums2025.get(s).rows.push({ ...q, chapter: 'Past Paper 2025' });
+  }
+  for (const { subject, rows } of nums2025.values()) {
+    writeQuestions(`nums/past-papers/2025/${subjectSlug(subject)}`, {
+      test: 'nums',
+      kind: 'past-papers',
+      subject,
+      chapter: 'Past Paper 2025',
+      year: '2025',
+      tests: ['NUMS'],
+      provenance:
+        'Assembled from two third-party NUMS 2025 documents — a 32-item social-media teaser and a 93-item memory-based reconstruction published by a coaching channel — not from an official paper: NUMS has released no 2025 paper, and each row carries the answer the file it came from prints.',
+      note: 'Only items printed in full (four options and an answer) are here; items lost to the page layout and duplicates the two files share were dropped. Neither file prints subject sections, so each row is assigned to one from its topic.',
+    }, rows);
+  }
+}
+
 // NUMS psychological scenarios score each option instead of printing a key, so
 // they keep their own shape: no invented letter, the best option is the highest
 // score and the rationale is the bank's own.
@@ -447,7 +477,8 @@ const otherTotal =
   HEC_SCHOLARSHIP_PAPERS.length +
   NUST_NET_BANK.length +
   PMA_QUESTIONS.length +
-  NUMS_PSYCH_BANK.length;
+  NUMS_PSYCH_BANK.length +
+  NUMS_2025_PAPERS.length;
 const n = (v) => v.toLocaleString('en-US');
 
 put(
@@ -476,7 +507,7 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **${n(medicalTotal)}** medical questions: ${n(medicalChaptered)} chaptered, ${n(medicalUnfiled)} unfiled, ${n(medicalPapers)} in past-paper sets
-- **${otherTotal}** questions in the other test banks (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship past papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length})
+- **${otherTotal}** questions in the other test banks (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship past papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length}, NUMS 2025 past papers ${NUMS_2025_PAPERS.length})
 - **${cardsWritten}** flashcards in ${FLASHCARD_DECKS.length} decks
 - **${notesWritten}** notes units
 
@@ -544,7 +575,8 @@ two cannot drift apart.
 - Flashcards: [\`content/${owner.slug}/flashcards/\`](../${owner.slug}/flashcards/)
 ${
   t.own?.length
-    ? `\n${t.label}'s own content lives in this folder:\n${t.own.map((o) => `- ${o}`).join('\n')}\n`
+    ? `\n${t.label}'s own content lives in this folder — it is not a copy of anything in
+\`content/${owner.slug}/\`, and nothing is duplicated between the two:\n${t.own.map((o) => `- ${o}`).join('\n')}\n`
     : ''
 }`
     );
@@ -641,7 +673,8 @@ const expectedQuestions =
   NUST_NET_BANK.length +
   PMA_QUESTIONS.length +
   NUMS_PSYCH_BANK.length +
-  HEC_SCHOLARSHIP_PAPERS.length;
+  HEC_SCHOLARSHIP_PAPERS.length +
+  NUMS_2025_PAPERS.length;
 if (records.length + scenarioRecords !== expectedQuestions) {
   problems.push(
     `wrote ${records.length} MCQ records + ${scenarioRecords} scenarios, expected ${expectedQuestions}`
@@ -712,6 +745,11 @@ const index = {
     { source: 'lib/nust-questions.ts', rows: NUST_NET_BANK.length, owner: 'content/nust-net/mcqs' },
     { source: 'lib/pma-questions.ts', rows: PMA_QUESTIONS.length, owner: 'content/pma/mcqs' },
     { source: 'lib/nums-psych-bank.ts', rows: NUMS_PSYCH_BANK.length, owner: 'content/nums/mcqs' },
+    {
+      source: 'lib/nums-2025-paper.ts',
+      rows: NUMS_2025_PAPERS.length,
+      owner: 'content/nums/past-papers/2025',
+    },
   ],
   reconciliation: {
     expected_question_records: expectedQuestions,
@@ -752,7 +790,7 @@ console.log('content/ written and reconciled');
 console.log(`  files                ${index.totals.files}  (including _index.json)`);
 console.log(`  medical questions    ${n(medicalTotal)}  (chaptered ${n(medicalChaptered)}, unfiled ${n(medicalUnfiled)}, past-paper sets ${n(medicalPapers)})`);
   console.log(
-    `  other-bank questions ${otherTotal}  (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length})`
+    `  other-bank questions ${otherTotal}  (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length}, NUMS 2025 papers ${NUMS_2025_PAPERS.length})`
   );
 console.log(`  question records     ${records.length + scenarioRecords}  unique keys ${keys.size}`);
 console.log(`  flashcards           ${cardsWritten} in ${FLASHCARD_DECKS.length} decks`);

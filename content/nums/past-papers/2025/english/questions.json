@@ -1,0 +1,51 @@
+{
+  "test": "nums",
+  "kind": "past-papers",
+  "subject": "English",
+  "chapter": "Past Paper 2025",
+  "year": "2025",
+  "tests": [
+    "NUMS"
+  ],
+  "provenance": "Assembled from two third-party NUMS 2025 documents — a 32-item social-media teaser and a 93-item memory-based reconstruction published by a coaching channel — not from an official paper: NUMS has released no 2025 paper, and each row carries the answer the file it came from prints.",
+  "note": "Only items printed in full (four options and an answer) are here; items lost to the page layout and duplicates the two files share were dropped. Neither file prints subject sections, so each row is assigned to one from its topic.",
+  "count": 3,
+  "questions": [
+    {
+      "key": "nums2025-keypdf-17",
+      "subject": "English",
+      "chapter": "Past Paper 2025",
+      "question_text": "Suggest that you____ visit a doctor.",
+      "option_a": "should",
+      "option_b": "must",
+      "option_c": "can",
+      "option_d": "ought to",
+      "correct_answer": "A",
+      "source": "NUMS 2025 \"MCQs With Key\" sheet — a 32-item third-party teaser that prints its answer inline; not an official paper"
+    },
+    {
+      "key": "nums2025-keypdf-27",
+      "subject": "English",
+      "chapter": "Past Paper 2025",
+      "question_text": "Which preposition correctly follows \"Abstain\"?",
+      "option_a": "From",
+      "option_b": "Of",
+      "option_c": "With",
+      "option_d": "To",
+      "correct_answer": "A",
+      "source": "NUMS 2025 \"MCQs With Key\" sheet — a 32-item third-party teaser that prints its answer inline; not an official paper"
+    },
+    {
+      "key": "nums2025-solved-71",
+      "subject": "English",
+      "chapter": "Past Paper 2025",
+      "question_text": "Identify the clause: I know you have already read this book",
+      "option_a": "Noun clause",
+      "option_b": "Adjective clause",
+      "option_c": "Adverb clause",
+      "option_d": "Main clause",
+      "correct_answer": "A",
+      "source": "NUMS 2025 \"With Key Explanation\" set — a 96-item memory-based reconstruction published by a coaching channel; answer table on its pages 6-8, not an official key"
+    }
+  ]
+}
