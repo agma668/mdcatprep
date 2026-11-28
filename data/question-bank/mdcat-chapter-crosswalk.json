@@ -2,14 +2,14 @@
   "schema_version": 1,
   "source": "knowledge-base/questions/MDCAT_Practice_Questions.md",
   "status": "proposed_review_required",
-  "note": "Preserve original chapter labels. MAP rows are proposed deterministic aliases only; REVIEW and HOLD rows must not be force-assigned. Validate against the applicable official PM&DC syllabus before runtime ingestion.",
+  "note": "Crosswalk checked against the repository's PMDC_2025_Syllabus_Map.md and additive destinations in lib/mdcat-topics.ts. Source chapter labels remain immutable. Some entries remain review/hold because source headings can contain mixed concepts or current runtime groupings differ from PMDC unit boundaries.",
   "subjects": {
     "Biology": [
       [
         "Acellular Life",
-        null,
-        "hold",
-        "Current taxonomy has no clear dedicated viruses/prions/viroids chapter."
+        "Acellular Life",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Bioenergetics",
@@ -25,15 +25,15 @@
       ],
       [
         "Biotechnology",
-        "Genetics",
-        "review",
-        "Question-level check; confirm syllabus placement."
+        "Biotechnology",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Body Fluids and Circulation",
-        null,
-        "hold",
-        "Current taxonomy lacks a dedicated transport/circulation chapter."
+        "Circulation",
+        "map",
+        "Map to official circulation unit."
       ],
       [
         "Cell Structure and Function",
@@ -49,33 +49,33 @@
       ],
       [
         "Digestion",
-        null,
-        "hold",
-        "Current taxonomy lacks a dedicated digestion chapter."
+        "Digestion",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Enzymes",
-        "Biological Molecules",
+        "Enzymes",
         "map",
-        "Map as Enzymes topic under Biological Molecules."
+        "Separate official PMDC unit; do not file under Biological Molecules."
       ],
       [
         "Evolution",
-        "Ecology",
-        "review",
-        "Confirm syllabus placement; do not assume whole-bucket equivalence."
+        "Evolution",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Hemostasis",
-        null,
-        "hold",
-        "Requires confirmed circulation chapter and question-level placement."
+        "Circulation",
+        "review",
+        "Circulation-related; verify question context and preserve source label."
       ],
       [
         "Immunity",
-        null,
-        "hold",
-        "Current taxonomy lacks a dedicated immunity chapter."
+        "Immunity",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Inheritance",
@@ -87,7 +87,7 @@
         "Plants",
         null,
         "hold",
-        "Mixed concepts may span bioenergetics, reproduction and plant structure."
+        "Mixed plant structure, bioenergetics and reproduction; classify per question."
       ],
       [
         "Reproduction",
@@ -97,9 +97,9 @@
       ],
       [
         "Respiration",
-        "Bioenergetics",
+        "Respiration",
         "review",
-        "Separate cellular respiration from human respiratory/gas-exchange questions."
+        "PMDC unit covers human respiratory system; inspect for cellular respiration items that may belong to Bioenergetics."
       ],
       [
         "Support and Movement",
@@ -111,21 +111,21 @@
     "Chemistry": [
       [
         "Alcohols and Phenols",
-        "Organic Chemistry",
+        "Alcohols and Phenols",
         "map",
-        "Organic functional-group chapter."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Aldehydes and Ketones",
-        "Organic Chemistry",
+        "Aldehydes and Ketones",
         "map",
-        "Organic functional-group chapter."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Alkyl Halides",
-        "Organic Chemistry",
+        "Alkyl Halides",
         "map",
-        "Organic functional-group chapter."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Atomic Structure",
@@ -135,15 +135,15 @@
       ],
       [
         "Basic Concept",
-        "Basic Concepts",
+        "Fundamental Concepts of Chemistry",
         "map",
-        "Canonical pluralized chapter label."
+        "Canonical PMDC unit."
       ],
       [
         "Carboxylic Acid",
-        "Organic Chemistry",
+        "Carboxylic Acids",
         "map",
-        "Organic functional-group chapter."
+        "Canonical pluralized PMDC unit."
       ],
       [
         "Chemical Bonding",
@@ -166,44 +166,44 @@
       [
         "Fundamental Principles of Organic Chemistry",
         "Organic Chemistry",
-        "map",
-        "Direct parent chapter."
+        "review",
+        "Existing site taxonomy's broad Organic Chemistry chapter is retained; PMDC unit has a more specific title."
       ],
       [
         "Gases",
-        "Basic Concepts",
+        "Gases",
         "map",
-        "States of Matter topic."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Hydrocarbons",
-        "Organic Chemistry",
+        "Chemistry of Hydrocarbons",
         "map",
-        "Hydrocarbons and Fuels topic."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Industrial Chemistry",
-        null,
-        "hold",
-        "Verify current syllabus inclusion and chapter destination."
+        "Industrial Chemistry",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Liquids",
-        "Basic Concepts",
+        "Liquids",
         "map",
-        "States of Matter topic."
+        "Exact PMDC 2025 unit; syllabus source notes this unit is omitted from the printed unit column but its topics are included."
       ],
       [
         "Macromolecules",
-        "Organic Chemistry",
-        "review",
-        "Inspect question content; avoid biological macromolecule misrouting."
+        "Macromolecules",
+        "map",
+        "Exact PMDC 2025 unit; inspect overlap with biology terminology."
       ],
       [
         "Reaction Kinetics",
-        null,
-        "hold",
-        "Current taxonomy lacks a dedicated kinetics chapter."
+        "Reaction Kinetics",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "s and p Block Elements",
@@ -213,95 +213,95 @@
       ],
       [
         "Solids",
-        "Basic Concepts",
+        "Solids",
         "map",
-        "States of Matter topic."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Thermochemistry",
-        "Chemical Energetics",
-        "map",
-        "Direct concept match."
+        "Thermochemistry / Energetics of Chemical Reactions",
+        "review",
+        "The site's taxonomy uses Chemical Energetics; align canonical name before migration."
       ],
       [
         "Transition Elements",
-        null,
-        "review",
-        "Retain distinct label pending syllabus crosswalk."
+        "Transition Elements",
+        "map",
+        "Exact PMDC 2025 unit."
       ]
     ],
     "Physics": [
       [
         "Atomic Spectra",
-        "Modern Physics",
+        "Atomic Spectra",
         "map",
-        "Modern/atomic physics topic."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Current Electricity",
-        "Electricity and Magnetism",
-        "map",
-        "Electric circuits topic."
+        "Current Electricity",
+        "review",
+        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
       ],
       [
         "Dawn of Modern Physics",
-        "Modern Physics",
+        "Dawn of Modern Physics",
         "map",
-        "Direct parent chapter."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Electromagnetic Induction",
-        "Electricity and Magnetism",
-        "map",
-        "Direct topic match."
+        "Electromagnetic Induction",
+        "review",
+        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
       ],
       [
         "Electromagnetism",
-        "Electricity and Magnetism",
-        "map",
-        "Direct match."
+        "Electromagnetism",
+        "review",
+        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
       ],
       [
         "Electronics",
-        "Electricity and Magnetism",
-        "review",
-        "Check exact topics and syllabus scope."
+        "Electronics",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Electrostatics",
-        "Electricity and Magnetism",
-        "map",
-        "Direct topic match."
+        "Electrostatics",
+        "review",
+        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
       ],
       [
         "Force and Motion",
-        null,
+        "Force and Motion",
         "review",
-        "Question-level split between kinematics and dynamics."
+        "PMDC chapter is broad; split vector/projectile/dynamics concepts per question where needed."
       ],
       [
         "Nuclear Physics",
-        "Modern Physics",
+        "Nuclear Physics",
         "map",
-        "Direct topic match."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Rotational and Circular Motion",
-        null,
-        "review",
-        "Question-level split; do not force whole bucket into one leaf."
+        "Rotational and Circular Motion",
+        "map",
+        "Exact PMDC 2025 unit."
       ],
       [
         "Thermodynamics",
-        "Heat and Thermodynamics",
-        "map",
-        "Direct match."
+        "Thermodynamics",
+        "review",
+        "PMDC source unit differs from site's Heat and Thermodynamics chapter; verify item content."
       ],
       [
         "Waves",
-        "Oscillations and Waves",
-        "map",
-        "Direct match."
+        "Waves",
+        "review",
+        "The current site taxonomy groups Waves with Oscillations; retain PMDC source label and map topic-level."
       ],
       [
         "Work and Energy",
