@@ -1,0 +1,75 @@
+{
+  "test": "hec-usat-m",
+  "kind": "past-papers",
+  "subject": "Chemistry",
+  "chapter": "Past Paper 2022",
+  "year": "2022",
+  "tests": [
+    "HEC USAT-M"
+  ],
+  "provenance": "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+  "note": "Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.",
+  "count": 5,
+  "questions": [
+    {
+      "key": "hecsch-2022-che-70",
+      "subject": "Chemistry",
+      "chapter": "Past Paper 2022",
+      "question_text": "What will be the molecular mass of NaOH?",
+      "option_a": "1",
+      "option_b": "16",
+      "option_c": "23",
+      "option_d": "40",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-che-71",
+      "subject": "Chemistry",
+      "chapter": "Past Paper 2022",
+      "question_text": "Pick the process used to separate mixture of inks on a blotting paper?",
+      "option_a": "Chromatography",
+      "option_b": "Crystallization",
+      "option_c": "Filtration",
+      "option_d": "Sublimation",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-che-72",
+      "subject": "Chemistry",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which one of the following law is related to the diffusion of gases?",
+      "option_a": "Avogadro's Law",
+      "option_b": "Boyle's Law",
+      "option_c": "Charles's Law",
+      "option_d": "Gram's Law",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-che-73",
+      "subject": "Chemistry",
+      "chapter": "Past Paper 2022",
+      "question_text": "Conversion of liquid water into an ice in refrigerators is termed as ______.",
+      "option_a": "boiling",
+      "option_b": "evaporation",
+      "option_c": "freezing",
+      "option_d": "sublimation",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-che-74",
+      "subject": "Chemistry",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which of the following theories explain the shapes of molecules?",
+      "option_a": "Lewis Model",
+      "option_b": "Molecular orbital theory",
+      "option_c": "Valence bond theory",
+      "option_d": "Valence shell electron pair repulsion theory",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    }
+  ]
+}

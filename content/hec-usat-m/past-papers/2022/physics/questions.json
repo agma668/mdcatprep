@@ -1,0 +1,135 @@
+{
+  "test": "hec-usat-m",
+  "kind": "past-papers",
+  "subject": "Physics",
+  "chapter": "Past Paper 2022",
+  "year": "2022",
+  "tests": [
+    "HEC USAT-M"
+  ],
+  "provenance": "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+  "note": "Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.",
+  "count": 10,
+  "questions": [
+    {
+      "key": "hecsch-2022-phy-59",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which one of the following is a base unit?",
+      "option_a": "Force",
+      "option_b": "Length",
+      "option_c": "Pressure",
+      "option_d": "Work",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-60",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "If two vectors have same magnitudes and directions, they are termed as ______.",
+      "option_a": "equal vectors",
+      "option_b": "null vectors",
+      "option_c": "position vectors",
+      "option_d": "unit vectors",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-61",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "The shortest distance between any two points is called ______.",
+      "option_a": "displacement",
+      "option_b": "distance",
+      "option_c": "speed",
+      "option_d": "velocity",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-62",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "How can we see image in a mirror?",
+      "option_a": "Due to deflection of light",
+      "option_b": "Due to interference of light",
+      "option_c": "Due to reflection of light",
+      "option_d": "Due to refraction of light",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-63",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which one of the following is also known as the law of conservation of energy?",
+      "option_a": "Carnot's Theorem",
+      "option_b": "First Law of Thermodynamics",
+      "option_c": "Law of Mass Action",
+      "option_d": "Second Law of Thermodynamics",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-64",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which one of the following is the SI unit of work?",
+      "option_a": "Coulomb",
+      "option_b": "Joule",
+      "option_c": "Meter",
+      "option_d": "Newton",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-65",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "A modified form of galvanometer used to measure the resistance is termed as ______.",
+      "option_a": "ammeter",
+      "option_b": "ohmmeter",
+      "option_c": "voltmeter",
+      "option_d": "Wheatstone bridge",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-66",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which of the following are the materials in which valance electrons are free and they can conduct electricity at normal temperatures?",
+      "option_a": "Conductors",
+      "option_b": "Insulators",
+      "option_c": "Semi-conductors",
+      "option_d": "Super conductor",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-67",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "In electronic circuits, when there are two or more inputs for a single output, and all of them are necessary for output, the Gate used is called ______.",
+      "option_a": "AND Gate",
+      "option_b": "NAND Gate",
+      "option_c": "NOR Gate",
+      "option_d": "OR Gate",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-phy-68",
+      "subject": "Physics",
+      "chapter": "Past Paper 2022",
+      "question_text": "The mass of the body can be converted into energy by expression ______.",
+      "option_a": "E = mc²",
+      "option_b": "E = m/c²",
+      "option_c": "E = m^c",
+      "option_d": "E = m²c",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    }
+  ]
+}

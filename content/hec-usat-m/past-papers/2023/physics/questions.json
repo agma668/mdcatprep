@@ -1,0 +1,75 @@
+{
+  "test": "hec-usat-m",
+  "kind": "past-papers",
+  "subject": "Physics",
+  "chapter": "Past Paper 2023",
+  "year": "2023",
+  "tests": [
+    "HEC USAT-M"
+  ],
+  "provenance": "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+  "note": "Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.",
+  "count": 5,
+  "questions": [
+    {
+      "key": "hecsch-2023-phy-59",
+      "subject": "Physics",
+      "chapter": "Past Paper 2023",
+      "question_text": "The combined effect of resistance and ______ in a circuit is known as impedance and is denoted by Z.",
+      "option_a": "current",
+      "option_b": "reactance",
+      "option_c": "thermal heat",
+      "option_d": "voltage",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-phy-60",
+      "subject": "Physics",
+      "chapter": "Past Paper 2023",
+      "question_text": "Which one of the following effects is being used for tracking a satellite?",
+      "option_a": "Compton's effect",
+      "option_b": "Dopplers effect",
+      "option_c": "Green house effects",
+      "option_d": "Photoelectric effect",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-phy-61",
+      "subject": "Physics",
+      "chapter": "Past Paper 2023",
+      "question_text": "Geothermal energy is due to ______.",
+      "option_a": "burning of fossil fuels on surface of earth",
+      "option_b": "earth's natural heat",
+      "option_c": "sun rises everyday",
+      "option_d": "sun's pull-on earth",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-phy-62",
+      "subject": "Physics",
+      "chapter": "Past Paper 2023",
+      "question_text": "Conversation of alternating current into direct current is known as ______.",
+      "option_a": "conversion",
+      "option_b": "impedance",
+      "option_c": "rectification",
+      "option_d": "transformation",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-phy-63",
+      "subject": "Physics",
+      "chapter": "Past Paper 2023",
+      "question_text": "A body is said to be in uniform velocity, if it travels ______ distance in ______ intervals of time in ______ direction.",
+      "option_a": "equal ... equal ... different",
+      "option_b": "equal ... equal ... same",
+      "option_c": "equal ... unequal ... different",
+      "option_d": "equal ... unequal ... same",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    }
+  ]
+}

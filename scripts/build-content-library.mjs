@@ -25,6 +25,7 @@ const { TOPICALS_BANK } = await import('../lib/topicals-bank.ts');
 const { FOUNDER_BANK } = await import('../lib/founder-bank.ts');
 const { PIPELINE_BANK } = await import('../lib/pipeline-bank.ts');
 const { USAT_ELITE_BANK } = await import('../lib/usat-comprehensive-bank.ts');
+const { HEC_SCHOLARSHIP_PAPERS } = await import('../lib/hec-scholarship-papers.ts');
 const { NUST_NET_BANK } = await import('../lib/nust-questions.ts');
 const { PMA_QUESTIONS } = await import('../lib/pma-questions.ts');
 const { NUMS_PSYCH_BANK } = await import('../lib/nums-psych-bank.ts');
@@ -128,7 +129,7 @@ const MEDICAL_TESTS = TESTS.filter((t) => t.bank === 'medical').map((t) => t.id)
 const BANK_OWNER = { medical: 'mdcat', usat: 'hec-usat-m', nust: 'nust-net', pma: 'pma' };
 const BANK_SOURCE = {
   medical: 'lib/topicals-bank.ts + lib/founder-bank.ts + lib/pipeline-bank.ts',
-  usat: 'lib/usat-comprehensive-bank.ts',
+  usat: 'lib/usat-comprehensive-bank.ts + lib/hec-scholarship-papers.ts (2022 & 2023 past papers)',
   nust: 'lib/nust-questions.ts',
   pma: 'lib/pma-questions.ts',
 };
@@ -373,6 +374,35 @@ fileBySection('hec-usat-m', 'lib/usat-comprehensive-bank.ts', USAT_ELITE_BANK, '
 fileBySection('nust-net', 'lib/nust-questions.ts', NUST_NET_BANK, 'subject');
 fileBySection('pma', 'lib/pma-questions.ts', PMA_QUESTIONS, 'category');
 
+// HEC scholarship past papers (2022, 2023) live under the test that sits them.
+// They come from one photo scan of the two printed papers; only items legible in
+// that scan are in the bank (see lib/hec-scholarship-papers.ts for what was left
+// out and why). The year is the paper code printed in the page footers, and
+// neither paper prints a key, so every row is practice-only.
+{
+  const scholarshipPapers = new Map(); // `${year}|${subjectSlug}`
+  for (const q of HEC_SCHOLARSHIP_PAPERS) {
+    const pkey = `${q.year}|${subjectSlug(q.subject)}`;
+    if (!scholarshipPapers.has(pkey)) {
+      scholarshipPapers.set(pkey, { year: q.year, subject: q.subject, rows: [] });
+    }
+    scholarshipPapers.get(pkey).rows.push(q);
+  }
+  for (const { year, subject, rows } of scholarshipPapers.values()) {
+    writeQuestions(`hec-usat-m/past-papers/${year}/${subjectSlug(subject)}`, {
+      test: 'hec-usat-m',
+      kind: 'past-papers',
+      subject,
+      chapter: `Past Paper ${year}`,
+      year,
+      tests: ['HEC USAT-M'],
+      provenance:
+        "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+      note: 'Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.',
+    }, rows);
+  }
+}
+
 // NUMS psychological scenarios score each option instead of printing a key, so
 // they keep their own shape: no invented letter, the best option is the highest
 // score and the rationale is the bank's own.
@@ -412,7 +442,12 @@ const medicalChaptered = [...chapters.values()].reduce((n, c) => n + c.rows.leng
 const medicalUnfiled = [...unfiled.values()].reduce((n, c) => n + c.rows.length, 0);
 const medicalPapers = [...papers.values()].reduce((n, p) => n + p.rows.length, 0);
 const medicalTotal = medicalChaptered + medicalUnfiled + medicalPapers;
-const otherTotal = USAT_ELITE_BANK.length + NUST_NET_BANK.length + PMA_QUESTIONS.length + NUMS_PSYCH_BANK.length;
+const otherTotal =
+  USAT_ELITE_BANK.length +
+  HEC_SCHOLARSHIP_PAPERS.length +
+  NUST_NET_BANK.length +
+  PMA_QUESTIONS.length +
+  NUMS_PSYCH_BANK.length;
 const n = (v) => v.toLocaleString('en-US');
 
 put(
@@ -441,7 +476,7 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **${n(medicalTotal)}** medical questions: ${n(medicalChaptered)} chaptered, ${n(medicalUnfiled)} unfiled, ${n(medicalPapers)} in past-paper sets
-- **${otherTotal}** questions in the other test banks (USAT-M ${USAT_ELITE_BANK.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length})
+- **${otherTotal}** questions in the other test banks (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship past papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length})
 - **${cardsWritten}** flashcards in ${FLASHCARD_DECKS.length} decks
 - **${notesWritten}** notes units
 
@@ -534,7 +569,7 @@ This folder owns the ${t.bank === 'medical' ? 'medical (PMDC-syllabus)' : t.labe
 | Kind | Files | Content |
 | --- | --- | --- |
 | \`mcqs/\` | ${kindFiles('mcqs')} | ${t.bank === 'medical' ? n(medicalChaptered) : n(rowsIn('mcqs'))} questions, one chapter per folder |
-| \`past-papers/\` | ${kindFiles('past-papers')} | ${t.bank === 'medical' ? n(medicalPapers) : '0'} questions in whole-paper sets |
+| \`past-papers/\` | ${kindFiles('past-papers')} | ${t.bank === 'medical' ? n(medicalPapers) : n(rowsIn('past-papers'))} questions in whole-paper sets |
 | \`notes/\` | ${kindFiles('notes')} | ${t.bank === 'medical' ? notesWritten : 0} notes units |
 | \`flashcards/\` | ${kindFiles('flashcards')} | ${t.bank === 'medical' ? cardsWritten : 0} cards |
 
@@ -605,7 +640,8 @@ const expectedQuestions =
   USAT_ELITE_BANK.length +
   NUST_NET_BANK.length +
   PMA_QUESTIONS.length +
-  NUMS_PSYCH_BANK.length;
+  NUMS_PSYCH_BANK.length +
+  HEC_SCHOLARSHIP_PAPERS.length;
 if (records.length + scenarioRecords !== expectedQuestions) {
   problems.push(
     `wrote ${records.length} MCQ records + ${scenarioRecords} scenarios, expected ${expectedQuestions}`
@@ -668,6 +704,11 @@ const index = {
     { source: 'lib/founder-bank.ts', rows: FOUNDER_BANK.length, owner: 'content/mdcat' },
     { source: 'lib/pipeline-bank.ts', rows: PIPELINE_BANK.length, owner: 'content/mdcat/mcqs' },
     { source: 'lib/usat-comprehensive-bank.ts', rows: USAT_ELITE_BANK.length, owner: 'content/hec-usat-m/mcqs' },
+    {
+      source: 'lib/hec-scholarship-papers.ts',
+      rows: HEC_SCHOLARSHIP_PAPERS.length,
+      owner: 'content/hec-usat-m/past-papers',
+    },
     { source: 'lib/nust-questions.ts', rows: NUST_NET_BANK.length, owner: 'content/nust-net/mcqs' },
     { source: 'lib/pma-questions.ts', rows: PMA_QUESTIONS.length, owner: 'content/pma/mcqs' },
     { source: 'lib/nums-psych-bank.ts', rows: NUMS_PSYCH_BANK.length, owner: 'content/nums/mcqs' },
@@ -710,7 +751,9 @@ const mb = (index.totals.bytes / 1024 / 1024).toFixed(1);
 console.log('content/ written and reconciled');
 console.log(`  files                ${index.totals.files}  (including _index.json)`);
 console.log(`  medical questions    ${n(medicalTotal)}  (chaptered ${n(medicalChaptered)}, unfiled ${n(medicalUnfiled)}, past-paper sets ${n(medicalPapers)})`);
-console.log(`  other-bank questions ${otherTotal}  (USAT-M ${USAT_ELITE_BANK.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length})`);
+  console.log(
+    `  other-bank questions ${otherTotal}  (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length})`
+  );
 console.log(`  question records     ${records.length + scenarioRecords}  unique keys ${keys.size}`);
 console.log(`  flashcards           ${cardsWritten} in ${FLASHCARD_DECKS.length} decks`);
 console.log(`  notes units          ${notesWritten}`);

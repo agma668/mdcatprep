@@ -1,0 +1,135 @@
+{
+  "test": "hec-usat-m",
+  "kind": "past-papers",
+  "subject": "Quantitative",
+  "chapter": "Past Paper 2023",
+  "year": "2023",
+  "tests": [
+    "HEC USAT-M"
+  ],
+  "provenance": "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+  "note": "Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.",
+  "count": 10,
+  "questions": [
+    {
+      "key": "hecsch-2023-qua-28",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "The number of 5-digit numbers, that can be formed from the digits 4, 3, 5, 7, 9 is ______.",
+      "option_a": "60",
+      "option_b": "120",
+      "option_c": "140",
+      "option_d": "180",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-29",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "The arithmetic mean of 15 numbers is 10. When two more values are added to the data the new arithmetic mean becomes 10. The value of two numbers is ______ if one number is 4 more than other.",
+      "option_a": "7, 11",
+      "option_b": "4, 16",
+      "option_c": "8, 12",
+      "option_d": "9, 13",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-30",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "Which of the following is a binary operation?",
+      "option_a": "4th root",
+      "option_b": "Cube",
+      "option_c": "Intersection",
+      "option_d": "Square",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-44",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "80% of which number is 45?",
+      "option_a": "8.1",
+      "option_b": "55.50",
+      "option_c": "56",
+      "option_d": "56.25",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-45",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "The total surface area of a topless box having dimensions length = 3, width = 6 and height = 10 is ______ sq units.",
+      "option_a": "156",
+      "option_b": "186",
+      "option_c": "198",
+      "option_d": "216",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-46",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "Which of the following is a rational number?",
+      "option_a": "π",
+      "option_b": "1.252729...",
+      "option_c": "7.323232...",
+      "option_d": "√27",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-47",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "The sum of, sum and product of roots of equation 3x² - 7x + 15 = 0 is ______.",
+      "option_a": "8/3",
+      "option_b": "5",
+      "option_c": "22/3",
+      "option_d": "35/3",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-p13-1",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "The two angles whose sum is 90° are called ______ angles.",
+      "option_a": "complementary",
+      "option_b": "right",
+      "option_c": "obtuse",
+      "option_d": "supplementary",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-p13-2",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "What is the area of a pavement 2-meter wide which is drawn inside a rectangular park of dimensions 16 by 20?",
+      "option_a": "16 m²",
+      "option_b": "32 m²",
+      "option_c": "128 m²",
+      "option_d": "160 m²",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-qua-p13-3",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2023",
+      "question_text": "The cost of 6 bats and 3 balls is Rs. 4500 and cost of 3 bats and 6 balls is Rs. 3600. The cost of one bat and a ball is ______.",
+      "option_a": "Rs. 300",
+      "option_b": "Rs. 600",
+      "option_c": "Rs. 750",
+      "option_d": "Rs. 900",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    }
+  ]
+}

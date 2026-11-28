@@ -1,5 +1,38 @@
 # Improvement Log — Apex Pakistan / MED Prep
 
+## 2026-11-28 — The HEC scholarship past papers are a blurred photo scan, so 60 questions are transcribed, not OCR'd
+
+**The 2022 and 2023 HEC FATA/Balochistan papers existed only as one shared CamScanner PDF.** No
+past-paper file for this test was in the repo, and the sitting is the one thing a scholarship
+candidate cannot practise elsewhere: `content/hec-usat-m/` held 417 written questions and no past
+paper. The PDF was pulled from Drive into `data/papers/hec-scholarship/`.
+
+**The obvious route failed honestly.** Every page of that PDF is an image — pdftotext returns
+"CamScanner" and nothing else — so the pages were extracted, upscaled and run through OCR. Tesseract read the
+large print and mangled the small: "The total surface area of a topless box" came back as "The total
+surface ares of A tupless bers", option lists merged into stems, and the maths questions lost digits.
+That is output which looks like content and teaches the wrong answer. Two papers also sit in one
+scan (blue booklet `031223` = 2023, white booklet `020323` = 2022) with pages out of order, so a page
+number alone cannot say which paper a question belongs to.
+
+**So each page was read by eye, and only readable items were kept.** 13 of the 34 pages are legible
+at this resolution; they yield 60 questions across Physics, Chemistry, Biology, English and
+Quantitative Reasoning, filed as `content/hec-usat-m/past-papers/{2022,2023}/<subject>/`. The other
+21 pages are too blurred and produced nothing; the 7 reading-comprehension items need their shared
+passage and the record shape has no field for one. Items whose numbers or options were ambiguous
+were dropped rather than reconstructed — a guessed question is worse than a missing one.
+
+**The caveats travel with the files.** Each set states that its year is the paper code printed in
+the page footer, not a verified official sitting — the caveat the medical past-paper sets already
+carry — and that neither paper prints a key, so all 60 rows keep `correct_answer: null` and must
+never be scored. `lib/hec-scholarship-papers.ts` records what was left out and why; a fuller scan of
+the same two papers would let the remaining 21 pages be added later.
+
+**Checked.** The builder re-ran and reconciled by itself: 17,249 records, 17,249 unique keys, 161
+files, 8.6 MB, with the HEC papers counted as 60 of the 602 non-medical questions. `tsc` clean,
+eslint clean on the new bank and the builder, `next build` green. No route or component changed, so
+there is no live smoke for this commit.
+
 ## 2026-11-28 — Every question has a home in the repo, filed by test and chapter
 
 **Content existed only inside compiled banks.** 16,647 medical questions, 542 questions for the

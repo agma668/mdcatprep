@@ -22,7 +22,7 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **16,647** medical questions: 7,149 chaptered, 6,835 unfiled, 2,663 in past-paper sets
-- **542** questions in the other test banks (USAT-M 417, NUST NET 81, PMA 41, NUMS psych 3)
+- **602** questions in the other test banks (USAT-M 417, HEC scholarship past papers 60, NUST NET 81, PMA 41, NUMS psych 3)
 - **343** flashcards in 13 decks
 - **52** notes units
 
@@ -39,7 +39,7 @@ reconciliation: records in the source banks versus records written here.
 | `szabmu/` | SZABMU | Shares `content/mdcat/` |
 | `etea/` | KMU ETEA | Shares `content/mdcat/` |
 | `shifa/` | Shifa (STMU) | Shares `content/mdcat/` |
-| `hec-usat-m/` | HEC USAT-M | Owns `lib/usat-comprehensive-bank.ts` |
+| `hec-usat-m/` | HEC USAT-M | Owns `lib/usat-comprehensive-bank.ts + lib/hec-scholarship-papers.ts (2022 & 2023 past papers)` |
 | `nust-net/` | NUST NET | Owns `lib/nust-questions.ts` |
 | `giki/` | GIKI | Shares `content/nust-net/` |
 | `lums/` | LUMS SBASSE | No question bank — SAT, ACT or LCAT guidance only |

@@ -1,0 +1,75 @@
+{
+  "test": "hec-usat-m",
+  "kind": "past-papers",
+  "subject": "English",
+  "chapter": "Past Paper 2023",
+  "year": "2023",
+  "tests": [
+    "HEC USAT-M"
+  ],
+  "provenance": "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+  "note": "Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.",
+  "count": 5,
+  "questions": [
+    {
+      "key": "hecsch-2023-eng-15",
+      "subject": "English",
+      "chapter": "Past Paper 2023",
+      "question_text": "I think the material of the red shirt is different ______ the blue shirt.",
+      "option_a": "before",
+      "option_b": "for",
+      "option_c": "form",
+      "option_d": "from",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-eng-16",
+      "subject": "English",
+      "chapter": "Past Paper 2023",
+      "question_text": "She will not be able to secure victory ______ she goes through the required painstaking hard work.",
+      "option_a": "because",
+      "option_b": "until",
+      "option_c": "after",
+      "option_d": "habitually",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-eng-17",
+      "subject": "English",
+      "chapter": "Past Paper 2023",
+      "question_text": "He was ______ the moon when he heard the news of his position in the exams.",
+      "option_a": "over",
+      "option_b": "under",
+      "option_c": "upon",
+      "option_d": "inside",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-eng-18",
+      "subject": "English",
+      "chapter": "Past Paper 2023",
+      "question_text": "They were used to ______ to news on radio when they were students.",
+      "option_a": "listen",
+      "option_b": "listens",
+      "option_c": "listening",
+      "option_d": "listened",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2023-eng-19",
+      "subject": "English",
+      "chapter": "Past Paper 2023",
+      "question_text": "It was an ______ from his confusion that he was involved in the crime.",
+      "option_a": "evidence",
+      "option_b": "evidently",
+      "option_c": "incident",
+      "option_d": "evident",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2023 (blue booklet, code 031223) — hand-transcribed from a photo scan; no printed key"
+    }
+  ]
+}

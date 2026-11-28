@@ -1,0 +1,135 @@
+{
+  "test": "hec-usat-m",
+  "kind": "past-papers",
+  "subject": "Quantitative",
+  "chapter": "Past Paper 2022",
+  "year": "2022",
+  "tests": [
+    "HEC USAT-M"
+  ],
+  "provenance": "The year is the paper code printed in that page's footer (031223 = 2023, 020323 = 2022), not an independently verified official sitting.",
+  "note": "Transcribed by hand from a photo scan of the printed paper. Only items readable in the scan are here — the rest were dropped rather than guessed at — and neither paper prints an answer key, so every row is practice-only.",
+  "count": 10,
+  "questions": [
+    {
+      "key": "hecsch-2022-qua-27",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "The multiplicative inverse of -5/6 is ______.",
+      "option_a": "-5/6",
+      "option_b": "-6/5",
+      "option_c": "5/6",
+      "option_d": "6/5",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-28",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "75% of what number is 51?",
+      "option_a": "38.25",
+      "option_b": "68",
+      "option_c": "100",
+      "option_d": "136",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-29",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "Cost of 6 books is Rs. 968. The cost price of 3 books is ______.",
+      "option_a": "Rs. 161.333",
+      "option_b": "Rs. 322.667",
+      "option_c": "Rs. 484",
+      "option_d": "Rs. 4840",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-30",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "32 - [36 - 2{5 × 2 + 7 - 6}] = ______.",
+      "option_a": "-14",
+      "option_b": "2",
+      "option_c": "14",
+      "option_d": "18",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-31",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "What is the next term in the sequence 3, 7, 12, 18, 25, 33, ______.",
+      "option_a": "38",
+      "option_b": "39",
+      "option_c": "40",
+      "option_d": "42",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-53",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "Which of the following is a perfect number?",
+      "option_a": "24",
+      "option_b": "26",
+      "option_c": "28",
+      "option_d": "32",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-54",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "The sale price of a book is Rs. 855 with a loss of 5%. What is the cost price of a book?",
+      "option_a": "Rs. 870",
+      "option_b": "Rs. 900",
+      "option_c": "Rs. 910",
+      "option_d": "Rs. 993",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-55",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "Abdullah gave Rs. 60 to Umar and Umar gave Rs. 90 to Ahmed. After this, all of them have same money. How much more Umar has than Ahmed?",
+      "option_a": "Rs. 30",
+      "option_b": "Rs. 60",
+      "option_c": "Rs. 90",
+      "option_d": "Rs. 120",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-56",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "The average of first ten whole numbers is ______.",
+      "option_a": "3.5",
+      "option_b": "4.0",
+      "option_c": "4.5",
+      "option_d": "5.5",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    },
+    {
+      "key": "hecsch-2022-qua-57",
+      "subject": "Quantitative",
+      "chapter": "Past Paper 2022",
+      "question_text": "What amount is invested in the bank to get a profit of Rs. 3500 at a rate of 7% for 4 years?",
+      "option_a": "10000",
+      "option_b": "12500",
+      "option_c": "15000",
+      "option_d": "16500",
+      "correct_answer": null,
+      "source": "HEC FATA/Balochistan scholarship paper 2022 (white booklet, code 020323) — hand-transcribed from a photo scan; no printed key"
+    }
+  ]
+}

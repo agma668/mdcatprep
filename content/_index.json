@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:53:05.709Z",
+  "generated_at": "2026-11-28T18:06:15.033Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -20,17 +20,17 @@
     "chapter_file": "test, kind, subject, chapter, count, questions[]"
   },
   "totals": {
-    "questions": 17189,
+    "questions": 17249,
     "medical_questions": 16647,
     "medical_chaptered": 7149,
     "medical_unfiled": 6835,
     "medical_past_paper_sets": 2663,
-    "other_bank_questions": 542,
+    "other_bank_questions": 602,
     "flashcards": 343,
     "flashcard_decks": 13,
     "notes_units": 52,
-    "files": 154,
-    "bytes": 8995619
+    "files": 161,
+    "bytes": 9030972
   },
   "banks": [
     {
@@ -54,6 +54,11 @@
       "owner": "content/hec-usat-m/mcqs"
     },
     {
+      "source": "lib/hec-scholarship-papers.ts",
+      "rows": 60,
+      "owner": "content/hec-usat-m/past-papers"
+    },
+    {
       "source": "lib/nust-questions.ts",
       "rows": 81,
       "owner": "content/nust-net/mcqs"
@@ -70,9 +75,9 @@
     }
   ],
   "reconciliation": {
-    "expected_question_records": 17189,
-    "written_question_records": 17189,
-    "unique_keys": 17189,
+    "expected_question_records": 17249,
+    "written_question_records": 17249,
+    "unique_keys": 17249,
     "ok": true
   },
   "tests": {
@@ -442,6 +447,13 @@
     "hec-usat-m/mcqs/physics/questions.json",
     "hec-usat-m/mcqs/quantitative/questions.json",
     "hec-usat-m/mcqs/verbal/questions.json",
+    "hec-usat-m/past-papers/2022/biology/questions.json",
+    "hec-usat-m/past-papers/2022/chemistry/questions.json",
+    "hec-usat-m/past-papers/2022/physics/questions.json",
+    "hec-usat-m/past-papers/2022/quantitative/questions.json",
+    "hec-usat-m/past-papers/2023/english/questions.json",
+    "hec-usat-m/past-papers/2023/physics/questions.json",
+    "hec-usat-m/past-papers/2023/quantitative/questions.json",
     "issb/README.md",
     "lums/README.md",
     "mdcat/README.md",
