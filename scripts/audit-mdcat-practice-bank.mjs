@@ -144,7 +144,7 @@ for (let i = 0; i < lines.length; i++) {
   else if (options.length === 0) structuralStatus = "answer_only_no_options";
 
   records.push({
-    source_occurrence_id: \`MDCAT_Practice_Questions.md:L\${i + 1}\`,
+    source_occurrence_id: `MDCAT_Practice_Questions.md:L${i + 1}`,
     source_line: i + 1,
     subject,
     source_chapter: chapter,
@@ -206,7 +206,7 @@ const report = {
   totals: {
     question_occurrences: records.length,
     by_subject: countBy(record => record.subject),
-    by_source_chapter: countBy(record => \`\${record.subject} :: \${record.source_chapter}\`),
+    by_source_chapter: countBy(record => `${record.subject} :: ${record.source_chapter}`),
     by_structural_status: countBy(record => record.structural_status),
     option_count_distribution: countBy(record => String(record.option_count)),
     records_with_answer_text: records.filter(record => record.answer_text_present).length,
