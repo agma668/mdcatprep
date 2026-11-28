@@ -120,6 +120,8 @@ const report = {
   source_path: "knowledge-base/questions/MDCAT_Practice_Questions.md",
   crosswalk_path: "data/question-bank/mdcat-chapter-crosswalk.json",
   crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
+  taxonomy_path: "lib/mdcat-topics.ts",
+  taxonomy_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(taxonomyRaw)}\0`).update(taxonomyRaw).digest("hex"),
   crosswalk_status: crosswalk.status,
   source_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(raw)}\0`).update(raw).digest("hex"),
   syllabus_context: {
