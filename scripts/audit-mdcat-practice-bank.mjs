@@ -12,6 +12,15 @@ import { createHash } from "node:crypto";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourcePath = path.join(root, "knowledge-base/questions/MDCAT_Practice_Questions.md");
 const outputPath = path.join(root, "data/question-bank/audits/mdcat-practice-bank-inventory.json");
+const crosswalkPath = path.join(root, "data/question-bank/mdcat-chapter-crosswalk.json");
+const crosswalk = JSON.parse(readFileSync(crosswalkPath, "utf8"));
+const normalize = value => String(value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const crosswalkRows = new Map();
+for (const [crosswalkSubject, entries] of Object.entries(crosswalk.subjects)) {
+  for (const [sourceChapter, candidateChapter, status, note] of entries) {
+    crosswalkRows.set(`${crosswalkSubject}|${normalize(sourceChapter)}`, { candidateChapter, status, note });
+  }
+}
 const raw = readFileSync(sourcePath, "utf8");
 const lines = raw.split(/\r?\n/);
 let subject = null;
@@ -33,6 +42,8 @@ for (let i = 0; i < lines.length; i++) {
     !/^###\s+/.test(lines[end])) end++;
 
   const block = lines.slice(i, end);
+  const chapterMapping = crosswalkRows.get(`${subject}|${normalize(chapter)}`);
+  const chapterMappingStatus = chapterMapping?.status ?? "missing_crosswalk";
   const options = block.map(line => line.match(/^\s*\*\*([A-D])\.\*\*\s*(.*)$/)).filter(Boolean);
   const marked = block.map(line => line.match(/^\s*\*\*([A-D])\.\*\*.*✓/)).filter(Boolean).map(match => match[1]);
   const answerPresent = block.some(line => /^\s*\*\*Answer:\*\*/i.test(line));
@@ -53,7 +64,10 @@ for (let i = 0; i < lines.length; i++) {
     answer_text_present: answerPresent,
     structural_status: structuralStatus,
     syllabus_version: "PMDC-2025-provisional",
-    mapped_chapter: null,
+    chapter_mapping_status: chapterMappingStatus,
+    candidate_chapter: chapterMapping?.candidateChapter ?? null,
+    mapped_chapter: chapterMappingStatus === "map" ? chapterMapping.candidateChapter : null,
+    mapping_note: chapterMapping?.note ?? "No matching source chapter row in crosswalk.",
     mapped_topic: null,
     topic_classification_status: "not_yet_classified"
   });
@@ -69,6 +83,9 @@ const report = {
   schema_version: 1,
   generated_at: new Date().toISOString(),
   source_path: "knowledge-base/questions/MDCAT_Practice_Questions.md",
+  crosswalk_path: "data/question-bank/mdcat-chapter-crosswalk.json",
+  crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
+  crosswalk_status: crosswalk.status,
   source_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(raw)}\0`).update(raw).digest("hex"),
   syllabus_context: {
     active_reference: "PMDC-2025",
@@ -82,7 +99,9 @@ const report = {
     by_structural_status: countBy(record => record.structural_status),
     option_count_distribution: countBy(record => String(record.option_count)),
     records_with_answer_text: records.filter(record => record.answer_text_present).length,
-    topic_classified: 0
+    by_chapter_mapping_status: countBy(record => record.chapter_mapping_status),
+    mapped_to_chapter: records.filter(record => record.mapped_chapter).length,
+    topic_classified: records.filter(record => record.mapped_topic).length
   },
   records
 };
