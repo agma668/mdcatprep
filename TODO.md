@@ -234,3 +234,16 @@ This policy governs every public question, explanation, note, flashcard, mock, e
 - [ ] Add regression tests for taxonomy integrity and occurrence-to-topic coverage.
 
 **Scope note:** This completes taxonomy preparation only. It does not classify all 3,594 questions, inspect the unavailable 13K+ corpus, validate academic answers, or clear source rights.
+
+
+### Tracked 3,594-question source inventory — 2026-11-28
+
+- [x] Parse the tracked `knowledge-base/questions/MDCAT_Practice_Questions.md` read-only and create stable occurrence references using source path + source line.
+- [x] Reconcile declared subject/chapter totals: **3,594 / 3,594** question markers found; Biology **1,439**, Chemistry **939**, Physics **1,216**; all **50** chapter-declared counts match the actual parsed question markers.
+- [x] Add `scripts/audit-mdcat-practice-bank.mjs` and metadata-only output `data/question-bank/audits/mdcat-practice-bank-inventory.json`. It preserves original source content and emits no stems/options/answers into the audit inventory.
+- [x] Add `data/question-bank/syllabus-versions.json`: PMDC 2025 is a provisional current reference; PMDC 2027 is explicitly pending official publication. Never silently overwrite 2025 mappings when 2027 arrives.
+- [ ] Review structural exceptions and then classify individual questions to chapter/topic; this inventory does not claim topical classification or answer correctness.
+
+**Structural inventory:** 1,566 four-option records with exactly one marked option are structural candidates for further review; 7 four-option records have no marked option; 1,980 have answer text but no option rows; 16 have one option, 10 have two, and 15 have three. All 3,594 have an `Answer:` line, but answer text may be explanatory and is not proof of a valid key. No malformed record is deleted or silently repaired.
+
+**Syllabus caveat:** the source labels and provisional crosswalk are not a promise that PMDC 2025 will remain the MDCAT 2027 syllabus. Reconcile against the official 2027 document when published and preserve both versions.
