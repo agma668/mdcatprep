@@ -57,7 +57,7 @@
         "Enzymes",
         "Enzymes",
         "map",
-        "Separate official PMDC unit; do not file under Biological Molecules."
+        "Exact PMDC 2025 unit."
       ],
       [
         "Evolution",
@@ -219,9 +219,9 @@
       ],
       [
         "Thermochemistry",
-        "Thermochemistry / Energetics of Chemical Reactions",
+        "Chemical Energetics",
         "review",
-        "The site's taxonomy uses Chemical Energetics; align canonical name before migration."
+        "Use the existing runtime chapter; PMDC's unit label is Thermochemistry / Energetics of Chemical Reactions."
       ],
       [
         "Transition Elements",
@@ -239,9 +239,9 @@
       ],
       [
         "Current Electricity",
-        "Current Electricity",
+        "Electricity and Magnetism",
         "review",
-        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
+        "Runtime combines current electricity with electromagnetism; preserve the PMDC source label."
       ],
       [
         "Dawn of Modern Physics",
@@ -251,15 +251,15 @@
       ],
       [
         "Electromagnetic Induction",
-        "Electromagnetic Induction",
+        "Electricity and Magnetism",
         "review",
-        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
+        "Runtime combines induction with electricity and magnetism; preserve the PMDC source label."
       ],
       [
         "Electromagnetism",
-        "Electromagnetism",
+        "Electricity and Magnetism",
         "review",
-        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
+        "Runtime combines electromagnetism with electricity and magnetism; preserve the PMDC source label."
       ],
       [
         "Electronics",
@@ -269,9 +269,9 @@
       ],
       [
         "Electrostatics",
-        "Electrostatics",
+        "Electricity and Magnetism",
         "review",
-        "PMDC chapter is separate; current site taxonomy groups it with Electricity and Magnetism."
+        "Runtime combines electrostatics with electricity and magnetism; preserve the PMDC source label."
       ],
       [
         "Force and Motion",
@@ -293,15 +293,15 @@
       ],
       [
         "Thermodynamics",
-        "Thermodynamics",
+        "Heat and Thermodynamics",
         "review",
-        "PMDC source unit differs from site's Heat and Thermodynamics chapter; verify item content."
+        "Runtime combines thermodynamics with heat; preserve the PMDC source label."
       ],
       [
         "Waves",
-        "Waves",
+        "Oscillations and Waves",
         "review",
-        "The current site taxonomy groups Waves with Oscillations; retain PMDC source label and map topic-level."
+        "Runtime groups Waves with oscillations; preserve the PMDC source label."
       ],
       [
         "Work and Energy",
