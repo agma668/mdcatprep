@@ -230,7 +230,8 @@ This policy governs every public question, explanation, note, flashcard, mock, e
 - [x] Add missing official chapter destinations without deleting or renaming existing topic keys.
 - [x] Create/update a machine-readable crosswalk for all 50 source chapter headings.
 - [x] Validate that every non-empty crosswalk destination exists in `lib/mdcat-topics.ts` (zero missing destinations).
-- [ ] Apply the crosswalk to individual question occurrences, with mixed/uncertain records held for review.
+- [x] Apply deterministic chapter-level crosswalk rows to individual question occurrences; keep REVIEW/HOLD rows unresolved (2,564 mapped / 949 review / 81 hold).
+- [ ] Classify individual questions to specific topics; chapter mapping is not topic classification.
 - [ ] Add regression tests for taxonomy integrity and occurrence-to-topic coverage.
 
 **Scope note:** This completes taxonomy preparation only. It does not classify all 3,594 questions, inspect the unavailable 13K+ corpus, validate academic answers, or clear source rights.
@@ -247,3 +248,6 @@ This policy governs every public question, explanation, note, flashcard, mock, e
 **Structural inventory:** 1,566 four-option records with exactly one marked option are structural candidates for further review; 7 four-option records have no marked option; 1,980 have answer text but no option rows; 16 have one option, 10 have two, and 15 have three. All 3,594 have an `Answer:` line, but answer text may be explanatory and is not proof of a valid key. No malformed record is deleted or silently repaired.
 
 **Syllabus caveat:** the source labels and provisional crosswalk are not a promise that PMDC 2025 will remain the MDCAT 2027 syllabus. Reconcile against the official 2027 document when published and preserve both versions.
+
+
+**Chapter-level application — 2026-11-28:** Applied the 50-row source crosswalk to all 3,594 occurrences using subject + normalized source-chapter matching. **2,564** occurrences map deterministically to a destination chapter; **949** remain REVIEW; **81** remain HOLD. The inventory records the proposed destination and rationale for review rows but leaves their final mapped chapter null. **0 topics have been assigned**; no stem-level classification or answer verification has been performed.
