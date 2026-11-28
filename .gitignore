@@ -95,3 +95,6 @@ next-env.d.ts
 # Private question corpus — third-party question material, never published (see its README).
 /knowledge-base/questions/private-corpus/*
 !/knowledge-base/questions/private-corpus/README.md
+
+# Audit detail reports — question text and third-party source names; never published.
+/data/AUDIT-2026-11-29/
