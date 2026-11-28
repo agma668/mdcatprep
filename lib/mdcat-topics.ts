@@ -70,6 +70,14 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         ],
       },
       {
+        name: 'Enzymes',
+        topics: [{ name: 'Enzymes', subtopics: ['Mode of enzyme action', 'Factors affecting enzyme activity', 'Enzyme inhibition'] }],
+      },
+      {
+        name: 'Evolution',
+        topics: [{ name: 'Evolution', subtopics: ['Concept of evolution', 'Lamarckism', 'Darwinism'] }],
+      },
+      {
         name: 'Coordination and Control',
         topics: [
           {
