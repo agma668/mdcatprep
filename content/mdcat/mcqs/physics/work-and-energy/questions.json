@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 228,
+  "count": 241,
   "questions": [
     {
       "key": "acad-01f0be5a",
@@ -796,6 +796,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0ab389b8",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "A 1.75 m heighted weight-lifter raises weights with a mass of 50 kg to a height of .Sm abow { his head. How much work is being done by him? (¢=10ms~) (NMDCAT 20%)",
+      "option_a": "2125)",
+      "option_b": "2500) !",
+      "option_c": "50)",
+      "option_d": "1125) 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0f387ea0",
       "subject": "Physics",
       "chapter": "Work and Energy",
@@ -818,6 +830,18 @@
       "option_d": "9p°",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2016c00a",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "What is internal energy? &",
+      "option_a": "isd due to motion of the system",
+      "option_b": "Sum of kinetic and potential en",
+      "option_c": "Energy transferred as heat TR mlcales",
+      "option_d": "Energy due to external forces",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-25f7173e",
@@ -854,6 +878,18 @@
       "option_d": "Work done -",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2c71fcba",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "Enzymes work by lowering the ___ of oe the reactions that catalyze oa",
+      "option_a": "Kinetic energy @",
+      "option_b": "Activation energy",
+      "option_c": "Heat energy",
+      "option_d": "Potential energy",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2f9680a0",
@@ -904,6 +940,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-469efff9",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "The absolute potential energy is given as Ug= ; ==. The negative sign indicate ly Earths gravitational field for mass “m” is: (NUMS ny",
+      "option_a": "Repulsive",
+      "option_b": "Less attractive",
+      "option_c": "Auractive",
+      "option_d": "More repulsive less attractive",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4dc0c914",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "At which point for a projectile its Kinetic energy is completely converted into potential energy: :",
+      "option_a": "At point of projection",
+      "option_b": "At the highest point 4",
+      "option_c": "Point to hit the ground",
+      "option_d": "Not possible BRmARE Ne",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-557dc561",
       "subject": "Physics",
       "chapter": "Work and Energy",
@@ -939,6 +999,18 @@
       "option_d": "Remain constant Qu The amount of work required to stop a moving object is equal to: (SZABMU 2024) Lian How does an angle between the force applied and the direction of motion influence the work bo donc on an object? (KU 2024) Work is 0 when the angle is 45° qm A nurse is pushing a wheelchair with an 80 kg patient sitting on it. How much work is doe i : by the patient's weight? (KU 2024) No work g J aim If a constant force of 10 N is applied to moye an object 5 m in the direction of the force, 9 i what is the work done? | (KU 2024) a - 4 B.51 Ec J © D.50J L s Lb Q.174 Which of the following is 2 non-conservative force? a § (UHS 2024) Gravitational force 7 : : ue $ Qu175 Work done is equal to: | (UHS 2024) | CoEffort— distance p, Effort + distance LQ When a force of IN displaces its point of application by Im in the direction of force, the © workdoncis ) AD (UHS 2024) au i-/ 70% / : iv co D.I fun An electric motor is used to lift the weight of 2.0 N through a vertical distance of 100 cm in 4 Bee What is the power output of the motor? (UHS 2024) : oo A025 W Hi B.05W aA : Ba 0.75 W LB w ; : ok Q.178 Atwhat angle of applied force: work done will be 50%? (NUMS 2024) HER) LT as rs : T CamScanner DP |Pracrice Book W | ork ang The relation be ee n between K.E and momentum P is given by: No Ul S IN a fal ID) 2m 2m’ p? 2 KE = bs : 2m 2m’ E When dolphin leaves the water it has lots of kinetic energy. At its highest point jp th is: (NUN 1 Neither kinetic energy nor potential energy ~GmM, lg",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5e704635",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "A motor lifts a 100 kg object vertically at 2 m/s. What is the power output? ou (2 = 10 m/s?) : .",
+      "option_a": "200 W",
+      "option_b": "500 W Ee",
+      "option_c": "2000 W",
+      "option_d": "1000 W dd",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-66a7df70",
@@ -1012,6 +1084,30 @@
       "option_d": "Mechanical energy into chemical energy",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7675cfdc",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "Effort x distance through which effort acts = \" ; ! i",
+      "option_a": "Output of machine",
+      "option_b": "Input of machine wd",
+      "option_c": "Efficiency",
+      "option_d": "Work 5 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-786f53d3",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "An engine pulls a car of mass 1500 kg on a level road at a constant speed of 5 ms. If the i frictional force is 500 N, what power does the engine generate? ir!",
+      "option_a": "50 kW",
+      "option_b": "10 kW I casxw § D. 12.5 kW oon Work done on a body equals change in its energy. E A. Total B. Kinetic : fi",
+      "option_c": "Potential ;",
+      "option_d": "All of these i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-79de82a5",
@@ -1387,6 +1483,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-dae599c6",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "The kinetic energy of a body of mass 2 kg and momentum of 2 Ns is:",
+      "option_a": "1 J",
+      "option_b": "2 J",
+      "option_c": "3 J",
+      "option_d": "4 J 78. A body fallen from height h. After it has fallen a height h/2, it will possess: a. Only potential energy b. Only kinetic energy c. Half potential, half kinetic energy d. More kinetic and less potential",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-db6ab563",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "An electric motor exerts a force of 40 N on a cable and pulls it by 5 distance op yoo Sr minute. The power supplied by the motor (in Watts) is ol Wm",
+      "option_a": "200 ;",
+      "option_b": "20 Ca Q:23 A weight lifter lifts 300 kg from the ground fo a height of 2 meter in 3 second a : a power generated by him is 2 he ergy A. 5880 watt B. 4410 watt id",
+      "option_c": "2205 watt",
+      "option_d": "1960 Watt ea",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dc7e19e5",
       "subject": "Physics",
       "chapter": "Work and Energy",
@@ -1397,6 +1517,18 @@
       "option_d": "4",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e0a7ff20",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "The product of force and velocity is equal to: id o~NU Bn ineti : Y NUMS i",
+      "option_a": "Kipetic CRETE",
+      "option_b": "Potential energy Ban) 9143 S sane Tia A D. Work done Bai . ne kilowatt-hour is equal to: \\G (NUMS 202 Lo A36MI B.3.6MJ ge",
+      "option_c": "38MJ",
+      "option_d": "3.8MI] lL",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-eab0c715",
@@ -1433,6 +1565,30 @@
       "option_d": "No change in potential energy during the Collisions 2g a .52 Which one of the following expressions represent the Avogadro law? MDCAT @o10) | B, V=RnT/ (When T and P are constant) C.V=RaT/\"P (When P and n are constant) v= RP/nT (When T, P and n are constant) HAR or | 2 locity of gases is inversely proportional to square root of",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ff45f3ec",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "The energy supplied by ; ; (MCAT 210 J wi",
+      "option_a": "Heat energy into Electrical energy",
+      "option_b": "Solar energy into Electrical energy 3",
+      "option_c": "Chemical encrgy into Electrical energy",
+      "option_d": "Mechanical energy into Electrical energy +",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-ab29d5a0",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "question_text": "None of the above ; ta b e d Is Increased n times, \\ts kinetic er,ergy \\no-eases Q,24 If the momentum o a o V S When work Is done on a Q.2",
+      "option_a": "ntJmes Only kinetic energy increa:;es",
+      "option_b": "2ntimes body by an clttemal force, Its Only potential energy Increases",
+      "option_c": "In t1mes",
+      "option_d": "n' times",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-0ec8b58a",

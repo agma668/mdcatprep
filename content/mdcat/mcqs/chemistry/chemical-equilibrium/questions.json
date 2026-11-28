@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 131,
+  "count": 141,
   "questions": [
     {
       "key": "acad-0cabf472",
@@ -350,6 +350,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-46bfb55a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "Cost of 6 books | , ooks Is Rs, 968, The cost price of 3 bay",
+      "option_a": "Rs, 161.333",
+      "option_b": "Rs, 322.667",
+      "option_c": "Rs. 484",
+      "option_d": "Rs. 4840 30.32-[36-2{5x2+7-6}]= , A. -14 B. 2 c. 14 D. 18",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-46d313d0",
       "subject": "Chemistry",
       "chapter": "Chemical Equilibrium",
@@ -470,6 +482,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-67cfb3d7",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "For an equilibrium reaction; ) 250, +0y ==180,, E A B I. The forward reaction is exothermic, increase in temperature shifts the equilibriyy, position towards left because: .",
+      "option_a": "The concentrations of S03, SO; and 0; increase as the temperature increases",
+      "option_b": "The concentrations of SO, and 02 increase and concentration of SO3 decreases a the temperature increases :",
+      "option_c": "The concentrations of SO; and Oz decrease and concentration of SQ, Increases as the temperature increases .",
+      "option_d": "The concentrations of SO, and Oz increase and concentration of SO, stays same ag the temperature increases 2 :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6c3e4797",
       "subject": "Chemistry",
       "chapter": "Chemical Equilibrium",
@@ -518,6 +542,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7b543806",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "The direction of a chemical reaction can be predicted by means of its Product ratio. When this ratio is less then Kc, the reaction proceeds to",
+      "option_a": "forward direction.",
+      "option_b": "backward direction.",
+      "option_c": "at equilibrium.",
+      "option_d": "reactants do not exist.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7d5f34bb",
       "subject": "Chemistry",
       "chapter": "Chemical Equilibrium",
@@ -528,6 +564,30 @@
       "option_d": "All of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-81fc6fef",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "Le-Chatelier’s principle does not give the information of effect of the Follow, equilibrium. BMU apy",
+      "option_a": "Time",
+      "option_b": "Pressure )",
+      "option_c": "Temperature",
+      "option_d": "Concentration",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-92c3048c",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "ge chemical reaction in which product formed are non-reactive then the reactants",
+      "option_a": "Backward reaction",
+      "option_b": "Forward reaction",
+      "option_c": "Irreversible reaction",
+      "option_d": "Reversible reaction I 03 We no of moles of reactant are greater then no of moles of product , then Kp has value : A. Equal to Ke B. Less than Ke C. Greater than Kc D. None of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-95776174",
@@ -566,6 +626,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9fd5d0c5",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "Consider the following reaction in the equilibrium and tell addition of which wij turn the cloudy solution into clear solution? BiCl + 20 == BiOCl+2HCl UHS (ny)",
+      "option_a": "BiCls",
+      "option_b": "H:0",
+      "option_c": "BiOCl",
+      "option_d": "HCI",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a45c5d08",
       "subject": "Chemistry",
       "chapter": "Chemical Equilibrium",
@@ -600,6 +672,18 @@
       "option_d": "Chain reaction",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-adad45bc",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "The equilibrium stage that is not affected by témperature is called? BUMHS (2023)",
+      "option_a": "Static equilibrium oy :",
+      "option_b": "Natural equilibrium . . i",
+      "option_c": "Dynamic equilibrium ..+",
+      "option_d": "Unstable equilibrium QUIS Temperature increase in an exothermic reversible reaction, shift the equilibrium to: i - pA ; 5 BUMHS (2023). i A. Product side ; B. Reactant side C, Remains unchanged D. Increase in both :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ba57596d",
@@ -686,6 +770,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c842014c",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "How will be the rate of reaction, if the slope of the curve is greater near the start of the reaction? UHS (2023)",
+      "option_a": "Constant",
+      "option_b": "Equilibrium",
+      "option_c": "Greater",
+      "option_d": "Lesser",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d0c6a3c2",
       "subject": "Chemistry",
       "chapter": "Chemical Equilibrium",
@@ -756,6 +852,18 @@
       "option_d": "Boiling point",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d8b9257d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "Ifthe temperature is increased for following reaction, then it will go in: N, +3H, — 2NH, AH =-Ve",
+      "option_a": "Forward direction",
+      "option_b": "Reverse direction",
+      "option_c": "Remain constant",
+      "option_d": "Cannot be predicted",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d8db871d",
@@ -840,6 +948,18 @@
       "option_d": "SoCI2",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ff466a72",
+      "subject": "Chemistry",
+      "chapter": "Chemical Equilibrium",
+      "question_text": "Which one of the following isia correct statement about he the effect of a catalyst? J",
+      "option_a": "It increases the equilibriim constant for the forward ¥ reaction",
+      "option_b": "It increases the rate constant for the for yard reaction but not that'of the reverse reaction =",
+      "option_c": "It increases the yield of product at equilibrium",
+      "option_d": "It provides an alternative route for a regaetior",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-127f4a0e",

@@ -74,13 +74,22 @@ export default async function TopicalChapterPage({ params }: Props) {
         ? " None of these questions had a printed answer key in their source, so the drill runs in practice-only mode and scores nothing."
         : ` ${questions.length - keyedRows} of them had no printed answer key and run as practice-only, unscored.`;
   const mixedOrigin = founderRows > 0 && founderRows < questions.length;
+  // A row from a mixed compilation printed no chapter, so its chapter was placed from the question's
+  // own wording. That is a reading of ours, not the paper's, and the page says so.
+  const placedRows = questions.filter((q) => q.source.includes("chapter placed from the question text")).length;
+  const placementNote =
+    placedRows === 0
+      ? ""
+      : ` ${placedRows} of them came from a mixed compilation that printed no chapter, so their chapter was placed from the question's own wording.`;
   const sourcingNote = (mixedOrigin
     ? `Sourcing: ${founderRows} of these ${questions.length} questions come from the founder's own papers, the rest from a third-party question-bank extraction (MCQ Universe) compiled by MED Prep. The set name follows the source file; nothing here is presented as a verified official paper.`
     : founderRows > 0
       ? "Sourcing: every question here comes from the founder's own papers. The set name follows the source file, and no item is presented as a verified official paper."
       : isSet
         ? "Sourcing: this set is named after the year of a third-party question-bank extraction (MCQ Universe) compiled by MED Prep. It is not a verified official paper, and no item here is presented as one."
-        : "Sourcing: chapter-wise questions from a third-party question-bank extraction (MCQ Universe) compiled by MED Prep. These are practice questions, not past-paper items — nothing here claims a real exam year.") + keyNote;
+        : "Sourcing: chapter-wise questions from a third-party question-bank extraction (MCQ Universe) compiled by MED Prep. These are practice questions, not past-paper items — nothing here claims a real exam year.") +
+    placementNote +
+    keyNote;
 
   return (
     <div className="min-h-screen bg-[var(--field-1)] font-sans text-[var(--steel-100)] antialiased">

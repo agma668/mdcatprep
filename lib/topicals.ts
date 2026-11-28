@@ -23,7 +23,11 @@ const ALL_ROWS: TopicalsQuestion[] = [...TOPICALS_BANK, ...FOUNDER_BANK, ...PIPE
  * sets" — a chapter list with "Mixed Bank" in it told a student the bucket was a
  * topic, and offering a keyless mock beside real chapters promised a paper we
  * cannot score. They are excluded from every public count and page instead of
- * being sorted by guesswork; the count is disclosed on the hub.
+ * being sorted by guesswork; the count is disclosed on the hub. A bucket row
+ * whose own wording matches one syllabus chapter past a measured floor is moved
+ * into that chapter by its bank generator (scripts/lib/chapter-placer.mjs), and
+ * its source label says the chapter was placed from the text; what is still in a
+ * bucket here is what had no such support.
  */
 export function isUnclassifiedBucket(title: string): boolean {
   return (

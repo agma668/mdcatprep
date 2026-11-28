@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 51,
+  "count": 52,
   "questions": [
     {
       "key": "acad-08b19f19",
@@ -301,6 +301,18 @@
       "option_d": "Steradian",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4fae6ac8",
+      "subject": "Physics",
+      "chapter": "Measurements",
+      "question_text": "The magnitude of the vector product of two vectors is 3 times the scalar product. The angle between the two vectors is:",
+      "option_a": "Any point",
+      "option_b": "A fixed point",
+      "option_c": "A point on a circle",
+      "option_d": "A point from outside",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-50692117",

@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 237,
+  "count": 292,
   "questions": [
     {
       "key": "acad-0845a906",
@@ -266,6 +266,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-9af69fd8",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Efficiency of chemical reaction can be a",
+      "option_a": "amount of limiting reactant NN",
+      "option_b": "amount of the reactant in excess SN ¢) amount of the product formed ~) d) amount of the reactant wesc QE 34, Naphthalene is found in whic esate: a) Solid ANS B) Uaquid 0)",
+      "option_c": "Gas S",
+      "option_d": "Plasma NB",
+      "correct_answer": "B",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-a28fd703",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -458,6 +470,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-05849b41",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which one is incorrect for actual yield is less than theoretical yield due to: A BUMHS (2023)",
+      "option_a": "Mechanical losses",
+      "option_b": "Reversibility of reaction ;",
+      "option_c": "All molecules do not possess activation energy ’",
+      "option_d": "Substance is pure",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-07b8cb7c",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -468,6 +492,42 @@
       "option_d": "Catalyst dy >= 16. The total number of reacting molecules in the individual st Ki vr a ~Molecularity ag None ofthe above!” “hi. Va) 17 Wherra™ \" - 5 at i 5 Ft ; FN WE oa I ata Y 117. [Where solution of AgNQs is added to & sohati fo IT gs Eo Ss eaction is\", JRE fi olution perc bila ‘ppt. Of Agel ae fémd Ty = Sowleacion 12 EY EC BS Moderate reat Bl. oer C7\" Instanta ko [oe pA at 1011, gro /None of the abgve:. Ir A rR IR l= [SO SE Ys Rie og [Ear U 18. pix of ihe following statement is éorfect?' + 5 2 3 E 4 ye pie i BY no surfiices are, the liigher will be the rate of reaction” RHE .\\. Larger the surface are, the higher wil = OE FAR °. Marbléchi ess rapidly than that of large lumps of coal SE Le Ks 3% NER react quickly with HCl as compare to chalk pieces. REN );",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0997f809",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "2A+B—-Product. If B is in excess the order of reaction will be?",
+      "option_a": "2\" order",
+      "option_b": "Pseudo 1% order",
+      "option_c": "1* order",
+      "option_d": "3\" order",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0ba553fc",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "What is the molecular formula of pyridine molecule? UHS (2023)",
+      "option_a": "CeHsN \\",
+      "option_b": "CsHsN",
+      "option_c": "CsHsNH",
+      "option_d": "CgHgN A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0e4ce2a0",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "For the first order reaction, half-life is related to the expression t12=0.693/k f ; Haif- life is the: SET (2019) -",
+      "option_a": "Time taken for the cone. of the product to the increase to half of its original value.",
+      "option_b": "Time taken for the concentration of the reactant, to fall to half of its products value.",
+      "option_c": "Time taken for the concentration of the reactant to fall to half of its original value",
+      "option_d": "Time taken for the concentration of the reactant to fall to quarter of its original value",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-0e5c5ed7",
@@ -492,6 +552,18 @@
       "option_d": "It is inflammable",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0fae0af6",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Rate of Ei reaction depends upon:",
+      "option_a": "Concentration of nucleophile",
+      "option_b": "Concentration of substrate as well as alkyl halide",
+      "option_c": "Concentration of substrate only",
+      "option_d": "None of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-10ab6337",
@@ -528,6 +600,18 @@
       "option_d": "2-methylpropane Questions 37 to 40 refer to the following information: Benzene, having the molecular formula of C6H6, cannot be oxidized by alkaline KMnO4 solution. It gives electrophilic substitution reactions with different electrophiles in the presence of a suitable Lewis acid catalyst. When an electrophilic substitution reaction takes place on benzene ring, only one mono-substituted benzene is obtained, showing that all the six positions in the ring are equivalent. However, the introduction of a second group into the ring may give three isomeric di-substituted products i.e. ortho, meta and para.",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1622b76d",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Concentrated sugar solution under goes hydrolysis into glucose and fructose by an enzyme 5",
+      "option_a": "Zymase",
+      "option_b": "Invertase",
+      "option_c": "Maltase",
+      "option_d": "None of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-18cc4c37",
@@ -626,6 +710,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-247d828b",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "° A colloidal solution of liquid into liquid is known as: (Out of syllabus) Duy @ ‘",
+      "option_a": "Solid foam",
+      "option_b": "Foam ’ )",
+      "option_c": "Fog",
+      "option_d": "Emulsion",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-282661e2",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -648,6 +744,18 @@
       "option_d": "Being placed in 11% salt solution",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-28ca8c34",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "When the change in concentration is § x 10-2 moldm™> and time for the change isl! seconds, the rate of reaction will bet.",
+      "option_a": "52 10%moldms’ = ~",
+      "option_b": "5%10 moldm .",
+      "option_c": "5» 10\" moldm™s’ : +7",
+      "option_d": "5%10” moldm™s’",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-291f270c",
@@ -708,6 +816,30 @@
       "option_d": "The concentrations of SO, and Oz increase and concentration of SO, stays same ag the . temperature increases 2 :",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2e004f44",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "If a reaction I$ first order with respect to a reactant then the rate will be if concentration of reactant is doubled: SZABMU (2022",
+      "option_a": "Doubled",
+      "option_b": "Halved ABME (202)",
+      "option_c": "One fourth",
+      "option_d": "Quadrupled 95 The unit of rate constant K is dm’mole’’s™! for a chemical reaction, the order of reaction is: ETEA (2022) Al B.3 CO D. 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2e79b482",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which of the following law helps to calculate the absolute temperature? SZABMU (ny",
+      "option_a": "Avogadro's Law",
+      "option_b": "Boyle’s Law",
+      "option_c": "Charle’s Law",
+      "option_d": "Dalton’s Law",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2f2ddc53",
@@ -806,6 +938,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-39720ad8",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "All of the fullow ing are state functions EXCEPT? USET AVE OH SCR Bu D)q QS All of the follow tug AH have only positive value EXCEPT:",
+      "option_a": "AR C) AH pt",
+      "option_b": "AN Ww D) AH, Qle 12.0p of graphite is burnt in a bomb calorimeter and temperature recorded is SK. Calculate the enthalpy of combustion (AH*%) of graphite if the heat capacity of the calorimeter is 90.0KkJ mol? A) 440k mat!",
+      "option_c": "-450kJmol! B) -443k mal",
+      "option_d": "-455kJmol!",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3b0ac120",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -816,6 +960,18 @@
       "option_d": "ethanol + water TN In frag, exchange of passes 1zhes place through ; As Lungs Fear | SI. Synovial joints sre termed a5 a | A Im alife HB. Ampliartheotic | 1D. Nunc of these CHEMISTRY SECTION KL. Which of the following is not a crystal? 1B. Copper Sulphile DD. Supar",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3bb50183",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "To observe the colligative properties, following conditions should be fulfilled by the solution EXCEPT:",
+      "option_a": "Solution should be dilute",
+      "option_b": "Solute should be non-electrolyte",
+      "option_c": "Solute should be non-volatile",
+      "option_d": "Solute can be volatile and non-electrolyte",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3e80bd3d",
@@ -830,6 +986,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3fd658b4",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The study of rates of chemical reactions and the factors that affect the rates of chemical reactions is known as: ‘.. NMDCAT (2020)",
+      "option_a": "Thermodynamics :",
+      "option_b": "Stoichiometry",
+      "option_c": "Electrochemistry",
+      "option_d": "Chemical kinetics Q:84 For which reaction, A ,, — product ; NMDCAT (2020) When the concentration of Ag doubles, the rate of reaction increased four folds, which means it is: A. Negative order of reaction B. 1* order reaction C. Zero order of reaction D. 2\" order reaction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4004f4fe",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which of the following statement is incorrect regarding structural isomers?",
+      "option_a": "Have same molecular formula \"",
+      "option_b": "Have different structural formula",
+      "option_c": "Have different physical properties",
+      "option_d": "Have same physical properties",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-403f4873",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -840,6 +1020,18 @@
       "option_d": "Polysaccharides",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-42e8f254",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "In a reaction CO, +2H,,, =—=CH,0H,, AH® =-92kJ /mol. Concentration of hydrogen, carbon monoxide and methanol become constant at equilibrium, what will happen? ' y",
+      "option_a": "Reaction become faster",
+      "option_b": "Reaction become slow",
+      "option_c": "Equilibrium state disturbs",
+      "option_d": "Equilibrium state remains undisturbed",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-44a1bba1",
@@ -902,6 +1094,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-48a9aa98",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "For which of the following order of the reaction, rate of reaction is inversely proportional to the concentration reaction? NMDCAT (2020)",
+      "option_a": "1\" order reaction",
+      "option_b": "2™ order reaction",
+      "option_c": "Negative order of reaction",
+      "option_d": "Zero order of reaction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4ab4e698",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -912,6 +1116,42 @@
       "option_d": "6 x 6 x 10% Yanr STEP Towards A Brighter Future! IE = organi =r TEAM Aas ¢ Hy Qe lar mass of the componar Formal Cy — molecular formula of this orga pi. hod Bram = If Uy pe » then OR SC Arof C= 12, H = 1.008 nd 0-5) Poung Woulq pe LORS Ca C:H:0, QV How many Br atoms are fn 3 Moles of B, elem 2 9 3 x 6.022 x 10 atoms C)8lx3x inn eat} 5 - X 3x 10% atoms A Hes 2107 alomg Qs CO: produced ri combustion analysjq of gj organic compound is absorbed ; a given file SHRaf KOH solution, Neither physical/nor chemical hange",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4b8a7814",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which is the correct percentage of Na in the mole of NaOH? Mol.wt of NaOH (40g)",
+      "option_a": "First order",
+      "option_b": "Second order",
+      "option_c": "Third order",
+      "option_d": "Zero order",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4d7dd415",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "When the pressure of a gas is plotted against volume at constant temperature curve obtained is known as: SZABMU-RC (2024)",
+      "option_a": "Isobar i",
+      "option_b": "Isotherm",
+      "option_c": "Isochoric",
+      "option_d": "Isotonic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4df633e8",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "0n¢ calorie is equivalent to: D. -640 KJ/mol",
+      "option_a": "4.184] 5 SZABMU-RC (2024) €.04184] aa 117 Calculate the work done when 1 mole of an a 84] against 2 constant external pressure of 2 atm eal ci expands from 15 dm’ to 20 dm’ A. 10 atm.dm Spheres, ETEA (2024)",
+      "option_b": "-5 atm.dm®",
+      "option_c": "5 atm.dm 5 118 When 1 mole of ice melts at 0°C oil Q he — and constant pressure of 1 atmosphere, 6025 J of \\ ; ystem. The molar volume of ice and water are 0.020 and 0.018 dm? respectively. Calculate AE. (1dm*.atm-101.33J) ETEA (2024) A. 601020] B. 6015.20] C. 6020.20]",
+      "option_d": "6025.20]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4fbcd984",
@@ -1022,6 +1262,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-54cdea27",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Purification of table salt (NaCl) by passing HCI gas through its saturated aqueous solution is an example of ‘ NMDCAT (2020)",
+      "option_a": "Law of mass action",
+      "option_b": "Hess’s law",
+      "option_c": "Common ion effect",
+      "option_d": "Henry's law :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-560de458",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "When external is less diluted than cell sap;",
+      "option_a": "Hypertonic solution 8. y Hyp atonic solution _-— - ©. Osmosis. 3",
+      "option_b": "lignin C cellulose D. sucrose",
+      "option_c": "Tracheid, vessel",
+      "option_d": "Vessel, Companion cell CN oe.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-57e89b99",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1056,6 +1320,30 @@
       "option_d": "It produces free radicals as well",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5ba68da2",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which term describes a solution in which dissolved solute is in equilibrium wip undissolved solute? NUMS (2023)",
+      "option_a": "Dilute A",
+      "option_b": "Unsaturated",
+      "option_c": "Saturated TRE",
+      "option_d": "Supersaturated Q:101 What is the ultimate fate of reversible reaction? . UHS (2023) A. Completion of reaction A B. Complete consumption of reactants , C. Complete consumption of products ¢ . D. A state when there is no net concentration change",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5c4e267d",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Non-competitive inhibitor mole",
+      "option_a": "A similar structure to the norm",
+      "option_b": "A quite different structure fron",
+      "option_c": "A different conformation but fi",
+      "option_d": "A similar conformation but do",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5cb79334",
@@ -1118,6 +1406,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-66337ee0",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Rates of photo-chemical reactions do not change with the change in concentration of reactants. What is the order of such reactions? SET (2019)",
+      "option_a": "Second order reactions",
+      "option_b": "First order reactions",
+      "option_c": "Pseudo first order reactions",
+      "option_d": "Zero order reactions",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6651b5e0",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1128,6 +1428,18 @@
       "option_d": "Solid particles dispersed in gas",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-66a278f4",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "What will be the molarity of HCl solution with pH=4? 2a . (Out of syllabus) SZABMU (2024)",
+      "option_a": "0.0001",
+      "option_b": "0.0004",
+      "option_c": "0.004 :",
+      "option_d": "4 .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-66d14a0b",
@@ -1164,6 +1476,18 @@
       "option_d": "6025.20]",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6ce961ed",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "When raising are kept or water enters the sine because ~ WI",
+      "option_a": "Raisins do not have eater",
+      "option_b": "Water can enter any where",
+      "option_c": "Raisin contain dilutes in inside",
+      "option_d": "Raisin cantains concentryeg solution inside",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6d654bd4",
@@ -1236,6 +1560,18 @@
       "option_d": "Glycolysis A Which monosaccharid a RoE vine fo: ion” A Frode charide will form a gluco py rapes ine ia solution? (UHS-2024)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-72bb0424",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "In some of the reaction, a product formed act a cat alyst, this phenomenon is called:",
+      "option_a": "Auto catalysis C) Negative catalysis",
+      "option_b": "Enzyme Catalysis D) Poisoning of a catalyst 2.23 Identify the incorrect statement about enzyme catalysis: A) It is highly specific in action B) Its activity is increased by the presence of activator",
+      "option_c": "It shows maximum rates of reaction at minimum temperature",
+      "option_d": "Its catalyst activity is inhibited by a poison ).24 A solution A of concentration 0.10 mol dm undergoes first order reaction at an initial rate of 5.0 x 10 mol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-72d4fcc4",
@@ -1370,6 +1706,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-796e4349",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which order of reaction obeys the expression t y = = BUMHS ea",
+      "option_a": "Zero",
+      "option_b": "First :",
+      "option_c": "Second ; IEE",
+      "option_d": "Third: = 5 2 i —_— 10 Topic-7 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7b0592bf",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1394,6 +1742,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7dcefea5",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "If percentage yield of chemical reaction is 60%, actual yield is 15g, what is i theoretical yield? ; SZABMU (2024)",
+      "option_a": "182",
+      "option_b": "20g",
+      "option_c": "25¢ ‘",
+      "option_d": "30g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7f9ddc24",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1416,6 +1776,18 @@
       "option_d": "Maximum yield",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8043b2ae",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Placing a rod of iron metal in a solution of CuSOs: bj NUMS (2024)",
+      "option_a": "Cu will be deposited",
+      "option_b": "Feis precipitated out ¢",
+      "option_c": "Cu and Fe both dissolve ~",
+      "option_d": "No reaction taken place Tomes 173 Ee a : ki 3 en CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8047f5e8",
@@ -1538,6 +1910,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8aa41599",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Equal volumes of the all the ideal gases at the same temperature and pressure contains equal number of molecules. This is in accordance to:",
+      "option_a": "Boyle's law C) Charles’s law",
+      "option_b": "Avogadro's law D) Dalton’s law Q-36 Under what conditions real gases behave like an ideal gas: A) At low temperature and high pressure B) At low temperature and low pressure",
+      "option_c": "At high temperatlire and high pressure",
+      "option_d": "At high temperature and low pressure",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8d579f18",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1608,6 +1992,30 @@
       "option_d": "All the motion are ceased",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9496ed79",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The S.I unit of Rin general gas equation is: SZABMU-RC (20",
+      "option_a": "8.3143 NmK™' mol!",
+      "option_b": "0.0821 dm? atom mol'K\"!",
+      "option_c": "8.3143 Jmol” K*!",
+      "option_d": "0.0821 dm?’ torr K-'mol\"! {",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-96ea7219",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "7.6 grams of CSz is reacted with 12.8g of Oz, CSz +302 C02+2S0, limiting reactant is: DUHS (2023)",
+      "option_a": "CS",
+      "option_b": "0;",
+      "option_c": "CO;",
+      "option_d": "SO; ; j",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-974aab8c",
@@ -1730,6 +2138,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a028591b",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Mark the incorrect statement about mole fraction. i So SLIHIS sp ! FOR SCRATCH",
+      "option_a": "It is used for three components of a 0.107 A",
+      "option_b": "It is independent of temperature j",
+      "option_c": "Its value is always less than | ;",
+      "option_d": "Sum of mole fraction is =!",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a389692d",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1742,6 +2162,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a6b59153",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "All of the following are characteristic features of solubility product EXCEPT?",
+      "option_a": "If solubility is known then Kj, can be calculated",
+      "option_b": "If Kp is known solubility can be calculated",
+      "option_c": "It is applicable if the molar concentration of ions is greater than 0.1%]",
+      "option_d": "The term Ks; is related with reversible process",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a7ca5dee",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1752,6 +2184,18 @@
       "option_d": "Decreases �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-aaab17cd",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The rate of a reaction becomes equal to the specific rate constant when the concentrations of the reactants are:",
+      "option_a": "Unity",
+      "option_b": "Zero",
+      "option_c": "Doubled",
+      "option_d": "Halved",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ad609f0a",
@@ -1826,6 +2270,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b73624b7",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The half-life of N2Os at 45°C is 2-4 minutes. How long will it take for sample of N20s to decay to 25% of its original concentration? MDCAT (2015)",
+      "option_a": "24 minutes",
+      "option_b": "120 minutes",
+      "option_c": "72 minutes i",
+      "option_d": "48 minutes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b76dc1cd",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1898,6 +2354,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bc1f0a19",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The actual volume of gas molecules is considered negligible at following pressures. NMDCAT (2020)",
+      "option_a": "2 atm",
+      "option_b": "4 atm",
+      "option_c": "6 atm (",
+      "option_d": "8 atm .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bc48a872",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -1932,6 +2400,18 @@
       "option_d": "Aldehydes react ‘with ‘alcohols to form acetal while ketones do not",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c1590308",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The working conditions for SHE: a)",
+      "option_a": "latm pressure",
+      "option_b": "IM H\" solution",
+      "option_c": "298K temperature",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c2a5b611",
@@ -1982,6 +2462,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ca40570e",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "10.0 grams of glucose are dissolved in water to make 100 em? of its solution, its molarity is: MDCAT (2015)",
+      "option_a": "0.55",
+      "option_b": "10",
+      "option_c": "0.1",
+      "option_d": "1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ca6b37ce",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2018,6 +2510,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cfa9f278",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "os iis Cob mass of an ideal gas at certain pressure is x at constant P + What will be its volume when the pressure is reduced to half? 3 ETEA (2023)",
+      "option_a": "—_ 2",
+      "option_b": "2x",
+      "option_c": "4x",
+      "option_d": "-",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d0cefc4d",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2040,6 +2544,18 @@
       "option_d": "Presence of different type of foreign particles",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d372fa70",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which of the following statements about order of reaction is incorrect?",
+      "option_a": "It determines mechanism of reaction",
+      "option_b": "It is determined experimentally",
+      "option_c": "Tt is associated with rate equation",
+      "option_d": "It is always equal to molecularity",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d3a8b07b",
@@ -2078,6 +2594,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d49e584a",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Rate of enzymatic reaction is directly proportional to the concentration of",
+      "option_a": "Enzyme",
+      "option_b": "Substrate",
+      "option_c": "Enzyme and substrate",
+      "option_d": "Enzyme and product",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d7334b31",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2088,6 +2616,18 @@
       "option_d": "Percent yield -Q.102 3.0 g of C on combustion gives C+0,—CO,: DUHS (2022 01 x 10 molecules of CO, E. 1.505 x10% molecules of CO2 : y g",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d928f5d6",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "A polymer of simplest formula CH: has molar mass of 28000 gmol. Its molecular formula will be: MDCAT (2014)",
+      "option_a": "100 times that of its empirical formula ~~",
+      "option_b": "500 times of its empirical formula is",
+      "option_c": "200 times that of its empirical formula ~~",
+      "option_d": "2000 times that of its empirical formula L",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d9849f1c",
@@ -2174,6 +2714,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-deb8e381",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "r hen nitric oxide reacts with ozone, the order of reaction will be: NUMS (2023) ge B. 3\" (ol bs : (Q.118 Identify the correct formula to calculate rate ini UHS (2024)",
+      "option_a": "Change in concentration of substance +Time taken for the change 5 2",
+      "option_b": "Time taken for the change + Change in concentration of substance",
+      "option_c": "Time taken for the change + Change in concentration of substance x 100",
+      "option_d": "Time taken for the change x Change in concentration of substance . :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e1528b47",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2210,6 +2762,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e869b0d5",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The rate of Sx1 mechanism depends upon: SINDIH (2024)",
+      "option_a": "Concentration of nucleophile",
+      "option_b": "Concentration of both substrale and nucleophile",
+      "option_c": "Polar non-polar solvent ' .",
+      "option_d": "Concentration of substrate only :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e8a84d29",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The nature of tes and Types of Coiled ww ure of an 4 ’ aqueous solution of ammonia (NH3) is: ust",
+      "option_a": "Amphotenc C) Neutral 5 N\\",
+      "option_b": "Hho D) Acidic \\ Q-22 An aqueous solution of ethanol in water may have vapour pressure: d / A) Equal to that of water",
+      "option_c": "More than that of water id B) Equal to that of ethanol",
+      "option_d": "Less than that of water Q:23 The solution which has lower osmotic pressure is called: A) Hypotonic solution C) Isotonic solution B) Hypertoniq solution D) Saturated solution",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e915ef0b",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "2A +B <= Product ’ If the reactant ‘BY’ ig jn excess, the order of reaction with respect to ‘A’ in given id law Rate=k[A?(B] is: : MDCAT (2016) \\",
+      "option_a": "2\" order reaction ?",
+      "option_b": "Pscudo 1\" order reaction",
+      "option_c": "1* order reaction",
+      "option_d": "3 order reaction 0.67 The rate constant ‘Kk’ is 0.693 min\", The half-life for the 1\" order reaction will be: 16): MDCAT (20 A. 1 min ; B. 0.693 min C.2 min D. 4 min . 17",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-eaba685a",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2232,6 +2820,30 @@
       "option_d": "Water has high density",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-eb8c9158",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Basic principles of crystallization is that solute should be soluble a ina suitable solution at",
+      "option_a": "freezing temperature 8. room temperature C high temperature D. low temperature",
+      "option_b": "Premature crystallization of solution of filter paper of in funnel Fr can be avoided A. Hitering hot saturated solution using hot funnel B. filling warm solution",
+      "option_c": "quick hitration",
+      "option_d": "fitening cold solution",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ee901389",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The gas laws can be summarized inthe ideal gas equation PV = nRT pwhichy of; the follow ing statements is / are incorrect? % LLL",
+      "option_a": "One mole of any ideal gas occupies the same volume under the same condition of temperature and pressure",
+      "option_b": "The density of an ideal gas at constant pressure is inversely proportional to temperature",
+      "option_c": "Volume of a given mass of a gas increascs two limes if temperature is raised from 25°C to 50°C at constant pressure",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-eef71d7b",
@@ -2282,6 +2894,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f043f082",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "One calorie is equal to: SZABMU (2022)",
+      "option_a": "418K]",
+      "option_b": "4.18]",
+      "option_c": "0.418 KJ mol\"!",
+      "option_d": "0.418 KJ",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f43a0879",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2318,6 +2942,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f5d9d453",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Graph of volume versus total pressure at constant temperature is: § DUHS (2023)",
+      "option_a": "A straight-line",
+      "option_b": "First a curve and then a straight line",
+      "option_c": "First a straight line & then a curve line ~",
+      "option_d": "Non-linear",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f5ff3c19",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "The colloidal solution of gold prepared by different method have different colours dug lo: 1",
+      "option_a": "Difference in the size of colioidal partieles",
+      "option_b": "Fact that gold exhibit variable valency.",
+      "option_c": "Different conc. of gold",
+      "option_d": "Presence of different type of foreign particles",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f9383312",
       "subject": "Chemistry",
       "chapter": "Basic Concepts",
@@ -2352,6 +3000,18 @@
       "option_d": "Benedict's solution tests",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-feff3708",
+      "subject": "Chemistry",
+      "chapter": "Basic Concepts",
+      "question_text": "Which one of the following law Is related to the diffusion of gases?",
+      "option_a": "Avogadro's Law",
+      "option_b": "Boyle's Law",
+      "option_c": "Charles's Law",
+      "option_d": "Gram’s Law Conversion of liquid water into an ice in refrigerators",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-02c54f3d",

@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 219,
+  "count": 249,
   "questions": [
     {
       "key": "acad-1bc77444",
@@ -723,6 +723,78 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-109e2c19",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A stationar; waves set up in the air column of a closed pipe. At the closed end of the pipe:",
+      "option_a": "Alwaysanodeis formed i - Lad",
+      "option_b": "Neither node nor antinode is formed ' o",
+      "option_c": "Always an antinode is formed ol",
+      "option_d": "Sometimes a node and sometimes an antinode is formed nd",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-12bd9368",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Lights can travel in a vacuvin but not sound, because 2",
+      "option_a": "Speed of sound is very slow than light ~",
+      "option_b": "Light waves are electromagnetic in nature",
+      "option_c": "Sound waves are elcctromagnetic in nature",
+      "option_d": "Light waves are not clectromagnetic in nature 17",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1ed2d456",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "If f= 50Hz then in half wave no of pulses are “ (NMDCAT 2021) fig} i",
+      "option_a": "50 ;",
+      "option_b": "60 es",
+      "option_c": "100 ke",
+      "option_d": "150 i bl",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1eda0471",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Which one of the following does not cause stationary waves? . (Uns ayy 0",
+      "option_a": "Two waves of equal frequency",
+      "option_b": "Two waves of same speed hl",
+      "option_c": "Two waves of unequal amplitude",
+      "option_d": "Two waves travelling in OPPOSite direcipy; © QI9% The distance between two successive particles which are exactly in the sane state of vibration is called: 3 (Uns wy A. Frequency % © B. Amplitude C. Wavelength + D. Time period",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-207b3c24",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A phase difference of /2 radians corresponds to a path difference of:",
+      "option_a": "/8",
+      "option_b": "/2",
+      "option_c": "/4 75. Audible waves have a frequency: A. 0 Hz - 10 kHz B. 20 Hz - 40 kHz C. 20 Hz - 20 kHz",
+      "option_d": "20 Hz - 10 kHz",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2b881340",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "\" In case of a moving source of sound which is moving away from an observer ° Ee",
+      "option_a": "The wavelength of sound appears to be less 7",
+      "option_b": "The wavelength of sound appears same « i",
+      "option_c": "The wavelength of sound appears to be more : : 4 +",
+      "option_d": "Frequency and wavelength of sound appears to be same “a ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2c575bf8",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -747,6 +819,102 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-30fafbac",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A free electron has a momentum of 5.0 × 10^-24 kg•m/s. The wavelength of its wave function",
+      "option_a": "1.3 × 10-8 m",
+      "option_b": "1.3 × 10-10 m",
+      "option_c": "2.1 × 10-11 m",
+      "option_d": "2.1 × 10-13 m",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-32a2cc2f",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Sounds wave are not polarized in air because: (BUMHS 20)",
+      "option_a": "they are longitudinal waves",
+      "option_b": "they are transverse waves,",
+      "option_c": "they need media for its propagation",
+      "option_d": "they have shorier wave lengths.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-374aecb2",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A source of sound moves towards a stationary obscrver with speed onc third speed of sound. If the frequency of the sound from the source is 100 Hz, the apparent frequency of the sound heard by the observer is: (MDCAT 2017) §",
+      "option_a": "60 Hz 2 A",
+      "option_b": "200 Hz",
+      "option_c": "100 Hz :",
+      "option_d": "150 Hz",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-45eafa01",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Audible waves have a frequency:",
+      "option_a": "0 Hz - 10 kHz",
+      "option_b": "20 Hz - 40 kHz",
+      "option_c": "20 Hz - 20 kHz",
+      "option_d": "20 Hz - 10 kHz",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-46f10499",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "In a stationary wave the distance between consecutive antinodes is 25 cm. If the wav velocity is 300 ms™ then the frequency of the wave will be: (ETEA 2019)",
+      "option_a": "150 Hz",
+      "option_b": "300 Hz i",
+      "option_c": "600 Hz",
+      "option_d": "750 Hz",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4c4c5bf8",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "2 : 3 , h frequency Q,162 The first overtone in a dosed pipe as a en tube of same length",
+      "option_a": "Same as the fundamental frequency of an :: tube of same length",
+      "option_b": "Twice the fundamental frequency of , an n °tpen tube of same length",
+      "option_c": "Same as that of the first overtone O a",
+      "option_d": "None of the above Scanned with CamScanner medstudycorner.com",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-50d21964",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "“The speed of a wave on a string depends on: Lis",
+      "option_a": "Ampliwde of the wave",
+      "option_b": "Frequency of the wave iE",
+      "option_c": "Tension in the string and mass per unit length:",
+      "option_d": "Wavelength of the wave yen ls",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-55e71821",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "If an electron in the hydrogen atom jumps from second to first orbit, the emitted y, has a wavelength of? ety.",
+      "option_a": "4/3RH",
+      "option_b": "3/4RH ; Uy",
+      "option_c": "RH",
+      "option_d": "4RH {",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-57a52ebd",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -757,6 +925,18 @@
       "option_d": "4/2RH",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5983c149",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "The product of frequency and wavelength of a wave equals to: (SIND 2)",
+      "option_a": "Displacement of the wave",
+      "option_b": "Amplitude of the wave",
+      "option_c": "Speed of the wave",
+      "option_d": "Time pened of the wave",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5b09a615",
@@ -781,6 +961,18 @@
       "option_d": "None -90¥ 5. A fire works takes place at 0.75Km produces a sound wave that travels with 340m//s none",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6224c77c",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Ripple factor of full wave rectifier? . (NMDCAT 2021) A",
+      "option_a": "0.482",
+      "option_b": "1.21 : A",
+      "option_c": "021",
+      "option_d": "0.84 Hd",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-69dbd52c",
@@ -819,6 +1011,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7f997332",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Super glue is chemically named as:",
+      "option_a": "Cyano acrylate",
+      "option_b": "Polyvinyl acetate",
+      "option_c": "Epoxy resins",
+      "option_d": "Polyurethane",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8413543d",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Longitudinal waves exhibit (SINDR Wy",
+      "option_a": "Polarization ]",
+      "option_b": "Particle nature = I",
+      "option_c": "Property of CICILY transmission in space",
+      "option_d": "Phenomena of SUPCIPOSition of wayes g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-891be20c",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -829,6 +1045,18 @@
       "option_d": "Compton effect",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8b79281a",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "In stationary wave (ETEA 0g",
+      "option_a": "There is not transfer of energy",
+      "option_b": "Energy is constant at all points",
+      "option_c": "Phase is the same for al points",
+      "option_d": "Both ‘A’ & *B”",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8f080600",
@@ -927,6 +1155,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-98fa13a3",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "If the speed of sound is 340 m/s, the length of the shortest closed pipe that resonates at 218 Hz is:",
+      "option_a": "23 cm",
+      "option_b": "39 cm",
+      "option_c": "17 cm",
+      "option_d": "78 cm",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9903429a",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "or ol radio waves and microwaves ey is: (MCAT 2009) 24 3 . 3x 10° ms! C.3% 10° ms\" D.3% 10% ms?! i",
+      "option_a": "Zero EE",
+      "option_b": "Equal to sum of their amplitudes",
+      "option_c": "Equal to difference of their amplitudes",
+      "option_d": "Equal to half of their amplitude",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9c5573fb",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -987,6 +1239,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b3cff7c1",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A string, clamped at its ends, vibrates in three segments. The string is 100cm long, The wavelength is: Se",
+      "option_a": "33.3cm",
+      "option_b": "66.7cm . iy",
+      "option_c": "150em ; TS",
+      "option_d": "300em fie 0.54 In stationary wave i - A. Strain is maximum at nodes 2 B. Strain is minimum at nodes oo C, Strain is maximum at antinodes D. None of these .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b6841788",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -999,6 +1263,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b728a1d0",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A tight wire is clamped at two points 2 m apart. It is plucked near one end. What are the three longest wavelengths produced on the vibrating wire?",
+      "option_a": "2 m, 1 m, 0.67 m",
+      "option_b": "4 m, 2 m, 1 m",
+      "option_c": "4 m, 2 m, 1.33 m",
+      "option_d": "1 m, 0.5 m, 0.33 m 90. A sound wave has a wavelength of 3.0 m. The distance between the center of a compression and the center of the next adjacent rarefaction is ____. A. 0.75 m B. 3.0 m C. 1.5 m D. 6.0 m",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b7dd1e78",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "The waves propagating on water surface are : z .",
+      "option_a": "Ultrasonic ;",
+      "option_b": "Unaudible Lae",
+      "option_c": "Longitudinal",
+      "option_d": "Transverse gh CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b8c42fa9",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -1009,6 +1297,18 @@
       "option_d": "Positron Emission Tomography �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c02c0a91",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A shock wave is produced due to-an earthquake which makes the building move in It direction of | the shock wave. Which progressive wave would this be? (MDCAT 019",
+      "option_a": "Longitudinal wave",
+      "option_b": "Material wave ¢",
+      "option_c": "Transverse wave",
+      "option_d": "Particle wave TOPE te eee RY RT CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c055f9da",
@@ -1035,6 +1335,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cb4857a8",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "An observer Is moving towards the stationary source of sound, then",
+      "option_a": "AOJ\"l:MPot kPquPnc:y will bi=! lpc;c; than the rF.al frequency",
+      "option_b": "Apparent frequency will be greater than the real rreQuency",
+      "option_c": "Apparent frequency will be equal to real frequency",
+      "option_d": "Only the quality or sound will change",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cc4a9fca",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -1047,6 +1359,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d365f4bb",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "If a wave travelling at a speed of 130 m/s and has a wavelength of Sm. Then find oy the frequency of the wave? (MDCAT 2917,",
+      "option_a": "650 Hz =",
+      "option_b": "38x 10° Hz",
+      "option_c": "20 Hz -",
+      "option_d": "26 Hz )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d37aca46",
       "subject": "Physics",
       "chapter": "Oscillations and Waves",
@@ -1057,6 +1381,18 @@
       "option_d": "33 x 10-3mm Answer = A",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d56d6cf6",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "A simple harmonic oscillator has amplitude A and time period T. Its maximum speed is:",
+      "option_a": "Aπ/T",
+      "option_b": "2A/T",
+      "option_c": "AT/π",
+      "option_d": "2πA/T",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d57715b3",
@@ -1201,6 +1537,30 @@
       "option_d": "10m �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fe2968d6",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Sound travels faster in moist air at STP because alia o",
+      "option_a": "Moist ait is heavier than dry air va",
+      "option_b": "The pressure of moist air is greater than that of dry air ; ie -",
+      "option_c": "The value of y of moist air is greater than that for dry air Ha",
+      "option_d": "The density of moist air is less than that of dry air | Hol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-100113df",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "question_text": "Quantization of frequencies Q.204 SIience 2cro takes place due to: Q.20S When the prong of tuning fork is st k .E. ' the prongs vibrate",
+      "option_a": "Constructive inlerference es 8) Beat With a phase difference of",
+      "option_b": "Destructive interference",
+      "option_c": "Overtones",
+      "option_d": "Superposition of ftequencl Resonance rue against some object both",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-1c80ed36",

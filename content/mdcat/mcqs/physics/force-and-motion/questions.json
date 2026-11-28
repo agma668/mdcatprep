@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 313,
+  "count": 365,
   "questions": [
     {
       "key": "acad-006f2839",
@@ -348,6 +348,18 @@
       "option_d": "30�",
       "correct_answer": "C",
       "source": "Keyed collection"
+    },
+    {
+      "key": "acad-55137c7c",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The projection of a particle moving",
+      "option_a": "Along the direction of motion Pg fpr i",
+      "option_b": "Opposite to the direction of motion A) Uniform motion B) kien Sov cP Sicular to the motion",
+      "option_c": "SHM",
+      "option_d": "Circular mation D) Zero at all points",
+      "correct_answer": "C",
+      "source": "Keyed collection · chapter placed from the question text"
     },
     {
       "key": "acad-5687558b",
@@ -890,6 +902,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-00b33e51",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Under what diti bieet will have zero displacement but non zero distance? f r what condition an objec ol PER (NMDCAT 2020)",
+      "option_a": "Linear motion : :",
+      "option_b": "Circular motion {",
+      "option_c": "Random motion °°",
+      "option_d": "Oscillation PAIR li",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-011cc365",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -963,6 +987,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0a586e70",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The number of revolutions in 3 radians is: 462. A wheel makes 3 complete revolutions. What is the total number of radians through which a point on the wheel has rotated? 463. A body moving in a circle, half revolution in terms of radians is equivalent",
+      "option_a": "0.0174 rad",
+      "option_b": "0.174 rad",
+      "option_c": "1.745 rad",
+      "option_d": "0.00174 rad",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0af4a011",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1009,6 +1045,18 @@
       "option_d": "Wave speed increases",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0e8a27cb",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "“elocity is 27rad/s. What is the radius of phasis el At time (= 6sec, the angular 81cm/s? = ¥-the body where linear velocity is 3",
+      "option_a": "6cm : ;",
+      "option_b": "9%cm ; & Sei f radius 1 m cov: 1 D.7cm : 2 38 ‘A wheel 0 overs an angular displacement 3 g Qe A 314m ; ; Pp 3 on ut",
+      "option_c": "mrad afd fe “D.0.157m 39 Linear velocity or tangential velocity of any partic] ing i : Q with angular velocity 8 rads™ will be: A © moving in a circular path of radius 2 m A. 16 ms”! B. 10 ms! C.4 ms\" :",
+      "option_d": "6 ms 40 The linear and angular velocitics of a particle i : Q Feed BY particle moving about the centre of a circle of radius J A. v=oxr x B.v=rxo C. vXo=r D. wxv=r. - : .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-0fd734ed",
@@ -1107,6 +1155,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1f32f755",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "For a particle in uniform circular motion the relation a, =r a of accelerations hold. The i acceleration ‘a,’ 5 i : :",
+      "option_a": "Is centripetal acceleration",
+      "option_b": "1s een id",
+      "option_c": "Is radial acceleration",
+      "option_d": "Both A an Topic -3 Sh 52 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-210a812c",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1141,6 +1201,54 @@
       "option_d": "None",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2a5825ce",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Instantaneous and average velocities become equal when body",
+      "option_a": "has zero accelerat i o n · C) has uniform acceleration",
+      "option_b": "has variable acceleration D) rr.oves in a circle 6 Which Jaw of motion is also called law of Inertia? A) J\" law",
+      "option_c": "2' 0 law 6) 3rd Jaw",
+      "option_d": "a I l\", 2'\" and 3'' laws.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2d67a7c4",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Consider the acceleration, velocity and displacement of a tennis ball as it falls to the ground and bounces back. Directions of which of these changes in the Process",
+      "option_a": "Velocity only",
+      "option_b": "Acceleration, velocity and displacement",
+      "option_c": "Displacement and velocity",
+      "option_d": "Displacement and acceleration ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-30e864dc",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "In rotatory motion, angular momentum plays a role which is analogous to that played by in linear motion?",
+      "option_a": "Linear velocity",
+      "option_b": "Linear momentum",
+      "option_c": "Linear acceleration",
+      "option_d": "[M-1L-1T]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-319f1ae5",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The ratio of angular speed of the moon around the Earth to its angular speed about its own axis is:",
+      "option_a": "I, II, and III only",
+      "option_b": "I, II, and IV only",
+      "option_c": "I, III, and IV only",
+      "option_d": "All of the above",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-36726d61",
@@ -1191,6 +1299,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3962f71c",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The kinetic energy of a moving object depends on: a",
+      "option_a": "Mass and acceleration",
+      "option_b": "Mass and velocity i",
+      "option_c": "Force and displacement i",
+      "option_d": "Force and time : i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3b9f6d32",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1237,6 +1357,30 @@
       "option_d": "135",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3f5c9e7e",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The curved flight of fighter planes at high speed requires a large a",
+      "option_a": "Gravitational force a",
+      "option_b": "Frictional force EF i",
+      "option_c": "Centripetal force on =,",
+      "option_d": "Centrifuga] acceleration ih 48 Two particle of equal masses are revolvin in circular aths of radius rand ry, ly q e 2 p especiv © with the same speed. The ratio of their centripetal force is ig p 3 ¥ 0 a A 2) : B. 2] Cc. 8 DL oo 5 5) ea LT \\ \\n) EE",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3f5e281c",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "In uniform circular motion, the factor that remains constant is 3 i",
+      "option_a": "Linear velocity & TN",
+      "option_b": "Centripetal force i",
+      "option_c": "Acceleration x",
+      "option_d": "Speed b oo",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3fb9a643",
@@ -1299,6 +1443,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-459e9f52",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The angle subtended at the centre of a circle by an arc whose length is equal to twice the radius of the circle is equal to:",
+      "option_a": "One revolution",
+      "option_b": "One radian",
+      "option_c": "Two degree",
+      "option_d": "Two radian 470. A body moving along a circle completes two revolutions. If the radius of the circular path is r, the total angular displacement covered is:",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-49db8b36",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1309,6 +1465,30 @@
       "option_d": "Size of the force needed to raise the load is equal to the size of the load Questions 84 and 85 refer to the following in formation: Linkages can change one form of motion (such as circular motion) to another (such as oscillating motion). They can also change the direction, speed or timing of motion. They form the basis of many mechanisms. A four linkage consists of four bars of various lengths pivoted at their ends or elsewhere. In the four-bar linkage shown below P, Q, R and S are pivots about which the four bars can move freely in the plane of the paper. PQ = SR = 6 cm QR = PS = 4 cm (Assume that bars can move over each other if necessary)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4b0ccebc",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Acharge particle is free to move in an eclectic field. Twill travel 4 ¥",
+      "option_a": "Along a line of force, if it has some initial velocity mn the direction of an acute angle withthe line of force 1",
+      "option_b": "Always along a line of force 3",
+      "option_c": "Along a lnc of force, ifs initial velocity is zero",
+      "option_d": "Noncofthese - <-",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4d1324f1",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A stone of mass m tied to a string of length /is rotated in a circle with the other end of th i ‘string as the centre. The speed of the stone is v. If the string breaks, the stone will move ©",
+      "option_a": "Toward the centre of circle",
+      "option_b": "Away from centre of circle",
+      "option_c": "Along the tangent i",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4d8c87e4",
@@ -1359,6 +1539,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-528ca4eb",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Whats the accelerating force on the Diwali rocket if it ¢jects 0.05 kg of gases per seq a velocity of 400 1s? NMDCAT a A20N J B. 20 dynes 2 AT 2 5 ® & 1000N AF D. 22 dynes 120 If mass is 2 kgand velocity is 35 m/s, then momentum is og 5",
+      "option_a": "T0kgm's",
+      "option_b": "90 kg m/s . (NMDCAT 2g 5 je 12 kg mis ; D. 105 kg m/s 121 If Velocity time graph shape is parallel to Y-axis the accelerati A Mazinum BO ghanen (NMDCAT 21",
+      "option_c": "Infinity i © D Minimu A ies 4 3 um Qi22 Wi heaps ce graph for constant acceleration? (uns? i . B. Incline curve Samy oi 8",
+      "option_d": "Decline curve 123 Wh tea Bodo c i Q W he whe oli is the correct definition of variable velocity? .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-52dca069",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1407,6 +1599,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5590438d",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A body of mass 4 kg is moving a circle of radius 2m. if the body moves round a complete circle, what is the work done by the body? (SINDH 2023) !",
+      "option_a": "81 . Ny",
+      "option_b": "0 §",
+      "option_c": "16] 4",
+      "option_d": "%6J ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-568c4bf6",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1419,6 +1623,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5727b1fc",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Velocity and acceleration are in the same direction when : he",
+      "option_a": "Velocity of a car is increasing on a straight road 3",
+      "option_b": "Car is turning round a corner Ao",
+      "option_c": "Velocity of a car is decreasing on a straight road : a",
+      "option_d": "None of these L",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-57694229",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A body is revolving with a constant speed along a circle. If its direction of motions reversed but the speed remains the same, then which of the following statement i; true it",
+      "option_a": "The centripetal force will not suffer any change in magnitude",
+      "option_b": "The centripetal force will have its direction reversed ;",
+      "option_c": "The centripetal force will not sufter any change in direction",
+      "option_d": "The centripetal force would be doubled 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-57d085ba",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "If a stream of air is blown under one of the pans of a physical balance in equilibrium, then the pan will:",
+      "option_a": "Go up",
+      "option_b": "Not be affected",
+      "option_c": "Go down",
+      "option_d": "Go up or down depending on the velocity of the stream",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-58e7d152",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1429,6 +1669,18 @@
       "option_d": "None of the given options",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5b1f1038",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Ifthe net work done on an object is positive, then: i",
+      "option_a": "The objectslowsdown =",
+      "option_b": "The object stops moving i]",
+      "option_c": "The object speeds up 3",
+      "option_d": "The object moves at constant velocity i)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5dca0d16",
@@ -1503,6 +1755,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-64f2f1c4",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Whic of the illoving Bonbareety PRPye ie",
+      "option_a": "Reaction force on bi i 4 BeRbsctlo 3d ac 5 5 by is always balanced by the action force [LSI Ct i Eh 5 @ DE Nevo ST Ta i Ber ra the sam’ MM \\ s aw is wr c’bod; QI26 When a heayy fi a ne in all situations Y ; velocity, Why is thi ort distance to = : Mal Lr Dd wards the ground it does not reach (ermind",
+      "option_b": "The Vai oon LTR ; (UBS 202",
+      "option_c": "The weight of fs isequal to aif resistance ~~",
+      "option_d": "The weight In increases as air resist; QuI27 Tw ight of coin is more r resistance increases 0 balls collig than air resisan statement advocates gC it hag boat by ol .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-653baa19",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1513,6 +1777,18 @@
       "option_d": "The radius is constant",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-656ee152",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "An object is moving along a circular path of radius 4m. What will be its angular displacement if it moves 14m on this circular path? (MDCAT 2019)",
+      "option_a": "55 radians * : :",
+      "option_b": "5.0 radians",
+      "option_c": "3.5 radians * :",
+      "option_d": "4.5 radians ¢ y",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-65ba453e",
@@ -1537,6 +1813,42 @@
       "option_d": "Decrease distance between screen and slits (Both A and C are correct)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6b24b273",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The angle between F and a Is always:",
+      "option_a": "o• C) 45°",
+      "option_b": "180 ° D) Can be any between 0 ° and 180° Q,161 A car of mass 800 kg Is being driven along a level road. The engine supplies a forward force of 3600 N and the total resistive force Is 2000 N. 1ti \\-::3 -- .. -- ,- What Is the acceleration of the car? A) 2,0 rr,s-l",
+      "option_c": "2.5 ms- 2 BJ 4.5 ms-2",
+      "option_d": "7.0 ms- 2 IIIP IIISTITUH- THE BEST INSTITUTt FOB OOBY TtSTS PREPARATION Scanned with CamScanner medstudycorner.com",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6b665055",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A particle moves in a circle of radius 4 m and covers an arc length of 14 m. Its angular displacement is closest to:",
+      "option_a": "Tangential to the circle",
+      "option_b": "Away from the centre",
+      "option_c": "Towards the centre of the circle",
+      "option_d": "Perpendicular to the plane of rotation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6bf6ddbc",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Knowing that Silvia has 3 grades, what would her average be if she got 4 in the next class test?",
+      "option_a": "7",
+      "option_b": "6",
+      "option_c": "8",
+      "option_d": "4 E) No alternative is correct Question N° 451 Which of the following numbers represents the correct rounding to the thousandth of 5.2576? A) 5,258 B) 5,26 C) 5,25 D) 5,257 E) 5,3",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6c55fc0e",
@@ -1599,6 +1911,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-75b22da4",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Earth completes one revolution about its own axis (NMDCAT wy g ©",
+      "option_a": "24 hours",
+      "option_b": "6 months ¥",
+      "option_c": "12 months ;",
+      "option_d": "None",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-75e0264c",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1623,6 +1947,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-786d07a8",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The magnitud f th D) 7 rpm e O e centripetal forc e acting on a b motion In a circle or radius r with speed v I ody of mass m executing unlf()!t11",
+      "option_a": "mvr",
+      "option_b": "vi r'm",
+      "option_c": "mv 2 /r",
+      "option_d": "v/rm 1anri1l-1HE IEST INSllluit tdB OOIY TESTS PREPARATIOI Scanned with CamScanner B)TnE C) For D) Th Whld cons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-787ec093",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1633,6 +1969,18 @@
       "option_d": "Temperature of liquid (C is correct)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-79388386",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "If the radius of the circular path of a moving body is half without changing speed of rotation, then the Fc becomes y",
+      "option_a": "Half V",
+      "option_b": "One third die",
+      "option_c": "Doubled",
+      "option_d": "Onc forth :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7ac1feae",
@@ -1695,6 +2043,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-85c6e062",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A fly wheel rotates at 5 constant speed of 3000rpm. The angle described by the sha a radian in one seconq is: g : PE",
+      "option_a": "3000n BS0x : C. 100n : Day : HeQi 52 A stone is whirleq in a vertical Plane, The stone has Lend ; i i A. Radial acceleration only",
+      "option_b": "Tangential acceleration on : acpeleri® 5",
+      "option_c": "Both radial ang tangential accelerations",
+      "option_d": "Neither radial nt put 72857",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-85fa330d",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1753,6 +2113,18 @@
       "option_d": "The velocity vector and acceleration vector are perpendicular to each other",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-90368ecc",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "If the angular velocity of a rotating object changes from 10-rad/s to 20 rad/s in 2 secgy, what is its angular acceleration? ne",
+      "option_a": "5 rad/s §",
+      "option_b": "10 rads? :",
+      "option_c": "15 rad/s? HE",
+      "option_d": "20 rad/s? :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-936ec2e1",
@@ -1815,6 +2187,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9bef3f77",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A body is moving in a circle with period of ahitiog is angular frequency of body ~~ ¢",
+      "option_a": "0.1 Hz",
+      "option_b": "2",
+      "option_c": "2Hz",
+      "option_d": "10n Hz : 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9e10c9a8",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1825,6 +2209,18 @@
       "option_d": "gr/2",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a09659a7",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A wheel of radius 1 m rotates through an angular displacement of",
+      "option_a": "Velocity remains constant.",
+      "option_b": "Acceleration is zero.",
+      "option_c": "Velocity changes only in direction.",
+      "option_d": "Both speed and velocity remain constant.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a896942a",
@@ -1849,6 +2245,30 @@
       "option_d": "Displacement",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-aabb7c51",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "In the SI system, centripetal force is measured in: 524. A motorcyclist going round a circular track at constant speed has:",
+      "option_a": "Constant linear velocity",
+      "option_b": "Constant acceleration",
+      "option_c": "Constant angular velocity",
+      "option_d": "Constant force",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-abdd75c3",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "An electric fan has blades of length 30 cm as measured from the AXIS of rotatigy LEE t pg rotating at 1200 r.p.m. The acceleration of 2 Point on the tip of the lage 2bogy Sh ©",
+      "option_a": "1600 m/sec?",
+      "option_b": "4740 mf 5ec? i",
+      "option_c": "2370 m/sec?",
+      "option_d": "5055 m/sec? iE 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ae5a44f8",
@@ -1923,6 +2343,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c245cdf7",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "When an object experiences circular motion, the directional of centripetal acceleragiy, o y i (NUM 0 k 2)",
+      "option_a": "Toward center",
+      "option_b": "Along tangent =~ ny)",
+      "option_c": "Along the direction of motion",
+      "option_d": "Opposite the direction of motion",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c6524e03",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1971,6 +2403,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-caf5a130",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The period of uniform circular motion is: 573. A wheel of radius 0.4 m has an angular acceleration of 6 rad/s2. The linear acceleration",
+      "option_a": "The time interval is very large",
+      "option_b": "The angular displacement is very small",
+      "option_c": "The angular velocity is constant",
+      "option_d": "The radius is constant",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cc9f0986",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -1981,6 +2425,18 @@
       "option_d": "Not affect linear displacement",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cd3707fe",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Which one of the following is the angle of projection of a projectile if its range is equal to its height? . (NUMS 2020)",
+      "option_a": "48°",
+      "option_b": "60°",
+      "option_c": "90°",
+      "option_d": "76°",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-cf0265a2",
@@ -2055,6 +2511,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d5b84f60",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Whatis the angular displacement of a particle moving in a circle of radius 2 m, ifit travel A a linear distance of 6m? By p",
+      "option_a": "3rad Zi g",
+      "option_b": "6rad",
+      "option_c": "2rad a ;",
+      "option_d": "I rad QY Ifa purticle moves in a vertical, which of the following is true? A. Its total énergy is constant B. Its potential energy is constant : C. Its kinetic energy constant D. Its acceleration is zero .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d636e3aa",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A particle comes round a circle of radius 1 m once. The time taken by it is 10 sec. The : average velocity of motion is: i i",
+      "option_a": "0.2 mm/s",
+      "option_b": "2 mm/s : :",
+      "option_c": "2m/s",
+      "option_d": "Zeio i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d7101290",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -2103,6 +2583,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-db2d2d26",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Find the magnitude of the centripetal acceleration of a particle on the tip of a fan blade of length 0.30 metre, rotation at 1200 rev/minute 3 1",
+      "option_a": "40 nv/s? :",
+      "option_b": "4737.6 m/s’ 2 g",
+      "option_c": "245 m/s* :",
+      "option_d": "20 v/s",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dc3525d2",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -2113,6 +2605,30 @@
       "option_d": "Into the plane (-z direction)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-dda49bd1",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "Which of the following statements is false for a particle moving in a circle with constant angular speed?",
+      "option_a": "The velocity vector is tangent to the circle",
+      "option_b": "The acceleration vector is tangent to the circle",
+      "option_c": "The acceleration vector points to the centre of the circle",
+      "option_d": "The velocity vector and acceleration vector are perpendicular to each other",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dde655c0",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The circular line has a fix distance from 2 ¢ (UHS 20 3",
+      "option_a": "Any point",
+      "option_b": "A fix point 4)",
+      "option_c": "A point on a circle =.",
+      "option_d": "A point from outside",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-e0e7a6b7",
@@ -2187,6 +2703,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e8fd4e27",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "What is the speed of the tip of second’s hand of a clock if its length is 10 em a o",
+      "option_a": "1.05 cms!",
+      "option_b": "2.05 cms”! a",
+      "option_c": "1.05 m/s",
+      "option_d": "3.05 cms”! ne",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-eb1207de",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "180 degrees ) pd D. 225 degrees § 04 If the angular ni of an object is constant, the motion is said to be: ki",
+      "option_a": "Uniform a ar motion :",
+      "option_b": "Non-uniform circular motion : i = bg ot ix gular velocity increases fi i frit og an 5 If an object's an city increases from 5 rad/s to 20 rad/s i 2 g 2s angular acceleration? : s in 5 seconds, what is the ih A3 rad/s? B. 5 rad/s? Bey, . C4 rad/s ¢ D. 15 rad/s? i",
+      "option_c": "Angular displacement",
+      "option_d": "Torque J",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ebfe5ba4",
       "subject": "Physics",
       "chapter": "Kinematics",
@@ -2245,6 +2785,78 @@
       "option_d": "All have the same speed",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f75874f1",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The Figure shows the velocity time graph of a one-dimensional motion. Which of 15, following characteristic of the particle is represented by the shaded area? v 5 : : ; )",
+      "option_a": "Distance covered",
+      "option_b": "Speed",
+      "option_c": "Momentum",
+      "option_d": "Acceleration QAL If the velocity of an object doubles, how does its momentum change? A Momentum is halved B. Momentum is doubled C Momentum is quadrupled © D. Momentum remains unchanged",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f77cd911",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The acceleration of a train travelling with speed of 400 s/s as it goes round a curve of fo radius 160 m, is g 4 ’",
+      "option_a": "1knys?",
+      "option_b": "100 m/s’",
+      "option_c": "10 nvs®",
+      "option_d": "1 m/s? Bhi L i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fbf07e53",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "If'the initial speed of a projectile is doubled. i",
+      "option_a": "Its range will double :",
+      "option_b": "Its range will quadruple i",
+      "option_c": "Its range will be decreased by a factor of two",
+      "option_d": "Its range will decrease by a factor of for L",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fbfbacf0",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "A wheel of diameter 1 m rotates at 30 rev/min. The linear speed of a point on its rim is:",
+      "option_a": "Towards the centre",
+      "option_b": "Away from the centre",
+      "option_c": "Tangential to the path",
+      "option_d": "Along the angular velocity",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ff97e8d4",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "When the average velocity of a moving body is equal to its instantancous velocity thenit 5 moving with 5 2 | 3 Z",
+      "option_a": "Uniform velocity tw .",
+      "option_b": "Uniform acceleration he",
+      "option_c": "Variable velocity wR",
+      "option_d": "Variable acceleration § ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-8bf009fd",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "9000 J 0) 500 J Q.103 Which of the followings Is an example or work done against force? Q.104 What is the formula of work done?",
+      "option_a": "Getting up with the stairs Work done = force x displacement",
+      "option_b": "Walking or. the flat ground Work done = pressure x displacement",
+      "option_c": "Get down with the stairs Wor1< done = force x velocity",
+      "option_d": "Dropping any object down trom the top",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-1b90a9b2",
@@ -3769,6 +4381,18 @@
       "option_d": "s = v\\_i\\*t + ½at²",
       "correct_answer": "D",
       "source": "MCQ Universe (curated extraction)"
+    },
+    {
+      "key": "usat-d470f5c8",
+      "subject": "Physics",
+      "chapter": "Force And Motion",
+      "question_text": "The energy possessed by a spinning body about its axis with constant angular velocity is called as ________ energy .",
+      "option_a": "kinetic",
+      "option_b": "potential",
+      "option_c": "rotation kinetic",
+      "option_d": "rotation potential",
+      "correct_answer": "C",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

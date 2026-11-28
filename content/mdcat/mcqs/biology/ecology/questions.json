@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 181,
+  "count": 242,
   "questions": [
     {
       "key": "acad-024ca085",
@@ -1406,6 +1406,30 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acadprac-0188c8de",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Newborn does not acquire eye infection in: : 2 2",
+      "option_a": "Syphilis",
+      "option_b": "Genital herpes ! ; i 4",
+      "option_c": "AIDS !",
+      "option_d": "Gonorrhea 3 Ben",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0517ddb9",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "What is the principal factor that determines the distribution of plants in a terrestrial ecosystem?",
+      "option_a": "Mutualism",
+      "option_b": "Predation",
+      "option_c": "Availability of water",
+      "option_d": "Parasitism E) Climate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-08fc3d44",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1428,6 +1452,18 @@
       "option_d": "Parasitology None 43.The application of organisms,",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-11a712a8",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the following diseases is sexually transmitted? (SZAMBU-2024-Reconduct) ‘",
+      "option_a": "Tuberculosis",
+      "option_b": "AIDS : !",
+      "option_c": "Dengue fever",
+      "option_d": "Cholera \\ i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-13b98702",
@@ -1454,6 +1490,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-156da830",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the following diseases can be prevented through vaccination?",
+      "option_a": "AIDS and Cancer",
+      "option_b": "Malaria and AIDS",
+      "option_c": "Typhoid and Cancer",
+      "option_d": "Measles and Mumps",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-162c1840",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which, among the following, is an example of a symbiotic relationship in which one of the two organisms benefits at the expense of the other organism, causing it harm?",
+      "option_a": "Mutualism",
+      "option_b": "Parasitism",
+      "option_c": "Commensalism",
+      "option_d": "None of the other answers is correct E) Predation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1a309f33",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Hepatitis is caused by: i ) (DUHS-2022)",
+      "option_a": "Protozoans :",
+      "option_b": "Algae",
+      "option_c": "Bactéria NL",
+      "option_d": "Virus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1b139fbd",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1464,6 +1536,30 @@
       "option_d": "Two h Sia — 2500 Size of virus ranges ‘ <Owam — 450nm OURO TE oo 2¢omnl = 400nm 20nm to 250nm L Bact. riphage . ™V iy Retrovirus =| ATSTONTD el EEE Me ell. ERES———— = NY s0.The Basic tool and the gy, appropriate tool for classification of oepaneag wn s SUR ea en ned by a Cytol sar h Tlomaloey ' . Grened d A st. Rabies is Cansed by STE iene Tae lean ten ARENT IRR PN PT a Rianne vie i Rivthdo vie . R Folios 1 Jd Rota, , .",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1b80f6c0",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Most commonly, lesions ean be seen around mouth, lips and at other skin sites in:",
+      "option_a": "Influenza",
+      "option_b": "Polio",
+      "option_c": "Mumps",
+      "option_d": "Herpes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1c5a522f",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "1. In the transmission of viral and bacterial diseases, with which term is a contaminated object indicated through which the disease can be spread called?",
+      "option_a": "Vector",
+      "option_b": "Bacterium",
+      "option_c": "Virus",
+      "option_d": "Pathogenic antigen E) Vehicle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1f45bf68",
@@ -1490,6 +1586,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-260a192d",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "What type of ecological relationship is represented by the symbiosis between a fungus and a plant?",
+      "option_a": "Mutualism",
+      "option_b": "Predation",
+      "option_c": "Commensalism",
+      "option_d": "Competition E) Parasitism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-27eb11ab",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1502,6 +1610,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-380a780b",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Hepatitis C is also known as: | HE its ai",
+      "option_a": "Infections Hepatitis",
+      "option_b": "Serum Hepatitis Se",
+      "option_c": "Infusion Hepatitis",
+      "option_d": "Delta Hepatitis Eo Fed de (Q.33 Pigs are reservoir for: Eo od A. Hepatitis A ~~ B. Hepatitis B Sg Zi C. Hepatitis C D. Hepatitis E Sen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-38bcef51",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The lysozyme is involved in which step of the life eycle of bacteriophage? (SZAMBU-2024) ’",
+      "option_a": "Adsorption",
+      "option_b": "Penetration",
+      "option_c": "Attachment",
+      "option_d": "Assembly Qld is transmitted through infected blood and hypodermic syringes: (UI18-2024) A_HIV B. Influenza Virus ; C. Morbilli Virus (Measles) . D. Vibrio cholerae (Cholera)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3c3b3dbc",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "1. HIV is the virus that causes AIDS, a disease that weakens the immune system because?",
+      "option_a": "Because it destroys erythrocytes",
+      "option_b": "Because it destroys hepatocytes",
+      "option_c": "Because it destroys neurons",
+      "option_d": "Because it destroys the renal glomerulus E) Because it destroys lymphocytes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3f7d0489",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1512,6 +1656,18 @@
       "option_d": "Tetanus and Cholera ~ Q.83 Hepatitis is caused by: i ) (DUHS-2022) Virus ' 'Q84 Rabies is caused by: (DUHS-2022) Rhabdovirus a Q.85 Which of the following cells does HIV mainly infect? ’ (MDCAT-2014) B-memory cells lag nN is caused by: LG Wii es D:&len oo Q87 Which one is not an opportunistic di . pe Lee : - Destruction of ne er Eo dt) nl shi seni oe i Toxoplasmosis ss al Ee 2 Yeidh Ee : 6 = Cn aR GE h £5 oil CamScanner [CDP | PRACTICE BOOK Bio-Diversity (Acellular Life/Variety of Life) A 1 target of HIV in AIDS is: (AJK-2019)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3f7d82dd",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Malaria is a human disease transmitted by parasites. Which of the following acts as the vector for the transmission of the malarial parasite? :",
+      "option_a": "Plasmodium",
+      "option_b": "House Fly",
+      "option_c": "Tsetse Fly",
+      "option_d": "Anopheles",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4014aff2",
@@ -1550,6 +1706,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4e4297fa",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "A bacteriophage during the lysogenic cycle:",
+      "option_a": "produces many copies of its capsid",
+      "option_b": "kills the host cell",
+      "option_c": "produces new viral particles",
+      "option_d": "produces many copies of its nucleic acid E) integrates its genome into the bacterial chromosome and replicates with it",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4faf18a8",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1560,6 +1728,30 @@
       "option_d": "252 ‘",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4fea69f8",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "It is the smallest virus known till date:",
+      "option_a": "Parvovirus",
+      "option_b": "Poxvirus",
+      "option_c": "Influenza virus",
+      "option_d": "Human immunodeficiency virus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-51c149ac",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Ultra violet rays specifically destroy of viruses.",
+      "option_a": "Coat y",
+      "option_b": "Genome ;",
+      "option_c": "Envelope",
+      "option_d": "Capsomeres",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-52645d0d",
@@ -1574,6 +1766,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5371ce7d",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the following diseases can be treated with an antibiotic?",
+      "option_a": "Influenza",
+      "option_b": "Measles",
+      "option_c": "Hepatitis B",
+      "option_d": "HIV E) Cholera",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-53f8ce46",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1584,6 +1788,18 @@
       "option_d": "Microhabitat",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-559c171e",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Vibrio Cholerac (Cholera) oo 0.108 HIV belong to a special clans of virus known as: 5 (ETEA-2023)",
+      "option_a": "Retrovirus 3",
+      "option_b": "Flavivirus",
+      "option_c": ", Novavirus 0, Tetravirus ose (0.109 The genome of the human immunodeficiency virus is made up of: (ETEA-2023 Retake) A. cDNA . 3. DNA C, RNA",
+      "option_d": "rRNA 0.110 The molecules used to control virus during infection of animal cells arc: (UHS-2023) A. Interferon BB. Histone C, Antigen g D. Serum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-55d75a70",
@@ -1622,6 +1838,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-61371a95",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "capsomeres are present in capsid of herpes virus. A152 BB. 162 { €.252 D. 262 Q:17 The genome of most of the animal viruses contain:",
+      "option_a": "DNA",
+      "option_b": "Protein",
+      "option_c": "RNA",
+      "option_d": "Both DNA and RNA",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-62863579",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1646,6 +1874,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-68524c73",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "In the transmission of viral and bacterial diseases, which term is used to indicate the organism through which the disease can be spread?",
+      "option_a": "Pathogenic antigen",
+      "option_b": "Bacterium",
+      "option_c": "Vehicle",
+      "option_d": "Vector E) Virus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6e9cd11c",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Neisseria gonorrhea causes: © ) : oo",
+      "option_a": "Syphilis Co -",
+      "option_b": "Genital herpes HT",
+      "option_c": "Gonorrhoeae So",
+      "option_d": "AIDS ) } Le]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6fbd026e",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "A relationship between two or more organisms of different species in which all partners benefit is called",
+      "option_a": "Symbiosis",
+      "option_b": "Parasitism",
+      "option_c": "Commensalism",
+      "option_d": "Predation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-70b06393",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1668,6 +1932,30 @@
       "option_d": "decreases up to 10 psi, then increases \\ 25. . ues the information given in Figure 1, clouds within the stratosphere are most likely formed over a pressure of 14 psi and 50°C. ESTION 26. ) a pele of 7 psi were sustained within the atmosphere, according to Fi 1, wi 0 following types of clouds would likely form? Stratus — Passage IV P Because fish live in water they are exposed to any béteria that exi the water. Table 1 z lists the habitat choices of 7 species of fish in a localipo d fish's ability to combat the m effects of the bacteria found in the water. a | I CL < re mma [GW [men TA er | demo | Nem | II ERENT FST EP — eo: ZW sneer simnopis | tow | nN EET ETI, © NCU eer Ra ve EI EE Si TOT TS < Lr | Fe ga afdfnaow wer winplans | ren | [aB) ECR ES SST TN ET N— Figure 1 shows # pe t of fish that survive to adulthood in the lab for the 7 species, after exposure to Vith bactéfia present or exposure to water with the bacteria removed. \\V4 S| 1 ) se RY Region 4 5 in 3 LL I 5 t= 2% i ] = Region 2 M § 0 3 es om el WN 3 $ A” _— Region | £ : mn = hi ” | # a Pa (1) i | | y \" 2000 2010 2020 00 040 en RT BRA [I ¥ G Year Fish species Higa re Figure 1| . Be 00 oo é] Co K:' 3a et Pa PAST PAPER-1 A ' QUESTION 27. . ~ | Based on the information in Figure 1, fish from which species are most likely to suryjye rol exposure L ONgeq 10 bacteria? Species E",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-768aa469",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the following structures is NOT present in viruses?",
+      "option_a": "Envelope",
+      "option_b": "Capsid",
+      "option_c": "Ribosomes",
+      "option_d": "Core internal E) Envelope",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-76c57343",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Based on the information presented in the passage and in Figure 1, would it be | ssible to determine that a person had immunity against the measles virus 6 months : exposure?",
+      "option_a": "Yes; the level of protective antibodies against measles wo clevated 6 ths after exposure. SY",
+      "option_b": "Yes; the virus would still be present in the respirato tto inst \\O reinfection. !",
+      "option_c": "No; the level of protective antibodies against sl etectable 6 nN months after exposure. [a4",
+      "option_d": "No; the virus would no longer be preseqt in ct against reinfection.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-779b3a37",
@@ -1706,6 +1994,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7ccac8d9",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "filterable agents were first purified in 1935, when Stanley was su oT a en the 3 IE pb dice Erno",
+      "option_a": "Polio virus i 5",
+      "option_b": "Tobacco Mosaic virus, Li oF",
+      "option_c": "Hepatitis virus",
+      "option_d": "Influenza virus : Weta Be a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7d2e135f",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1728,6 +2028,18 @@
       "option_d": "black money; {e} businessmen to invest their money in non-productive 1 smuggling; (f) lack of consumer resistance; (g) steep tise in assets like gold and land whose real worth Is not affected population; (h) slow increase in agricultural and industrial by rising prices. High prices also adversely affect the production; {i) faulty distribution and marketing system; (j) exports of the country and distort the balance of foreign increase in the price of oil in the international market. trade.",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7ed14c22",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the diseases is nat spread by casual physical font",
+      "option_a": "Syphilis",
+      "option_b": "AIDS",
+      "option_c": "Both A und BB",
+      "option_d": "Neither A nor Ib",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8042e3cd",
@@ -1754,6 +2066,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-84123c6a",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Viruses cannot be grown on artificial culture media because they are: i : oct",
+      "option_a": "Facultative parasites",
+      "option_b": "Endoparasites % 3 er La",
+      "option_c": "Obligate intracellular parasites",
+      "option_d": "Ectoparasites * Aa",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-88accd1f",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1766,6 +2090,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-900b03f2",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Ulcers in reproductive tracts are formed in: 7 hol :",
+      "option_a": "Gonorrhea :",
+      "option_b": "Syphilis } 1",
+      "option_c": "AIDS",
+      "option_d": "Genital herpes Epi",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-90b6be74",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "A virus recognizes its specific host organism by which characteristics? : 4 : (SZAMBU-2024-Reconduct)",
+      "option_a": "Viral envelope :",
+      "option_b": "Viral genome :",
+      "option_c": "Host cytoplasm",
+      "option_d": "Host genome 0.121 In the life cycle of a bacteriophage, the lysozymes are required in which’ of the following steps of infection process? - 5 (UHS-2024) A. Genome injection : B. Penctration C. Replication : D. Adsorption . :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9448fe11",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1776,6 +2124,18 @@
       "option_d": "Helper T cells �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-94684006",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The causative organism of measles is: + (UHS-2024)",
+      "option_a": "Poxivirus",
+      "option_b": "Paporivirus",
+      "option_c": "Picornovirus",
+      "option_d": "Paramyxovirus h",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-94a52dc5",
@@ -1838,6 +2198,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a732cbc3",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "AIDS virus og int faces of patient is",
+      "option_a": "hepatitis A \\ oe, AST SRY",
+      "option_b": "hepatitis > hy b. platelets | 'Ser™ 4 da .",
+      "option_c": "brain cells | . hepatiisE 4 Yekoovtes ce Ll tar which inflames 23. A complete, ine ims: 4 vote human beings is eng particle of virus is’ b. measles oa nn ¢. influenza J L Silko",
+      "option_d": "AIDS ) i 2: and g2. Virology deals with study of d. tail a, bacteria eg iv ridge naming and de ab g all organisms was d. euglena iy Edward Jenner Carlous Linnaeus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ab368ec1",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1848,6 +2220,30 @@
       "option_d": "Sulphur oxide Low Trophication",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ad0593fb",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The side of sheath which is attached to head of bacteriophage is called: (SZAMBU-2024) ;",
+      "option_a": "Capsid",
+      "option_b": "Collar }",
+      "option_c": "Care",
+      "option_d": "End plate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ad557078",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Rabies is caused by: (DUHS-2022) aps",
+      "option_a": "Paramyxovirus",
+      "option_b": "Rhinovirus po ane",
+      "option_c": "Arbovirus i *",
+      "option_d": "Rhabdovirus a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ae923b8f",
@@ -1872,6 +2268,18 @@
       "option_d": "Viroid",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b258b432",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which, among the following, is an example of a symbiotic relationship in which one of the two organisms captures and kills another organism to feed on it?",
+      "option_a": "Symbiosis",
+      "option_b": "Parasitism",
+      "option_c": "Predation",
+      "option_d": "Commensalism E) Mutualism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b35b2eda",
@@ -1910,6 +2318,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b9327f1e",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Corona virus is developed virus. Hand sanitizers and hand cleaners were recommended to avoid COVID epidemic. Which property of corona virus made these products effective? (NUMS-2024)",
+      "option_a": "pH sensitivity",
+      "option_b": "Heat sensitivity",
+      "option_c": "ss-RNA genome",
+      "option_d": "Hypo-tonicity TOPIC : ] ok Genoese CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c1d5d56e",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1922,6 +2342,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c5102c56",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The typical environment of a particular organism/population/community is called",
+      "option_a": "Niche",
+      "option_b": "Ecosystem",
+      "option_c": "Habitat",
+      "option_d": "Biosphere",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c71c8d7b",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1932,6 +2364,18 @@
       "option_d": "Role played by an organism in its ecosystem the limitations of its physical structure and physiology?",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c7900a7b",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "In an ecosystem, mycorrhizae are an example of",
+      "option_a": "Predation organism/population/community is called",
+      "option_b": "Symbiosis",
+      "option_c": "Mutualism A) Niche",
+      "option_d": "Parasitism B) Ecosystem C) Habitat",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c869e34b",
@@ -1970,6 +2414,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d065a1f1",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Indicate the site of latency of the Herpes Zoster virus.",
+      "option_a": "The melanocytes",
+      "option_b": "The sensory ganglia",
+      "option_c": "The pyramidal cells",
+      "option_d": "The salivary glands E) The lymphocytes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d12d04c3",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1982,6 +2438,66 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d3351fe8",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "All of the following are viral diseases except: f \"",
+      "option_a": "Influenza",
+      "option_b": "Polio :",
+      "option_c": "Mumps",
+      "option_d": "Tetanus ; a §",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d650bf01",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which, among the following, is an example of a mutualistic relationship in which both organisms benefit reciprocally from their relationship?",
+      "option_a": "Predation",
+      "option_b": "Mutualism",
+      "option_c": "Commensalism",
+      "option_d": "Parasitism E) None of the other answers is correct",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d7c6be17",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Quality of storing food usi",
+      "option_a": "heterptrophs 25.A virus which §",
+      "option_b": "autotrophs O90 which is passed on to both A and B geny cells after being 5 incorporated a; hypotrophs mgt ed in host genome",
+      "option_c": "bacterioph b. specie",
+      "option_d": "capsid in “Eons uci erio i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dafe3f2a",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The nucleocapsid is composed of:",
+      "option_a": "envelope",
+      "option_b": "nucleic acid",
+      "option_c": "nucleic acid and capsid",
+      "option_d": "virion E) capsid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-de5316ec",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Indicate the ERRONEOUS statement regarding the lithic viral cycle:",
+      "option_a": "the host cell is infected by the virus",
+      "option_b": "new virions are produced",
+      "option_c": "the cycle concludes with the breakdown of the cellular membrane",
+      "option_d": "the viral genome integrates with that of the host cell E) the virus induces the cell to replicate it",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dfadc783",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -1992,6 +2508,42 @@
       "option_d": "Parasitism Biosphere there is a significant increase in",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e27d3218",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "3. AIDS is a disease that affects our immune system, which of the following viruses is responsible for it?",
+      "option_a": "HSV",
+      "option_b": "HHV - 6",
+      "option_c": "HIV",
+      "option_d": "Measles E) HPV",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e31d1b06",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Rabies is Caused b & rv Rabo virus",
+      "option_a": "Retero virus ‘",
+      "option_b": "Cima J— wes Bh Hepatitis hy Polio virus pL a : Te Rhino virus d. Rota Virus 3: pe ! ~d. Arbovirus a ike © | | common Hepatitis is b. gPhsStandRNA © a Hepatitis CEFR Ca “b. Hepatitis B SE SUE da",
+      "option_c": "Hepatitis A 53-Which of t e Following virus",
+      "option_d": "All of these ; 5¢ When the Host becom Dead ar FW X — Oo >\" stile Bnd : Bacte logitize i ga ox = FA bs SE i pyclé; itis kpownas © © 0 0 0 RL O d BN EysogenicCycle (= 0 f aly i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-efbbbc08",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the following diseases could be treated with an antibiotic?",
+      "option_a": "Typhus",
+      "option_b": "Yellow fever",
+      "option_c": "Hepatitis A",
+      "option_d": "Rabies E) AIDS",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-efdd0768",
@@ -2018,6 +2570,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f4a4593e",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "All the insectivorous plants are: ; :",
+      "option_a": "Heterotrophic",
+      "option_b": "Autotrophic",
+      "option_c": "Decomposers",
+      "option_d": "Parasites",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f6a2dbf0",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -2042,6 +2606,66 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f7d449d3",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Qbhngo virus bh. mitochandria 2 Sint of capsid are called ¢. host cell i iL hele",
+      "option_a": "nucleus - capsomeres",
+      "option_b": "viruses 5 o all other",
+      "option_c": "bacteria _ } { i, disedses",
+      "option_d": "prions ty bh. Beso _",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-faa5e8b4",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The relationship in which one organism gets a benefit and the other is not affected is called",
+      "option_a": "Mutualism",
+      "option_b": "Commensalism",
+      "option_c": "Predation",
+      "option_d": "Parasitism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fc2c4293",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which one of the following diseases is caused by an enveloped RNA virus and spreads in epidemic form?",
+      "option_a": "Influenza",
+      "option_b": "Polio",
+      "option_c": "Herpes Simplex",
+      "option_d": "Small Pox",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fc88f973",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Numerous opportunistic diseases might attack a person suffering from which of the 3 following diseases: ; (PMC-2020)",
+      "option_a": "Measles",
+      "option_b": "Hepatitis A",
+      "option_c": "Influenza",
+      "option_d": "AIDS X .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fddca97f",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The tobacco mosaic virus has a defined symmetry:",
+      "option_a": "icosahedral",
+      "option_b": "helical",
+      "option_c": "ovoid",
+      "option_d": "polyhedral E) spherical",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ff1e971d",
       "subject": "Biology",
       "chapter": "Ecology",
@@ -2064,6 +2688,114 @@
       "option_d": "Prions :",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "extprac-421211bc",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "The living part of an ecosystem is the",
+      "option_a": "Lithosphere",
+      "option_b": "Hydrosphere",
+      "option_c": "Community",
+      "option_d": "Biosphere",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-65478ef8",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which one of the following is the ultimate distributional unit within which a species is restrained by the limitations of its physical structure and physiology?",
+      "option_a": "Niche",
+      "option_b": "Biome",
+      "option_c": "Ecosystem",
+      "option_d": "Habitat",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-7dd1935a",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Which of the following is a blood borne disease?",
+      "option_a": "Hepatitis",
+      "option_b": "Cholera",
+      "option_c": "Influenza",
+      "option_d": "Candidiasis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-bb722aad",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Population of different species (plants and animals) living in the same habitat form a",
+      "option_a": "Community",
+      "option_b": "Ecosystem",
+      "option_c": "Biosphere",
+      "option_d": "Microhabitat",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-bfbf27f7",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "What is the niche of an organism in an ecosystem?",
+      "option_a": "Role played by many organisms in an ecosystem",
+      "option_b": "Role played by a dead organism in an ecosystem",
+      "option_c": "Role played by a community of microorganisms",
+      "option_d": "Role played by an organism in its ecosystem",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-ccd99573",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "In an ecosystem, mycorrhizae is an example of",
+      "option_a": "Symbiosis",
+      "option_b": "Predation",
+      "option_c": "Commensalism",
+      "option_d": "Parasitism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "found-01ccac2f",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "A bacteriophage during the lysogenic cycle: replicates with it",
+      "option_a": "produces many copies of its capsid",
+      "option_b": "kills the host cell",
+      "option_c": "produces new viral particles",
+      "option_d": "produces many copies of its nucleic acid",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-1fc822f9",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "A bacteriophage specifically infects",
+      "option_a": "Fungi",
+      "option_b": "Bacteria",
+      "option_c": "Protozoa",
+      "option_d": "Plants only",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-f58c9a09",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "question_text": "Down syndrome is",
+      "option_a": "a disease caused by a virus",
+      "option_b": "a disease due to a chromosomal anomaly",
+      "option_c": "a disease contracted by the mother during pregnancy",
+      "option_d": "a malformation of the limbs",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
     },
     {
       "key": "pipe-36b0c4e5",

@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 165,
+  "count": 270,
   "questions": [
     {
       "key": "acad-08633bdf",
@@ -699,6 +699,102 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-031997fc",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Ifa transformer has 500 turns on primary coil aud 250 turns on secondury tc id SINDI py",
+      "option_a": "Output voltage is half of input voltage",
+      "option_b": "Output and Ip valtagog ure equal oy)",
+      "option_c": "Output voltage is double of input voltage",
+      "option_d": "Output voltage 1s 2et0 i 105 Induced eam.f in A.C generator can De increased by: LL (SIND a o 8 : Ay, A. Decreasing area of coil B. Decreasing magnetic field i C. Increasing arca of coil D. Slowing down speed of coil 4]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-03f99b04",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The direction of magnetic lines of force produced by passing a direct currentina conduc! 4",
+      "option_a": "Perpendicular to the conductor and coming outward 2",
+      "option_b": "Parallel to conductor poi 5 . § »-",
+      "option_c": "Perpendicular to the conductor and going inward 6]",
+      "option_d": "Surrounding the conductor and of circular nature Aree duet ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-04880fb3",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The capacitance of capacitor does not depend on: (SZABMU 20",
+      "option_a": "Area of plates . F",
+      "option_b": "Medium",
+      "option_c": "Distance between plates",
+      "option_d": "Thickness of plates",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-051a7bb8",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "When a charged particle moves through a magnetic field, the effect of fhe field eh, . FP particles es py,",
+      "option_a": "Speed",
+      "option_b": "Mass Gr",
+      "option_c": "Energy",
+      "option_d": "Direction A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-08cbaaa0",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "bopres wire is street nt of is length, then its resistance will be 16 B41 82R D.§R 0.33 A wire Sexsiance R is cut into two equal parts, its resistance becomes R/2, what happens i to resistivity: Tan",
+      "option_a": "Double 55 ~",
+      "option_b": "Same",
+      "option_c": "Half ©",
+      "option_d": "Onc fourth 0.34 A wire of resistance Ris stretched four times its fength uniformly. Its new resistance willbe AI6R B.4R ct D : A Ta J A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0a7acfd1",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Two long, parallel conductors which are free to move are arranged 1.0 cm apart. A steady 5 current of 20 A flows in each of the conductor in the same direction. The conductors iq (MDCAT 2018)",
+      "option_a": "Remain stationary ~~",
+      "option_b": "Move towards each other ii 5",
+      "option_c": "Move away from each other",
+      "option_d": "Move at right angles to each other",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0b8da899",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The diagram shows an electron as it enters magnetic field. The path of the cleetrgy 2 magnetic field are in the planc of the paper- ng i! In which direction is the clectron initially deflected? Magnetic field q 2 od 2 Incoming path of ; electron 4",
+      "option_a": "into the plane of the paper i",
+      "option_b": "to the left of its incoming path k",
+      "option_c": "out of the planc of the paper",
+      "option_d": "to the right of its incoming path",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-10bb18d9",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The direction indicated by an electric field line: (ETEA 201)",
+      "option_a": "The potential must increase",
+      "option_b": "The potential must decrease",
+      "option_c": "The electric field strength must increase",
+      "option_d": "The electric field strength must decrcast",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-111a0dbb",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -709,6 +805,18 @@
       "option_d": "Photo electric current increases",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-118fdd89",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "While studying charging and discharging of a capacitor, RC = Resistance x capacitange |; i known as? p 2 (NUMS 0",
+      "option_a": "Electrostatic constant",
+      "option_b": "Time constant",
+      "option_c": "Dielectric constant",
+      "option_d": "Proportionality constant 7 Q:176 In parallel combination of two capacitors, their equivalent capacitance is equal a 4 (NUMS 2003 LATCH Gy OB. UC LC Y C.CiC/C+C2 D:2C, CIC Ca",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-11eb3156",
@@ -747,6 +855,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-189d994a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The conversion of A.C into D.C is called rectification and circuit Is called yeeyifig, W i component of clectronics acts as a rectifier? (UIs LEY",
+      "option_a": "Diode",
+      "option_b": "Transistor : Hag v",
+      "option_c": "Transformer x",
+      "option_d": "Inductor",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1cfe5dd6",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "An electron enters in a uniform magnetic ficld making an angle 60° with field, The shape of E its trajectory in magnetic field is \" fed",
+      "option_a": "Circle .",
+      "option_b": "Straight line : 4 &",
+      "option_c": "Parabola ~~ : D, Helix § }",
+      "option_d": "Sodium ion B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1f588f49",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -757,6 +889,78 @@
       "option_d": "Stop immediately",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-22022d80",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The magnitude of the current in metals is proportional to agg difference Crogy pS long as temperature of conductor is kept constant is so H (Ung Wy",
+      "option_a": "Joule’s law",
+      "option_b": "Gauss ‘aw ge",
+      "option_c": "Ohm's law",
+      "option_d": "Ampere’s law : : .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-22586f10",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A oegative charge moving with const.ant velodty v enters a region of uniform magnetic {1eld pnlntlna out of the page. What Is the direction of the maonetie forc.,e on tho ehargo?",
+      "option_a": "Left wards D) To the top of the page",
+      "option_b": "To the bottom of page s in parallel to a current carrying wire. What Is the direction of A positive charge move mag'netic force on charge? @- 'v",
+      "option_c": "Right A) Left",
+      "option_d": "To the top of the page uniform B) To the bottom of the page having different charge, enter normally to a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-23864223",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "In electromagnetic induction, the induced e.m.f. in a coil is independent of :",
+      "option_a": "Resistance of the circuit",
+      "option_b": "Time E",
+      "option_c": "Change in the flux",
+      "option_d": "None : Eo Q-30 Unit of decay constant is Fh Als B.m' bE C.m . D:s* i + i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-23c56eae",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "In translation from grid station, power losses are minimised by:",
+      "option_a": "increasing current",
+      "option_b": "decreasing current",
+      "option_c": "increasing resistance",
+      "option_d": "increasing voltage",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-24dd7b2a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A transformer is used to: (SINDH 20,",
+      "option_a": "Transform alternating current and voltage ) 7",
+      "option_b": "Convert alternating current into direct current",
+      "option_c": "Convert mechanical energy into clectrical energy 5",
+      "option_d": "Convert direct current into alternating current",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-26d38667",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The electric field strength at the position. T=@i + 3j)m caused by a point charge of 5pC placed at origin is / (MDCAT 2017)",
+      "option_a": "1240 +1280 N/C",
+      "option_b": "14401 + 1080 V/m ; 3",
+      "option_c": "1440] +1080 N/m",
+      "option_d": "1240i +1080 N/C :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2ccada6e",
@@ -795,6 +999,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2f8f8bb0",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "When a dielectric material is inserted between the plates of a parallel plate capacito” capacitance:",
+      "option_a": "Increases",
+      "option_b": "Decreases :",
+      "option_c": "Remains the same",
+      "option_d": "Becomes zero oamereast",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2f9f7aec",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -805,6 +1021,54 @@
       "option_d": "�0C",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3495a113",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The magnitude of induced EMF «The strength of the magnetic field DD, The resistance of the conductor 2 4 Acoll is placed Ina changing magnetic fickd. If the number of turns in the coil is increased, & the induced EME will: &",
+      "option_a": "Increane",
+      "option_b": "Moving the coil away from a magnet ig",
+      "option_c": "Keeping the coil stationary in a uniform magnetic field Be 0. FBatating the coil in a magnetic field L006 Theinduced current in a coil can be increased by: [4 A. Decreasing the number of turns |B. Degreasing the rate of change of magnetic flux €, Increasing the resistatice of the coi",
+      "option_d": "Iuereasing the rate of change of magnetic flux",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3737dcbb",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A bomb of mass 12 kg initially at rest explodes into two pieces of masses 4 kg and 8 kg. The",
+      "option_a": "Measuring electric current",
+      "option_b": "Measuring electric charge",
+      "option_c": "Measuring potential difference (voltage)",
+      "option_d": "Measuring electric resistance 33. A potential difference is applied across the ends of a wire. If the potential difference is doubled, then the drift velocity of free electrons will: a. Be quadrupled b. Be doubled c. Be halved d. Remain unchanged",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3a91cab3",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "If the value of magnetic flux is 10Wb, when magnetic lines of force containing pe : field strength of 1Tesla passing through unit area of 10m? then the angle between may 5] field and unit area is: (MDCAT",
+      "option_a": "180°",
+      "option_b": "360° : In.",
+      "option_c": "90°",
+      "option_d": "45° 7]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3cf39ad4",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The force of repulsion between two alike charges is TON in vacuum, When a material of g,=2 is placed between them, new foree will be: (ETEA 2023) A 20N BSN : C.10N b D.SN Q:164 The slope of the charge-time graph for a charging capacitor gives: (ETEA 2023)",
+      "option_a": "Current",
+      "option_b": "Voltage 2",
+      "option_c": "Force",
+      "option_d": "Energy",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3d602fad",
@@ -819,6 +1083,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3e7b713a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Which of the following will not generate emf? 5",
+      "option_a": "Holding a magnet stationary inside a coil",
+      "option_b": "Rotating a coil around a stationary gj i",
+      "option_c": "Rotating a coil ina magnetic field",
+      "option_d": "Moving a bar magnet across 4 flat Piece of ye” i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-41a08a92",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "If the resistance of a‘conductor is doubled, the current will: . a",
+      "option_a": "Double",
+      "option_b": "Halve :",
+      "option_c": "Remain the same",
+      "option_d": "Quadruple 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-420b5e6a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "° Which statement is the best for electric flux of a point charge: ‘ (SINDY wy i",
+      "option_a": "Independent of charge ES 5",
+      "option_b": "Independent of medium : Chi ¢]",
+      "option_c": "Independent of shape of surface in which charge is enclose :",
+      "option_d": "Independent position of charge in space ¥ : ‘Q174. Two wimemas 6p F and 12 p F are in series connected across a 200 volts D.c sup calculate the charges on each capacitor, respectively. A (SINDY yy A. 8x10*C,8x10*C B. 1.8 pC, 8 pC. i C. 18x10 C, 16 x10\" C D. 800 C. 800 C",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-43081722",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -829,6 +1129,18 @@
       "option_d": "Zero if Band ¥ are parallel",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-43f3f308",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Ohm time’s farad is equivalent to: . (NMDCAT 2020) Si",
+      "option_a": "Time",
+      "option_b": "Charge",
+      "option_c": "Distance",
+      "option_d": "Capacitor ue £",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-450cc12c",
@@ -843,6 +1155,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-469298bd",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A strong magnetic field is applied to a stationary electron, then i :",
+      "option_a": "Electron move in the direction of field",
+      "option_b": "Electron start spinning i",
+      "option_c": "Electron move opposite to ficld",
+      "option_d": "Elcetron remain stationary ¢ Qs x rant i force on A Es charge is zero then angle between the velocity of the charge carrier and magnetic is ; 4 A0° > | Eg B. 45\" i C.90° » D. 120\" ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4c1a985e",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "~ What will be the effect on the capacitance of a capacitor if area of each plate is doubled with 7 separation between the plates is halved? . ’ x (MCAT 2012)",
+      "option_a": "Capacitance remains same. ~~ © ~",
+      "option_b": "Capacitance becomes double ]",
+      "option_c": "Capacitance becomes four times «",
+      "option_d": "Capacitance reduces of half {",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4c2c328c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The unit of magnetic flux is: % > (SZABMU 2023)",
+      "option_a": "Weber (Wb) : :",
+      "option_b": "Wbm E %",
+      "option_c": "wbm! A sor",
+      "option_d": "Whi : i fad -Q.101 Magnetic flux is the dot product of: g 1X YY 1 (SZABMU202) Hila A. Magnetic field and scalar area. © B. Magnetic field and vectorirca id C. Magnetic field per unit scalar area D. Magnetic field per unit'vector area i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4def640c",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -855,6 +1203,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4e09465a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "When a current carrying conductor is placed in a magnetic field. Tt moves fron, ie region of : Cia",
+      "option_a": "Stronger to weak field ;",
+      "option_b": "Weak to strong field + ge",
+      "option_c": "Strong to weak if current is large",
+      "option_d": "Weak to strong if current is large EL",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5000575b",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "If a slab of dielectric constant &: = 2 is inserted between the parallel plates of a charged 20 FL . WF capacitor. Its capacitance will: ; (DUHS 2022) Rs",
+      "option_a": "Remain the same",
+      "option_b": "Be four times",
+      "option_c": "Be doubled :",
+      "option_d": "Be halved E. Become zero Ras je MS 2022)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-50325070",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -865,6 +1237,18 @@
       "option_d": "Vertically downward",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-560ae614",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Which of the following statenient is incorrect for any magietic ficld tines? (UH ) 8",
+      "option_a": "Lines start at north pole and ends at south pole ; BiLines never touch or cross cach other ; iP ] C. The lines are curved = En 0117 2 Magnetic field is strongest when lines are farthest : (UHS 2024) PY The formula ¢ =",
+      "option_b": "A represents . ay : ue A: Electric flux B. Magnetic flux : a Cig",
+      "option_c": "Electric flux density",
+      "option_d": "Gayrsiogt TUE 0.5T. Ts was caries + 7% The wire of length 100 em is perpendicular to the magnetic i (NUMS 2029) Eo of currene then force acting on the wire will be: ; Be A SON - . ; © B.25N ? : Pe Clon J D.5N BE. : i Tey Ae a y : : Ly CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-56a193a8",
@@ -891,6 +1275,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-577d46b8",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "When a wire is compressed and its radius becomes 2R then its resistance will be: 4 Sa ! : H (NMDCAT 202) HR UATOR Lk B.4R ; rv C.116R , D.14R { ‘Q87 One of the following is an ohmic device J (NMDCAT 2020)",
+      "option_a": "Filament bulb an",
+      "option_b": "Semiconductor diode A",
+      "option_c": "Transistor 3",
+      "option_d": "Copper wire 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-582b07a6",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "For rectification transformer used is: (NUMS wy",
+      "option_a": "With low input voltage",
+      "option_b": "Witt low input resistance 2 i",
+      "option_c": "Step up Z",
+      "option_d": "Step down A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5b5ba967",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -901,6 +1309,42 @@
       "option_d": "J/C Part - IV | English 163 - 172",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-60266d9d",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Electric force and electric field intensity for a charge are Ea (NMDCAT 2021) 3",
+      "option_a": "Parallel to each other ?",
+      "option_b": "Opposite to each other iets",
+      "option_c": "Perpendicular to cach other’",
+      "option_d": "At any orientation Fa",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-606fa1a3",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The Coulomb's law states ( 24, A",
+      "option_a": "Force between two point charges is inversely impale product of the charges 4, =. ] directly proportional to the square of the distance ctween { 4",
+      "option_b": "Force between two point charges is directly proportional to the square of the distance betwee, 4 them : ae] 5",
+      "option_c": "Force between two-point charges is directly proportional to the sum of the: charges ang a inversely proportional to the square of the distance between them 2 A",
+      "option_d": "Force between two-point charges is directly proportional to the product of the charges and yp, square of the distance between them . Ul",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-61ec70f5",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A charged particle travelling in a uniform field could have a circular trajectory if the fieldis",
+      "option_a": "Gravitational Wa",
+      "option_b": "Electrical {",
+      "option_c": "Magnetic Ix",
+      "option_d": "Gravitational or electrical i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-61fc9c6d",
@@ -915,6 +1359,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6232a3ef",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "° A car battery bas EMF of 12 Volts and internal resistance 5x 107 ohm. If it dra, A ampere current, then terminal voltage of the battery will be ; (ETEA i 6) 4 3",
+      "option_a": "5 volts",
+      "option_b": "3 volts 19",
+      "option_c": "15 volts ’",
+      "option_d": "9 volts : sd",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6370b32c",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -925,6 +1381,42 @@
       "option_d": "2 × 1019",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-657ddc3a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Which of the following will experience a maximum force, when ihre ati the sap, velocity perpendicular to the magnetic ficld: (i) e-particle, and (ii) p-particle? 3 i",
+      "option_a": "Both a-particle and B-particle",
+      "option_b": "None ;",
+      "option_c": "p-particle",
+      "option_d": "a-particle . E 17 Two parallel wires carrying currents in the opposite directions 2 Repel cach oth : A. Repel each other 4 B. Attract each other : : C. Have no effect upon each other 3 z L ’ D. They cance! out their individual magnetic fields",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-69b533d6",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Which of the following factors does NOT affect the capacitance of a parallel ple. capacitor? x h i",
+      "option_a": "Area of the plates",
+      "option_b": "Distance between. the plates",
+      "option_c": "Voltage applicd across the plates i",
+      "option_d": "Dicleetric material between the plates ’",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-69c6718f",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The peak value of alternating voltage is 110 volts. The r.m.s value of voltage will be",
+      "option_a": "110 volts",
+      "option_b": "220 volts",
+      "option_c": "77.77 volts",
+      "option_d": "141.77 volts",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6c4e0d44",
@@ -951,6 +1443,114 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-726a3b62",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Coulomb’s law is given by the formula F=k qi qz /r’. The magnitude of k having the unit of Nm’C-? for free space is equal to (MDCAT 2018) ;",
+      "option_a": "9x 107 - ;",
+      "option_b": "6x 10\" : ;",
+      "option_c": "10x 10° : .",
+      "option_d": "9 x 10° : Topiezg ; : Spe 129 ERS ¥ = leat i CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-778a157c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The dimension of magnetic field is same as that of: (SZABMU 2029)",
+      "option_a": "Magnetic flux density ¢",
+      "option_b": "Magnetic flux i",
+      "option_c": "Magnetic force",
+      "option_d": "Work done ai e",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7ba4fa44",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Where would you expect to find a zero electric field between two equal and opposiy ; # charges? Via 2 ’ 1",
+      "option_a": "Closer to the larger charge 3",
+      "option_b": "Midway between the two charges iq",
+      "option_c": "Closer to the smaller charge J",
+      "option_d": "Nowhere between the charges",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7fe4e60b",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Electric intensity is a vector quantity and its direction is : (MCAT 2010) 3",
+      "option_a": "Perpendicular to the direction of field",
+      "option_b": "Opposite to the direction of force . i",
+      "option_c": "Ata certain angle",
+      "option_d": "Along the direction of force",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-806ce13a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The diagram to the same scale shows, the vertical sections of a circular vessels, each containing the same depth of water. Which of the following statement is correct?",
+      "option_a": "The water exerts the greatest pressure on the base of vessels P.",
+      "option_b": "The water exerts the greatest pressure on the base of vessels S.",
+      "option_c": "The water exerts the same force on the base of each vessel.",
+      "option_d": "The water exerts the same pressure on the base of each vessel. 21. A particle with charge q moving with velocity 𝑽̅ in a uniform magnetic field 𝑩̅ experiences a magnetic force given by",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-83243081",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Resistance is the measure of ‘(BUMHS wy)",
+      "option_a": "current >",
+      "option_b": "voltage \\ Ebi",
+      "option_c": "motion of charges 0",
+      "option_d": "opposition to the motion of charges on i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-86da5063",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The equivalent current which passes from a point at higher potential to a point at a lower potential as if it represented a movement of positive charges is (MCAT 2010)",
+      "option_a": "Electronic current",
+      "option_b": "Magnetic lines oi TE",
+      "option_c": "Electric current",
+      "option_d": "Conventional current’ i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-88b65254",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The efficiency of transformer is: (SZABMU uy",
+      "option_a": "60%",
+      "option_b": "70%",
+      "option_c": "80%",
+      "option_d": "90% i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8c231843",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Dueto current in straight conductor the distance between magnetic field lines. (vic, 4",
+      "option_a": "Increases away from conductor ht Wig",
+      "option_b": "Increases towards conductor : cr",
+      "option_c": "Decreases away from conductor ot]",
+      "option_d": "Decreases and then increases towards conductor i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8c332c24",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -975,6 +1575,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-93c2ceff",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "What is the inappropriate statement for step-up transformer? ; (ETEA pn",
+      "option_a": "It increases given AC voltage \\ 3 x i!",
+      "option_b": "It decreases given alternating current bo",
+      "option_c": "Heat is never produced in step-up transformer i",
+      "option_d": "Tts input ‘energy is always less than its output energy 3",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-94f4576a",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "What is the maximum energy that can be stored in a capacitor? ;",
+      "option_a": "Depends on the maximum area of the capacitor ]",
+      "option_b": "Depends on the maximum resistance offered 4 i",
+      "option_c": "Depends on the maximum electric field",
+      "option_d": "Depends on the maximum current passing through the capacitor",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-97516a2a",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -985,6 +1609,186 @@
       "option_d": "the p-end is connected to the negative terminal of battery",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-98215793",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "North pole induces 5",
+      "option_a": "Clockwise current",
+      "option_b": "Anti-clockwise current 3",
+      "option_c": "Zero current",
+      "option_d": "Infinite current h",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-99a7faf1",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The direction of the magnetic lines of force depends upon: 1",
+      "option_a": "Nature of the material of the conducting wire",
+      "option_b": "Amount of the current C",
+      "option_c": "Area of the conducting wire ©",
+      "option_d": "Direction of the current fi",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9b12057d",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "When the PN junction is reverse biased, its reverse current is of the order of; mms",
+      "option_a": "Gigaamperes",
+      "option_b": "Kiloamperes Li gj g",
+      "option_c": "Megaamperes",
+      "option_d": "Microamperes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9b4e6244",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Electric potential energy is: q",
+      "option_a": "The energy stored in a capacitor ;",
+      "option_b": "The work done per unit charge in moving a charge between two points ‘",
+      "option_c": "The energy a charge possesses due to its position in an electric field {",
+      "option_d": "The force exerted on a charge in an electric field §",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9e4d8fb1",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The period of uniform circular motion is: 592. A charged particle enters a magnetic field parallel to the field. It will:",
+      "option_a": "Move in a circle",
+      "option_b": "Move in a spiral",
+      "option_c": "Move in a straight line",
+      "option_d": "Stop immediately",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9f95a8ae",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "° The magnetic field inside the current carrying wire sei si (NUMS 207",
+      "option_a": "Tnversely with ©",
+      "option_b": "Inver Sel, fl 1h By",
+      "option_c": "Directly with {ee",
+      "option_d": "Directly with r Hp aa fic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a08f496f",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Ina series combination of resistors, the total resistance is:",
+      "option_a": "Less than the smallest resistor",
+      "option_b": "Equal to the smallest resistor",
+      "option_c": "Equal the largest resistor",
+      "option_d": "Equal to the sum of all resistor",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a19e4b9c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The change in electric potential with respect to distance equals to: ! (SINDH 2023)",
+      "option_a": "Potential gradient",
+      "option_b": "Amount of the charge",
+      "option_c": "Potential difference A 4",
+      "option_d": "Surface charge density fis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a535a51f",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The work done in moving a unit positive charge from one point to another point agains the 4 electric field is a measure of: J : «(MCAT 2009) ;",
+      "option_a": "Capacitance",
+      "option_b": "Potential difference between two points 1",
+      "option_c": "Intensity of clectric field _",
+      "option_d": "Resistance between two points FE",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a64a2aa9",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Electric potential is defined as: (SZABMU 202)",
+      "option_a": "Work per unit charge",
+      "option_b": "Force per unit charge",
+      "option_c": "Power per unit charge",
+      "option_d": "Force",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a78556fa",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "If the current flowing through the conductor is made two times. Magnetic field strength oA toit will increase; : hin doy 8",
+      "option_a": "Two times ®",
+      "option_b": "Remain same oy",
+      "option_c": "Three times",
+      "option_d": "Four times A .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a876b769",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A semi-conductor possesses resistivity of the order of",
+      "option_a": "0",
+      "option_b": "10-8 ohm-cm",
+      "option_c": "102 ohm-cm",
+      "option_d": "108 ohm-cm",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a876cb8c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A step-down transformer is used on a 1000 Vine to deliver 20 A 20 120 Fat the secondary’ coil, If the efficiency of the transformer is 80% the current drawn from the line is. 4 co Hs A3A B.30A iE C.03A D.24A ? Te 3",
+      "option_a": "Increases power-level",
+      "option_b": "Decreases current-level : fe Bt",
+      "option_c": "Increases veltage-level",
+      "option_d": "BothBand C co To",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-aad309b1",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Radio receivers are also known as",
+      "option_a": "R-C circuits.",
+      "option_b": "R-L circuits.",
+      "option_c": "L-C circuits.",
+      "option_d": "C-R circuits.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-aeee376c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Four. cells of emf 3 volt are connected in series to form a battery. Net emf of the X combination is: % (DUHS 202)",
+      "option_a": "12 volt",
+      "option_b": "1.33 volt",
+      "option_c": "9volt ; E.3 volt",
+      "option_d": "7volt | :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b120db2e",
@@ -999,6 +1803,102 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b25cb963",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "2 Spite. magnetic field is represented by a set of lines of force which are",
+      "option_a": "Farallel",
+      "option_b": "Convergent 3",
+      "option_c": "Divergent",
+      "option_d": "Ni 3 5 1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b34b0f0c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The number of electrons in one Coulomb 0 1 6.25% 10\" . 4 oa",
+      "option_a": "025x107 0: 32x10\" } ol C.1ox10\" iti i bi Bodlstivity at's given temperature depends mon, Sh a A. Area of cross-section ,",
+      "option_b": "Sng Gia od",
+      "option_c": "Nature of material of conductor DD. Both length and area ve A cell of emf E Volt and Internal resistance r ofim is being charged with a current of 7, a 0.33 Ace ul resis amp, Then the terminal potential difference is SH Gi AE i 3. E+ir i C.E~ir",
+      "option_d": "E-iR A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b3971dd3",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Working principal of magnetic levitation train is according to? (UHS 2023) 4",
+      "option_a": "Faraday law .",
+      "option_b": "Max planks law -",
+      "option_c": "Ohm law hy",
+      "option_d": "Lenzlaw - ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b470504d",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "12 J of work is to be done against an existing electric field to take a charge of 0.01 C from one",
+      "option_a": "120 V",
+      "option_b": "1200 V",
+      "option_c": "1.2 V",
+      "option_d": "12 V Click here to join our channel Click here to join our channel",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b4c3b222",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The substance having negative temperature coefficient are: (NUMS 04)",
+      "option_a": "Insulators",
+      "option_b": "Conductors",
+      "option_c": "Semi-conductor",
+      "option_d": "Alloys § i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b535fd90",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Two charges on of which is Q = 3, and second one is",
+      "option_a": "25 cm from Q;",
+      "option_b": "75 cm from Q: :",
+      "option_c": "50 em from Qs 3",
+      "option_d": "33.3 cm from Qs Qu135 The electric field fntensity at a point situated 4 m from a point charge is 200 NC. Ir distance is reduced to 2 m, what will be field intensity? (BMU wh hl EEE . B. 800 NIC £",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b6927d52",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The lines of force due to charged particles are",
+      "option_a": "Always straight",
+      "option_b": "Sometimes curved",
+      "option_c": "Always curved 7",
+      "option_d": "None of the above 4 QL Two thin infinite parallel plates have uniform charge densities + © and ~o . The electrle J field in the space between them is Aol, Y SB i P C. ole I] 3 D. zero",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b8f6e922",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A diode characteristic curve is a plot between: (UHS wy",
+      "option_a": "Current and time",
+      "option_b": "Voltage time",
+      "option_c": "Voltage and current",
+      "option_d": "Reverse voltage forward voltage ij",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bbbdc1af",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1009,6 +1909,42 @@
       "option_d": "Decreases the emf",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bc52317c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The SI unit of capacitance of 3 capacitor is: 3 (NUMS 0 4",
+      "option_a": "Coulomb * \\",
+      "option_b": "Volt o",
+      "option_c": "Farad Te 9",
+      "option_d": "Ampere",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-bfea6db9",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "When different resistors are connected across the terminal of a battery: (DUIS 3.",
+      "option_a": "Bath emf and terminal potential difference becomes zero > Any",
+      "option_b": "Both emf and terminal potential difference changes",
+      "option_c": "Its emf changes but terminal potential difference remains the same",
+      "option_d": "Both emf and terminal potential difference remains the same 4 E. Tts emf remains same but terminal potential difference changes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c042de75",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The magnitude of magnetic force will be maximum of current carrying conductor in a uniform magnetic field if conductor is placed? \\ (UHS 202)",
+      "option_a": "Parallel to magnetic field N 2",
+      "option_b": "At 45 degree:in magnetic field A d i",
+      "option_c": "Perpendicular to magnetic field",
+      "option_d": "Antiparallel in magnetic field b",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c06f9fbe",
@@ -1023,6 +1959,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c10120c6",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "° A process in which only one half of alternating current is converted into dircet CUrrety such process is called: (UHS 2020. ¢",
+      "option_a": "Full wave rectification 4",
+      "option_b": "Amplification SARA",
+      "option_c": "Half wave rectification",
+      "option_d": "Magnification © Seine QA7 Efficiency of full wave rectifier circuit is almost than half wave rectifier aired : 5 5 he des = (SZABMU . a A Four times BSc as x 4 i C: Sixteen times : D. Double o 5 Be Topic—10 Pn 3 pe Se % % 5 A CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c1961293",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1033,6 +1981,18 @@
       "option_d": "move in circular path",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c2a8d608",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Ampere second is the unit of: (ETEA 3 Sg",
+      "option_a": "Power",
+      "option_b": "Charge y",
+      "option_c": "Potential difference",
+      "option_d": "Current i ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c450ae05",
@@ -1059,6 +2019,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c7d92b10",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A conducting wire of resistivity *p” is cut into two equal parts. The resistivity of cach part will be: (DUHS 202)",
+      "option_a": "The same .",
+      "option_b": "One fourth",
+      "option_c": "2 times",
+      "option_d": "Halved E. Doubled 1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c9f9f35e",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "As per Coulomb's law, the force of attraction or repulsion between two-point charges is direcity proportional to thet @ : (UHS 2023)",
+      "option_a": "Sum of the nugnitude of charges",
+      "option_b": "Square of the distance between them ;",
+      "option_c": "Product of the magnitude of charges",
+      "option_d": "Cube of the distance J",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ca85d3f8",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1071,6 +2055,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cbfd8cd2",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Formula of toroid for magnetic field is 5 (NMDCAT 20)",
+      "option_a": "p,NI",
+      "option_b": "HNL i NI : = :",
+      "option_c": "in :",
+      "option_d": "pI ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cc265d1a",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1081,6 +2077,30 @@
       "option_d": "All of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cc4d3a18",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "© Which of the following does not affect the motion of a moving electron? E %",
+      "option_a": "Electric field applied in the direction of motion i",
+      "option_b": "Electric field applied perpendicular to the direction of motion bs",
+      "option_c": "Magnetic ficld applied in the direction of motion : i",
+      "option_d": "Magnetic field applied perpendicular to the direction of motion I Q:20 . An clectron is moving north in a region where the magnetic field is south. The magnetic i force exerted on the electronis: i A. Zero © B. Down i C. Up 0. \\ D. East west E",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d06f84e2",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The SI unit of potential difference is: (SZABMU 202)",
+      "option_a": "Volt",
+      "option_b": "Coulomb",
+      "option_c": "Watt }",
+      "option_d": "cV",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d2ee8370",
@@ -1107,6 +2127,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d42a25d5",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "An alternating current or voltage : 1",
+      "option_a": "Fluctuates off and on ; {",
+      "option_b": "Varies in magnitude alone : {",
+      "option_c": "Changes its direction again and again 4 arly recurring +",
+      "option_d": "Changes its magnitude continuously and reverses its direction of flow after regularly p intervals, A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d8adc021",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Work done per unit coulomb is equal to 3 (NMDCAT 2021) ;",
+      "option_a": "Electric field +",
+      "option_b": "Magnetic field",
+      "option_c": "Electric potential .",
+      "option_d": "None",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d90f0b6f",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "An electron is injected into a uniform magnetic field with components of velocity py, i and normal fo the field direction. The path of the electron is a ¥ Piratief,",
+      "option_a": "Helix :",
+      "option_b": "Parabola :",
+      "option_c": "Circle",
+      "option_d": "Straight line =",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d93cc4d3",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1131,6 +2187,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-daf92133",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The fig shows a uniform magnetic field 8 directed into the plane of papees A particle With x negative charge moves in the plang, which of four paths L 2, 3 or sd dues ihe particle folly wl v Si PRCT JE RUS ol RE UE oi",
+      "option_a": "Path |",
+      "option_b": "Pah 3 i",
+      "option_c": "Path2 ©",
+      "option_d": "Path A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dc186d69",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1143,6 +2211,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e2f96cd0",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "What is thé potential difference between two points in an electric field if it takes 600J of energy to move a charge of 2C between these two points? : (UHS 2022) :",
+      "option_a": "1200 V",
+      "option_b": "800 V : 3",
+      "option_c": "300V",
+      "option_d": "0V 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e3e1b542",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1153,6 +2233,126 @@
       "option_d": "Magnetic effect",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e467e768",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Inthe electric field of a point charge q, a certain charge is carried from point A 1, Be 4 and E. Then the work done ; , Cn a NE 4 i: 4 ol) Ne. §",
+      "option_a": "Is least along the path AB ol 1",
+      "option_b": "1s zero slong all the paths AB, AC, AD and AE",
+      "option_c": "Is least along AE hog",
+      "option_d": "Is least afong the path ADC. 7 1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e6ce34f3",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Unit of Magnetic flux : : mpcaT",
+      "option_a": "Tn? ;",
+      "option_b": "Weber it",
+      "option_c": "Both A and B'",
+      "option_d": "Tesla CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e98f3e17",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The example for non-ohmic resistance is",
+      "option_a": "Copper wire",
+      "option_b": "Diode",
+      "option_c": "Carbon resistance",
+      "option_d": "Tungston wire 1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e9a78da5",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Electric field intensity inside a hollow charged sphere ist (uns my d",
+      "option_a": "Maximum GE 2",
+      "option_b": "Zero ]",
+      "option_c": "Negative Erbe",
+      "option_d": "Positive :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ec702cf3",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Ifwe double the separation between two charges, then coulomb’s force will become? SE (NUMS 2020)",
+      "option_a": "Doubled",
+      "option_b": "Half 1 Z",
+      "option_c": "4-times",
+      "option_d": "1/4\" -",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ec77a509",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A uniform magnetic field will cause a charge to move in a circle if the charge is moving:",
+      "option_a": "Perpendicular to the field lines and the field strength is constant 5",
+      "option_b": "Perpendicular to the ficld and the field is inercasing 2 i",
+      "option_c": "Parallel to the field and the field is constant ; a",
+      "option_d": "Parallel to the field and. the ficld is increasing + = i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ecc267a4",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "While using radiation therapy, cancerous thyroid is treated with radioisotope:",
+      "option_a": "Carbon",
+      "option_b": "235-Uranium",
+      "option_c": "Thorium",
+      "option_d": "Magnetic induction o",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f01d2090",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "A capacitor stores energy in the form of:",
+      "option_a": "Magnetic field",
+      "option_b": "Electric field",
+      "option_c": "Gravitational field",
+      "option_d": "Nuclear field O13 The time constant for an RC circuit determines: J ; A. The rate of charging/discharging of the capacitor 2 B, The maximum charge on the capacitor ; C. The resistance of the circuit D. \"The capacitance of the capacitor 7 Tope Tl CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f37bee6c",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The formula V = W/g, represents ? (UHS 2024) - 3",
+      "option_a": "Electric intensity",
+      "option_b": "Electric power",
+      "option_c": "Electric potential",
+      "option_d": "Electric field gradient nl",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f3b6f855",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Electric intensity due to charge distributions are calculated using which following law? 3 . (SZABMU ny",
+      "option_a": "Ohm's law",
+      "option_b": "Faraday's law",
+      "option_c": "Gauss's law \\",
+      "option_d": "Ampere’s law:",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f44172fc",
@@ -1179,6 +2379,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f5b27b16",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Which of the following Statements is false? Be Hi",
+      "option_a": "A stationary charge produces a constant electri field i: fos",
+      "option_b": "An accelerated charge produces combination of vary ing electric and magnetic field [2 be",
+      "option_c": "A moving charge with itor speed produces a constant magnetic field 1 #",
+      "option_d": "A conductor carrying steady ¢ rent has no eleetne field in it 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f6952be4",
       "subject": "Physics",
       "chapter": "Electricity and Magnetism",
@@ -1201,6 +2413,42 @@
       "option_d": "13",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fafcf16e",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "The magnetic flux through a wire loop in a magnetic field does not depend on Tie",
+      "option_a": "The area of the loop ? ; ; b/",
+      "option_b": "The shape of the loop E A",
+      "option_c": ", The magnitude of the field { i.",
+      "option_d": "The angle between the plane of the loop and the direction i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fec111ae",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Two capacitors of (3 uF) and (6 MF) arc connected in paraiicl. What is their equiva” capacitance?",
+      "option_a": "2 pF",
+      "option_b": "9 uF . ‘",
+      "option_c": "18 pF 2 :",
+      "option_d": "0.5 pF SA",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-f50fc5da",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "V and 100 W, 220 V respectively. Q.25 An electric heater and a fan are mar ie , The resistance of fan Is",
+      "option_a": "Equal to that or heater",
+      "option_b": "Less than that of heater",
+      "option_c": "Greater than that of heater",
+      "option_d": "zero",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-0dc5ffc5",
@@ -1993,6 +3241,18 @@
       "option_d": "Energy",
       "correct_answer": null,
       "source": "Question bank — practice (no printed key)"
+    },
+    {
+      "key": "usat-522e5ab0",
+      "subject": "Physics",
+      "chapter": "Electricity and Magnetism",
+      "question_text": "Which of the following maximum value reached by the voltage or current in one cycle of alternating current?",
+      "option_a": "Instantaneous value",
+      "option_b": "Peak to peak value",
+      "option_c": "Peak value",
+      "option_d": "Root means square value",
+      "correct_answer": "A",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

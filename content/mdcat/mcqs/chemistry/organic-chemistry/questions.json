@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 289,
+  "count": 448,
   "questions": [
     {
       "key": "acad-00bbf47a",
@@ -710,6 +710,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-01b655c4",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkane nitriles canbe prepared by treating alkyl halide with",
+      "option_a": "Alcohol 3",
+      "option_b": "Alcoholic potassium cyanide",
+      "option_c": "Potassium chloride",
+      "option_d": "Water",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-01cff31b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Mark the incorrect “statement about thermoplastic polymers: )",
+      "option_a": "They are formed by addition polyiiienization",
+      "option_b": "They melt on heating and harden BE on sogling",
+      "option_c": "The are more brittle and insoluble in organic solvents",
+      "option_d": "They can be remoulded, recast and restiaped",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-024f7abb",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "When phenol is treated with concentrated aitric acid at’ high temperature. Which of the following product is obtained : P y p f",
+      "option_a": "o-nitro phenol ms mgiitro phenol !",
+      "option_b": "p-nitro phenol “YY + 6-nitro phenc i Q-31 Which of the following reaction show that phenol act as an acid: DEM} A) Reaction With core. nitncaad? DLO B) Reaction with bromine ”",
+      "option_c": "Reaction with NaOH:",
+      "option_d": "Reaction with Hz",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0266d056",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -720,6 +756,18 @@
       "option_d": "None of these ~~ } I 20. Type formula of ether is: h - : R—CHO te",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-02d2c0bf",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Isomerism due to shifting of proton from one atom to another in a same molecule is known as: : SZABMU (2023)",
+      "option_a": "Metamerism",
+      "option_b": "Tautomerism 5",
+      "option_c": "Position",
+      "option_d": "Functional :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-03e5522c",
@@ -734,6 +782,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-052fc204",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "All of the following statements are correct about aldehydes and ketones EXCEPT:",
+      "option_a": "Aldehydes are easily oxidized while ketones do not",
+      "option_b": "Methanal gives ald6] condensation reaction while ketones do not",
+      "option_c": "Aldehydes can be oxidized easily by Fehling’s solution while ketones do not",
+      "option_d": "Aldehydes react ‘with ‘alcohols to form acetal while ketones do not",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-05e94d43",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -744,6 +804,18 @@
       "option_d": "Methanal �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-067535d0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The appearance of a silver mirror in Tollens’ test indicates the presence of whi the following? . . UIs el of",
+      "option_a": "A ketone",
+      "option_b": "An aldehyde 023)",
+      "option_c": "Anacid _",
+      "option_d": "An alcohol Q.i19 The function of NaOH in Aldol condensation & Cannizzaro’s reaction respective is: SZABMU apy A. Nucleophile and electrophile B. Base and nucleophile C.Electrophile and nucleophile D. Nucleophile and base",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-0725b249",
@@ -758,6 +830,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-07c4331a",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Formation of cyanohydrin from an aldehyde is an example of",
+      "option_a": "Nucleophilic substitution",
+      "option_b": "Electrophilic addition",
+      "option_c": "Nucleophilic addition ‘",
+      "option_d": "Electrophilic substitution",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0a20629c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following carboxylic acid derivative is least reactive?",
+      "option_a": "Acyl halide",
+      "option_b": "Acid anhydride",
+      "option_c": "Acid amide",
+      "option_d": "Ester",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0a6ab2f7",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -768,6 +864,18 @@
       "option_d": "None of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0baecee7",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which one is more reactive? ETEA (2019)",
+      "option_a": "Ester",
+      "option_b": "Acid halide",
+      "option_c": "Amide .",
+      "option_d": "Acid anhydride R",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-0cabf9fc",
@@ -794,6 +902,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0d4033cc",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Benzene-1,3-diols is also known as: ETEA (2023)",
+      "option_a": "Catechol",
+      "option_b": "Resorcinol",
+      "option_c": "Hydroquinone",
+      "option_d": "O-cresol y",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-10ccd935",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -818,6 +938,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-11738df9",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Ethene on polymerization, give the product polyethene, this reaction may be called as = MDCAT (2",
+      "option_a": "Addition © ;",
+      "option_b": "Substitution . i",
+      "option_c": "Condensation A",
+      "option_d": "Pyrolysis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1289abaa",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The given three hydrocarbons are 2h MDCAT EWA © Benzene Nuphthalene Anthracene 3 {",
+      "option_a": "Alicyclic hydrocarbons",
+      "option_b": "Acyclic Hydrocarbons .",
+      "option_c": "Aromatic hydrocarbons",
+      "option_d": "Heterocyclic hydrocarbons 5 Topic—13 : Aq CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-13838846",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -828,6 +972,18 @@
       "option_d": "2,2,4-Trimethyl pentane",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-147fda33",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "What is the correct IUPAC name of the compound C¢Hs-CHO? BMU (2022)",
+      "option_a": "Benzenecarbaldehyde",
+      "option_b": "Cyclohexanal",
+      "option_c": "Cyclohexyl aldehyde",
+      "option_d": "Cyclohexanecarbaldehyde",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1516b659",
@@ -854,6 +1010,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1709a779",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "1-chloroproane and 2-chloropropane are isomers of cach other. The type of isomerism . MDCAT (01.",
+      "option_a": "Cis-trans isomerism",
+      "option_b": "Chain isomerism",
+      "option_c": "Positional isomerism",
+      "option_d": "Functional group isomerism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1739a1c7",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -864,6 +1032,30 @@
       "option_d": "Isohexene",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-187649d5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which property of benzene may be directly attributed to the stability associated with its delocalized electrons:",
+      "option_a": "It has a low bois® $B",
+      "option_b": "Its enthalr har mi gONAH ) is positive",
+      "option_c": "Is st i attack by nucle@Mu lic reagent",
+      "option_d": "It tends 1 gg locit phe g Wution rather addition rea | 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-188cfcad",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "2-propanal on Oxidation gives i MDCAT (2017) S",
+      "option_a": "Aldehyde",
+      "option_b": "Carboxylic Acid",
+      "option_c": "Ketone",
+      "option_d": "Alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-188ff36d",
@@ -900,6 +1092,30 @@
       "option_d": "Synthesis",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1a414ee1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The cracking method used to obtain better quality gasoline is: NUMS (2023",
+      "option_a": "Thermal",
+      "option_b": "Catalytic",
+      "option_c": "Steam",
+      "option_d": "Radiations",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1a4301cb",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Complete oxidation of alcohol gives which of the following? UBS",
+      "option_a": "Aldehyde",
+      "option_b": "Alkane",
+      "option_c": "Carboxylic acid",
+      "option_d": "Ketone arApMU ID)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1aadc5b3",
@@ -950,6 +1166,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1c374c06",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Reagent used to reduce 3 carboxylic acid to an alkance is NUms (0g",
+      "option_a": "NVH:",
+      "option_b": "NaBH: y",
+      "option_c": "p/HI",
+      "option_d": "LiAlHs",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1d70d966",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Grignard reagent is formed when alkyl halide reacts in the presence of ¢ with: SZABM 0 eth",
+      "option_a": "Calcium .",
+      "option_b": "Potassium el;",
+      "option_c": "Sodium",
+      "option_d": "Magnesium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1defa897",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In Friedel Craft acylation, an acyl group is introduced in benzene ring po) presence of catalyst: DUHS il",
+      "option_a": "AlCls",
+      "option_b": "H2SO4 A i pr",
+      "option_c": "Sunlight :",
+      "option_d": "V20s od 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-23ad7dcb",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -972,6 +1224,18 @@
       "option_d": "Heterocyclic hydrocarbons",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-24f34a44",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Ethyl butyrate is an ester formed by combination of _____ and butyric acid",
+      "option_a": "Ethyl alcohol",
+      "option_b": "Propyl alcohol",
+      "option_c": "Butyl alcohol",
+      "option_d": "Methyl alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-25b30ded",
@@ -1022,6 +1286,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-280fd432",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which is an intermediate compound in S~l: MDCAT (any",
+      "option_a": "Ethoxide ion",
+      "option_b": "Alkene",
+      "option_c": "Alkyl halied -",
+      "option_d": "Carbocation ‘Q.61' Among the alkyl halides, which always follows Sx2 mechanism: MDCAT (013) A. Primary alkyl halides B. Tertiary alkyl halide C. Secondary alkyl halides D. Both Aand C",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-284af63d",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1032,6 +1308,18 @@
       "option_d": "Neighboring carbon atoms",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2a12a5c5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Distinction between ethanol and phenol can be ascertained by all except ~~ SET (2019)",
+      "option_a": "Lucas test",
+      "option_b": "Reaction with bromine",
+      "option_c": "lodoform test",
+      "option_d": "Tollen’s test",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2addb85d",
@@ -1046,6 +1334,78 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2d3c9ecb",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following can be used for denaturation of alcohol",
+      "option_a": "Methanol",
+      "option_b": "Acetone",
+      "option_c": "Pyridine",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2d5f0ef6",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Oxidation of primary alcohol gives: DUHS (2022)",
+      "option_a": "Aldehyde",
+      "option_b": "Ketone",
+      "option_c": "Alkane",
+      "option_d": "Alkene E. Alkaloids",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2defd7a4",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "2- Chloropropane is heated with Na metal product is 2.3- dimethyl butane reactig is: { DUHS (202;",
+      "option_a": "Dehydrohalogenation",
+      "option_b": "Wurtz reaction :",
+      "option_c": "Dehydration",
+      "option_d": "Catalytic hydrogenation E. Dehalogenation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2ead8aea",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Allofthe following are aromatj EXCEPT: atic (benzenoids) compounds USE",
+      "option_a": "Phenol SC } C) Benzyl alcohol",
+      "option_b": "Vinyl alcohol : Qi © D) Anisole 8 rganic compounds h . EXCEPT: s have all of the following properties A) They have low melting points B) Their solutions are non-conductor",
+      "option_c": "They show isomerism",
+      "option_d": "They are non-flammable",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2f195f83",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of ¢ r— A he following Is structural formula of pentane: TAL] TH",
+      "option_a": "H—c BAG Sc ! ANoe HY HoH HSE",
+      "option_b": "HC - CHA CH, CH, cH,",
+      "option_c": "HiC(CH,);CH;",
+      "option_d": "PN Q:27 A reaction which /refnits in KEE Fenfoval of a small molecule from a large one is called: A) Addition reaction C) Substitute reaction B) Elimination reaction D) Oxidation reaction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-303fdce4",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The polymer formed single type of monomer is called",
+      "option_a": "Terpolymer",
+      "option_b": "Copolymer Fo",
+      "option_c": "Homopolymer",
+      "option_d": "Thermosetting poly BMU (2024)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-30929c94",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1058,6 +1418,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-324ff12c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following is an acid catalyzed reaction?",
+      "option_a": "Amide formation",
+      "option_b": "Halide formation",
+      "option_c": "Esterification y",
+      "option_d": "All given",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3267fb0c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The cis-isomerism is shown by MDCAT 013). CH MH H H 4 Ne=c Ne=c/ {",
+      "option_a": "HT CH,",
+      "option_b": "CIIZ™ “Nc, a, CH, : . By ei?",
+      "option_c": "CHY Nig",
+      "option_d": "CH “H",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-32960a18",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1068,6 +1452,18 @@
       "option_d": "Ethyl methyl ether |",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-32cb0156",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In the reaction of ethene with bromine the frigmediate formed is MDCAT (2012) CH, Cj; CH, L N+ hy",
+      "option_a": "he",
+      "option_b": "Br : CH, CH;",
+      "option_c": "Br",
+      "option_d": "CH, CHBr",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-33175b49",
@@ -1142,6 +1538,90 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-374e2397",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Catalytic reduction of acetone will produce 3",
+      "option_a": "Methyl alcohol",
+      "option_b": "Isopropyl alcohol @ 1",
+      "option_c": "Ethyl alcohol",
+      "option_d": "Neopentyl alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-37526511",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkanoic acids upon treatment with PCls, SOCI: gives",
+      "option_a": "Acid amide",
+      "option_b": "Acid halides",
+      "option_c": "Esters :",
+      "option_d": "Amines",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-37ce377b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following characteristic of carbonyl oxygen increases by bas¢- 03) catalyzed reacton? BUMHS",
+      "option_a": "Amphoteric",
+      "option_b": "Nucleophilic",
+      "option_c": "Electrophonic",
+      "option_d": "Electrophilic co Topic—17 z CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-37e45962",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The quality of raw water is improved by aeration. Aeration of water serves all of the following functions EXCEPT:",
+      "option_a": "It is used to remove the diSsofVEd gases",
+      "option_b": "It oxidizes Fe\"? to Fe?",
+      "option_c": "It improves theyox genie vel eran Wier lVIY",
+      "option_d": "It reduces organic matter with air",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-38459812",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Benzene is subjected to alkylation nitration & oxidation the product is: DUHS (2022)",
+      "option_a": "0 & p nitro toluene",
+      "option_b": "m — nitro benzoic acid",
+      "option_c": "m — nitro toluene",
+      "option_d": "0 & p nitro benzoic acid E. 0 — nitro benzoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-38f05ce1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the functional group are present in ethyl acetate? BMU (2p;",
+      "option_a": "Aldehyde group A",
+      "option_b": "Carboxyl group",
+      "option_c": "Ester group -",
+      "option_d": "Ether group",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3a65827a",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Ether shows the phenomenon of: ’ i 2",
+      "option_a": "Position isomerism",
+      "option_b": "Functional group isomefism",
+      "option_c": "Metirierisi 3",
+      "option_d": "Cis trans isomerism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3a7d5fcb",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1154,6 +1634,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3c00293f",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkenes undergo: 3 MDCAT (2019)",
+      "option_a": "Nucleophilic substitution",
+      "option_b": "Electrophilic Addition -",
+      "option_c": "Nucleophilic addition",
+      "option_d": "Electrophilic substitution",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3dc2f309",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1164,6 +1656,18 @@
       "option_d": "Oxidation, Aldehyde",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3dcffebd",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Cis-alkene is obtained from alkynes by",
+      "option_a": "Partial hydrogenation in presence of Na/lig.NH",
+      "option_b": "Partial hydrogenation in presence of Lindlar’s catalyst",
+      "option_c": "Complete hydrogenation in Ni",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3f8f9b1a",
@@ -1190,6 +1694,102 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-40f2f1d2",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The isomerism in which the compounds differ with respect to functional group but have same molecular formula is called: :",
+      "option_a": "Metamerism ’",
+      "option_b": "Functional group isomerism",
+      "option_c": "Position isomerism",
+      "option_d": "Chain isomensn :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4105e5aa",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Phenol when subjected to nitration product is: DUHS (02) [",
+      "option_a": "0 — nitro phenol",
+      "option_b": "p — nitro phenol",
+      "option_c": "0 — nitro phenol & m — nitro phenol",
+      "option_d": "0 — nitro phenol & p — nitro phenol E. m — nitro phenol ¢",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4110f59f",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which compound is used as a reference for calculating the extent of Stabilin, benzene? . ® SZABMy pi",
+      "option_a": "Cyclohexane 3",
+      "option_b": "Cyclohexene Y)",
+      "option_c": "1.3,5- Cyclohexene",
+      "option_d": "1.3,5-Cyclohexatriene i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-42680820",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Among the following, which one has clectron withdrawing effect: bo 4",
+      "option_a": "-NH,",
+      "option_b": "-CHO ETO",
+      "option_c": "-N(CHs): :",
+      "option_d": "-I",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4598c4f0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Cannizzaro’s reaction is not given by 4",
+      "option_a": "Formaldehyde",
+      "option_b": "Acetaldehyde A",
+      "option_c": "Benzaldehyde",
+      "option_d": "Trimethyl acetaldehyde",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-484a660a",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following is most reactive to give electrophilic addition reactions",
+      "option_a": "Alkane",
+      "option_b": "Alkene",
+      "option_c": "Benzene ‘",
+      "option_d": "Alkyne",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-48736b35",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "PVC is an addition polymer obtained by polymerizing vinylchloride at 25 °C and 9.0 atmospheric pressure. All of the following are uses of PVC EXCEPT:",
+      "option_a": "It is used for floor coverings",
+      "option_b": "It is used in pipc maki g",
+      "option_c": "It is used in making graniophone recorders",
+      "option_d": "It is used for making (oys",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-488328b6",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "All of the following are thermoplastic polymers EXCEPT:",
+      "option_a": "PVC",
+      "option_b": "Teflon",
+      "option_c": "High density polyethylene (HDPE)",
+      "option_d": "Nylon-6,6 , 3 . tic polymer:",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-493a141b",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1200,6 +1800,30 @@
       "option_d": "Racemic mixture",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4c2c31a0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "a-amino acids are required for the siithesis of proteins, These a-amino acids are sub-classilied according to how the properties of other functional gitup in the side chain (R-group) influence the system. Which of the following is not justified class of a-amino acid under the given condition:",
+      "option_a": "Non-polar (side chain c.g alkyl group)",
+      "option_b": "Polar (side chain e.g amide, alcohols)",
+      "option_c": "Acidic (side chain e.g HCl)",
+      "option_d": "Basic (side chain e.g aminc)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4c60bdd2",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which one of the following is not meta directing group? ETEA (2023) it",
+      "option_a": "-COR",
+      "option_b": "-NO; i",
+      "option_c": "-CHO",
+      "option_d": "-NR;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4d8bfb95",
@@ -1286,6 +1910,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-534aa4c7",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Aldehydes and ketones ‘Api Tg derivatives G-NH: [to [form condensation ‘product containing the group C =N — G and water. The reaction is:",
+      "option_a": "Base catalyzed only C) Both A and B",
+      "option_b": "Acid catalyzed only D) Neither A nor B ).18 Which of the following is not easily oxidized: A) Aldehyde",
+      "option_c": "Ketone B) 1° alcohol",
+      "option_d": "2° alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-535668ba",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1296,6 +1932,18 @@
       "option_d": "CH3CHzCBr:",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-535c49d9",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Ethyl butyrate and butyl butanoate are esters with the flavor of MDCAT (2014",
+      "option_a": "Pear )",
+      "option_b": "Pineapple",
+      "option_c": "Banana *",
+      "option_d": "Apple",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5378a6e2",
@@ -1320,6 +1968,30 @@
       "option_d": "Polymerization Norge nic LN Mistry). — 9 BF pe oil is a mixture of: ANFES HUSSAIN Aroma C 1c compounds owing compounds represent . which of the following ep san alkane; Ea CoH10 - CsHy CuwHy, | can be prepared: Metha?e heating sodium acetate with soda lime A By the reduction of methyl iodide —_— < All of the above. a — which of the following is the correct statement for the compound C4Hs:",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-54df876c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Catalytic hydrogenation of oil gives DUHS (2022)",
+      "option_a": "Alkene",
+      "option_b": "Alkyne",
+      "option_c": "Soap i",
+      "option_d": "Alkyl halides g E. Fat ’ . 5 i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5544e120",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkyl halides are considered to be i reac t",
+      "option_a": "They have an electrophilic o dos and a good leaving group 3",
+      "option_b": "They have an electrophilic car a bad leaving group",
+      "option_c": "They have an electrophilic carbon -- ood leaving group",
+      "option_d": "They have a nucleophilic carbon and 2 &",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5585d6bd",
@@ -1358,6 +2030,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5662e10c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Cyclopropane belongs to which class of organic compounds",
+      "option_a": "Hydrocarbon",
+      "option_b": "Alicyclic",
+      "option_c": "Heterocyclic .",
+      "option_d": "Homocyclic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-56d5184a",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Glycols and glycerols can be differentiated on the basis of \\ y",
+      "option_a": "Number of carbon atom",
+      "option_b": "Number of hydroxyl group",
+      "option_c": "Position of hydroxyl group",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-57778e9a",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1368,6 +2064,18 @@
       "option_d": "Ozomolysis of benzene results in the formation of (COOH),",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5808f034",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Grignard reagent e.g Methyl magnesium halide reacting with Methyl halide produg is: \\ ‘ DUHS (2022)",
+      "option_a": "n-propyl chloride",
+      "option_b": "Butane s",
+      "option_c": "Iso-propyl chloride :",
+      "option_d": "Methane E. Ethane 9 . 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-593f7b0a",
@@ -1491,6 +2199,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5ff1b53f",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following test reaciions is not shown by ketones: i nN",
+      "option_a": "Grignard reagent Cy PERL 3",
+      "option_b": "2,4-DNPH D) HCN QA Which of the following test is shown be ketone only: A) Sod. nitroprosside test ~~",
+      "option_c": "Fehling solution test B) Tollen’s reagent",
+      "option_d": "Benedict",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6030a3d6",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1501,6 +2221,90 @@
       "option_d": "Metamerism",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-61b5ee5b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Phenol is more reactive than benzene towards electrophilic substitution. This characteristic is due to which of the following? BMU (202)",
+      "option_a": "Hydrogen bonding",
+      "option_b": "Inductive effect",
+      "option_c": "Strong mesomeric effect",
+      "option_d": "Weak mesomeric effect",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-62754aed",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In organic chemistry, a nucleus liking agent, rich in electrons, is defined as: 3 . BUMUS (2024)",
+      "option_a": "A nucleotide",
+      "option_b": "A nucleophile",
+      "option_c": "An electrophile",
+      "option_d": "Electron affluent",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-62c425b8",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The most important addition reaction of alkenes forms the basis of the plastic industry. Addition polymerization is such process in which smaller molecules (monomers) repeatedly combine to form large molecular having greater molar mass (polymer) as shown: HC = CHy —=55 ¢H,C - CH, 100 atm Traces of O02 (0.1%) n= 1000 A good quality polythene is obtained when ethene is polymerized in the presence of.",
+      "option_a": "Aluminium triethyl (CzHs): only",
+      "option_b": "Titatinum tetrachloride (TiCls) only",
+      "option_c": "TiCls + AIC",
+      "option_d": "TiCls + Al(C2Hs)s",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-63dc93c2",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following are used as artificial flavors?",
+      "option_a": "Carboxylic acids - ’",
+      "option_b": "Aldehydes",
+      "option_c": "Esters ¢",
+      "option_d": "Amide",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-63e6f933",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Bakelite is polymer of: DUHS (2,",
+      "option_a": "Two glucose molecules",
+      "option_b": "Formaldehyde & acetone )",
+      "option_c": "Two amino acid molecule",
+      "option_d": "Formaldehyde & phenol E. Acetone & carboxylic acid al",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-64066a55",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Dehydration of ethanol at 180°C in the presence of conc-H2804 gives NUMS (2019)",
+      "option_a": "Ethene",
+      "option_b": "Ethane",
+      "option_c": "Ethyne",
+      "option_d": "Ether",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6417a709",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkyl halide, on reaction with NaOH, product is an alkane. Mechanism of reactio Wor % ) DUHS (2022)",
+      "option_a": "SN",
+      "option_b": "Elimination",
+      "option_c": "Decomposition",
+      "option_d": "Electrophilic substitution reaction E. Addition reaction 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-643a4f24",
@@ -1611,6 +2415,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-66dca97b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which one of the following statements is true? BMU (2022)",
+      "option_a": "Phenol is less acidic than alcohol",
+      "option_b": "Phenol is more acidic than HCI a",
+      "option_c": "Phenol dissolves alkalies readily",
+      "option_d": "Phenol is more acidic than carboxylic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-67c1c069",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Primary alcohol when react with a halogen acid, the product is: DUHS (2022)",
+      "option_a": "Secondary alcohol",
+      "option_b": "Tertiary alcohol",
+      "option_c": "Primary alcohol",
+      "option_d": "Primary alkyl halide E: Secondary alkyl halide *",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-67de065e",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1635,6 +2463,54 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-68746a14",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following compounds does not exhibit positional isomerism",
+      "option_a": "Alkynes",
+      "option_b": "Nitroalkanes",
+      "option_c": "Carboxylic acid",
+      "option_d": "Alcohol Icohol i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-688107d0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which group gives a yellow precipitate of trilodomethane when warmeq With alkaline aqueous iodine? MDCAT 13) [0] § , 1 \"",
+      "option_a": "An Emde group, CH,-C- NH,",
+      "option_b": "Ethyl ketone group, C,H; ~C-NH,",
+      "option_c": "A primary alcohol group as in propanol, CH3CH,CH,0H [0]",
+      "option_d": "Methyl ketone group, CH, Jd",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-692848a9",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which type of alkyl halides gives SN mechanism? NUMS 2019)",
+      "option_a": "Secondary alkyl halides",
+      "option_b": "Tertiary alkyl halides",
+      "option_c": "Vinyl halides - ¢",
+      "option_d": "Primary alkyl halides d",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6ae6b9d5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "What's the TUPAC name of &, p-dimethyl valeric acid? DUHS (2023) ;",
+      "option_a": "23- dimethyl hexanoic acid",
+      "option_b": "3,4- dimethyl hexanoic acid",
+      "option_c": "3,4- dimethyl pentanoic acid",
+      "option_d": "2,3- dimethyl pentanoic acid ; 0120 Which of the following reacts with Carboxylic Acid to form Ester? NUMS (2023) A. Aldehyde B. Alkyl Halide C. Ketones D. Alcohol pd Hydrolysis of Nitriles produces: NUMS (2023) A. Carboxylic acid B. Aldehydes { C. Ketones . D. Esters : CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6efaafcf",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1647,6 +2523,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6efc3fd1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "With acidified Na:Cr20s, what the product will be, when secondary alcohols are oxidized in same conditions? MDCAT (2012)",
+      "option_a": "Alkenes",
+      "option_b": "Alkyl halides",
+      "option_c": "Alkynes",
+      "option_d": "Ketones",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6f566135",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following represents the functional group of amide?",
+      "option_a": "-CONH",
+      "option_b": "-COOR\"",
+      "option_c": "-CN y ‘+",
+      "option_d": "NH",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6fea9667",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1657,6 +2557,18 @@
       "option_d": "It reduces organic matter with air",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-705f4b48",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which one of the following acts as a clectrophile in the electrophilic substitution of benzene with bromine MDCAT (2018)",
+      "option_a": "Br",
+      "option_b": "FeCls™",
+      "option_c": "Fe?",
+      "option_d": "Fe*? g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-710f937d",
@@ -1683,6 +2595,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-71da45c1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The lipids which have compound is called steroids",
+      "option_a": "Benzene ?",
+      "option_b": "Tetracyclic",
+      "option_c": "Cyclopentane",
+      "option_d": "Phenanthrene Sa BMU (2024)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-71fc1aeb",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1695,6 +2619,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-73cfa89e",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Mark the incorrect statement about aldehydes and USE THI ketones: \" scral",
+      "option_a": "They have higher boiling points than alkanes",
+      "option_b": "They have lower boiling points than alcohols",
+      "option_c": "Aldehydes are present in essential oils and ketonic group 1s present in camphor",
+      "option_d": "Aldehydes have H-bonding but ketones do not have",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7552db1d",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1705,6 +2641,18 @@
       "option_d": "Wurtz reaction (3.25 The product D in the following sequence of reaction is: Ca Alcohol (1.26 he correct order of basic nature of the following: CHACHz, (CH3)NH, (CHy)sN and NHy is: 43 (CHiNH > CHINE = (CTIRN => NH f) C HONE (CHaNHE(CHDN > NH) ChCHNH (CHIN NH > CHIN {i CHANEL (CHIN = NE (CHO):NH — BE ————— Vout STEP Towards A Brighter Future!",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-75919ef7",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following alkyl halides has the highest boiling point? ETEA 20»;",
+      "option_a": "n-butyl iodide",
+      "option_b": "Isobutyl iodide",
+      "option_c": "Isopropyl bromide",
+      "option_d": "n-propyl bromide",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-76258d28",
@@ -1731,6 +2679,54 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7761a277",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The substitution of -H group by -NO:z group in benzene is called MDCAT (2011)",
+      "option_a": "Nitration",
+      "option_b": "Ammonolysis",
+      "option_c": "Sulphonation",
+      "option_d": "Reduction of benzene",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-781ad477",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Polystyrene is an addition polymer obtained by polymerization styrene in the presence of ‘atalyst. which of the following is not use oft;",
+      "option_a": "It is used @s anvadhesive materiaty =T | Y",
+      "option_b": "It is used for making cosmetic bottles",
+      "option_c": "It is used for making packing material",
+      "option_d": "It is used for making food containers",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-793c9631",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Mark the incorrect statement about Aldehydes and Ketones",
+      "option_a": "Aldehydes on reduction with NaBH. give 1° alcohol",
+      "option_b": "Ketones on reduction with NaBH gives 2° alcohol",
+      "option_c": "Aldehydes on reduction with N-Hy/KOH gives alkane",
+      "option_d": "Ketones on reduction with N2H/KOH gives alkane",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7c4cf784",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Phenol is less acidic than ~",
+      "option_a": "Butanol \\",
+      "option_b": "Propanol",
+      "option_c": "Methanol",
+      "option_d": "None of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7cb6a49a",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1741,6 +2737,18 @@
       "option_d": "None of the above ic Chemist . org n ~ . cst) has got: Prepared by Zishad pent\" # comer B 0 150. . . po Somery C is composed of hydrocarbons containing h ¢ isomers geroser B W many carbog LI cre + CoG Hos: Cu, poly Vin! Chloride (PVC) can be made by polymerization of 1 1, - CH2 _..B —CH fa Semen TTD ~ S-ca ) C ) oo - one of the above The empirical formuld’of 2 compound is CH:0. Its molecular index i 2 he compound 18° . | 15 180. The molecular formula of c CsHuOs, ; ‘Do CHO, . +e existence of two or more chemical compounds with y oral formulae is called: same molecular formulae but different A : 3 I ptical isomerism None of the above y Etbagol and methoxy methane (dimethyl ether) can be represented by the sar > CHO - =",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7cdc3a99",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In the reaction sequence given here H,C—-CH,+Br,— > 4—#*% 3B The end product is an unsaturated “hydrocarbon. Identify the nature of reaction in the two steps. SET (2009)",
+      "option_a": "Step I is a nucleophilic substitution and step 11 is elimination",
+      "option_b": "Step I is addition and step 11 is nucleophilic substitution",
+      "option_c": "Step I is free radical substitution and step IT nucleophilic substitution",
+      "option_d": "Step I is free radical substitution and step 1 is elimination Ey",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7d472548",
@@ -1765,6 +2773,18 @@
       "option_d": "Elimination Co (55. Ethyl chloride reacts with alcoholic KOH to give . ERE %a) REE Ss 56. How many carbon atoms are in chain when isopropyl chloride react with sodium meta], None of these I 57. How many carbon atoms are in chain when ter. butyl chloride react with sodium metal None of these ‘",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7de5f6fa",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following indication/statement is assumed, when benzene does not undergo oxidation reaction with alkaline KMnO4 solution?",
+      "option_a": "Presence of unsaturation",
+      "option_b": "Absence of unsaturation",
+      "option_c": "Presence of carboxylic group",
+      "option_d": "Presence of acetyl group",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7f91d82e",
@@ -1803,6 +2823,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-844513b4",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Aldehyde and ketone on reaction with hydroxylamine form: ETEA (2023)",
+      "option_a": "Hydrazine",
+      "option_b": "Hydrazone",
+      "option_c": "Oxime",
+      "option_d": "Imine",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-850ea022",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Formation of yellow or orange/red precipitates with 2, 4-DNPH refers to the identification of",
+      "option_a": "Aldehydes a",
+      "option_b": "Ketones",
+      "option_c": "Pure alcohols only",
+      "option_d": "Both A. and B.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-85dd41b7",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1813,6 +2857,18 @@
       "option_d": "Formylation",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-86057400",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the functional group are present in ethyl acetate? UHS (2023)",
+      "option_a": "Aldehyde group",
+      "option_b": "Carboxyl group",
+      "option_c": "Ester group",
+      "option_d": "Ether group .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-864f02a9",
@@ -1839,6 +2895,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-88a7ee52",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Identify which method is used to prepare Alkynes? A UHIS (2023)",
+      "option_a": "Dehalogenation of Vieinal Dihalides in the presence of methanol",
+      "option_b": "Dehydration of Alcohols in the presence off ALO at 300-150-depree centigrade",
+      "option_c": "Dehydration of Vicinal Dihalides in the presence of strong base",
+      "option_d": "Electrolysis of di carboxylic acid salts",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-88c92d29",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1861,6 +2929,42 @@
       "option_d": "Primary alkyl halides can be prepared by reaction of PCls or SOC: on alcohols but not aryl halide",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8908b98d",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "bo one of the following methods is used to prepared id amine:",
+      "option_a": "Reaction of carboxylic ‘acid with PC:",
+      "option_b": "Reaction of carboxylic aciewith™S OCI,",
+      "option_c": "Reaction of carboxylic acidwith Nbr 1",
+      "option_d": "Reaction of carboxylic acid with alcohol in the presence of conc. H2S04",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8bea56f1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Both alcohols and phenols contain: SZABMy",
+      "option_a": "-OH group",
+      "option_b": "-COOH group ’ (Qy",
+      "option_c": "-CH; group",
+      "option_d": "-CHO group",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8cd137c2",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "To distinguish aldehyde from ketone which solution is used: MDCAT (2017)",
+      "option_a": "Alkaline solution",
+      "option_b": "A solution containing K>Cr207",
+      "option_c": "Fehling’s solution",
+      "option_d": "A solution containing acid only",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8d9b6464",
@@ -1899,6 +3003,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8e56b2fc",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which reagent is a good nucleophile? ’ :",
+      "option_a": "NH; ¢ *",
+      "option_b": "HBr",
+      "option_c": "Bn",
+      "option_d": "BH;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8ea34ce1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Organic compound are classified into: Ts wi",
+      "option_a": "Carbon compounds are non-carbon compounds ! ly,",
+      "option_b": "Open chain and closed chain compound",
+      "option_c": "Homocyclic and heterocyclic compounds",
+      "option_d": "Aromatic and cyclic compounds",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8eccc146",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Aldehydes and ketone Show ali of the following reactions EXCEPT:",
+      "option_a": "Nucleophilic addition re#&tion F",
+      "option_b": "Reduction reaction ADEMY",
+      "option_c": "Elimination reaction",
+      "option_d": "Oxidation reaction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-908a17d8",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1935,6 +3075,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-94c2fc02",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "A student mixed ethyl alcohol with small amount of sodium dichromate and added it to the hot solution of dilute sulphuric acid. A vigorous reaction took place. He distilled the product formed immediately. What was the product? MDCAT (2014)",
+      "option_a": "Acetone",
+      "option_b": "Dimethyl ether ’",
+      "option_c": "Acetic acid a",
+      "option_d": "Acetaldehyde",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-96dca261",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1947,6 +3099,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-96dd9572",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Acetone is prepared by the hydration of",
+      "option_a": "Ethyne",
+      "option_b": "Propyne",
+      "option_c": "Ethane",
+      "option_d": "Propane",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-99194b64",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -1957,6 +3121,18 @@
       "option_d": "Reaction of carboxylic acid with alcohol in the presence of conc. H2S04",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-995d14e0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The common name of following aldehyde is | NMDCAT Git (209",
+      "option_a": "a-Methyl-y -Chloro propionaldehyde",
+      "option_b": "p-Chloro-y -Methyl Propionaldehyg,",
+      "option_c": "f3- Chloro -& - Methyl propionaldehyde",
+      "option_d": "/ “Methy!- @ -Chloro propionaldehyg,",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-997a9575",
@@ -2007,6 +3183,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9b171fbe",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which product is formed when RMgX reacts with CO2? BUMHS (2023)",
+      "option_a": "Aldehyde",
+      "option_b": "Ketone",
+      "option_c": "Carboxylic acid",
+      "option_d": "Ethers",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9c7cd305",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2017,6 +3205,18 @@
       "option_d": "Bakelite ----- phenol and formaldehyde",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9ce07877",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Formation of acetaldehyde by ethanol isknownas",
+      "option_a": "Reduction",
+      "option_b": "Substitution",
+      "option_c": "Oxidation",
+      "option_d": "Elimination",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9dcefe1c",
@@ -2043,6 +3243,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9f01525d",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following do not give aldol condensation reactions",
+      "option_a": "Formaldehyde ’",
+      "option_b": "Acetaldehyde",
+      "option_c": "Diemthyl ketone",
+      "option_d": "Propionaldehyde",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9f92b0f3",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The following structure is of: H MDCAT (2012) % R C OH R 4",
+      "option_a": "Secondary alcohol",
+      "option_b": "Tertiary alcohol",
+      "option_c": "Primary alcohol",
+      "option_d": "Carboxylic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a0473214",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2053,6 +3277,18 @@
       "option_d": "To determine whether an organism is heterozygous or �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a06787a0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following reactions differentiates alcohol from phenol? NUMS (293",
+      "option_a": "Lucas test",
+      "option_b": "Halogenations )",
+      "option_c": "Nitration",
+      "option_d": "lodoform test",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a125e97f",
@@ -2091,6 +3327,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a323ad26",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Bromination of alkene is shown in the following reaction. This reaction is used fq. « MDCAT (aq, H H H H Xd (a C=C +Br,—H-C-C-H - ) Ol N S - 3 H . H Br Br",
+      "option_a": "Identification of primary and secondary alcohols",
+      "option_b": "Detection of double bond",
+      "option_c": "Detection of aldehydes",
+      "option_d": "Detection of ketones",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a3610c93",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkyl halide, don’t undergo:",
+      "option_a": "Sn] reactions",
+      "option_b": "Addition reactions",
+      "option_c": "SN2 reactions",
+      "option_d": "All",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a3a0be6e",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2101,6 +3361,18 @@
       "option_d": "K2Cr207/H2S04",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a3beb3ab",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In elimination reaction, is used: MDCAT (2017)",
+      "option_a": "Acidic K2Cr207",
+      "option_b": "Acidic NaOH",
+      "option_c": "CuCl",
+      "option_d": "Alcoholic KOH .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a3df02e0",
@@ -2152,6 +3424,42 @@
       "explanation": "; By plugging in the answer chaices, {starting with 0) we get, 110 Another effective approach is called Plugging in. In it, instead of substituting numbers into the problem, we can simply add the answer choices given, Sometimes instead of making up numbers to substitute into the problem, we can use the actual answer- choices. Example 1: The digits of a three-digit number add up to 18. If the ten’s digit is twice the hundreds digit and the hundred’s digit is 1/3 the unit's digit, what is the number?"
     },
     {
+      "key": "acadprac-a9da89d4",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Diethyl ether and n-butanol are ] ) NUMS (2019 RC)",
+      "option_a": "Position isomerism . .",
+      "option_b": "Functional isomerism",
+      "option_c": "Chain isomerism",
+      "option_d": "Tautomerism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ab34f739",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Addition of HBr to isobutylene mainly gives ETEA (0) §",
+      "option_a": "isobutyl bromide .",
+      "option_b": "n-butyl bromide 3",
+      "option_c": "sec-butyl bromide",
+      "option_d": "tert-butyl bromide",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ab9e9f39",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Identify reversible reaction among the following",
+      "option_a": "Esterification",
+      "option_b": "Acid Halide formation",
+      "option_c": "Acid Amide formation :",
+      "option_d": "Acid anhydride formation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ac05cc06",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2162,6 +3470,42 @@
       "option_d": "All of the above.",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ac502713",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following will not give addition reaction with NaHSO3 ;",
+      "option_a": "HCHO 5",
+      "option_b": "CH;CHO",
+      "option_c": "CH3-CH2-CHO",
+      "option_d": "CH,CH,-OH °",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ac50af01",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The acidity of phenol is due to its : MDCAT (5.",
+      "option_a": "Nature of Benzene ;",
+      "option_b": "Nature of phenoxide T (201",
+      "option_c": "Double bond in benzene ring",
+      "option_d": "Hydroxyl group",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-afee1f4c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following compound is more acidic? UHS (2022)",
+      "option_a": "Alkane",
+      "option_b": "Alkyne",
+      "option_c": "Alkene",
+      "option_d": "Cycloalkane",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b129e8d8",
@@ -2176,6 +3520,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b1ad9858",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following is correct regarding phenol UHIS (2024)",
+      "option_a": "Phenol and water are equally acidic",
+      "option_b": "Phenol is less acidic than water ’",
+      "option_c": "Phenol is less acidic than carboxylic acid",
+      "option_d": "Phenol is less acidic than ethanol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b249ac53",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which compounds is alicyclic in nature",
+      "option_a": "Cyclobutane",
+      "option_b": "Iso-butane",
+      "option_c": "n-Butane :",
+      "option_d": "Toluene",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b26a88a3",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2186,6 +3554,18 @@
       "option_d": "Polyvinyl chloride",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b36e0dea",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Ethanal reacts with HCN to form cyanohydrin. Tt isan example of : MDCAT 2 ]",
+      "option_a": "Nucleophilic addition",
+      "option_b": "Electrophilic substitu ion.",
+      "option_c": "Electrophilic addition ~",
+      "option_d": "Nucleophilic substitution",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b3bf7441",
@@ -2224,6 +3604,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b624743e",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The procedure for the preparation of ethers in which an alcohol is first allowed to react with metallic sodium is called: BUMS (2024)",
+      "option_a": "Tollen’s synthesis",
+      "option_b": "Fehling’s synthesis",
+      "option_c": "Williamson's synthesis",
+      "option_d": "Grignard’s synthesis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b6d784f3",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The common name of 1,3-dihydroxy benzene is SZABMU RC-(2024) ]",
+      "option_a": "Mesitylene",
+      "option_b": "Resorcinol v § 4",
+      "option_c": "Durene",
+      "option_d": "Anthracene ]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b7ab80c3",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2246,6 +3650,18 @@
       "option_d": "None of the above | agic Chemis SE . 5 or) The following hydrocarbons is used for prepari Eo | - Sh Come B\" Ebey, \" oride YO), c Ethyn + None of the apgye ization of acetyl . cat polymerizatio yiene forms: pvc rting high boiling hyd ; The method conve 8 g g hydrocarbons into low boiling hyd . FN polymerzat! Be Cracking rocarbons is called: A condensation 7 De Nomolteaboe he umber of isomers of hexane is: Co : c 1,7 OE \\which of the following is H-C-C bond angle in ethyne: ~~ 90° EE a Olefins means: A Bitter hydrocarbon K B.~~ Fatty origin Lo > Pleasant smelling a fa “ Compounds, which burn with soot: : | Cc. Alicyclic compounds ,D. None ofthe above s $5. Crude oilis2 complex mixture of: - J None ofthe above _ 0",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b9207e05",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Metamers differ from each other due to: SZABMU (2023)",
+      "option_a": "Functional group",
+      "option_b": "Position of functional group t 3",
+      "option_c": "Shifting of proton",
+      "option_d": "Distribution of carbon atoms around the functional group * :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b99aeda2",
@@ -2272,6 +3688,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bb16a13e",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Why is it necessary te distill aldehyde formed from oxidation of primary alcohol through acidified per dichromate (VI) solution or acidified sodium dichromate (VI) solution? MDCAT (2018)",
+      "option_a": "Aldehyde formed is unstable and decompose back to original precursor i.e. primary alcohol",
+      "option_b": "Aldehyde formed may react with primary alcohol, the original reactant",
+      "option_c": "Aldehyde may be oxidized further to a ketone",
+      "option_d": "Aldehyde formed may be oxidized further to carboxylic acid 5 adi H,C-CH, -OH Ki; M — AgNO, on N : What is the final indication in given reaction SET (2019) A. Blue precipitate d B. Silver mirror C. Red precipitate D. White precipitate Topic— 17 ; : Ea ET ar ae CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-bb4259c8",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The type of isomerism existing in a compound of molecular formula C2HqO is: i 5 SZABMU (2023) 5 ¢",
+      "option_a": "Functional group",
+      "option_b": "Position t",
+      "option_c": "Chain",
+      "option_d": "Metamerism ; . v",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bb5e923c",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2284,6 +3724,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bb9fa416",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The nucleophilic addition reactions of carbonyl group are catalyzed by bases or acids. A base catalyzed reaction:",
+      "option_a": "Increases nucleophilic character of attacking reagent",
+      "option_b": "Increases electrophilic character of carbon of carbonyl group",
+      "option_c": "Increases both electrophilic and nucleophilic character",
+      "option_d": "Has no effection the reactivity of carbonyl groups",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bbbf103b",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2294,6 +3746,18 @@
       "option_d": "Cyclopentene",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bc492184",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Considercd the following reaction of Grignard reagent with carbonyl compound followed by hydrolysis: A-igc * Ag, a R-CH,-OH Formaldehyde Primary alcohol The mechanism of reaction before hydrolysis is:",
+      "option_a": "Electrophilic addition reaction",
+      "option_b": "B-elimination",
+      "option_c": "Nucleophilic addition reaction",
+      "option_d": "Nucleophilic substitution reaction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-bd90aa6f",
@@ -2320,6 +3784,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c01a972c",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In Friedel Craft acylation, an acyl group is introduced in benzene bop presence of catalyst: UE in",
+      "option_a": "AlCl;",
+      "option_b": "H:S0; UBS",
+      "option_c": "Sunlight",
+      "option_d": "V:0s )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c02acde5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following is true regarding oxidation of an ethanol to an ethanal",
+      "option_a": "— CH is oxidized to CH-OH",
+      "option_b": "-OH is oxidized to=CO group",
+      "option_c": "> CHa is oxidized to—CHO group",
+      "option_d": "— CH20H is oxidized to -CHO",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c328ce13",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2330,6 +3818,18 @@
       "option_d": "Refining’ i",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c39932d0",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "An alkyl halide may be converted to alcohol by:",
+      "option_a": "Addition",
+      "option_b": "Addition i",
+      "option_c": "Substitution ;",
+      "option_d": "Elimination",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c425eca6",
@@ -2380,6 +3880,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c56873fd",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following reagent is use to separate and purify carbonyl and nop. carbonyl compounds? NDMCA'",
+      "option_a": "HON",
+      "option_b": "BrMgCH: T ao)",
+      "option_c": "NaHS03 3",
+      "option_d": "H.0",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c6d1a7d6",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2390,6 +3902,18 @@
       "option_d": "Basic (side chain e.g aminc)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c742eec5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following can be used for the oxidative preparation of aldehydes fron, I FeO and M020 coh",
+      "option_a": "Pt-asbestos B a Fh pe C. NasCri07 and HaSOs 2 ur pic Q.I8 Which of the following compound is oxidized to get methyl ethyl ketone A. 2-Propanol",
+      "option_b": "1-Butanol",
+      "option_c": "2-Butano!",
+      "option_d": "Tertiary butyl alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c7919715",
@@ -2464,6 +3988,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ca4c1cd8",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Acetophenone is an. DUHS (2022)",
+      "option_a": "Aliphatic ketones",
+      "option_b": "Phenol ‘",
+      "option_c": "Carboxylic acid",
+      "option_d": "Aldehyde E. Aromatic ketones (110 Addition product of formaldehyde and ethyl alcohol is: DUHS (2022) { A. Aldehyde B. Acetal tC Carboxylic acid D. Acetone E. Ketone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cb1c1150",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The boiling point of ether is less as compared to alcohols and phenols due to: § . NUMS (2023)",
+      "option_a": "Functional group *",
+      "option_b": "Intermolecular forces",
+      "option_c": "Nature of alkyl groups ~~",
+      "option_d": "Isomerism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cc79a0be",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2476,6 +4024,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cd66f53b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Identify the compound, which give iodoform test: MDCAT (2017) ©",
+      "option_a": "Methanol",
+      "option_b": "3- Hexanol",
+      "option_c": "Methyl ketone",
+      "option_d": "Propionaldehyde",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cd9dd4a3",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Benzyl alcohol CoHsCH2OH is a: V © DUHS (022)",
+      "option_a": "Aromatic alcohol -",
+      "option_b": "Phenol",
+      "option_c": "Aromatic ketone",
+      "option_d": "Aliphatic alcohol E. Alicyclic alcohol @",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cdd77908",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2486,6 +4058,18 @@
       "option_d": "None of the-above p",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cf32ecb8",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The following functional group is the result of oxidation of alcohol SZABMU (2023)",
+      "option_a": "Ketone / aldehyde",
+      "option_b": "Aldehyde / alkane",
+      "option_c": "Ketone / alkane",
+      "option_d": "Aldehyde / acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d06960b5",
@@ -2512,6 +4096,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d20bf157",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Homocyclic organic compounds are sub divided into two types namely: NUMS (2023)",
+      "option_a": "Alicyclic and Aromatic",
+      "option_b": "Open chain and branched chain",
+      "option_c": "Aromatic and non-aromatic",
+      "option_d": "Antiaromatic and anti-alicyclic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d32bd457",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2524,6 +4120,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d395967d",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Amino acids have all of the following properties EXCEPT:",
+      "option_a": "They are colourless, crystalline solids",
+      "option_b": "They have low melting points",
+      "option_c": "They are soluble in water",
+      "option_d": "They behave like salts rather than simple amides and carboxylic acid .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d4be26e1",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "In aldol condensation carbanion acts as PMC (2021)",
+      "option_a": "Acid",
+      "option_b": "Base",
+      "option_c": "Nucleophile",
+      "option_d": "Electrophilic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d5aaef59",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2534,6 +4154,30 @@
       "option_d": "| -isopropy! ethylen |",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d5d034de",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following will not give substitution reaction? SZABMU (2023) Ei",
+      "option_a": "CH; - CHs",
+      "option_b": "CIL Cll i",
+      "option_c": "CH=CH 2",
+      "option_d": "Colla",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d6e85d47",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Ethyl chloride converted into diethyl ether in",
+      "option_a": "Wurtz reaction",
+      "option_b": "Grignard reaction",
+      "option_c": "Perkin reaction",
+      "option_d": "Williamson synthesis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-dc732622",
@@ -2584,6 +4228,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-dd3f1a1d",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Catalytic reduction of aldehyde & ketone forms: SZABMU (2022)",
+      "option_a": "Alcohol",
+      "option_b": "Carboxylic acid",
+      "option_c": "Alkane",
+      "option_d": "Aldehyde .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-de430181",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2594,6 +4250,18 @@
       "option_d": "Hydrohalogenation CA large number of organic compounds, especially the unsaturated ones, show a great tendency to ae This process is termed as . None of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-deeca1bc",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Having knowledge of the bond energies of alkyl halides; the most reactive onc is the: BUMHS (2024)",
+      "option_a": "lodo-compound",
+      "option_b": "Bromo-compound",
+      "option_c": "Chloro-compound",
+      "option_d": "Fluro-compound ; g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-df25df29",
@@ -2632,6 +4300,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e1a6a6d6",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following liquids show maximum surface tension? i (Out of syllabus) DUHS (2024)",
+      "option_a": "Water f ©",
+      "option_b": "Mercury. Lie",
+      "option_c": "Ethyl alcohol - ~~",
+      "option_d": "Chloroform QI21 Which of the following is not a result of capillary action? BMU (2024) A. Rise of water from soil to plant B. Absorption of water ran cotton C. Movement of blood in veins D. spreading of ink on blotting paper",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e2f3a06b",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2656,6 +4336,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e59ebcb9",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "What is the structure of alcohol which on oxidation with acidifieq No C¢Hs-CO-CHs. MDC ? Blvey A O)-cronc B Oy Tuy H, ’ H,CH,0H hi CH, Cro : c p.(O)4-cn QS9 Which of has 1 Which of the following is the structure of a kétone? E MDCaT (ony",
+      "option_a": ")",
+      "option_b": "i CH,-C-OH CH,-C-NH,",
+      "option_c": "9",
+      "option_d": "0 CH,-C-CH, CH,-C~Cl",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e709d7d8",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following carbonyl compounds shows rapid reaction with sodium nitroprusside .",
+      "option_a": "Formaldehyde",
+      "option_b": "Acetaldehyde",
+      "option_c": "Benzaldehyde",
+      "option_d": "Acetone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e840800b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The carbonyl compound which is attached with at least one H atom at one side is called as ? PMC (2021)",
+      "option_a": "Ketones",
+      "option_b": "Aldehydes",
+      "option_c": "Ethers 3",
+      "option_d": "Alkyl halides ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e98599ef",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2668,6 +4384,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e9ae482f",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The isomers of a substance must have: ETEA (200)",
+      "option_a": "Same molecular mass 5 13, Susie chemical propertics C. Same structural formula D. Same functional group QI91 Optical activity of a compound in measure by and instrument called FEA (020) ) A. Hydrometer",
+      "option_b": "Busometer",
+      "option_c": "Calorimeter",
+      "option_d": "Polarimater 0.92 The structural isomerism in which isomers are in dynamic cquilibrium with cach other is: ETEA (0) A. Chain isomerism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ead48663",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2678,6 +4406,18 @@
       "option_d": "None of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-eb3d3303",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "All of the following are applications of IR technique EXCEPT:",
+      "option_a": "It is widely used in inorganic organic chemistry",
+      "option_b": "It is used in forensic analysis in criminal",
+      "option_c": "It is used to identify unsaturation in organic compounds",
+      "option_d": "It is used in measuring the degree of polymerization in lymer manufacture",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ec2dca53",
@@ -2716,6 +4456,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ed64ceeb",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The reaction of alkyl halide with lithium di-alkyl copper produce BMU (20%",
+      "option_a": "Alkane",
+      "option_b": "Alkene",
+      "option_c": "Alkyl copper",
+      "option_d": "Alkyl halide - 2)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ede898d5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following compounds is most acidic? ETEA",
+      "option_a": "Water",
+      "option_b": "Ethanol (20",
+      "option_c": "Phenol ..",
+      "option_d": "Cyclohexanol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-efa17dc5",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2750,6 +4514,18 @@
       "option_d": "Methanol",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f0877343",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following is Lucas reagent? BMU (2022)",
+      "option_a": "AICI;",
+      "option_b": "HCI",
+      "option_c": "ZnCl",
+      "option_d": "Both B and C Te — CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f0a49400",
@@ -2800,6 +4576,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f4f60800",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Reduction of aldehyde and ketones always gives",
+      "option_a": "acid chloride",
+      "option_b": "Birch reduction",
+      "option_c": "Cope reaction",
+      "option_d": "Cannizzaro reaction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f62cc6da",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "_ Alcohol in which carbon atom bonded to —OH group is further attached wig, alkyl group is § MDCAT three",
+      "option_a": "Aromatic alcohol",
+      "option_b": "Primary alcohol (Qty)",
+      "option_c": "Secondary alcohol",
+      "option_d": "Tertiary alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f6635217",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2836,6 +4636,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f7252a98",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Reaction mechanism of alkanes with halogens is known as MDCAT",
+      "option_a": "Addition",
+      "option_b": "Elimination 201g",
+      "option_c": "Free radical substitution",
+      "option_d": "Propagation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f72d7212",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which of the following show positive iodoform test PMC (2021)",
+      "option_a": "Butanol",
+      "option_b": "Acetaldehyde",
+      "option_c": "3-Pentanone",
+      "option_d": "Formaldehyde",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f78b1f45",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2846,6 +4670,18 @@
       "option_d": "HCN QA Which of the following test is shown be ketone only: Benedict",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f9b4e7cc",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which compound is obtained by the elimination of bromopropane? MDCAT (5",
+      "option_a": "Butene",
+      "option_b": "Propene 1%)",
+      "option_c": "Ethene",
+      "option_d": "Propane",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fa0f970e",
@@ -2860,6 +4696,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-fa394a3b",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "The reaction of sodium salt of phenol with Cor ealled Bt (Out of syllabus) SZABM oi",
+      "option_a": "Williamson Synthesis C. Cannizzaro reaction tats",
+      "option_b": "Aldol reaction D. Kolbe Schmitt reaction (.138 Which of the following has the highest boiling point? ETEA (2024 A. Ethyl alcohol",
+      "option_c": "Isopropyl alcohol 9 ; B. n-propyl alcohol",
+      "option_d": "tert a ‘ / . ). tert-butyl alcohol (.139 The reaction of an alcohol with sodium produces ETEA (2024) A. Aldehyde C. Alkoxide i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-fa3e8d36",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2870,6 +4718,30 @@
       "option_d": "Ester bond",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fb9ed0da",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Alkane nitriles on boiling with which type of acid gives organic acids",
+      "option_a": "Organic",
+      "option_b": "Phenol",
+      "option_c": "Alcohol",
+      "option_d": "Mineral acids",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fc0ef5ba",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Identification test for functional groups of organic compounds are associated with specific observations. Tollen’s reagent is ammonical silver nitrate solution, which is used for the identification of a functional group X with an observation O. Identify X and O. MDCAT (2019) J",
+      "option_a": "X= Aldehyde O = red precipitate",
+      "option_b": "X= Ketone O = Silver mirror",
+      "option_c": "X= Aldehyde O = Silver mirror",
+      "option_d": "X = Ketone O = grey precipitate i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fc26ca7c",
@@ -2884,6 +4756,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-fc6fc13d",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which functional group is characteristics of ester? BUMHS (2003",
+      "option_a": "R-O-R",
+      "option_b": "R-CO-R Y",
+      "option_c": "R-CO-OR",
+      "option_d": "R-CO-0OH",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-feb54811",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Acetaldehyde is purified by which method when prepared by alcohol in laboratory",
+      "option_a": "Solidification ;",
+      "option_b": "Chromatography",
+      "option_c": "Re-distillation",
+      "option_d": "Steam distillation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-fee17deb",
       "subject": "Chemistry",
       "chapter": "Organic Chemistry",
@@ -2894,6 +4790,18 @@
       "option_d": "Ketones �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ff104fc5",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry",
+      "question_text": "Which class of compound usually cannot show positional isomerism",
+      "option_a": "Alkancs",
+      "option_b": "Alkene",
+      "option_c": "Alkynes",
+      "option_d": "Alcohol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-026e7917",

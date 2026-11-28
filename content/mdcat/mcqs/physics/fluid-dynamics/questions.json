@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 83,
+  "count": 85,
   "questions": [
     {
       "key": "acad-053dca26",
@@ -866,6 +866,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c373152a",
+      "subject": "Physics",
+      "chapter": "Fluid Dynamics",
+      "question_text": "Lucas reagent is a mixture of:",
+      "option_a": "Zn and Hg",
+      "option_b": "Zn and HCl",
+      "option_c": "ZnCl2 and HCl",
+      "option_d": "NaOH and CaO",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c9bf8617",
       "subject": "Physics",
       "chapter": "Fluid Dynamics",
@@ -876,6 +888,18 @@
       "option_d": "lonization of water QS Ice floats on water due to which property of water: 2 Hydrophobic exclusion",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cb655abc",
+      "subject": "Physics",
+      "chapter": "Fluid Dynamics",
+      "question_text": "The conversion of a gas into a liquid requires high pressure and _______.",
+      "option_a": "high temperature",
+      "option_b": "high volume",
+      "option_c": "low temperature",
+      "option_d": "low volume",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d6c48529",

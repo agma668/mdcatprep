@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 250,
+  "count": 308,
   "questions": [
     {
       "key": "acad-0122fff8",
@@ -520,6 +520,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0ddbc686",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "A radius greater than its parent atom is called: TEA (2022)",
+      "option_a": "Cationic radii",
+      "option_b": "Atomic radii",
+      "option_c": "Covalent radii",
+      "option_d": "Anionic radii",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0eaa2d17",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -532,6 +544,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0f022508",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Total number of directions of f-orbitals in space are: MS (023)",
+      "option_a": "05",
+      "option_b": "03",
+      "option_c": "07",
+      "option_d": "06 ; ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-101b3ca0",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Final acceptor of electrons in respiratory chain is.",
+      "option_a": "Cytochrome a C. Cytochrome a3",
+      "option_b": "Oxygen D. Cytochrome ¢ !",
+      "option_c": "Inner membrane of mitochondria ! B. Outer membrane of mitochondria",
+      "option_d": "Cytoplasmic matrix",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-10db8032",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "More the ionization energy of an clement MDCAT (2012)",
+      "option_a": "More the electro positivity",
+      "option_b": "Less the metallic character ’",
+      "option_c": "More the reducing power",
+      "option_d": "Bigger the atomic radius",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-14ada8df",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -542,6 +590,18 @@
       "option_d": "Have sameyiumberof protons and neutrons",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1589979f",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "ich pair ot transition elements shows abnormal clectronic configuration?",
+      "option_a": "Scand Zn 4 MDEAT/2012) 3",
+      "option_b": "Zn and Cu 2",
+      "option_c": "Cuand Sc",
+      "option_d": "Cu and Cr",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-15bf0440",
@@ -626,6 +686,42 @@
       "option_d": "Outer shells",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1ea7220b",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "An ionic compound A*B- is most likely to form when:",
+      "option_a": "lonization energy of A is high and electron affinity of Bis low",
+      "option_b": "Ionization energy of A is low and electron affinity of Bis high",
+      "option_c": "Both the ionization encrgy and the electron affinity of A and B are high :",
+      "option_d": "Both the ionization energy and the electron affinity of A and Bare low",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1eb38996",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Electron affinity decreases down the group because: NUMS (202)",
+      "option_a": "Proton number increases",
+      "option_b": "Shielding decreases",
+      "option_c": "Atomic radius increase",
+      "option_d": "Atomic radius decreases 5 Topic — 10 ™ CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1f066745",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the following principle / rule is applicable at equilibrium?",
+      "option_a": "Law of mass action",
+      "option_b": "Pauli’s Exclusion Principal",
+      "option_c": "Le-Chatelier’s Principle",
+      "option_d": "Hund’s Rule i se in pressure Qe In whlch of the Foon ection of rection? A) No + Oy=2N0 OPCls==FCh\" i“ B) No + 3Hy —=22NH; D)250:+ Or ==250s Jor Po error Your STEP Towards A Brighter F uture!",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1f3483db",
@@ -760,6 +856,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2eaedc4e",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the following is incorrect information",
+      "option_a": "Metals have free electrons in the valence shell",
+      "option_b": "Electrical conductivity of metals increases with the increase of temperature a",
+      "option_c": "Metalloids are poor conductors of electricity",
+      "option_d": "Non-metals have atomic conductance usually less than 10°\" ohm™",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2fcdc230",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -770,6 +878,18 @@
       "option_d": "Graphite is soft and greasy",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-31ce3d58",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Thetype and relative amount of each isotop¢ in an element can be found by ) (out of syllabus) UHS (3,",
+      "option_a": "R Spectroscopy",
+      "option_b": "it 2)",
+      "option_c": "Mass spectroscopy § Li B. 4 EM is © QI33 The some meses of clement dep PY uber of ler Soy C. Romber of isotopes & their abundance’",
+      "option_d": "None of the above ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-31ef9714",
@@ -806,6 +926,30 @@
       "option_d": "1s2 , 2s2 , 2p6 , 3s2 , 3p3",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-36757f77",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The amount of energy associated with quantum of radiation of directly Proportion, foi NUMS (py,",
+      "option_a": "Photon :",
+      "option_b": "Wavelength",
+      "option_c": "Frequency *",
+      "option_d": "Velocity i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-36d682b2",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The process in which the orbitals of different encrgies and shape mix with, each other to give equivalent hybrid orbitals is called: 2 g q! y",
+      "option_a": "Dissolution",
+      "option_b": "Resonance\" .",
+      "option_c": "Hybridization",
+      "option_d": "Ionization",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-375aab4a",
@@ -854,6 +998,30 @@
       "option_d": "All of these . xidation : . A > number of CJ in KCIO; is equal to: -6 i 4 ; 50 7 r in KaCraOx: “dation umber of CT 0 RIE £0 Boag SEES Huss td A 6 D4 in Na;S20;: 0xidatio? number of § in Naz 0s +2 \" Hf distilled water is:",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3a4d6983",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "All of the following methods explain stability of benzene f expect : 4 -",
+      "option_a": "Resonance energy",
+      "option_b": "Resonance method",
+      "option_c": "Band theof§] 9 \\D EN",
+      "option_d": "Atomic orbital treatment",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3a51f880",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The ionization energy of an element is",
+      "option_a": "The energy released when an electron is added to an atom of the element",
+      "option_b": "The same as the electron affinity of element FE \"",
+      "option_c": "Equal in magnitude but of opposite sign © the electron affinity of the element",
+      "option_d": "The energy required to remove the outermost electron of an atom of the element",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3b820dcd",
@@ -1048,6 +1216,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4dcd8348",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Cl: molecule is formed by the overlaping:",
+      "option_a": "s-s orbital",
+      "option_b": "p-p head on overlapping of orbitals",
+      "option_c": "s-p orbital",
+      "option_d": "p-p parallel overlapping of orbitals",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4ec6a669",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1132,6 +1312,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5856a26e",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The ability of transition elements to form complexes is due to: »",
+      "option_a": "Small size of metal ion",
+      "option_b": "Highly charged metal ion :",
+      "option_c": "Availability of empty d orbitals",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5a3ab244",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1142,6 +1334,18 @@
       "option_d": "14",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5adddaee",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Pibonds are formed by overlapping of:",
+      "option_a": "Un-hybrid orbitals )",
+      "option_b": "Hybrid orbitals",
+      "option_c": "Hybrid and un-hybrid orbitals",
+      "option_d": "Atomic orbital and hybrid orbital",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5becab7d",
@@ -1156,6 +1360,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5c8e0716",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The ionization energy increases along a period in periodic table due to increase in; DUHS (2022)",
+      "option_a": "Number of positron",
+      "option_b": "Number of neutron",
+      "option_c": "Nuclear charge",
+      "option_d": "Number of electron E. Atomic size",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5d4646f2",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1166,6 +1382,18 @@
       "option_d": "Neutron (Correct option is D)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-60c37f3b",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the following property decreases in group 2 as we go down the group? SZABMU (2022)",
+      "option_a": "Shielding",
+      "option_b": "Atomic radius",
+      "option_c": "Proton number *",
+      "option_d": "Ionization energy",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-633ec737",
@@ -1240,6 +1468,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6a2d8713",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which is the correct sequence of stages in mass spectrometer?",
+      "option_a": "Ionization, amplification, recording, detection, separation",
+      "option_b": "Ionization, amplification, detection, separation, recording",
+      "option_c": "Recording, detection, amplification, separation, ionization",
+      "option_d": "Ionization, separation, detection, amplification, recording",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6af97288",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Melting points of group IIA elements are considerably higher than those of group IA elements because ;",
+      "option_a": "Size of IIA is greater than 1A",
+      "option_b": "LE of IIA is higher than IA",
+      "option_c": "LE of IIA is less than IA",
+      "option_d": "IA provide more binding electron",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6be11c73",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1262,6 +1514,18 @@
       "option_d": "Electron",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6cb2db21",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "With increase in the valegd priicipal quantum number ‘n’ the shape of the s orbitals remain same although their sizes. Al i",
+      "option_a": "Increase",
+      "option_b": "Decrease",
+      "option_c": "Remain the same",
+      "option_d": "May or may remain the same",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6cc9bbaf",
@@ -1298,6 +1562,18 @@
       "option_d": "Protons and neutrons in the nucleus %. Chemical properties of elements depend upon their . None of these : 9, a ) ) Hydrogen isan important constituent of _- - — . Allofthese",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6ead6817",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The trends in melting points of the elements of 37 period ar P oe below i DCAT oy, Ges E 2] Mg EB Al $ El R ! g ie Cl Ar Atomic Number ; The sharp decreases observed from ‘Si’ to ¢p’ is due to",
+      "option_a": "Decrease in atomic radius from ‘Si’ to 'P",
+      "option_b": "Change in bonding and structure of two elements",
+      "option_c": "Different densities of two elements",
+      "option_d": "Increase in electron density from ‘Si” to P* $f )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6f3ed9f4",
@@ -1348,6 +1624,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-755ab47f",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the following transition metal forms colourless compounds ~ ATi B.Cr j Bibn\"5 D.Zn § % y % 038 Sc** has 3d° configuration, its colour will be",
+      "option_a": "Colourless",
+      "option_b": "Purple : ;",
+      "option_c": "Blue",
+      "option_d": "Green i N . +3 I 9 Number of electrons involved in d-d transition of [Ti(1,0),] i Al B.3 ; ’ CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-760465ef",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1396,6 +1684,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7d12c8df",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "[Isotopes ofan element have all of the follow ing different properties EXCEPT",
+      "option_a": "They have different chemical properfics",
+      "option_b": "They have difference mass nuniber",
+      "option_c": "They have different number of neutrons",
+      "option_d": "They have different half life",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7d63c028",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1408,6 +1708,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7d837bff",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Second and high electrog affinity are positive because of:",
+      "option_a": "Repulsion between (oy 1} 5 and negagvely charged ions",
+      "option_b": "Attraction between electron by positively charged ions",
+      "option_c": "First repulsion between electrons and then attraction",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7e531034",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which one of the following has more unpaired electrons? i PMC (2021) I",
+      "option_a": "Mn",
+      "option_b": "Cr }",
+      "option_c": "Cu = —",
+      "option_d": "Zn : La Paramagnetic behaviour of transition elements is duc to presence of ? i . PMC (2021) A.selectrons § B. Unpaired electrons te C. Paired electrons D. Outer d electrons. FBlock elements ae called 5 PMC",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7ee144ca",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Electric current in solutions is carried by: BMU (2024)",
+      "option_a": "lons",
+      "option_b": "Canal rays ~~",
+      "option_c": "Free protons k",
+      "option_d": "Free electrons :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7f01e9c1",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1418,6 +1754,18 @@
       "option_d": "Zero election",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7f44acbc",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "In cyclic photophosphorylation, the flow of electrons will be:",
+      "option_a": "PEA — Cytochrome comj lex — Plastocyanin",
+      "option_b": "PEA — Ferredoxin — Plastocyanin .",
+      "option_c": "PEA — Cytochrome complex — Ferredoxin . :",
+      "option_d": "PEA — Ferredoxin — Cytochrome complex — Plastocyanin ’",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7f8d568e",
@@ -1442,6 +1790,30 @@
       "option_d": "Sp—hybrid orbitals",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-83b8bb4d",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The following sketch show the variation in a physical property of third period elements against their number: 255 12131415161718 What physical property is plotted in this sketch? MDCAT (2018)",
+      "option_a": "Ionic radius \\",
+      "option_b": "Melting point",
+      "option_c": "Ionization energy",
+      "option_d": "Atomic radius",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-864ae850",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "When two electrons move in the same orbital, they do not have the same values of four quantum numbers. This is known as",
+      "option_a": "the Aufbau principle",
+      "option_b": "Pauli’s Exclusion principle",
+      "option_c": "Hund’s Rule",
+      "option_d": "the n + l rule",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8803c9cc",
@@ -1492,6 +1864,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8fd7d8c3",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Ratio of atomic mass of hydrogen to atomic mass of C is: DUHS (2022) A",
+      "option_a": "One fourth",
+      "option_b": "One twelfth",
+      "option_c": "Half",
+      "option_d": "Double d ) E. Equal -",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8fe896ae",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which one remains same along a period? MDCAT (2012)",
+      "option_a": "Atomic radius",
+      "option_b": "Number of shells (orbits)",
+      "option_c": "Melting point",
+      "option_d": "Electrical conductivity",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8fed1e8f",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1514,6 +1910,18 @@
       "option_d": "Electron affinity",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-918b79d5",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "With the increase in the value of principal quantum number “n” the size of the ~~ s-orbitals? BMU (202;",
+      "option_a": "Decrease",
+      "option_b": "Increase",
+      "option_c": "May or may not remain the same",
+      "option_d": "Remain the same a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-91b69ff5",
@@ -1552,6 +1960,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-940e922c",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Quantum number which describes the entation of orbitals in three dimensiong} space is: : 1 t sn (0)",
+      "option_a": "Spin quantum number",
+      "option_b": "Azimuthal quan ning",
+      "option_c": "Magnetic quantum number",
+      "option_d": "Princip ol = pos 2 i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-944bc6a5",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1562,6 +1982,18 @@
       "option_d": "Spin quantum number",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9461bc2e",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Diamagnetic behavior of Fluorine molecule is due to presence of . J SZABMU (2024)",
+      "option_a": "Paired electrons in d orbitals",
+      "option_b": "Paired electrons in p orbitals",
+      "option_c": "Unpaired electrons in d orbitals",
+      "option_d": "Unpaired electrons in p orbitals J",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9648d31c",
@@ -1586,6 +2018,30 @@
       "option_d": "May or may not remain the same",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-966e0ce1",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Following graph shows a physical property along the period 3 elements. Which physical property is MDCAT (2017) 3 0.10 e . 1112131415 16 Na MgAlSi PS '",
+      "option_a": "Electron affinity : Atomic Number",
+      "option_b": "Non-metallic character Magn",
+      "option_c": "Atomic radius",
+      "option_d": "Melting point up to group IVA ! Topic-11 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-98a857be",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The carbon atom carrying positive charge and attached to three other atoms i 5 a groups is called 4 ETEA (204)",
+      "option_a": "Carbanion",
+      "option_b": "Carbene",
+      "option_c": "Carbocation",
+      "option_d": "Oxonium Ce IB",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-99c1453f",
@@ -1648,6 +2104,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9fed3599",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The first ionization energy of Al is less than Mg. Thisisdueto: ~*~ ETEA (2022) :",
+      "option_a": "Electron in the 3p’ of Al :",
+      "option_b": "Al is less metallic than Mg :",
+      "option_c": "Mg comes first than Al",
+      "option_d": "Ionization energy from Mg t0 Al decreases Tope=10 : Fe ’ ; ERNE CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a11418dc",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "In the second period of elements, although oxygen lies next to nitrogen yet its first ionization energy is lower than that of nitrogen because? MDCAT (2019)",
+      "option_a": "In oxygen, there exists repulsion between pair of electrons present in the same orbital of valence shell",
+      "option_b": "Oxygen is paramagnetic in character.",
+      "option_c": "Nuclear charge of oxygen is greater than nitrogen.",
+      "option_d": "Oxygen has higher electron affinity.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a187858a",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1694,6 +2174,18 @@
       "option_d": "Ellipse or parabola",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a74e1b9a",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the following is NOT a feature of Valence Shell Electron Pair Repulsiy, theory? UHS (2024)",
+      "option_a": "It determines the shape of molecules :",
+      "option_b": "pairs of electrons repel each other ;",
+      "option_c": "It helps in understanding interaction of medicinal drug molecules",
+      "option_d": "Only lone pairs participate in determing geometry of molecules",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a7d2a1c6",
@@ -1756,6 +2248,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ade5aa02",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "All of the following are application of quantum numbers EXCEPT:",
+      "option_a": "To find group of elements",
+      "option_b": "To find block of elements",
+      "option_c": "To find period of elements",
+      "option_d": "To determine LE] of elements",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-adf7f9b6",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1768,6 +2272,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b1bbcdd8",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The anomalous electronic configuration shown by chromium and copper among 3-d series of elements is due to: MDCAT (2016)",
+      "option_a": "Colour of ions of these metals",
+      "option_b": "Variable oxidation states of metals",
+      "option_c": "Stability associated with this configuration",
+      "option_d": "Complex formation tendency of metals",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b273549f",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1778,6 +2294,18 @@
       "option_d": "Same oxidation state",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b456df47",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Greater shielding effect corresponds to___— Jonization energy value:",
+      "option_a": "Greater",
+      "option_b": "Zero",
+      "option_c": "Lesser",
+      "option_d": "Variable",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b466bfed",
@@ -1816,6 +2344,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b87ae331",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The facts that the two Se — must have opposite 5 i tlectrons jy 4, EE —— Pin is deducey omic orbit)",
+      "option_a": "Hund's Ryle rom: Usk",
+      "option_b": "Pauli Exclusion Principle SG",
+      "option_c": "Aufbau Rule",
+      "option_d": "Heisenberg’ U . 8's Uncertainty prov.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b8b96fd0",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -1838,6 +2378,18 @@
       "option_d": "There in actually no space between the nucleus and the electrons Your STEP Towards A Brighter Future!",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bb0c95b3",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Oo and p- directing groups have all the following properties expect:",
+      "option_a": "They are electron donating groups.",
+      "option_b": "They increase reactivity of mono- substituted benzene ring.",
+      "option_c": "They have all long parr at the central atom of molecules expect alkyl",
+      "option_d": "Halogeno-subsutuied benzene is more reactive than benzene z",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-bc74ef2e",
@@ -1922,6 +2474,18 @@
       "option_d": "Because they pass heat current through collision",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c71403d2",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Large number of isotopes are known for the elements whose masses",
+      "option_a": "Eight",
+      "option_b": "Six",
+      "option_c": "Four ‘",
+      "option_d": "Two",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c93f92e1",
@@ -2020,6 +2584,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cf2cf41c",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The equation » =R, [+5] where n > 2 is the equation of H-spectrum for: DUHS (2022) i",
+      "option_a": "Pashen series",
+      "option_b": "Pfund series }",
+      "option_c": "Bracket series 4",
+      "option_d": "Lyman series f E. Balmar series",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cf3c1b83",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -2030,6 +2606,18 @@
       "option_d": "both a'and ~ 65. The ionization energy in a group from top to bottom with the increase in atomic size. none of these _] 66. The lowest ionization energies are found in ‘the . a",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d058d139",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "In periodic table, the period number tells the PMC (2021)",
+      "option_a": "Number of shell",
+      "option_b": "Electronic configuration",
+      "option_c": "Metallic character .",
+      "option_d": "Photon 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d09a66e7",
@@ -2054,6 +2642,18 @@
       "option_d": "S",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d60ac33d",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the following quantum number is not obtained from etal Yar Cc 2 . S (2023) equation? ;",
+      "option_a": "Principal Quantum Number",
+      "option_b": "Spin Quantum Number",
+      "option_c": "Azimuthal Quantum Number",
+      "option_d": "Magnetic Quantum Number 1Q.120 The electronic configuration for degenerate orbitals is explained by: NUMS (2023, A. Aufbau Principle ~ Bntlmle © C. Hund’s rule D. Pauli exclusion’principle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d6f678b6",
@@ -2092,6 +2692,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-dbe3a05e",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The paramagnetic character of subst . stances is due to the presence of",
+      "option_a": "Bond pairs of electrons < MDCAT (2010,2011)",
+      "option_b": "Lone pairs of electron :",
+      "option_c": "Unpaired electrons in the atom o iat r mol",
+      "option_d": "Paired electrons in the valence ri j 52 Which pair of t iti",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dd05b0d7",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -2128,6 +2740,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e196e558",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "The splitting of spectral lines in magnetic field is ETEA (02) i",
+      "option_a": "Auf-Bau principle «+ - i",
+      "option_b": "Pauli’ ‘5 rr",
+      "option_c": "Stark effect : - Pauli’s exclusion principle",
+      "option_d": "Zeeman effect —_— Topic-2 - 1 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e49bfd57",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -2138,6 +2762,18 @@
       "option_d": "They have different half life",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e96017c6",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "In electronic circuits, v inputs for a single outp necessary for output, t",
+      "option_a": "AND Gate",
+      "option_b": "NAND Gate",
+      "option_c": "NOR Gate",
+      "option_d": "OR Gate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-e9fd2002",
@@ -2176,6 +2812,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ef9df9f5",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "In which pair, one has all unpaired d-orbitals while other have all paired d orbitals? : : : UH (20;",
+      "option_a": "Cuand Zn",
+      "option_b": "Cr and Fe",
+      "option_c": "Crand Cu",
+      "option_d": "Mn and Co 1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f02edfd8",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -2188,6 +2836,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f142fc42",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "In metals, why electric conductivity decreases with the increases af tomy Solids perature?",
+      "option_a": "Because electron movement decrease with the increase of temperature HE zy",
+      "option_b": "Because metal ions oscillations hinder electron movement",
+      "option_c": "Because electron direction changes at high temperature",
+      "option_d": "Because they pass heat current through collision of electrons ’",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f17d04e7",
       "subject": "Chemistry",
       "chapter": "Atomic Structure",
@@ -2198,6 +2858,18 @@
       "option_d": "X Rays",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f21cf757",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Anatom wiih proton number of 19 and mass number of 40 is:",
+      "option_a": "Found in Group - [1",
+      "option_b": "Found in the thud period",
+      "option_c": "Have same number ofsprotons and electrons",
+      "option_d": "Have sameyiumberof protons and neutrons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f2b5444b",
@@ -2234,6 +2906,18 @@
       "option_d": "Both protons and neutrons in the muclens Lu",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f5e803ac",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "Which of the followings has a complete d-subshell in atomic as well as cationic state",
+      "option_a": "Sc",
+      "option_b": "Mn",
+      "option_c": "Ti :",
+      "option_d": "Zn",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f7942045",
@@ -2342,6 +3026,18 @@
       "option_d": "Electron E. Neutrons i A",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fead533e",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "question_text": "What is the electronic configuration of C* 5 16226225\" k:",
+      "option_a": "152,25%,2p? : D. 12 25229352, 30° Bo oco1s2522p%3s vo \"they are in the same orbital? J",
+      "option_b": "This condition creates more em and removes the charge of the electron a -",
+      "option_c": "This condition results in 2229 Hind opposite magnetic fields i",
+      "option_d": "This condition results in less TPS : § — J Topic = 2 2 SO fi : : : CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fefaacc4",

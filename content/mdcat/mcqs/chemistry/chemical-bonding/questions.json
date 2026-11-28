@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 240,
+  "count": 317,
   "questions": [
     {
       "key": "acad-0cb532a0",
@@ -542,6 +542,30 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acadprac-01d8b8b4",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Solubility of first four members of aliphatic carboxylic acid in water is due to?",
+      "option_a": "Intermolecular forces (Dipole-dipole) ~~",
+      "option_b": "lon-dipole forces",
+      "option_c": "Hydrogen bonding",
+      "option_d": "None",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-028e3b9a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "pi- bond is formed by sideways overlap of: 5 MDCAT (2017)",
+      "option_a": "s-orbital B",
+      "option_b": "d-orbital 3",
+      "option_c": "p-orbital",
+      "option_d": "None of these ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-034383f3",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -564,6 +588,30 @@
       "option_d": "Zinc",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0545a21c",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "How many sigma (𝝈 ) bonds are present in the acetylene molecule shown below? H – C ≡ C – H",
+      "option_a": "Inductive effect",
+      "option_b": "Hyper conjugation",
+      "option_c": "Resonance effect",
+      "option_d": "Electromeric effect",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-059e8725",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "In homolytic fission each of the atoms acquires one of the bonding electrons.when covalent bond is broken. This » type o fission shows all ofuthe*following characteristic properties EXCEPT: = 4",
+      "option_a": "Produces free radicals [J",
+      "option_b": "Reaction takes place rapidly",
+      "option_c": "Initiated by polar solvent",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-07060aed",
@@ -626,6 +674,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0b4a59d8",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "According to atomic orbital benzene all of the following statements are correct about benzene EXCEPT:",
+      "option_a": "It shows sp*-orbital hybridization",
+      "option_b": "It is cyclic hexagonal plaffarstructure",
+      "option_c": "It has diffused or decolonized-elctron cloud",
+      "option_d": "It has 10 sigma bonds and 6 pi electrons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0bb75aa4",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -636,6 +696,42 @@
       "option_d": "Acetic acid . QA85 A pressure cooker reduces cooking time because: ETEA (2022) The boiling point of water rises insidé ne ollowing molecule hydrogen bond is not present? ETEA (2022) $7 The distillati ied’ ie Arai owen out under reduced pressure is called:- ETEA (202)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0bdd0f1b",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "During the formation of complex compound the Ligands bind with central metal ion / atom by",
+      "option_a": "Covalent bonds ! .",
+      "option_b": "Co-ordinate covalent bond",
+      "option_c": "Ionic bonds 5",
+      "option_d": "All of these ~~",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0bec5297",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Whenever the crystalline solids are broken they do so along definite planes Vay 2 JHS as: (2",
+      "option_a": "Cleavage plane",
+      "option_b": "Refractory planes i",
+      "option_c": "Sagittal planes",
+      "option_d": "Coronal planes :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0f537704",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The shape of [Co(NH3)]** complex is ) MDCAT (2018)",
+      "option_a": "Square planar -",
+      "option_b": "Tetrahedral",
+      "option_c": "Linear VI",
+      "option_d": "Octahedral",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-112a4a28",
@@ -722,6 +818,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-174e10d5",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "States of Mater III: Solids K U A",
+      "option_a": "diffusion",
+      "option_b": "compression * 6.3 Crystal Lattice",
+      "option_c": "expansion *",
+      "option_d": "motion of molecules * e. intermolecular forces * f. kinetic energy; * 6.2.1 describe the characteristics of crystalline solids, i.e. * b. melting point c. anisotropy d. cleavage plane e. crystal growth",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1829110f",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -756,6 +864,18 @@
       "option_d": "Sugars and phosphate",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1ee5145b",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "] The number of bonds in nitrogen molecule is: MDCAT (2010)",
+      "option_a": "One o and one ©",
+      "option_b": "Three o only .",
+      "option_c": "One gand two m",
+      "option_d": "Two o and one ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1f817e0c",
@@ -794,6 +914,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-22b06766",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The geometry of a molecule with 2 bonding pairs and 2 lone pairs is:",
+      "option_a": "Linear",
+      "option_b": "Trigonal planar",
+      "option_c": "V-shaped / Bent",
+      "option_d": "Tetrahedral",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2309d556",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -804,6 +936,18 @@
       "option_d": "Lattice energy + Q88 Rate=Kk[NO:|, the order of this reaction is: PMC (2021)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2430dc0f",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "° Which of the following bond is responsible for joining the amino ackltly Proteing?",
+      "option_a": "Metallic Bond",
+      "option_b": "Di sulfide bond DCAT (ant",
+      "option_c": "Peptide Bond",
+      "option_d": "lonic Bond",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-24e8088a",
@@ -818,6 +962,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2638def5",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which of the following is an example of molecular solid? SZABMU (20",
+      "option_a": "AliN2",
+      "option_b": "COs)",
+      "option_c": ".CsF )",
+      "option_d": "NaCl",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2a482767",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -828,6 +984,54 @@
       "option_d": "Lower atmospheric pressure",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2bc641d9",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "CO:and SO: both are tri-atomic molecules but heat of vaporization of SO: is greater than that of COz due to: ig i NMDCAT (2020)",
+      "option_a": "High electronegativity of: S",
+      "option_b": "Greater size of SO2",
+      "option_c": "SO: is polar and CO: is non-polar",
+      "option_d": "SOzis more acidic than CO: 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2df5f41e",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which substance have ability to conduct clectricity in solid state?",
+      "option_a": "Diamond 3",
+      "option_b": "Graphite",
+      "option_c": "NaCl",
+      "option_d": "None of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2f649d23",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Identify the pair of solids having molecular nature: SZABMU-RC (202",
+      "option_a": "C,CO2 ¢ .",
+      "option_b": "Ss, I2",
+      "option_c": "NaCl, C hs ; .",
+      "option_d": "COy, KCl 3",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2fd1eb0e",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which one of the following is the example of polar molecular solids? ETEA (207",
+      "option_a": "lee",
+      "option_b": "lodine",
+      "option_c": "Copper",
+      "option_d": "Phosphorous",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-33885f8f",
@@ -852,6 +1056,18 @@
       "option_d": "Zero + Q.112 Which of the following best describes the ionic reactions of inorganic compounds? . DUHS (2023). Not occurs",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3667f6bf",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Zigzag and regular coiling of polypeptide linkage forms",
+      "option_a": "Primary structure BL Secondary structure i C. Tertiary structure D. Quaternary structure QI2 The hydrogen bond in secondary structure of protein is present between A-OandH",
+      "option_b": "Nand H ; 1",
+      "option_c": "Cand",
+      "option_d": "FandH i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-375089f5",
@@ -926,6 +1142,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4165583d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Mark the incorrect statement uhout the type of USE THI intermolecular forces present in the indicated molecule, SCRA Option ik Molecule 5 Type of intermolecutar Bor conrend all Breed Tl eo",
+      "option_a": "HCI Debye forces",
+      "option_b": "[CHCl Dipole Dipole forces",
+      "option_c": "Halogens in London Dispersion liquid state forces",
+      "option_d": "Noble gases in London Dispersion liquid state forces",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-45c487bc",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -948,6 +1176,30 @@
       "option_d": "Tetrahedral",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-460ad702",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The factor which is not affecting bond length is: MS (20y,",
+      "option_a": "Presence of multiple bonds 4 ;",
+      "option_b": "Nature of hybridization present",
+      "option_c": "Difference in electronegativity between the two bonded atoms !",
+      "option_d": "Ionization energies of the two bonded atoms »",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4713da3a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "According to VSEPR theory, a molecule with 3 bonding pairs and 1 lone pair of electrons has what geometry?",
+      "option_a": "Trigonal planar",
+      "option_b": "Tetrahedral",
+      "option_c": "Trigonal pyramidal",
+      "option_d": "Bent",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-48d20b2f",
@@ -986,6 +1238,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4b6141f8",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "What is reason {hat the ice at 0% occupies more volume than water? MDOAT op,",
+      "option_a": "Empty spaces",
+      "option_b": "Intermolecular forces",
+      "option_c": "Jonic bond",
+      "option_d": "Debye forces (.%6 Water has maximum density at: NUMS (201% A. 44°C 8.1% C.0°C D.4°C",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4b6ab9ff",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1022,6 +1286,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4deee2f8",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "When 2 ice cubes are pressed over each other they unite to form on cube due to: 3 { (NUMS-2023)",
+      "option_a": "Dipole-dipole attraction",
+      "option_b": "Covalent attraction",
+      "option_c": "Van Der Waals forces .",
+      "option_d": "H-bonding",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4e901c3a",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1032,6 +1308,18 @@
       "option_d": "H2804",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4ecdcf77",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Maximum ionic character is exhibited by:",
+      "option_a": "NaCl",
+      "option_b": "CsF",
+      "option_c": "KCl",
+      "option_d": "HF",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4f403fef",
@@ -1178,6 +1466,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5c73e714",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The shape of NaCl according to its radius ratio is: = SZABMU-RC (20!",
+      "option_a": "Octahedral",
+      "option_b": "Body centered cubic",
+      "option_c": "Tetrahedral",
+      "option_d": "Triangular ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5ced1d1b",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "All of the following factors are jncreascs with bond energy EXCEPT.",
+      "option_a": "Electronegative difference",
+      "option_b": "Bond order",
+      "option_c": "s-character",
+      "option_d": "Number of lone pair ter ‘bond",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5d16c3f5",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1226,6 +1538,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5e76f0dc",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which type of bonding js Moline forces in liquid CCl? $I0le for intermolecylar",
+      "option_a": "Covalent bonding",
+      "option_b": "Hydrogen bonding",
+      "option_c": "Instantancous dipole — induced dipole",
+      "option_d": "Dipole — Dipole forces",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6303b43c",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "End to end overlapping of orbitals give rise to the formation of:",
+      "option_a": "Sigma bond",
+      "option_b": "Pi bond",
+      "option_c": "Metallic bond",
+      "option_d": "Co-ordinate covalent bond g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6309d212",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1248,6 +1584,30 @@
       "option_d": "None of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-65ac9fec",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The ratio of sigma to pi electrons in benzene is? UHS (2022)",
+      "option_a": "13 :",
+      "option_b": "4:1",
+      "option_c": "32)",
+      "option_d": "1:4 3",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-66cfea68",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The factor that does not controls the vapour pressure of liquid is v",
+      "option_a": "Temperature",
+      "option_b": "Surface area",
+      "option_c": "Intermolecular forces",
+      "option_d": "Nature of liquid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-68701237",
@@ -1284,6 +1644,18 @@
       "option_d": "Wat } B ios S in . . ™ . aler at 2 \" od The boiling point of a liquid is that temperature at which: . PELOTCS less than the atmospheric pressure : decomes greater than the atmospheric pressure DD. The vapour pressure of the liquid becomes equal 10 or pt Hie J sure : The strength of hydrogen bonding is: i TR —— & “ op Bo, S ACOvaichL bond B20 times less than an jonic bond 20 times more than an ionic Bond When A HINCTIY is dissolved in water. number of hydrogen bonds formed by ammonia? - 3 Al: B.2 C.4 \\ D.3 Lower alcohols are soluble in water because: . P < All of the above The strongest =] is: » (== n C Nee r e i 1 O-cf 0A7 When two ice cubes are passed over each other. they united. This is due to: Which of the following can form hydrogen bonding mong its molecules more prominently? 0 P i i All of these Hydrogen bonding is involved in: All : When water freezes at 0°C its density decreases due to? B, Cubic structure of ice . | Topie=3 71 L FR (3 camscanner | opie LIQUIDS PAST PAPER MCQ'S",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6ac248b2",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The molecular shape of a molecule Vit 0 ed 1 p . © nai electron on the central atom will bi. = Re vy ter BTEA hs)",
+      "option_a": "Trigonal planar",
+      "option_b": "Ta hedral tts 8",
+      "option_c": "Trigonal pyramidal",
+      "option_d": "Liner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6bb131e8",
@@ -1346,6 +1718,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-72490212",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "How much times the strength of Hydrogen bonding is less than covalent bond?",
+      "option_a": "5 Times",
+      "option_b": "10 Times",
+      "option_c": "15 Times \\",
+      "option_d": "20 Times",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7279f2b2",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1394,6 +1778,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-777d57f3",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "If both double and triple bonds are present, then ending given to the root is: SZABMU (2023)",
+      "option_a": "enyne",
+      "option_b": "ene i Cyne D. ane 11",
+      "option_c": "Benzene",
+      "option_d": "Ethyne ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7be642b6",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The bond angle in HS is less than H:0. It is due to: ETEA uy)",
+      "option_a": "Small size of oxygen atom",
+      "option_b": "Greater E N of oxygen atom",
+      "option_c": "Oxygen contain two lone pairs of electrons",
+      "option_d": "All of the above",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7c1cac84",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1428,6 +1836,18 @@
       "option_d": "Dipole-induced dipole : :Q.21 The attractive forces between the partial positive end of one molecule and partial negative end of other molecule are called: &, Debye forces",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7dcaa232",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Y Which of the following is isotropic property?",
+      "option_a": "Refractive index",
+      "option_b": "Coefficient of thermal expansion",
+      "option_c": "Cleavage .",
+      "option_d": "Metallic conduction 20 Whenan clement exist in more than one crystalline forms, itis known as: A. Anisotropy B. Isomorphism C. Allotropy D. Polymorphism Ql A solid may be made up of: ‘A. Atoms",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7e1a0de7",
@@ -1586,6 +2006,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8a026a14",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Hydrogen bonding is not responsible for the propertiesof ___. .",
+      "option_a": "lce",
+      "option_b": "HF",
+      "option_c": "DNA",
+      "option_d": "HCl",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8a17b65a",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1610,6 +2042,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8d403f8f",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The dipole moment of CO is zero because it is: DUH Quy,",
+      "option_a": "Angular",
+      "option_b": "Linear )",
+      "option_c": "Triatomic",
+      "option_d": "Pyramidal E. CO: is polar",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8d798c48",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1620,6 +2064,18 @@
       "option_d": ". Electron affinity",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8da720ca",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "\" A molécule which contains two lone pairs and two Bi pats of electrong Va shell of central atom, geometrical shape of molecules will be: ETEy Q vs",
+      "option_a": "Tetrahedral",
+      "option_b": "Trigonal pyramidal My)",
+      "option_c": "Angular",
+      "option_d": "Linear",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8e4deabf",
@@ -1644,6 +2100,30 @@
       "option_d": "Covalent network solid",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-912476cf",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which of following is non crystalline solid pair?",
+      "option_a": "Wood and Glass",
+      "option_b": "Glass and Glucose",
+      "option_c": "NaCl and Glucose :",
+      "option_d": "NaCl and Glass ¢",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-912d60d3",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "At higher altitude, the boiling point of water is less than 100°C, this is because of: ETEA (2019)",
+      "option_a": "Higher atmospheric pressure",
+      "option_b": "Weak hydrogen bonding",
+      "option_c": "No change in atmospheric pressure",
+      "option_d": "Lower atmospheric pressure",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-927cb77c",
@@ -1706,6 +2186,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-95f85431",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "DNA molecule is double stranded, in which two chains of DNA are twisted aroest cach other hy: MDCAT ony",
+      "option_a": "Hydrogen bonds",
+      "option_b": "Van der Waals forces",
+      "option_c": "Covalent bonds 2",
+      "option_d": "Dative bonds",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9a168e95",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1716,6 +2208,18 @@
       "option_d": "Negligible",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9bce6c43",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "When 2 ice cubes are cessed over each other they unite to form one cube du p . ’ ¢ to; J ] SZABMU on",
+      "option_a": "Dipole-dipole attraction",
+      "option_b": "Covalent attraction ly",
+      "option_c": "Van Der Waals forces",
+      "option_d": "H-bonding",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9d210aee",
@@ -1740,6 +2244,18 @@
       "option_d": "Complex hydrides o od THE : a . ti solidified",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9f30c1a6",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which of the following best describes the ionic reactions of inorganic compounds? DUHS (2023).",
+      "option_a": "Very slow",
+      "option_b": "Moderate slow, E",
+      "option_c": "Very fast L",
+      "option_d": "Not occurs",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a0185138",
@@ -1778,6 +2294,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a1e0f1d3",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Formation of ionic bond is favoured by:",
+      "option_a": "High I. E of metal",
+      "option_b": "Low lattice encriy",
+      "option_c": "Low E.A of nonmetal",
+      "option_d": "Low LE of metal",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a38f7f93",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1790,6 +2318,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a48670dc",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The S.I unit of dipole moment is:",
+      "option_a": "Debye",
+      "option_b": "pm",
+      "option_c": "mC",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a61e8898",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1800,6 +2340,42 @@
       "option_d": "Sigma bond of Cand C",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a7d6518a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which C—X bond has highest bond energy per mole?",
+      "option_a": "C-Br w",
+      "option_b": "C=F",
+      "option_c": "c-Cl .",
+      "option_d": "C-1 :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a8a7842d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "During the Sx1 reaction, the fast reaction involves: MDCy",
+      "option_a": "Breakage of covalent bond",
+      "option_b": "Transition state Tan,",
+      "option_c": "Formation of carbocation",
+      "option_d": "Attack of nucleophile",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-aa43bf4d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Mark incorrect statement about diamond which iy USE THIS allotropic form of carbon: SCRA",
+      "option_a": "It has two dimensional structure",
+      "option_b": "It shows face centered cubic structure",
+      "option_c": "It is a type of covalent solid",
+      "option_d": "It is a non-conductor",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-af75503b",
@@ -1826,6 +2402,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b180df57",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "London dispersion forces are the only force present among the:",
+      "option_a": "Molecules of water in liquid state",
+      "option_b": "Atoms of helium in gaseous state at high temperature",
+      "option_c": "Molecules of solid iodine",
+      "option_d": "Molecules of hydrogen chloride gas",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b1af109d",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1850,6 +2438,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b28191a4",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Regular coiling of polypeptide chain due to —— between NH and Cc = 0 group, is 2°-structure : i",
+      "option_a": "dipole-dipole forces :",
+      "option_b": "Hydrogen bonding",
+      "option_c": "Ion dipole forces",
+      "option_d": "Temporary interactions",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b51b85c8",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which statement describes the conversion of magnesium atoms to magnesium ions for ionic bond formation with chlorine? celins UHS (2022)",
+      "option_a": "The change is reduction, because there has been a gain of electrons",
+      "option_b": "The change is oxidation, because there has been a loss - ici i of ti",
+      "option_c": "The change is reduction, because there om ee & odie 0",
+      "option_d": "The change is oxidation, because there has UHS (2022) % Why dimer of AICIy is formed 2 A. Als electron rich : : B. Al is having lone pair deiner . [5 C. Al donates lone pair to form bridge oe : i o complete its octet D. Al forms co-ordinate bonds with chlorine t pl 211 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ba43d495",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -1872,6 +2484,18 @@
       "option_d": "Dipole-induces dipole forces",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bb2cf14b",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "States of Matter II: Liquids K U A",
+      "option_a": "diffusion *",
+      "option_b": "compression",
+      "option_c": "expansion *",
+      "option_d": "motion of molecules e. intermolecular forces f. kinetic energy; 5.2.1 explain applications of dipole-dipole forces, hydrogen bonding 5.2.2 and London forces; explain the physical properties of liquids, i.e. a. evaporation b. vapour pressure",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-bc47428c",
@@ -1908,6 +2532,30 @@
       "option_d": "London dispersion forces |",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c10e6258",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Identify the incorrect statement about giant structure of NaCl:",
+      "option_a": "It shows face centered cubic structure",
+      "option_b": "It has four formula per unit cell in the crystal lattice",
+      "option_c": "The distance between two adjacent ions of different kind in the crystal lattice is 2. 75A°",
+      "option_d": "It is nonconductor in the solid state",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c11a52d3",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which of the following intermolecular force is dominant in Nyvlon-6,6 : i",
+      "option_a": "Dipole dipole forces",
+      "option_b": "Hydrogen bonding",
+      "option_c": "Debye for",
+      "option_d": "London dispersion forces Q-3 Nylone-6,6 has call of the followings properties / uses 1 EXCEPT: \\ ) « h { A) It 1s a textile fibrg B) It has high strength & LL ¥6 re C) It has abrasion resistance ugee® ) as Cl D) It has very gow fYiF AC ADEI",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c1494f9d",
@@ -1968,6 +2616,66 @@
       "option_d": "Convection LQ Hydrolysis is the breakdown of polymers into its monomers by the addition of: (NUMS-2022) Nitrogen I Q.61 The four types of fundamental biological molecules present in protoplasm are | carbohydrates, proteins, lipids and . (ETEA-2022) Alkaloids | Q.62 The most abundant clement present in human body is 3 (ETEA-2022) Manganese : Q.63 If water has high latent heat of vaporization, how this property of water could be helpful to plants and animals? (MDCAT-2019) With the release of small amount of water vapors, a great amount of heat loss can take place I Q.64 Which property of water helps to maintain the integrity of lipid membranes? (PMC-2020) Hydrophobic exclusion i Q.65 Water acts as universal solvent because of: (PMC-2020) Cohesion and adhesion i Q.66 Human bone cells contain _______% of water. (UHE-2022) C.85 Db. 90 h | Q.67 Due to its high heat of vaporization, water plays important role in living organisms as: i (NUMS-2022) Thermal shock resistant . i",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c9163355",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Cholesterol and testosterone belong to which major class of biological molecules?",
+      "option_a": "Proteins",
+      "option_b": "Carbohydrates",
+      "option_c": "Lipids (Steroids)",
+      "option_d": "Nucleic acids 170. A chemical bond formed between two elements with a very large difference in electronegativity will be predominantly: A. Non-polar covalent B. Polar covalent C. Ionic D. Metallic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c9c12bcc",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which enzyme is used to catalyze the addition of ammonia, water or carbon dioxid to double bond",
+      "option_a": "Phospho-transferase",
+      "option_b": "Phospho-glyceromutases",
+      "option_c": "Fumarase",
+      "option_d": "Succinic thiokinase",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ca808da9",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which of the following is an example of polar molecular solid?",
+      "option_a": "Naphthalene ~",
+      "option_b": "Dry ice",
+      "option_c": "Iodine",
+      "option_d": "Sugar :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cadceab8",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The diagram shows the variation of the boiling points of hydrogen halides. BI | —— Yo ©) What explains the higher Boiling point of HF?",
+      "option_a": "The bond energy of HE ’",
+      "option_b": "In HF there 1s Hubondighetiicen HI molecules",
+      "option_c": "The electro-negativity difference between F and H is much higher than other fiahdes Al vi",
+      "option_d": "The effect of nuclear charg is much teduced in fluorine which polanzes HF molecule",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cd68d972",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "* According to Watson and Crick’s model of DNA, the DNA molecule consists of a double helix. What type of forces are responsible to keep two strands of DNA together? MDCAT (2019)",
+      "option_a": "Hydrogen bonding = -",
+      "option_b": "van der Waal’s forces",
+      "option_c": "Ionic bonding > 8",
+      "option_d": "Dipole-induces dipole forces",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-cde17b09",
@@ -2042,6 +2750,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d22f1933",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Carboxylic acids are water soluble because they: NUMS (2022",
+      "option_a": "Are more reactive",
+      "option_b": "Have low melting point",
+      "option_c": "Have hydrogen bonding",
+      "option_d": "Have high density",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d2f42fc0",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2064,6 +2784,18 @@
       "option_d": "Metallic",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d506b888",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which of the following ionic compounds has the highest value of lattice energy? ETEA (iy,",
+      "option_a": "NaF",
+      "option_b": "LiCl",
+      "option_c": "Nal",
+      "option_d": "KI",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d51aac2f",
@@ -2162,6 +2894,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d97fe74c",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The rotation of two carbon atoms joined by double bond is possible only if",
+      "option_a": "pi-Bond breaks:",
+      "option_b": "Sigma bond breaks",
+      "option_c": "pi-Bond and sigma bond break",
+      "option_d": "pi-Bond does not break",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-daac2c9a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "For formation of ionic bond, electronegatively difference should be: ; ’ NUMS (2019)",
+      "option_a": "Equal to zero",
+      "option_b": "Equal 10 0.5 y",
+      "option_c": "More then 1.7 ~",
+      "option_d": "Lessthan 1.7 :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dde999b5",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "os Lu pli (0 tas the boiling point less than a liquid (II), what can e liquids: \" ¥",
+      "option_a": "Liquid (I) has high vapour pressure than the liquid (ID)",
+      "option_b": "Liquid (I) has the weak intermolecular forces of attraction than the liquid (II)",
+      "option_c": "Liquid (I) is more volatile than the liquid (IT) 3",
+      "option_d": "All of the above : i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-de1741bd",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2246,6 +3014,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e3b34bb4",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The phenomenon in which an joni nic com than one crystalline form is called: pound shwtx annie ey",
+      "option_a": "Polymorphism C) Isomorphism",
+      "option_b": "Allotropy D) Isomerism",
+      "option_c": "Surface arca B) Temperature",
+      "option_d": "Intermolecular forces",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e3c6a1a0",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2270,6 +3050,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e55293fa",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The attractive forces between the partial positive end of one molecule and partial negative end of other molecule are called: &,",
+      "option_a": "Dipole-dipole forces",
+      "option_b": "lon dipole-dipole forces",
+      "option_c": "London dispersion forces",
+      "option_d": "Debye forces",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e6c216b4",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2280,6 +3072,30 @@
       "option_d": "Hydrophobic",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e7ccfd4a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "CO:z & SO: are two compounds. Which of the following best deseribes these two compounds? ) DUHS (2023)",
+      "option_a": "Both CO:z & SO: are linear and non-polar ;",
+      "option_b": "CO: is angular and polar SO is linear and non-polar",
+      "option_c": "CO: is linear and non-polar SQOz is angular and polar : ;",
+      "option_d": "Both CO; and SO; are angular and polar h QI25 Which of the following pair is iso-structural? BUMHS (2023) A. AICI; and CH B. BI’; and NH, : C. SnClz and BeClz D. SO; and BF; ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e89d1b00",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Ligands having two lone pair of electrons for donations to the central transition metal ions are known as ® MDCAT (2018)",
+      "option_a": "monodentate ligand .",
+      "option_b": "hexadentate ligand",
+      "option_c": "bidentate ligand",
+      "option_d": "polydentate ligand )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-e8c7b479",
@@ -2354,6 +3170,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ea8c4b6c",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Sigma bonds in alkanes are",
+      "option_a": "Very reactive",
+      "option_b": "Stable",
+      "option_c": "Inert",
+      "option_d": "Both B and C",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ec530069",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2378,6 +3206,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ee0b7e21",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "The total number of peptide bonds present in the structure shown below is:",
+      "option_a": "Cationic mechanism",
+      "option_b": "Anionic mechanism",
+      "option_c": "Radical mechanism",
+      "option_d": "Reduction mechanism",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-eecdec55",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2388,6 +3228,18 @@
       "option_d": "Metallic bond QI14 For boiling point, vapor pressure of liquid docs not depend upon ¢ ess ; SZABMU (2024) Type of bond",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-efd16eca",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "NaClis an exampleof arrangement of crystal lattice. SZABMU (202",
+      "option_a": "Monoclinic",
+      "option_b": "Octahedral f",
+      "option_c": "Tetrahedral : :",
+      "option_d": "Triangular",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f149d71d",
@@ -2426,6 +3278,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f3081cd3",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Bond length depends upon:",
+      "option_a": "Hybridization on central atom",
+      "option_b": "Nature of molecule",
+      "option_c": "Size of central atom",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f390637b",
       "subject": "Chemistry",
       "chapter": "Chemical Bonding",
@@ -2448,6 +3312,18 @@
       "option_d": "Van der Waal's Forces",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f7626c99",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Crystalline part of otherwise amorphous solids are known as: ;",
+      "option_a": "Allotrope :",
+      "option_b": "Crystallites",
+      "option_c": "Isomorph",
+      "option_d": "Polymorph",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f9434e2a",
@@ -2484,6 +3360,30 @@
       "option_d": "Metallic",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fab6ad36",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Dipole moment gives the information about:",
+      "option_a": "% ionic character",
+      "option_b": "Bond angles",
+      "option_c": "Geometry of the molecules",
+      "option_d": "All of the above",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-faf385a1",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Bond energy is expressed in: BMU (2022)",
+      "option_a": "KJ/ mol :",
+      "option_b": "Calories",
+      "option_c": "Joules i",
+      "option_d": "Volt Q:110 Which of the following is not a primary bond? . BMU (2022) A. Ionic bond B. Hydrogen bond C. Dative bond D. Covalent bond",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fcb03e5b",
@@ -2892,6 +3792,30 @@
       "option_d": "type of bond",
       "correct_answer": null,
       "source": "Question bank — practice (no printed key)"
+    },
+    {
+      "key": "usat-0087c7c4",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which one of the following is an ionic solid?",
+      "option_a": "Mg",
+      "option_b": "MgO",
+      "option_c": "SiC",
+      "option_d": "SiO 2",
+      "correct_answer": "B",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
+    },
+    {
+      "key": "usat-611f852a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "question_text": "Which one of the following s is a metallic solid ?",
+      "option_a": "Mg",
+      "option_b": "MgO",
+      "option_c": "SiC",
+      "option_d": "SiO 2",
+      "correct_answer": "A",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

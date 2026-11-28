@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 237,
+  "count": 265,
   "questions": [
     {
       "key": "acad-006141c2",
@@ -700,6 +700,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0d128075",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which one of the following alkali metals forms only normal oxide when it reac with Oz - g",
+      "option_a": "Lithium",
+      "option_b": "Sodium §",
+      "option_c": "Potassium",
+      "option_d": "Rubidium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0e96576b",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "When potassium chromate is treated with an acid, it produces? BUMHS (20%",
+      "option_a": "Water ’",
+      "option_b": "Sodium chloride",
+      "option_c": "Potassium sulphate",
+      "option_d": "Potassium dichromate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-140a50a7",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -712,6 +736,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1424f63b",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "All alkaline metals'are white in colour except ETEA (2022)",
+      "option_a": "Beryllium :",
+      "option_b": "Magnesium",
+      "option_c": "Calcium",
+      "option_d": "Strontium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1635eb66",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -722,6 +758,18 @@
       "option_d": "30cm3",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-17cd8888",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which of following not able to show allotropy?",
+      "option_a": "Fluorine",
+      "option_b": "Tin 4",
+      "option_c": "Sulphur",
+      "option_d": "C",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-187ed884",
@@ -880,6 +928,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2751d009",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "The same moles of Hz, N2 and Oz are present in 0.1 cc volume at STP. Which one f gas has greatest number of molecules: UHS (gy ’",
+      "option_a": "Nz",
+      "option_b": "H,",
+      "option_c": "0s . ~~",
+      "option_d": "Number of molecules are equal i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-27be9341",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -928,6 +988,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-316fb377",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Fuel cell is a typical galvanic cell which is based on reaction between: (Out of Syllabus) DUHS (2024)",
+      "option_a": "Hydrogen and copper",
+      "option_b": "Methane and oxygen",
+      "option_c": "Hydrogen and oxygen",
+      "option_d": "Nitrogen and oxygen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-31c79ff1",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -950,6 +1022,18 @@
       "option_d": "Copper Pyrite = I 32. Crude form of copper obtained by Bessemerization has blisters on its surface due to: Sulphur dioxide",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-36ec3f71",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Human blood maintains its pH between: (2015)",
+      "option_a": "6.50-7.00",
+      "option_b": "7.50-7.55",
+      "option_c": "720-17.25",
+      "option_d": "7.35-7.40",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3873e9dd",
@@ -1084,6 +1168,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-42dcd1ee",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "In period 2 and period 3 maximum melting point shown by elements MDCAT (2018)",
+      "option_a": "Lithium and sodium",
+      "option_b": "Carbon and silicon",
+      "option_c": "Neon and argon",
+      "option_d": "Nitrogen and phosphorous",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-430c0db2",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -1106,6 +1202,18 @@
       "option_d": "All",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-43c89ddc",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Indicate superoxide in the following: EATA (2023)",
+      "option_a": "CaO",
+      "option_b": "BaO; i",
+      "option_c": "Na,O2 ’ *",
+      "option_d": "RbO: ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-44be1732",
@@ -1144,6 +1252,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4a6968b1",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which of the following elements has the same oxidation number-in all of its known compounds? 2 . ETEA (2022)",
+      "option_a": "Beryllium",
+      "option_b": "Chlorine ;",
+      "option_c": "Nitrogen :",
+      "option_d": "Bromine : Topic-8 ~~ —— ——® CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4acbad7f",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -1166,6 +1286,18 @@
       "option_d": "Blue violet : : - 2 f: - : :",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4e149700",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "what is the “age by (v/v) of ethanol if Sem’ of l ethanol is dissolved in 45.0cm’ of water: !",
+      "option_a": "10% C) 6%",
+      "option_b": "8% Dj 24s Q:26 Silicon carbide (SiC) is an importast ceramic material It is produced by allowing and (SiO) 40 react with carbon at high temperatdre asst iowa in the reaction: SO. +3C=—->SC~260 When 0.3kg sand is reacted with exce®%f carbon. 0.1kg of SiC is produced=Whatiisthe ACTAD ERASE? A) 35%",
+      "option_c": "50°; B) 40%",
+      "option_d": "45% Q:27 All of the following terms are correctly matched with the given data EXCEPT: Options | rer if | For which |e) Pd A itis used &",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4f77cf8f",
@@ -1300,6 +1432,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5f5e9122",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which of following, configuration Is not correet neeording fo Hund’s rule? c. [17] [FIT o,f] [IVTTE]\" 0.43 ‘The ¢/m value for the canal rays is maximum for.",
+      "option_a": "Hydrogen",
+      "option_b": "Nitrogen",
+      "option_c": "Helium",
+      "option_d": "Argon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-61e905d9",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -1408,6 +1552,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6e425f1e",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "In halothan J (CFsC ICIBr) every halogen has specific function which is ineorrect about halogen:",
+      "option_a": "Fluorine atoms arc introduced in it to make it non- flammable",
+      "option_b": "The bromine atom, is introduced to increase its boiling point",
+      "option_c": "The chlorine atomiis introduced forts anesthetic action",
+      "option_d": "Fluorine atoms are introducedsimst to make it more volatile",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6f6afc9c",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -1514,6 +1670,18 @@
       "option_d": "Stomata �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-776a2793",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which of the following compound have any characteristic heat of fusion except? (Wrong) NUMS (2024",
+      "option_a": "NaCl \"",
+      "option_b": "Aluminium oxide",
+      "option_c": "Iron oxide",
+      "option_d": "Silicates .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7868031e",
@@ -1730,6 +1898,18 @@
       "option_d": "Argon",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9198f9a2",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "How many grams of CO2 can be produced by thermally decomposing 10 moles of ZnCO3? . ’ ETEA (2024)",
+      "option_a": "320 , \\",
+      "option_b": "360",
+      "option_c": "400",
+      "option_d": "440 i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-924ea94c",
@@ -1972,6 +2152,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-af18aa53",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "According to law of definite proportion, what is the mass ratio of hydrogen and oxygen in water? SET (2019)",
+      "option_a": "Hydrogen is 11.11% and oxygen is 88.89%",
+      "option_b": "Hydrogen is 10.11% and oxygen is 89.89%",
+      "option_c": "Hydrogen is 20% and oxygen is 80%",
+      "option_d": "Hydrogen is 30% and oxygen is 70%",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b1568b8f",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Electrolysis of a dilute solution of NaCl results at the anode: PMC (2021)",
+      "option_a": "Sodium :",
+      "option_b": "Chlorine",
+      "option_c": "Hydrogen",
+      "option_d": "Oxygen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b1678be4",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -2008,6 +2212,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b2f9fd40",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "All of the following statements about ozone (Oy) layer are correct EXCEPT:",
+      "option_a": "It depletes every year during Sept-Oct",
+      "option_b": "It ranges from 25-28 high in stratosphere",
+      "option_c": "Its normal amount is 350DU",
+      "option_d": "It is an allotropic form of oxygen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b4a299c9",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -2018,6 +2234,18 @@
       "option_d": "Bright sunlight",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b5d6e62c",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which of the following has the highest atomic radius in its period? UHS (2023)",
+      "option_a": "Alkaline earth metals",
+      "option_b": "Alkali metals -",
+      "option_c": "Chalcogens .",
+      "option_d": "halogens",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b86bd9ca",
@@ -2044,6 +2272,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bb4e4537",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "During the process of photosynthesis: .",
+      "option_a": "Carbon dioxide is oxidized and water is reduced",
+      "option_b": "Carbon dioxide is reduced and water is oxidized",
+      "option_c": "Both water and carbon dioxide are oxidized * :",
+      "option_d": "Both water and carbon dioxide are reduced .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bb5e20c4",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -2054,6 +2294,30 @@
       "option_d": "Magnesium",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bf814614",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Whic a not present as heteroatom in heterocyclic compounds",
+      "option_a": "Sulphur",
+      "option_b": "Nitrogen",
+      "option_c": "Oxygen",
+      "option_d": "Chlorine",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-bfc0f8aa",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Nagy + 3Hap — 2NHhw Nd SZABMU-RC (2024) How many woles of Nz required to manufacture 8 moles of NHs? -",
+      "option_a": "2.5 moles |",
+      "option_b": "4 moles",
+      "option_c": "3.5 moles i",
+      "option_d": "5 moles :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c0d9f190",
@@ -2090,6 +2354,30 @@
       "option_d": "Water /",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c437e8fa",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Light-independent reactions in photosynthesis takes wy : ”",
+      "option_a": "TE=PE Wf TE = P Exe ¢) photosystem | stromal matrix OTE <PE 3 Romi",
+      "option_b": "L2 rie d) = a) Mitochondria, accessory pigments, visible light 3 2 wager, and carbon dioxide",
+      "option_c": "q=AE-nRAT",
+      "option_d": "All of above ¢) Mitochondria, chlorophyll, visible light, water, andi87. Six blocks, each of mass ‘m’ are pushed along a oxygen frictionless surface with a force ‘P*. The force exerted by a block 1 on 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c4763a94",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "A picee of diamond embedded in a gold ring weighs 6.0 gram. How many numbers of moles of Carbon does it contain? SET (2019",
+      "option_a": "6.0 mole",
+      "option_b": "0.5 mole",
+      "option_c": "1.0 mole",
+      "option_d": "1.5 mole .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c6fa06a6",
@@ -2200,6 +2488,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d3617211",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which one of them is amphoteric in nature? > ; UHS (2023)",
+      "option_a": "Lithium oxide",
+      "option_b": "Beryllium Te",
+      "option_c": "Calcium oxide a a Ho Ee ball of molten metal, 119 A metal reacts vigorously with cold water Cin gan and ras sith yellowish moves across the surface of water giving off Hy, rs gas SZABMU (2023) golden flame. What could be the identity irr : ; A. Potassium : {",
+      "option_d": "Calcium § Topic = fs 5 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d553f7b9",
       "subject": "Chemistry",
       "chapter": "s and p Block Elements",
@@ -2222,6 +2522,18 @@
       "option_d": "Castner-Kellner’s process ~~ >— 44. The substance used for sterilization of water is; CL Gypsum IN wn 45. Sodium amalgam is an alloy of: | JE | Sodium and Silver ee Lud ' . po = T 46. Solvay's process is used for the manufacture of: =: Sodium Carbonate EE",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d6c11c8e",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "In graphite the carbon atoms are arranged in which of the following structure? UHS (un",
+      "option_a": "Rhombic ETS ~",
+      "option_b": "Hexagonal /",
+      "option_c": "Tetragonal",
+      "option_d": "Trigonal",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d837348d",
@@ -2258,6 +2570,18 @@
       "option_d": "Oxygen",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-dbe89391",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Consider the reaction below, if 5 moles each of hydrogen and oxygen are reacted form water, the reaction reveals: ETEA (2X) 2H, +0, —>2H,0 ;",
+      "option_a": "Hz is excess reagent 9]",
+      "option_b": "03 is limiting regent 3",
+      "option_c": "Ha is limiting reagent :",
+      "option_d": "Reaction has no limiting reagent",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ded0b887",
@@ -2330,6 +2654,18 @@
       "option_d": "All potassium ions rush in all sodium ion rush out simultaneously)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e6045a53",
+      "subject": "Chemistry",
+      "chapter": "s and p Block Elements",
+      "question_text": "Which of the following methods is used to prepare ethyne oa the industrial scale:",
+      "option_a": "De-hydrobaiogenzvon of vic-dihalides",
+      "option_b": "De-halogenanon of tetrahalides",
+      "option_c": "Electrolys's of aqueous solution of potassium salt of unsaturated dicarboxylic acids",
+      "option_d": "Reaction of calcium carbide with water",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-e870ba1f",

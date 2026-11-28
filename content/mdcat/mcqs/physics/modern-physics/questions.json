@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 67,
+  "count": 82,
   "questions": [
     {
       "key": "acad-06038b33",
@@ -279,6 +279,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0171e34b",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "What will happen in a time of 7 hours, if a radioactive substance has an average life 7 hours? a",
+      "option_a": "Half of the active nuclei decay es]",
+      "option_b": "Less than half of the active nuclei dec a ©",
+      "option_c": "More than half of the active nuclei decay",
+      "option_d": "All active nuclei decay © Topic ~ 13 * 3 3 1 sd CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-027e4ea6",
       "subject": "Physics",
       "chapter": "Modern Physics",
@@ -327,6 +339,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-157973bd",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "A certain radioactive nuclide of mass number ‘x’ decay by Gav at GE {03 ide ¢ «, whi wing correctly relates x anc - E second nuclide of mass number ‘t’, which of the following y (MCAT 2015) Ax=t-4 > 3 : B.X73 St jo Cx=t+4 © Ca ke : 6 : z atl ol les and four © 9% During the decay of radioactive sotopes LX to a stable isotope, six & Se pu 4 B-particles arc emitted, what is the atomic number ‘2’ and mass Mi (MCAT 2015) BE isotopes: : Be",
+      "option_a": "2=70,A=220",
+      "option_b": "z=82A-212 Lo Ka",
+      "option_c": "Z=78,A=212 -",
+      "option_d": "Z=82%A=2 (MCAT 2016) fe 0 Wavelength of y-rays is: X-rays Bo A. Equal to the X-rays : B. Shorter on e ; C. Longer than X-rays D. Broader (HY 743 BET a % Sars e i 3 CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-199f8623",
       "subject": "Physics",
       "chapter": "Modern Physics",
@@ -337,6 +361,30 @@
       "option_d": "Involves the lowest possible quantum number n",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1c85a69b",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "A sample decays to 1/8th of its original amount in 30 days. What is its half-life?",
+      "option_a": "5 days",
+      "option_b": "10 days",
+      "option_c": "7.5 days",
+      "option_d": "15 days",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1ca3e047",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "A 32g radioactivé element decays and remains 2g after 60 days. What 1S “uns i “radioactive element: : : ny ; Be }",
+      "option_a": "2 days .",
+      "option_b": "6 days Ey",
+      "option_c": "10 days",
+      "option_d": "15 days (UBS le",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1e12db03",
@@ -363,6 +411,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1f0d3576",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "What is the half-time of a radioactive sample (in minutes), if its mean life is 200 s? Bae",
+      "option_a": "0.69 min",
+      "option_b": "2 min ’ ve",
+      "option_c": "2.57 min",
+      "option_d": "2.31 min ofa]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-256f8fc9",
       "subject": "Physics",
       "chapter": "Modern Physics",
@@ -385,6 +445,18 @@
       "option_d": "Beta Ans: b -- gamma rays.",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-32d73ea4",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "Cobalt-57 is radioactive, emitting B particles. The half-life for this is 270 days. If 100 mg of a _ this is kept in an open container, the mass of Cobalt-57 after 540 days will be: { wre 50 aca ox",
+      "option_a": "50 m| 3 dh Base my) C.25m, D. Zero i 4 is NV; s 8 ; ’ ©",
+      "option_b": "91/144",
+      "option_c": "91/143",
+      "option_d": "90/143 ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4717ff66",
@@ -421,6 +493,30 @@
       "option_d": "Tomography",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5827ef15",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "One eighth of the initial mass of a certain radioactive isotope remains un-decayed after one hour. The half-life of the isotope in minutes is:",
+      "option_a": "8",
+      "option_b": "30",
+      "option_c": "20",
+      "option_d": "45 172. Radioactive decay obeys which one of the following laws? A. N = N0e^(t) B. N = N0e^(t/2) C. N = N0e^(-t) D. N0 = N(1+e^(t)) 173. What fraction of the original sample will be left after 21.5 years, if Cobalt-50 is a radioactive element with a half-life of 4.3 years? A. 1/32 B. 1/8 C. 1/16",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6958e0b1",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "° Carbon-14 and Carbon-12 are isotopes because they have the same number of: S",
+      "option_a": "Protons",
+      "option_b": "Neutrons 1",
+      "option_c": "Electrons",
+      "option_d": "Nucleons oe",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6b20d4bc",
@@ -471,6 +567,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8232141a",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "~~ Which type of radiation has the highest penetrating power? Ju",
+      "option_a": "Alpha",
+      "option_b": "Beta 5",
+      "option_c": "Gamma",
+      "option_d": "Neutron i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-85726672",
       "subject": "Physics",
       "chapter": "Modern Physics",
@@ -495,6 +603,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8e1147c3",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "The radioactivity of a certain radioactive element drops to SH of its initial value in 30 second. 8 5 Ee 64 i Its half-life is: ¢ [4",
+      "option_a": "2 second",
+      "option_b": "5second",
+      "option_c": "4 second",
+      "option_d": "6 second",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9466b437",
       "subject": "Physics",
       "chapter": "Modern Physics",
@@ -505,6 +625,42 @@
       "option_d": "'Z' decreases by 8 and �A� decreases by 4",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a2d9daef",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "Radon Rn decays by .-and B-emission to bismuth Zi*Bi For the decay of each nucleus ¢ of radon. How many c.—and — particles are emitted? i ) o-particles | B-particles x",
+      "option_a": "Et [ fi",
+      "option_b": "wv | 1 f : 2 Cf 1] 2 IY: { D. 2 - + 2 Re ‘Q35 A radioactive nucleus undergoes a2 series of decay according to the os i A—A —2 5A ZA TA If the mass number and atomic number of A are i 3 and 72 respectively, then what are these number for As. i A. 172 and 69 B. 176 and 69 i",
+      "option_c": "174and70",
+      "option_d": "176and 70 Sg",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a426f408",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "An atom emits some radiation such that daughter nucleus is isotope of parent nucleus, (hy : emitted radiation is: 5 Aa B.y C.p : Do locand 23 QS55 In radioactivity B particles originate from: A",
+      "option_a": "K-shell electron",
+      "option_b": "The decay of neutron",
+      "option_c": "Preexisting electron in nucleus",
+      "option_d": "The decay of proton",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b256d128",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "The decay constant of a radioactive element is 0.01 per second. Its half-life periodis Af",
+      "option_a": "0.693 sec 4",
+      "option_b": "6.93 sec un",
+      "option_c": "69.3 sec Beaihs",
+      "option_d": "693 sce &",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b3f61340",
@@ -541,6 +697,18 @@
       "option_d": "Hard X-ray",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ccb8f310",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "A certain radioactive mass decays from 64 gm to 2 gm in 20 days. What is its yp. E life? 7",
+      "option_a": "5 days",
+      "option_b": "4 days e",
+      "option_c": "3 days %",
+      "option_d": "5 days ol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ce126185",
@@ -589,6 +757,18 @@
       "option_d": "3 order reaction The rate constant ‘Kk’ is 0.693 min\", The half-life for the 1\" order reaction will be: 16): . MDCAT (20 4 min . 17",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f8cbe9c7",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "question_text": "What fraction of the original sample will be left after 21.5 years, if Cobalt-50 is a radioactive element with a half-life of 4.3 years?",
+      "option_a": "1/32",
+      "option_b": "1/8",
+      "option_c": "1/16",
+      "option_d": "1/4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fa10cab0",

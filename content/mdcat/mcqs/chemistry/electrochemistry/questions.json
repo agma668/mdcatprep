@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 79,
+  "count": 103,
   "questions": [
     {
       "key": "acad-0ec84ffc",
@@ -338,6 +338,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-22bd1540",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "When zinc electrode is coupled with copper electrode in a galvanic cell; ETEA (2019)",
+      "option_a": "Reduction takes place at zinc electrode",
+      "option_b": "Oxidation takes place at copper electrode",
+      "option_c": "Reduction takes place at copper electrode",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-23e5a357",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -360,6 +372,30 @@
       "option_d": "All of these fa 68. Formation of vegetable ghee from vegetable oil is an example of . os All of these Vp yeros |, ER S—- Ss 69. Ethylene can be hydrogenated to \"under pressure at about 300°C, when double bond is ¢hanged to single compounds. ! - None of these : es oO 70. Hydrogen reacts with halogens to give . . IE All of these le",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-253ef9be",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Which one the following is NOT an example of electrochemical cell? Out of syllabus SZABMU (2024",
+      "option_a": "Electrolytic cell -",
+      "option_b": "Photovoltaic cell",
+      "option_c": "Solar cell :",
+      "option_d": "Voltic cell",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-25939881",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "The standard electrode potential of hydrogen is arbitrarily taken at 298k is : MDCAT (2018) - _",
+      "option_a": "1.00 volt",
+      "option_b": "0.10 volt",
+      "option_c": "0.00 volt",
+      "option_d": "10.0 volt 3 I",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-269a8660",
@@ -386,6 +422,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2c3b5770",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Potential of standard hydrogen electrode (SHE) is arbitrarily taken as: ; NUMS (2022)",
+      "option_a": "10 -",
+      "option_b": "-l :",
+      "option_c": "+1",
+      "option_d": "Zero",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2cca61d2",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -408,6 +456,30 @@
       "option_d": "Act as an electrode",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2e55e0a9",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Stronger is the oxidizing agent, stronger is the: - ’ NUMS (2019) 8 .",
+      "option_a": "emf of cell ; .",
+      "option_b": "Oxidation potential ;",
+      "option_c": "Reduction potential ~~ °",
+      "option_d": "Redox potential",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2f08b369",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Inthe following cell representation: 2 pid , za [Et (IDCs, (IMC The line in the representation shows",
+      "option_a": "Salt bridge",
+      "option_b": "Molar concentration",
+      "option_c": "Phase boundary",
+      "option_d": "Both A and 13",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-37410bb8",
@@ -434,6 +506,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3c2d0771",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "A modified form of galvanometer used to meag,, resistance istermedas Te thy",
+      "option_a": "ammeter",
+      "option_b": "ohmmeter",
+      "option_c": "voltmeter",
+      "option_d": "Wheatstone bridge",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3d322082",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Which step is irrelevant with respect {0 balancing of redox equations by oxidatioy number method? \\ i UHS (204)",
+      "option_a": "Split the reaction into two half reactions .",
+      "option_b": "Assign oxidation number to all the atoms involved in the equation",
+      "option_c": "Identify the element undergoing a change in oxidation number",
+      "option_d": "Equalize the number of electrons lost and gained",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3f3f3d26",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -446,6 +542,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-43c77d3d",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "In an electrochemical series, elements are arranged on the basis of: MDCAT (2010)",
+      "option_a": "pH scale",
+      "option_b": "pKa scale",
+      "option_c": "pOH scale Di Hydrogen scale 0.58 The E° value of standard copper half-cell is +0.34V, measured when it is connected with SHE i.c. Standard hydrogen electrode. In this case the half reaction taking : place at SHE is: MDCAT (2017) A 2H, +20 —H, 0 B. Hy 22H, +2¢ C. 2H; +2e\"— 2H",
+      "option_d": "Hy ——2H +2¢7",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-44201af3",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -456,6 +564,18 @@
       "option_d": "All are correct",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-46604b40",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "An element with a standard reduction potential lower (more negative) than that of hydrogen is:",
+      "option_a": "Placed above hydrogen in the electrochemical series",
+      "option_b": "A weaker reducing agent than hydrogen",
+      "option_c": "Unable to displace hydrogen from dilute acids",
+      "option_d": "Placed below hydrogen in the electrochemical series",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-482698b0",
@@ -518,6 +638,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5a97de3e",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Which is incorrect about standard electrode potential? ;",
+      "option_a": "Itis the difference of potential of a cell, consisting of particular electrode and the SHI",
+      "option_b": "The potential set up, when an electrode is in contact with one molar solution of its ions at standard conditions",
+      "option_c": "The electrode potential of a single electrode can be measured directly",
+      "option_d": "Both A and B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5d46d488",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -528,6 +660,30 @@
       "option_d": "Electrolyte surface",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6079c455",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "The reaction which is responsible for the production of electricity in the voltaic cells: MDCAT (2010)",
+      "option_a": "Hydrolysis",
+      "option_b": "Oxidation",
+      "option_c": "Reduction",
+      "option_d": "Redox d",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-63e96a86",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Identify incorrect statement about standard hydrogen electrode:",
+      "option_a": "It is used as a reference electrode",
+      "option_b": "Its E°q is zero or less than zero",
+      "option_c": "When it is connected (9zinc electrode in a galvanic cell, it act as cathode.",
+      "option_d": "When it is connected to Cu electrode in a galvanic cell, it act as anode",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-64809290",
@@ -576,6 +732,18 @@
       "option_d": "Vanadium",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-760cc37b",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "In electrochemical series, what is the electrode potential of all metals above Hydrogen? ) Duns Quy",
+      "option_a": "Zero",
+      "option_b": "Negative J",
+      "option_c": "Positive",
+      "option_d": "Greater than zero",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7a631d1c",
@@ -650,6 +818,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9bd78101",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "All of the following statemenss-about (oxidation) state is / are correct EXCEPT:",
+      "option_a": "It is appardh( diarec/Brizh dom a= RAH goad",
+      "option_b": "Its value is either zero, positive or néydlive \\",
+      "option_c": "It can be vanable V",
+      "option_d": "Xenon (Xe) can show maximum oxidation state +6",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9ef0158d",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "In voltaic cell a salt bridge is used in order to: MDCAT (2011)",
+      "option_a": "Pass the electric current",
+      "option_b": "Prevent the flow of ions",
+      "option_c": "Mix solutions of two half cells",
+      "option_d": "Allow movement of ions between two cells",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9fe5f6aa",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -660,6 +852,18 @@
       "option_d": "The reaction quotient",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a12e726f",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Al/AIY Zn? / Zn galvanic cell, the anode is:",
+      "option_a": "Al",
+      "option_b": "Zn g",
+      "option_c": "Ha",
+      "option_d": "KCI",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a17b45ac",
@@ -674,6 +878,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a341a43b",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Zn rod acts as cathode when coupled with magnesium clectrode. This is because the reduction potential of: ¢ NUMS (2024)",
+      "option_a": "Zn>Mg",
+      "option_b": "Fe is precipitated out",
+      "option_c": "Cu and Fe both dissolve",
+      "option_d": "No reaction taken place",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a45ed0f4",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -684,6 +900,18 @@
       "option_d": "Both B and C",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a5b2f627",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "When aqueous solution of NaClis electrolyzeds BUMHS (ny",
+      "option_a": "Cla is evolved at the cathode -",
+      "option_b": "Hais evolved at cathode )",
+      "option_c": "Nas deposited at the cathode",
+      "option_d": "Na appears at the anode",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-aa3f6aea",
@@ -698,6 +926,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b67e5572",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Identify the clement that has maximum oxidation states: MDCAT (2017)",
+      "option_a": "Zinc",
+      "option_b": "Vanadium",
+      "option_c": "Chromium",
+      "option_d": "Manganese )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b9f30340",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -708,6 +948,18 @@
       "option_d": "Negative charges",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c0c96009",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "al oxidation reactions, atoms of an element in a chemical species lose electrons and increases there: MDCAT (2011)",
+      "option_a": "Oxidation states",
+      "option_b": "Reduction states",
+      "option_c": "Electrode |",
+      "option_d": "Negative charges",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c4d003df",
@@ -782,6 +1034,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d84474cf",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "pe 2 \"p sodium chloride jy electrolyzed; CO . . D, Na 29 For the purification of copper, impure copper is made the",
+      "option_a": "Cathode",
+      "option_b": "Solution ~~",
+      "option_c": "Anode",
+      "option_d": "Both A & 1",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-db8a7abe",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -842,6 +1106,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f4672796",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "Y The potential set up when an electrode is in contact with us IM solution of its own fons at 298 K is known ay : standard electrode potential (or standard reduction potential denoted by E°). All of the following statements about standard electrode Potential are correct except:",
+      "option_a": "Smaller is the E®eq , greater is the reducing power of a metal",
+      "option_b": "Eu of Li* is minimum (-3.04V)",
+      "option_c": "Greater is the Eq » greater is the oxidizing power of a non-metal",
+      "option_d": "4 of C1; is maximum (+2.87V)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f5836c82",
       "subject": "Chemistry",
       "chapter": "Electrochemistry",
@@ -876,6 +1152,18 @@
       "option_d": "Loss of cell mediated immunity",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fe779051",
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "question_text": "The synthesis of ATP in photosynthesis and respiration is essentially an oxidation- reduction process involving removal of energy from:",
+      "option_a": "Oxygen C. Phytochrome :",
+      "option_b": "Cytochrome D Electrons (Q.8 Whether oxygen is available or not, most cell use as energy resource. A Protems",
+      "option_c": "Glucose BB. Glycogen",
+      "option_d": "Body tats",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-4d5a29b1",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:25:17.007Z",
+  "generated_at": "2026-11-28T20:08:20.036Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -22,15 +22,15 @@
   "totals": {
     "questions": 17329,
     "medical_questions": 16647,
-    "medical_chaptered": 7149,
-    "medical_unfiled": 6835,
+    "medical_chaptered": 9536,
+    "medical_unfiled": 4448,
     "medical_past_paper_sets": 2663,
     "other_bank_questions": 682,
     "flashcards": 343,
     "flashcard_decks": 13,
     "notes_units": 52,
     "files": 165,
-    "bytes": 9076872
+    "bytes": 9190144
   },
   "banks": [
     {
@@ -196,12 +196,12 @@
         {
           "chapter": "Inheritance",
           "slug": "inheritance",
-          "questions": 439
+          "questions": 793
         },
         {
           "chapter": "Reproduction",
           "slug": "reproduction",
-          "questions": 196
+          "questions": 240
         },
         {
           "chapter": "Respiration",
@@ -211,37 +211,37 @@
         {
           "chapter": "Cell Biology",
           "slug": "cell-biology",
-          "questions": 507
+          "questions": 825
         },
         {
           "chapter": "Biological Molecules",
           "slug": "biological-molecules",
-          "questions": 627
-        },
-        {
-          "chapter": "Bioenergetics",
-          "slug": "bioenergetics",
-          "questions": 217
+          "questions": 1042
         },
         {
           "chapter": "Coordination and Control",
           "slug": "coordination-and-control",
-          "questions": 381
+          "questions": 591
         },
         {
-          "chapter": "Homeostasis",
-          "slug": "homeostasis",
-          "questions": 220
+          "chapter": "Bioenergetics",
+          "slug": "bioenergetics",
+          "questions": 324
         },
         {
           "chapter": "Support and Movement",
           "slug": "support-and-movement",
-          "questions": 170
+          "questions": 256
+        },
+        {
+          "chapter": "Homeostasis",
+          "slug": "homeostasis",
+          "questions": 294
         },
         {
           "chapter": "Ecology",
           "slug": "ecology",
-          "questions": 181
+          "questions": 242
         }
       ]
     },
@@ -266,12 +266,12 @@
         {
           "chapter": "Atomic Structure",
           "slug": "atomic-structure",
-          "questions": 250
+          "questions": 308
         },
         {
           "chapter": "Chemical Equilibrium",
           "slug": "chemical-equilibrium",
-          "questions": 131
+          "questions": 141
         },
         {
           "chapter": "Hydrocarbons",
@@ -286,37 +286,37 @@
         {
           "chapter": "Basic Concepts",
           "slug": "basic-concepts",
-          "questions": 237
+          "questions": 292
         },
         {
           "chapter": "Chemical Bonding",
           "slug": "chemical-bonding",
-          "questions": 240
+          "questions": 317
         },
         {
           "chapter": "Chemical Energetics",
           "slug": "chemical-energetics",
-          "questions": 84
+          "questions": 102
         },
         {
           "chapter": "Acids, Bases and Salts",
           "slug": "acids-bases-and-salts",
-          "questions": 167
+          "questions": 195
         },
         {
           "chapter": "s and p Block Elements",
           "slug": "s-and-p-block-elements",
-          "questions": 237
+          "questions": 265
         },
         {
           "chapter": "Organic Chemistry",
           "slug": "organic-chemistry",
-          "questions": 289
+          "questions": 448
         },
         {
           "chapter": "Electrochemistry",
           "slug": "electrochemistry",
-          "questions": 79
+          "questions": 103
         }
       ]
     },
@@ -336,7 +336,7 @@
         {
           "chapter": "Force And Motion",
           "slug": "force-and-motion",
-          "questions": 313
+          "questions": 365
         },
         {
           "chapter": "Rotational And Circular Motion",
@@ -346,70 +346,70 @@
         {
           "chapter": "Waves",
           "slug": "waves",
-          "questions": 219
+          "questions": 249
         },
         {
           "chapter": "Work And Energy",
           "slug": "work-and-energy",
-          "questions": 228
+          "questions": 241
         },
         {
           "chapter": "Measurements",
           "slug": "measurements",
-          "questions": 51
+          "questions": 52
         },
         {
           "chapter": "Dynamics",
           "slug": "dynamics",
-          "questions": 107
+          "questions": 112
         },
         {
           "chapter": "Heat and Thermodynamics",
           "slug": "heat-and-thermodynamics",
-          "questions": 123
+          "questions": 156
         },
         {
           "chapter": "Light and Optics",
           "slug": "light-and-optics",
-          "questions": 37
+          "questions": 42
         },
         {
           "chapter": "Modern Physics",
           "slug": "modern-physics",
-          "questions": 67
+          "questions": 82
         },
         {
           "chapter": "Electricity and Magnetism",
           "slug": "electricity-and-magnetism",
-          "questions": 165
+          "questions": 270
         },
         {
           "chapter": "Fluid Dynamics",
           "slug": "fluid-dynamics",
-          "questions": 83
+          "questions": 85
         }
       ]
     }
   },
   "unfiled": {
     "Biology": {
-      "questions": 4006,
+      "questions": 2337,
       "buckets": {
-        "Mixed Bank": 3928,
+        "Mixed Bank": 2259,
         "unlabelled mock set (source label withheld: coaching brand)": 78
       }
     },
     "Chemistry": {
-      "questions": 1135,
+      "questions": 678,
       "buckets": {
-        "Mixed Bank": 1135
+        "Mixed Bank": 678
       }
     },
     "Physics": {
-      "questions": 1195,
+      "questions": 934,
       "buckets": {
         "500 MOST POWERFUL MCQS FOR MDCAT 2026 with key.p": 188,
-        "Mixed Bank": 1007
+        "Mixed Bank": 746
       }
     },
     "English": {

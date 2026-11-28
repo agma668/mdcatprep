@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 84,
+  "count": 102,
   "questions": [
     {
       "key": "acad-1434a900",
@@ -122,6 +122,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0ab1dbb2",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "The given diagram shows the enthalpy changes during a chemical reaction: MDCAT (2019) Reactants 3 mn, ) Increasing ) | & . d E Enthalpy ” p= « Products * This diagram represents: ) . :",
+      "option_a": "An endothermic reaction",
+      "option_b": "An exothermic reaction",
+      "option_c": "A non-spontaneous process",
+      "option_d": "An isothermic process",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0abe41d5",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -132,6 +144,18 @@
       "option_d": "The reaction has zero order",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0d3a875f",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "The maximam amount of energy required for an effective collision’ is called activation energy. Which of the followizg statements is incorrect about Ea? Ez=Actvatea eaeswy Kaspecific rate constant",
+      "option_a": "Ez of exochermuc rea#on in the forward reaction is less Bea Ss Ws LES WA So",
+      "option_b": "Ez of endothermic reaction in the forward direction is rezer than that of reverse reaction",
+      "option_c": "Ea &rectly proportional tok 4",
+      "option_d": "Ez 1s dependent of temperature",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-111c5175",
@@ -170,6 +194,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1c41dda7",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "Which one of the f: lowing statements Is correct about a reaction for which the ¢ juilibrinm constant is independent of temperature?",
+      "option_a": "The activation energies [or-both forward and reverse reactions are zero",
+      "option_b": "The enthalpy change is zero",
+      "option_c": "Its rate constants donot vary With teeiper ature",
+      "option_d": "There are cqual numbers Gnade of reactants and products s = Ng EiVe",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1e35357b",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -182,6 +218,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1f4bb362",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "What is the measure of activation energy is an endothermic reaction ) =A Ian, i ine /ard reaction is less than that of forward reaction",
+      "option_a": "The energy of activation of backward rea Ar.",
+      "option_b": "The energy of activation of forward-backward reaction w s: ta amare",
+      "option_c": "The energy of activation of backward reaction is more than t \": boi event caction i",
+      "option_d": "The energy of activation of forward reagtion is he nid ok ay TT e uni tant is the same as that of the rate > n in:",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-21c82868",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -192,6 +240,18 @@
       "option_d": "No Ea 5 a",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-23526338",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "The sign of heat “q” is positive for a system when? BMy (any 3",
+      "option_a": "The temperature of system drops",
+      "option_b": "\"Heat flows from surrounding to system",
+      "option_c": "Heat flows from system to surrounding",
+      "option_d": "No flow of heat between system © surrounding",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-237a2558",
@@ -266,6 +326,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3d3b3762",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "As compared to exothermic reaction, formation of activated complex in endothermic reaction requires: ETEA (2023) ¢",
+      "option_a": "Greater Ea",
+      "option_b": "Smaller Ea i",
+      "option_c": "Equal Ea",
+      "option_d": "No Ea 5 a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4241e726",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "Ha —H, 8H= 218K Jmol” In this reaction AHwill be called: . MDCAT (201)",
+      "option_a": "Enthalpy of atomization",
+      "option_b": "Enthalpy of formation",
+      "option_c": "Enthalpy of decomposition",
+      "option_d": "Enthalpy of the dissociation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4534fbb2",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -288,6 +372,18 @@
       "option_d": "lle-Chateliar’s principle",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-45fed928",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "At constant volume, the heat supplied to a system is always equal to its __________.",
+      "option_a": "bond energy",
+      "option_b": "enthalpy change",
+      "option_c": "heat of sublimation",
+      "option_d": "internal energy change MDCAT-2024-SZABMU-BLUE 25",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-461fbb87",
@@ -362,6 +458,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-52fe440d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "Addition of second electron to a uni-negative ion always 4 PMC (2021)",
+      "option_a": "An endothermic process",
+      "option_b": "An exothermic process",
+      "option_c": "Neutral process +",
+      "option_d": "Energy wasted",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5412e281",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -422,6 +530,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-623d059d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "Which one is the assumption of collision theory of reaction rate: 7 L",
+      "option_a": "During a chemical reaction the particles must collide g",
+      "option_b": "Reaction between the colliding particles can only take place if upon collision they possess the activation energy . :",
+      "option_c": "Only those collisions are effective which take place in proper orientation ; 3",
+      "option_d": "All statements are correct j= ph. ; 3 If the energy of the activated complex lies close to energy of reactants, it means that reaction is: ; A Slow : : B. Exothermic pic 7 : 123 ; E ‘ CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-641d7aa7",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -432,6 +552,30 @@
       "option_d": "3 ; : is 693: Fai des DUHS (2024) The decomposition of HzO is inhibited by: . Preps DUHS (2024) Isolated system 0 CamScanner DP namo | An example of an endothermic reaction is: 5 DUS (ogy | Oxidation of sulfur gases",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6ccb0c1a",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "The change in enthalpy for the reaction: BMU (20) NaOH, + HNO, NaNO, + H:00) oo",
+      "option_a": "Heat of combustion",
+      "option_b": "Heat neutralization",
+      "option_c": "Heat of decomposition",
+      "option_d": "Heat of formation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-723ab2a2",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "For a reversible reaction at chemical equilibrium, the value of Gibbs free energy change (G) is:",
+      "option_a": "Positive",
+      "option_b": "Negative",
+      "option_c": "Zero",
+      "option_d": "Infinity",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-728db124",
@@ -494,6 +638,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-78109977",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "At constant volume, the heat supplied to a system is always equal toits SZABMU (2024)",
+      "option_a": "Bond energy",
+      "option_b": "Enthalpy change .",
+      "option_c": "Heat of sublimation",
+      "option_d": "Internal energy change",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-79abecb4",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -552,6 +708,18 @@
       "option_d": "Surrounding to surrounding",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8b55a75d",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "Select the exothermic reaction from the following processes: (Deleted) SZABMU-RC (202)",
+      "option_a": "Burning of coal",
+      "option_b": "Melting of ice",
+      "option_c": "Freezing of water",
+      "option_d": "condensation of water",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8ea33461",
@@ -686,6 +854,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b5e6b353",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "All of the following are characteristics features of catalyst EXCEPT:",
+      "option_a": "It speeds up a chemical reaction",
+      "option_b": "It is used in smaller amount DEM Y",
+      "option_c": "It can initiate a chemical reaction ~~",
+      "option_d": "Enthalpy change of a catalyzed and uncata lyzed reaction is not same",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bb574663",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -722,6 +902,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bf0d727e",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "One of the best applications of Hess's law to calculate the lattice energy of ionic compound is:",
+      "option_a": "Measurement of enthalpy change in a calorimeter",
+      "option_b": "Studying of first law of thermodynamics i",
+      "option_c": "Born-Haber cycle",
+      "option_d": "Measurement of a heat of formation of a compound",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c19c8989",
       "subject": "Chemistry",
       "chapter": "Chemical Energetics",
@@ -732,6 +924,18 @@
       "option_d": "Zero i",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c3d59d9e",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "For an endothermic reaction A——B, an activation energy of forward reaction is 15 keal mol! and enthalpy change of reaction is 5 keal mol. The activation energy for reverse reaction B——— A is: “ MAN £4",
+      "option_a": "10 kcal mol”!",
+      "option_b": "20 kcal mol”! ’",
+      "option_c": "15 kcal mol”! :",
+      "option_d": "Zero i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c92daf8d",
@@ -852,6 +1056,18 @@
       "option_d": "Conversion of graphite to diamond",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e85b90a6",
+      "subject": "Chemistry",
+      "chapter": "Chemical Energetics",
+      "question_text": "Which enthalpy change is relevant in the following process? MDCAT (2019) Na, — Na, AH = +108kJmol! i",
+      "option_a": "Enthalpy of fusion : -",
+      "option_b": "Enthalpy of vaporization",
+      "option_c": "Enthalpy of atomization _",
+      "option_d": "Enthalpy of formation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f05e5a25",

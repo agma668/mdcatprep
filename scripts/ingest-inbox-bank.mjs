@@ -12,11 +12,15 @@
 //     label is the founder's own file name for the set, which is exactly how the existing bank
 //     already treats those sets.
 //   * No academy or university name appears in a row (the parser strips them).
+//   * A row from a mixed compilation that printed no chapter keeps the bucket unless its own wording
+//     supports one syllabus chapter past the measured floor; then its source label says the chapter
+//     was placed from the question text. A placement is our reading, never presented as the paper's.
 //
 // usage: node scripts/ingest-inbox-bank.mjs
 
 import fs from 'fs';
 import path from 'path';
+import { chapterPlacer } from './lib/chapter-placer.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const IN = path.join(ROOT, 'data/MCQS_INBOX/parsed/questions.json');
@@ -65,12 +69,23 @@ function tidyLabel(chapter) {
   return (out.join(' · ') || 'Collection').slice(0, 48);
 }
 
+// A file name that said nothing about its set left the row in a bucket, and the pages hid it rather
+// than present the bucket as a chapter. When the question's own wording supports one syllabus chapter
+// past CHAPTER_FLOOR, that chapter is written and the row's source label says the placement is ours
+// (scripts/lib/chapter-placer.mjs documents and measures it).
+const placer = chapterPlacer();
+const PLACED_NOTE = ' · chapter placed from the question text';
+let placedRows = 0;
 for (const r of rows) {
   if (!r.source || r.publishable === undefined) continue;
   const label = tidyLabel(r.chapter);
   // A file name that says nothing about the set ("Biologgy", "DOC · 20260917 · WA0021") is filed as
   // a mixed bank rather than shown to a student as if it were a named paper.
-  r.chapter = /^(?:biolog\w*|chem\w*|physic\w*|DOC\b|WA\d{4})/i.test(label) ? 'Mixed Bank' : label;
+  r.setLabel = /^(?:biolog\w*|chem\w*|physic\w*|DOC\b|WA\d{4})/i.test(label) ? 'Mixed Bank' : label;
+  const placed = r.setLabel === 'Mixed Bank' ? placer.place(r) : null;
+  if (placed) placedRows += 1;
+  r.chapter = placed ? placed.chapter : r.setLabel;
+  r.placed = Boolean(placed);
 }
 
 // Every parsed row is published: a row without a printed key is shown practice-only and is never
@@ -86,13 +101,17 @@ for (const r of publishable) {
   if (seen.has(id)) continue;
   seen.add(id);
   const yearNote = /^Past Paper (\d{4})$/.exec(r.chapter);
-  const source = yearNote
-    ? `Founder bank — MDCAT past paper set, ${yearNote[1]}`
-    : r.chapter === 'Mixed Bank'
-      ? 'Founder bank — mixed past-paper compilation'
-      : /mdcat|hec|nums|past|paper|test|mock|bumhs|usat|entry/i.test(r.chapter)
-        ? `Founder bank — ${r.chapter}`
-        : 'Founder bank — subject worksheet';
+  // The set label stays what the file said, even when the chapter was placed from the wording: a
+  // placement is our reading, not the paper's name for the question.
+  const setLabel = r.setLabel ?? r.chapter;
+  const source =
+    (yearNote
+      ? `Founder bank — MDCAT past paper set, ${yearNote[1]}`
+      : setLabel === 'Mixed Bank'
+        ? 'Founder bank — mixed past-paper compilation'
+        : /mdcat|hec|nums|past|paper|test|mock|bumhs|usat|entry/i.test(setLabel)
+          ? `Founder bank — ${setLabel}`
+          : 'Founder bank — subject worksheet') + (r.placed ? PLACED_NOTE : '');
   entries.push({ id, r, source });
 }
 
@@ -139,4 +158,10 @@ for (const { r } of entries) {
 }
 console.log('written', path.relative(ROOT, OUT));
 console.log('rows', entries.length, '| keyed', keyed.length, '| practice-only (no printed key)', skippedNoKey.length);
+if (placedRows) {
+  const m = placer.measure();
+  console.log(
+    `chapter placement: ${placedRows} rows written a chapter | held-out agreement ${(m.accuracy * 100).toFixed(1)}% on ${(m.coverage * 100).toFixed(0)}% of ${m.test} rows`,
+  );
+}
 console.log(JSON.stringify(bySet, null, 1));

@@ -19,6 +19,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { chapterPlacer } from './lib/chapter-placer.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const IN = path.join(ROOT, 'data/MCQS_FINAL/by_status/ready.json');
@@ -142,7 +143,14 @@ const chapterOf = (r) => {
   return c && !BRAND.test(c) && !JUNK.test(c) ? c : 'Mixed Bank';
 };
 
+// A mixed compilation printed no chapter, so the row was hidden in a bucket. When the question's own
+// wording matches one syllabus chapter past CHAPTER_FLOOR, that chapter is written and the source
+// label says the placement is ours (scripts/lib/chapter-placer.mjs documents and measures it).
+const placer = chapterPlacer();
+const PLACED_NOTE = ' · chapter placed from the question text';
+
 const rows = [];
+let placedRows = 0;
 const skipped = {
   subject: 0, duplicate: 0, badKey: 0, gate: 0, practiceGate: 0, practice: 0,
 };
@@ -176,17 +184,23 @@ function admit(r, { idPrefix, source, keyed }) {
   if (onSite.has(k) || seen.has(k)) { skipped.duplicate += 1; if (!keyed) skipped.practice += 1; return; }
   seen.add(k);
 
+  const label = chapterOf(r);
+  // A row moved out of a hidden bucket lands on a public chapter page, so it has to clear the same
+  // quality gate a private row clears — a bucket could hide a mangled scan that a chapter cannot.
+  const placed = label === 'Mixed Bank' && !reject(r) ? placer.place(r) : null;
+  if (placed) placedRows += 1;
+
   rows.push({
     id: `${idPrefix}-${hash8(r.subject + '|' + r.question_text)}`,
     subject: r.subject,
-    chapter: chapterOf(r),
+    chapter: placed ? placed.chapter : label,
     question_text: r.question_text,
     option_a: r.option_a,
     option_b: r.option_b,
     option_c: r.option_c,
     option_d: r.option_d,
     correct_answer: keyed ? r.correct_answer : null,
-    source: typeof source === 'function' ? source(r) : source,
+    source: (typeof source === 'function' ? source(r) : source) + (placed ? PLACED_NOTE : ''),
   });
 }
 
@@ -296,6 +310,24 @@ for (const row of rows) {
   }
 }
 
+// Read-only audit: what the gates dropped and where the chapters land. Never writes the bank.
+if (process.argv.includes('--report')) {
+  const byChapter = {};
+  for (const row of rows) byChapter[row.chapter] = (byChapter[row.chapter] || 0) + 1;
+  const mixed = byChapter['Mixed Bank'] || 0;
+  console.log(JSON.stringify({
+    admitted: rows.length,
+    keyed: rows.filter((r) => r.correct_answer).length,
+    practiceOnly: rows.filter((r) => !r.correct_answer).length,
+    skipped,
+    gateReasons,
+    chapters: Object.keys(byChapter).length,
+    mixedBank: mixed,
+    topChapters: Object.entries(byChapter).sort((a, b) => b[1] - a[1]).slice(0, 12),
+  }, null, 2));
+  process.exit(0);
+}
+
 const CHUNK_SIZE = 500;
 const rowText = (r) => `  {
     key: ${q(r.id)},
@@ -328,7 +360,10 @@ fs.writeFileSync(
 // HONESTY: only rows with a stem, four distinct options and (where keyed) a key printed in the source
 // are here. A question whose paper printed no key is served practice-only and scores nothing. Rows
 // that still name an academy or coaching brand are excluded rather than reworded, and every private
-// row carries the generic source label so no brand name reaches a page.
+// row carries the generic source label so no brand name reaches a page. A row from a mixed
+// compilation that printed no chapter keeps the bucket unless its own wording supports one chapter
+// past the measured floor; such a row says so in its source label ("chapter placed from the question
+// text"), so a placement is never presented as the source's own.
 
 import type { TopicalsQuestion } from './topicals-bank';
 
@@ -348,6 +383,12 @@ for (const r of rows) {
 const keyed = rows.filter((r) => r.correct_answer).length;
 console.log('written', path.relative(ROOT, OUT));
 console.log(`published ${rows.length} | keyed ${keyed} | practice-only ${rows.length - keyed} | with source explanation ${withExplanation} | hand-typed keys applied ${manualApplied} | official keyed rows admitted ${officialAdmitted}`);
+if (placedRows) {
+  const m = placer.measure();
+  console.log(
+    `chapter placement: ${placedRows} rows written a chapter | held-out agreement ${(m.accuracy * 100).toFixed(1)}% on ${(m.coverage * 100).toFixed(0)}% of ${m.test} rows`,
+  );
+}
 console.log('skipped', JSON.stringify(skipped));
 console.log('gate reasons', JSON.stringify(gateReasons));
 console.log(JSON.stringify(byChapter, null, 1));

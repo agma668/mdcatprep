@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 107,
+  "count": 112,
   "questions": [
     {
       "key": "acad-053fb5ee",
@@ -699,6 +699,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9acb29fb",
+      "subject": "Physics",
+      "chapter": "Dynamics",
+      "question_text": "A particle of mass m is moving on a circular path of radius r with velocity v, then centripetal force acting on it is F . If the velocity of particle increases by 2 times and radius of circular path increases by 4 times then new centripetal force F will be: 511. A roller coaster is moving with 30 m s-1 on a circular track of radius 30 m. The net mass of coaster + passengers is m. The centripetal force acting on it is: 512. A car is moving in a circular path at a constant speed. What provides the necessary centripetal force to keep the car moving in this path?",
+      "option_a": "The car's inertia resisting any change in direction",
+      "option_b": "The car's mass pulling it towards the centre of the circle",
+      "option_c": "The engine's power pushing the car forward",
+      "option_d": "The friction between the tyres and the road",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9ad76986",
       "subject": "Physics",
       "chapter": "Dynamics",
@@ -759,6 +771,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b2e3a094",
+      "subject": "Physics",
+      "chapter": "Dynamics",
+      "question_text": "A car is moving in a circular path at a constant speed. What provides the eee, centripetal force to keep the car moving in this path? (Ku IN]",
+      "option_a": "The car's inertia resisting any change in direction “0",
+      "option_b": "The car's mass pulling it towards the centre of the circle ‘",
+      "option_c": "The engine's power pushing the car forward i",
+      "option_d": "The friction between the tyres and the road 3",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b63fc324",
       "subject": "Physics",
       "chapter": "Dynamics",
@@ -807,6 +831,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-dc99dcbc",
+      "subject": "Physics",
+      "chapter": "Dynamics",
+      "question_text": "The rate of change of momentum of a body falling freely under gravity is equal to its x",
+      "option_a": "Impulse",
+      "option_b": "Kinctic energy i",
+      "option_c": "Power",
+      "option_d": "Weight 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e0167c2c",
       "subject": "Physics",
       "chapter": "Dynamics",
@@ -853,6 +889,18 @@
       "option_d": "Same tension at all places",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ecf6347e",
+      "subject": "Physics",
+      "chapter": "Dynamics",
+      "question_text": "The I law of thermodynamic is the generalization of the law of conservation of: (NUMS 2023)",
+      "option_a": "Mass 3",
+      "option_b": "Charge é",
+      "option_c": "Energy c",
+      "option_d": "Momentum be",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ed25cd27",
@@ -1297,6 +1345,18 @@
       "option_d": "Velocity",
       "correct_answer": null,
       "source": "Question bank — practice (no printed key)"
+    },
+    {
+      "key": "usat-53de79db",
+      "subject": "Physics",
+      "chapter": "Dynamics",
+      "question_text": "If NO external torque act on the system, the total angular momentum of the system remains constant. This statement is the base of ________________.",
+      "option_a": "Law of conservation of a ngular momentum",
+      "option_b": "Law of conservation of energy",
+      "option_c": "Law of conservation of mass",
+      "option_d": "Law of conservation of momentum",
+      "correct_answer": "A",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

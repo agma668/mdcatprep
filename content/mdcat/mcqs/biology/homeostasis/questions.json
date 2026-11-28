@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 220,
+  "count": 294,
   "questions": [
     {
       "key": "acad-0ae444ff",
@@ -60,6 +60,18 @@
       "option_d": "Villus",
       "correct_answer": "B",
       "source": "Keyed collection"
+    },
+    {
+      "key": "acad-51b7b907",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "[Life Processes] The valve between the left atrium and left ventricle is the",
+      "option_a": "tricuspid valve",
+      "option_b": "bicuspid (mitral) valve",
+      "option_c": "pulmonary semilunar valve",
+      "option_d": "aortic semilunar valve",
+      "correct_answer": "B",
+      "source": "Keyed collection · chapter placed from the question text"
     },
     {
       "key": "acad-6c165f10",
@@ -255,6 +267,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-02386074",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Lymph is not present in: | )",
+      "option_a": "Lacteal",
+      "option_b": "- Lymph node 3",
+      "option_c": "Left thoracic lymphatic duct",
+      "option_d": "Left subclavian vein",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-03f3333c",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -265,6 +289,18 @@
       "option_d": "Sphincter of Oddi\\",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-05c86748",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Kingdom Animalia K U A",
+      "option_a": "type of symmetry (radial and bilateral symmetry) * Phylum Coelenterata",
+      "option_b": "tissue organisation (diploblastic and triploblastic)",
+      "option_c": "body cavities (acoelomates, pseudocoelomates and * 10.5 Grade Bilateria Triploblastic * Animals-Acoelomates Phylum coelomates) * Platyhelminthes",
+      "option_d": "pattern of development (protostomes and deuterostomes); 10.3.1 explain general characteristics of poriferans; 10.3.2 describe the economic importance of poriferans;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-08aa4fec",
@@ -315,6 +351,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0c271d5a",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Tricuspid valve is present:",
+      "option_a": "Between right atrium and right ventricle",
+      "option_b": "At base of pulmonary artery",
+      "option_c": "Between left atrium and left ventricle",
+      "option_d": "At base of aorta",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0d58dba7",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -325,6 +373,30 @@
       "option_d": "Salamanders",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0f290359",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "4. The right ventricle directs blood towards:",
+      "option_a": "the right atrium",
+      "option_b": "the inferior vena cava",
+      "option_c": "the femoral artery",
+      "option_d": "the pulmonary artery E) the aorta",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0f8cfd53",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following blood vessels contain semiltinar valves? i (MDCAT-2019)",
+      "option_a": "Arteries :",
+      "option_b": "Arterioles ;",
+      "option_c": "Veins",
+      "option_d": "Capillaries 7",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-10f5fda6",
@@ -423,6 +495,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-19491901",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "7. Which of the following structures is responsible for the oxygenation of cerebral hemispheres?",
+      "option_a": "Circle of Willis",
+      "option_b": "Coronaries",
+      "option_c": "Inferior vena cava",
+      "option_d": "Loop of Henle E) Mesenteric artery",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-198dc2b9",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -435,6 +519,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1a01c3c2",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "4. What is the role of vasa recta in counter current mechanism?",
+      "option_a": "Blood filtration",
+      "option_b": "Regulation of aldosterone",
+      "option_c": "Maintenance of osmotic gradient",
+      "option_d": "Water and solute reabsorption E) Regulation of blood pressure",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1ae807b2",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -445,6 +541,30 @@
       "option_d": "Inner wall of Bowman's capsules",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1bce53c8",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "1. The aortic semilunar valve:",
+      "option_a": "connects the left ventricle to the aorta",
+      "option_b": "connects the right atrium to the aorta",
+      "option_c": "connects the right ventricle to the aorta",
+      "option_d": "connects the pulmonary artery to the aorta E) connects the left atrium to the aorta",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1beca0af",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which organ is the main site of maturation of T lymphocytes?",
+      "option_a": "Lymph nodes",
+      "option_b": "Liver",
+      "option_c": "Spleen",
+      "option_d": "Thymus E) Bone marrow",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1ca351cc",
@@ -469,6 +589,30 @@
       "option_d": "Dugesia japonica . : Q24 The animal of Phylum Mollusca that does not possess shell: oo Octopus .",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1ee1a699",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The two inferior and superior vena cava veins carry the blood:",
+      "option_a": "to the right ventricle",
+      "option_b": "to the left atrium",
+      "option_c": "to the left ventricle",
+      "option_d": "respectively to the right and left atria E) to the right atrium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1effda53",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following blood vessels have lowest blood velocity with correct reason for low blood velocity?",
+      "option_a": "Arteries: Due to thick walls",
+      "option_b": "Capillaries: due to highest overall cross-sectional area",
+      "option_c": "Veins: due to blood flow against the gravity",
+      "option_d": "Capillaries: Due to two-way blood flow in capillaries",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1fad6ac4",
@@ -591,6 +735,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2604f0ba",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which animal group possesses a urinary system composed of renal tubules?",
+      "option_a": "Flatworms",
+      "option_b": "Crustaceans",
+      "option_c": "Mammals",
+      "option_d": "Annelids E) Mollusks",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2712e6bf",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -687,6 +843,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2cf37717",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which organ is used by reptiles for metabolic excretion?",
+      "option_a": "Lymph nodes",
+      "option_b": "Kidneys",
+      "option_c": "Spleen",
+      "option_d": "Lungs E) Liver",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2d46d708",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -709,6 +877,18 @@
       "option_d": "Rectum, gastric lipase",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2f24ac29",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The only vein in the human body carrying oxygenated blood is: (PMC-2020)",
+      "option_a": "Femoral :",
+      "option_b": "Renal",
+      "option_c": "Pulmonary",
+      "option_d": "Iliac :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2f38ebf5",
@@ -795,6 +975,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-38a70ff6",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "2. Which of the following statements about arteries is FALSE?",
+      "option_a": "They present valve structures to prevent backflow",
+      "option_b": "They are distinguished into conducting arteries and distributing arteries",
+      "option_c": "They have a thicker wall than veins",
+      "option_d": "They are fewer in number than veins E) They transport blood at high pressure",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3af8c22e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "1. Which of the following structures DOES NOT belong to the conduction system?",
+      "option_a": "Purkinje fibres",
+      "option_b": "AV node",
+      "option_c": "His bundle",
+      "option_d": "Henle's loop E) AV junctional node",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3d1584af",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -805,6 +1009,18 @@
       "option_d": "Distal convoluted tubule",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3d58e890",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Members of this phylum are exclusively marine: :",
+      "option_a": "Porifera",
+      "option_b": "Cnidaria",
+      "option_c": "Mollusca J",
+      "option_d": "Echinodermata",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3de80352",
@@ -819,6 +1035,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3f00c6e9",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "8. Which part of the nephron is mainly responsible for the counter current mechanism?",
+      "option_a": "Distal convoluted tubule",
+      "option_b": "Loop of Henle",
+      "option_c": "Proximal convoluted tubule",
+      "option_d": "Glomerulus E) Collecting duct",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3f9d073f",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -829,6 +1057,18 @@
       "option_d": "Allantoin",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-41763634",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following vessels have larger bore, thin wall with non-pulsatile nature? a . - (SZAMBU-2024)",
+      "option_a": "Aorta :",
+      "option_b": "Arteries : BE 0320",
+      "option_c": "Capillaries",
+      "option_d": "Veins i : HY eakened papillary muscles of right ventricle would result in constant back pias of bio A Right atrium . B.Lefventricle Co ay i TOPicy . - — RE 197 : i oo",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-42900049",
@@ -1011,6 +1251,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5a477da2",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Esophagus and stomach are connected by which of the following structures?",
+      "option_a": "Urethral sphincter",
+      "option_b": "Anus",
+      "option_c": "Cardia",
+      "option_d": "Pylorus E) Ileocecal valve",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5c8794f6",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1033,6 +1285,18 @@
       "option_d": "Diabetes mellitus",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5e07a8f0",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Mesenteric veins drains the blood from: (NUMS-2023).",
+      "option_a": "Liver",
+      "option_b": "Large intestine £",
+      "option_c": "Stomach",
+      "option_d": "Gall bladder : (0.283 Regarding structure of the human heart, Chordae tendinac are present in: (SZABMU-2023) A. Atria ~ B. Pulmonary valve fie C. Ventricles od D. Aortic valve",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5e57c5ba",
@@ -1095,6 +1359,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-64ae176c",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The right atrium communicates with the corresponding ventricle through:",
+      "option_a": "the orifice regulated by the tricuspid valve",
+      "option_b": "the orifice regulated by the semilunar valves",
+      "option_c": "none of the structures listed in the other options",
+      "option_d": "the orifice regulated by the Eustachian valve E) the aortic opening",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-64d6cff5",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1141,6 +1417,18 @@
       "option_d": "Arthropods QI8 In Hydra, reproduction occurs in favorable conditions by: Binary fission Ql19 Diffused type of nervous system is found in: Sea cucumber",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6ae342e1",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which one of the following is an example of a free-living carnivorous flatworm?",
+      "option_a": "Liver fluke",
+      "option_b": "Dugesia",
+      "option_c": "Tapeworm",
+      "option_d": "Schistosoma",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6c30684c",
@@ -1261,6 +1549,18 @@
       "option_d": "Carbon monoxide",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-758c5f49",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "\" The body of which is called metamerically segmented? (UHS-2023)",
+      "option_a": "Cnidarians :",
+      "option_b": "Nematodes :",
+      "option_c": "Annelids : Ei",
+      "option_d": "Sponges : : 0.92 Excretion in Planaria takes place by? J (UHS-2023) A. Malpighian tubules ’ B. Protonephridia : ’ 0 C. Metanephridia Co D. Nephron LE Qo our chambered hearts with right systemic arch only is present in? ~ (UHS-2023) fh Amphibians B. Reptiles C. Birds D. Mammals",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-774b2f66",
@@ -1395,6 +1695,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7e81ae13",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which organ is used by amphibians for metabolic excretion?",
+      "option_a": "Spleen",
+      "option_b": "Lymph nodes",
+      "option_c": "Kidneys",
+      "option_d": "Liver E) Lungs",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7fefa324",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1405,6 +1717,30 @@
       "option_d": "Red blood cells",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-81ae6be8",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "4. The left atrium receives blood from which vessel?",
+      "option_a": "Carotid artery",
+      "option_b": "Inferior vena cava",
+      "option_c": "Femoral artery",
+      "option_d": "Pulmonary veins E) Jugular vein",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-85a69c1f",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which animal, among those proposed, possesses a urinary system composed of nephrons and kidneys?",
+      "option_a": "Bird",
+      "option_b": "Butterfly",
+      "option_c": "Sponge",
+      "option_d": "Insect E) Crustacean",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-88c5f0de",
@@ -1429,6 +1765,18 @@
       "option_d": "Paired appendages",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-897ef72c",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "It pumps blood into systemic circulation:",
+      "option_a": "Right atrium C. Left atrium",
+      "option_b": "Right ventricle D. Left ventricle : QM Mitral valve is: A. Right AV-valve",
+      "option_c": "Left AV-valve B. Aortic valve",
+      "option_d": "Pulmonary valve",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8a0f1ef4",
@@ -1479,6 +1827,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8e40441e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following organisms eliminate nitrogenous waste mainly in the form of uric",
+      "option_a": "Freshwater Fish",
+      "option_b": "Amphibians",
+      "option_c": "Birds",
+      "option_d": "Mammals",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8f9785fa",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1501,6 +1861,18 @@
       "option_d": "Molluscs ~~ : QA3 First time closed circulatory system appeared in: i Co Echinoderms i",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-929c95a9",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The valve present between left ventricle and Aorta is",
+      "option_a": "mitral valve",
+      "option_b": "tricuspid valve",
+      "option_c": "semilunar valve",
+      "option_d": "ventriculo-luminar valve",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-92aa1e9d",
@@ -1527,6 +1899,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-93944b41",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Tubular secretion occurs primarily in which part of the nephron?",
+      "option_a": "Bowman’s capsule",
+      "option_b": "Proximal convoluted tubule",
+      "option_c": "Distal convoluted tubule",
+      "option_d": "Renal pelvis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9a8c8de2",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "A first artery that arises from the base of the aorta: fe",
+      "option_a": "Pulmonary artery",
+      "option_b": "Renal artery 2",
+      "option_c": "Coronary artery",
+      "option_d": "Iliac artery",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9c080f40",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following blood vessels contain semilunar valves? (MDCAT-2019)",
+      "option_a": "Arteries ;",
+      "option_b": "Arterioles 5",
+      "option_c": "Veins",
+      "option_d": "Capillaries 2 Q-247 Flow of blood in the capillaries is adjusted by: § (UHS-2022) A. Heart directly : B. Pre-capillary sphincters ; C. Meta-arteriole. D. Valves : Q:248 Histamine causes blood vessels to: . : (BUMHS-2022) 2 Dilate B. Constrict A ho Blick Ike D. Rupture 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9cb3f23a",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1549,6 +1957,30 @@
       "option_d": "Small intestine",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9eb61d74",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "How is the circulation that pumps oxygenated blood from the left ventricle to the rest of the organism called?",
+      "option_a": "Systolic",
+      "option_b": "Organic",
+      "option_c": "Systemic",
+      "option_d": "Pulmonary E) Diastolic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9fd245f7",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "2. What is the correct order of the phases of urine formation?",
+      "option_a": "Reabsorption, filtration and secretion",
+      "option_b": "Secretion, filtration and reabsorption",
+      "option_c": "Secretion reabsorption and filtration",
+      "option_d": "Filtration, reabsorption and secretion E) Filtration, secretion and reabsorption",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a23f90cc",
@@ -1623,6 +2055,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a6a89665",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Digested food from intestine is carried to the liver by: (UHS-202)",
+      "option_a": "Hepatic artery’ :",
+      "option_b": "Hepatic vein",
+      "option_c": "Hepatic portal vein",
+      "option_d": "Hepatic portal artery",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a70a9048",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "4. Which of the following statements about veins is FALSE?",
+      "option_a": "They have a thinner wall than arteries",
+      "option_b": "They are less numerous than arteries",
+      "option_c": "They present valve structures to prevent reflux",
+      "option_d": "They transport blood at low pressure E) They are divided into venules, capacitance veins, and propulsive veins",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a8db3015",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1659,6 +2115,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ab7fc3ad",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "How is the circulation that pumps blood rich in carbon dioxide from the right ventricle called?",
+      "option_a": "Systolic",
+      "option_b": "Pulmonary",
+      "option_c": "Systemic",
+      "option_d": "Diastolic E) Organic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ad665170",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1669,6 +2137,18 @@
       "option_d": "Red blood cells",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-aded2a04",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following arteries is NOT part of renal anatomy?",
+      "option_a": "Renal artery",
+      "option_b": "Femoral artery",
+      "option_c": "Interlobar arteries",
+      "option_d": "Interlobular arteries E) Arcuate arteries",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ae5ce749",
@@ -1707,6 +2187,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-afee0490",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Among the following, which organ DOES NOT participate in the immune defence ?",
+      "option_a": "Lymph node",
+      "option_b": "Spleen",
+      "option_c": "Bone marrow",
+      "option_d": "Thyroid E) Thymus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b069b684",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1729,6 +2221,18 @@
       "option_d": "Amphibians",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b1668aa1",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "3. The aorta receives blood directly from:",
+      "option_a": "The left ventricle",
+      "option_b": "The right ventricle",
+      "option_c": "The right atrium",
+      "option_d": "The left atrium E) Both atria",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b20dc336",
@@ -1767,6 +2271,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b4df2d6b",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "In the kidney, filtration occurs:",
+      "option_a": "at the level of the loop of Henle",
+      "option_b": "allows proteins to pass into the Bowman's capsule",
+      "option_c": "allows water and some solutes to be recovered from the filtrate and returned to the blood",
+      "option_d": "allows urine to be expelled outside through the ureter E) thanks to the blood pressure that pushes water and solutes through the fenestrated endothelium of the glomerular capillaries",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b56128e8",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1779,6 +2295,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b625996e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following vessels have larger borc, thin wall with mom pua le AMBU-2024)",
+      "option_a": "Aoria",
+      "option_b": "Arteries A",
+      "option_c": "Capillaries",
+      "option_d": "Veins gi 3 % i t back flow of blood 032 Weakened papillary muscles of right ventricle would result in constant ba (NUMS-2024) into: as A. Right atrium B. Lef ventricle : : Chiari ea peiitele 0 Toric : rR lh % CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b74f33b7",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1789,6 +2317,18 @@
       "option_d": "As carbaminohemoglobin",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b80226e2",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Amount of blood pumped by 73.The Lumen of Artery “a",
+      "option_a": "Larger : a. Right ventricle",
+      "option_b": "Very small b. Left Atrium",
+      "option_c": "Equal - c. Left Ventricle",
+      "option_d": "Smaller 34 d. Left Atrium 74.Number of beats per mi.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-bb327849",
@@ -1923,6 +2463,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c6d3eac7",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The mitral valve presides over the passage of blood:",
+      "option_a": "non - oxygenated through the orifice between the left atrium and left ventricle",
+      "option_b": "oxygenated through the orifice between the left atrium and right ventricle",
+      "option_c": "non - oxygenated through the orifice between the right atrium and right ventricle",
+      "option_d": "oxygenated through the orifice between the right atrium and right ventricle E) oxygenated through the orifice between the left atrium and left ventricle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c7c5b539",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1971,6 +2523,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cb059960",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which animal group converts nitrogenous wastes into uric acid to minimize water loss?",
+      "option_a": "Fish",
+      "option_b": "Reptiles",
+      "option_c": "Annelids",
+      "option_d": "Mammals E) Amphibians",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cbac0986",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Fasciola is endoparasite of: d",
+      "option_a": "Colon",
+      "option_b": "Small Intestine :",
+      "option_c": "Liver",
+      "option_d": "Bile Duct - v",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cc6e6249",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -1981,6 +2557,18 @@
       "option_d": "Decreased permeability",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cdd8552e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Sequence of blood from body to lungs",
+      "option_a": "Vanacava,Venioles,Heart,Arterioles,Aorta,Pulmonaryvein,Lungs",
+      "option_b": "Veins,Vanacava, Heart,Arterioles,Aorta,Pulmonaryvein,Lungs",
+      "option_c": "Veins,Vanacava, Heart,Pulmonaryartery,Lungs",
+      "option_d": "Veins,Vanacava, Heart,Aorta,Lungs",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-cdf3b205",
@@ -2005,6 +2593,30 @@
       "option_d": "Gall stones",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ce3f2b2c",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The lacteals are central lymph vessels that arc found in: j",
+      "option_a": "Liver",
+      "option_b": "villi",
+      "option_c": "Pancreas",
+      "option_d": "Spleen 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ce4153c1",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Blood sugar concentration is likely to vary MOST in which of these blood vessels?",
+      "option_a": "The abdominal artery",
+      "option_b": "The coronary arteries",
+      "option_c": "The pulmonary veins",
+      "option_d": "The hepatic portal vein",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ce935992",
@@ -2151,6 +2763,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-dcbefd2e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Coronary sinus drains into:",
+      "option_a": "Right atrium",
+      "option_b": "Right ventricle",
+      "option_c": "Left atrium",
+      "option_d": "Left ventricle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dcd959a6",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The heart cells are vascularized by:",
+      "option_a": "the external carotid artery",
+      "option_b": "the coronary arteries",
+      "option_c": "the pulmonary artery",
+      "option_d": "the left subclavian artery E) the vertebral artery",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-df5eaa75",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -2173,6 +2809,18 @@
       "option_d": "IR rays",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e9fa6ab4",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Digested food from intestine is carried to the liver by: (uHs-02",
+      "option_a": "Hepatic artery ‘ *",
+      "option_b": "Hepatic vein",
+      "option_c": "Hepatic portal vein",
+      "option_d": "Hepatic portal artery",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-eae596fc",
@@ -2223,6 +2871,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f08b24b4",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "In the pulmonary circulation:",
+      "option_a": "blood rich in oxygen is collected in the right atrium and pumped by the right ventricle into the pulmonary artery",
+      "option_b": "blood rich in carbon dioxide is collected in the left atrium and pumped by the left ventricle into the pulmonary artery",
+      "option_c": "oxygenated blood arrives in the left atrium and is pumped by the left ventricle into the aorta, which distributes it to the rest of the body",
+      "option_d": "blood rich in carbon dioxide is collected in the right atrium and pumped by the right ventricle into the pulmonary vein E) blood rich in carbon dioxide is collected in the right atrium and pumped by the right ventricle into the pulmonary artery",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f15062d1",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Fats pass into blood via: : ¢",
+      "option_a": "Right lymphatic duct i",
+      "option_b": "Subclavian vein",
+      "option_c": "Thoracic lymphatic duct",
+      "option_d": "Jugular vein",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f1acf71b",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -2269,6 +2941,18 @@
       "option_d": "Oxalates",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f8b84e4d",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which animal has a urinary system that includes a bladder for the temporary storage of urine?",
+      "option_a": "Reptile",
+      "option_b": "Insect",
+      "option_c": "Bird",
+      "option_d": "Mammal E) Fish",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fa2bf34f",
@@ -2319,6 +3003,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-fd1fe04c",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Fasciola is an endoparasite of the",
+      "option_a": "Colon",
+      "option_b": "Liver",
+      "option_c": "Small Intestine",
+      "option_d": "Bile Duct",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-fda412c7",
       "subject": "Biology",
       "chapter": "Homeostasis",
@@ -2341,6 +3037,198 @@
       "option_d": "Liver",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-feb0194b",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which of the following structures DOES NOT belong to the testicle?",
+      "option_a": "Efferent ducts",
+      "option_b": "Straight tubules",
+      "option_c": "Loop of Henle",
+      "option_d": "Epididymal duct E) Testicular network",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-2eea998f",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "__________ is a common parasite of the intestine of humans and pigs, belonging to phylum Nematoda",
+      "option_a": "Taenia solium",
+      "option_b": "Schistosoma",
+      "option_c": "Ascaris lumbricoides",
+      "option_d": "Fasciola hepatica",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-33df1cdd",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Schistosoma is a parasite that lives in the __________ of the host",
+      "option_a": "Intestine",
+      "option_b": "Kidney",
+      "option_c": "Liver",
+      "option_d": "Blood",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-4891e3cc",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "__________ is also called the liver fluke",
+      "option_a": "Dugesia",
+      "option_b": "Taenia",
+      "option_c": "Fasciola",
+      "option_d": "Coral",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-962d8773",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The layer which forms the lining of the digestive tract and glands of the digestive system is",
+      "option_a": "Ectoderm",
+      "option_b": "Mesoderm",
+      "option_c": "Endoderm",
+      "option_d": "Mesoglea",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-d0476517",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Which one of the following is the primary host of the liver fluke?",
+      "option_a": "Man",
+      "option_b": "Sheep",
+      "option_c": "Snail",
+      "option_d": "Dog",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "found-2baba7a0",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The mitral valve presides over the passage of blood: left ventricle",
+      "option_a": "non-oxygenated through the orifice between the left atrium and left ventricle",
+      "option_b": "oxygenated through the orifice between the left atrium and right ventricle",
+      "option_c": "non-oxygenated through the orifice between the right atrium and right ventricle",
+      "option_d": "oxygenated through the orifice between the right atrium and right ventricle",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-4ebf0b0e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The mitral valve",
+      "option_a": "is located between the left atrium and the aorta",
+      "option_b": "is located between the right atrium and the right ventricle",
+      "option_c": "is located between the left atrium and the left ventricle",
+      "option_d": "prevents blood from flowing back into the ventricle",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-546d388e",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The right atrium and the right ventricle of the heart are connected by?",
+      "option_a": "From the cardias",
+      "option_b": "From the aortic valve",
+      "option_c": "From the pulmonary valve",
+      "option_d": "From the tricuspid valve",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-66ccc1ff",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "In the systemic circulation: and is pumped by the right ventricle into the pulmonary artery",
+      "option_a": "Oxygenated blood arrives at the left atrium and is pumped by the left ventricle into the aorta, which distributes it to the rest of the body",
+      "option_b": "Oxygenated blood arrives at the right atrium and is pumped by the right ventricle into the aorta, which distributes it to the rest of the organism",
+      "option_c": "Non-oxygenated blood arrives at the left atrium and is pumped by the left ventricle into the aorta, which distributes it to the rest of the organism",
+      "option_d": "Non-oxygenated blood arrives at the right atrium and is pumped by the right ventricle into the aorta, which distributes it to the rest of the organism",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-c2f08aa1",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "The right atrium",
+      "option_a": "is separated from the right ventricle by the mitral valve",
+      "option_b": "receives blood only from the superior vena cava",
+      "option_c": "contains the atrioventricular node",
+      "option_d": "has thinner walls than the right ventricle",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-c34e56df",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Bile is produced by",
+      "option_a": "duodenum",
+      "option_b": "kidney",
+      "option_c": "pancreas",
+      "option_d": "stomach",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-caec1151",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "In the kidney, filtration occurs: through the fenestrated endothelium of the glomerular capillaries",
+      "option_a": "at the level of the loop of Henle",
+      "option_b": "allows proteins to pass into the Bowman's capsule",
+      "option_c": "allows water and some solutes to be recovered from the filtrate and returned to the blood",
+      "option_d": "allows urine to be expelled outside through the ureter",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-d7b61631",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "In the pulmonary circulation: and pumped by the right ventricle into the pulmonary artery",
+      "option_a": "blood rich in oxygen is collected in the right atrium and pumped by the right ventricle into the pulmonary artery",
+      "option_b": "blood rich in carbon dioxide is collected in the left atrium and pumped by the left ventricle into the pulmonary artery",
+      "option_c": "oxygenated blood arrives in the left atrium and is pumped by the left ventricle into the aorta, which distributes it to the rest of the body",
+      "option_d": "blood rich in carbon dioxide is collected in the right atrium and pumped by the right ventricle into the pulmonary vein",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-dc2cb4c9",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "What is the sinoatrial node? maintains the heart's pumping rhythm determining the frequency with which it contracts",
+      "option_a": "A particular region located in the wall between the right atrium and the left atrium that delays the impulse passage from the atrium to the ventricle",
+      "option_b": "A malformation of the mammary glands",
+      "option_c": "The curve that the pulmonary artery performs before entering the heart",
+      "option_d": "A malformation of the aortic valve",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-e2853470",
+      "subject": "Biology",
+      "chapter": "Homeostasis",
+      "question_text": "Regarding the regulation of the body's acid-base balance: for hydrogen ions that are produced in the erythrocyte",
+      "option_a": "Carbon dioxide is found in the blood mainly in the form of bicarbonate",
+      "option_b": "Haemoglobin does not act as a buffer because it is sequestered within the red blood cell",
+      "option_c": "The carbonic acid-bicarbonate system does not influence the activity of other buffer systems because it is regulated independently",
+      "option_d": "Renal reabsorption of bicarbonate is largely independent of renal hydrogen ion excretion",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
     },
     {
       "key": "pipe-0bc433fe",

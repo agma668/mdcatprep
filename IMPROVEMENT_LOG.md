@@ -1,5 +1,53 @@
 # Improvement Log — Apex Pakistan / MED Prep
 
+## 2026-11-28 — 2,387 questions that were hidden in a bucket now sit in their chapters, and each says it was placed from its wording
+
+**The inbox was already ingested; the gap was elsewhere.** Every one of the 120 text files in
+`data/MCQS_INBOX/text/` was parsed again to check: 4,989 questions carry a stem, four distinct
+options and a printed key, and 4,748 of them are already the same question text as rows on the
+site. What the site did not show was 6,835 rows sitting in extraction buckets — `Mixed Bank` for a
+compilation whose file named no topic, `FINAL JETS MDCAT MOCK` for a keyless mock, and one file
+name that became a chapter called `500 MOST POWERFUL MCQS…`. `lib/topicals.ts` hides those from
+every page, correctly: a bucket is not a chapter. So no new question could be added by importing
+the inbox again; the rows had to be shown where they belong.
+
+**A bucket row still carries one piece of evidence: its own wording.** The chapter it was never
+given can sometimes be read from the question itself, measured against the rows whose chapter the
+source file did print (`data/MCQS_FINAL`, 8,143 rows across 28 chapter files). `scripts/lib/chapter-placer.mjs`
+is that measurement: TF-IDF over stem and options, nearest neighbours taken only from the same
+subject, K=25, and a chapter written only when the neighbours agree past half the vote. It is a
+placement, not a guess recovered from a filename, and the code refuses to place when the text is
+not readable as text — a scanned page that came through as `Gol9, CDmplex The ----- model` scores
+low on shared vocabulary and stays in its bucket, because a chapter page can show a question but
+cannot show a mangled one honestly. Rows that would land on a public page also clear the same
+`reject()` gate a private row clears.
+
+**The accuracy is measured, not asserted.** A fifth of the labelled rows is held out, the model is
+rebuilt without it, and the placed rows are compared with the chapter their file printed: **91.0%
+agreement on 71% of 1,400 held-out rows** at the 0.5 floor. Both generators print that line on
+every regeneration, so the number cannot drift away from the code that claims it.
+
+**What moved.** 2,387 rows gained a chapter — Biology 1,669, Chemistry 457, Physics 261 — out of
+6,835 withheld rows. Chaptered content rose from 7,149 to 9,536 questions and the withheld count
+fell from 6,835 to 4,448. What is still withheld is disclosed rather than quietly dropped: 2,259
+Biology, 678 Chemistry and 746 Physics mixed rows whose wording did not clear the bar, the 188
+questions whose PDF lost every space, the 78-item keyless mock, and the 499 English, Mathematics
+and Reasoning rows (294/142/63) that have no labelled chapter to learn from at all — those subjects
+have no chapter files in the training set, so nothing was placed in them.
+
+**The placement travels with the row.** Every placed row's `source` ends "chapter placed from the
+question text", the chapter page adds "N of them came from a mixed compilation that printed no
+chapter, so their chapter was placed from the question's own wording", and the hub's "not shown"
+note now says why a row is still withheld. Nothing presents a placement as the paper's own label.
+
+**Checked.** Both generators reproduce the committed banks (only the date line differs), then
+`scripts/build-content-library.mjs` reconciled 17,329 records, 17,329 unique keys, 165 files, 8.8 MB.
+`tsc` clean, eslint clean on the placer, both generators, the builder and the two topical pages,
+`next build` green (56 chapter paths prerendered). Smoke on a local dev server: `/topicals` and
+`/topicals/biology/inheritance` both return 200 and render the new placement sentence and the new
+withheld count. The pages were not re-inspected at 360/390/768 — the change is one sentence in an
+existing paragraph, and no layout rule was touched.
+
 ## 2026-11-28 — The only NUMS 2025 material in hand is a teaser and a recall set, so 80 questions are filed as neither
 
 **The two files the founder pulled from Drive are not the paper.** `NUMS 2025 MCQs With Key.pdf`

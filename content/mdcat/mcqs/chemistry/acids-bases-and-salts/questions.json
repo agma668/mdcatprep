@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 167,
+  "count": 195,
   "questions": [
     {
       "key": "acad-2fd61433",
@@ -230,6 +230,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-020f88b4",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following is not a fatty acid? ee] NUMS (2919",
+      "option_a": "Phenyl acetic acid .",
+      "option_b": "Stearic acid",
+      "option_c": "Palmitic acid",
+      "option_d": "Oleic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0293ec2b",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Hexanoic acid is IUPAC name: DUR (gg",
+      "option_a": "Adipic acid :",
+      "option_b": "Propionic acid",
+      "option_c": "Formic acid",
+      "option_d": "Caproic acid E. Butyric acid h",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0537fb18",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -240,6 +264,18 @@
       "option_d": "Malonic acid",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-06e11201",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "On heating acetic acid in the presence of P20s, dehydration occurs with the formation of BMU (2024)",
+      "option_a": "Acetamide",
+      "option_b": "Octyl acetate 8",
+      "option_c": "Methyl dcetate",
+      "option_d": "Acetic anhydride",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-07219934",
@@ -312,6 +348,18 @@
       "option_d": "Fumarate Adenine 87. If the detachable co-factor is an inorganic ion, it is designated as",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1540b60c",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "is named as MDCAT (2013,2016) NO, 5 NO, / No,",
+      "option_a": "Nitro phenol",
+      "option_b": "Malonic acid 4",
+      "option_c": "Benzoic acid",
+      "option_d": "Picric acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1686c2b5",
@@ -458,6 +506,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-31b0c013",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Acetic acid is weak acid than sulphuric acid. because of which of the follows reasons? BUMHS I",
+      "option_a": "It decomposes on increasing temperature",
+      "option_b": "It has less degree of ionization )",
+      "option_c": "It has -COOH group",
+      "option_d": "It has more inductive effect",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-32499331",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -516,6 +576,18 @@
       "option_d": "High hey of vaporization SEE i Q.70 Which of the following is antagonistic to ys ; ( S-2022) Q £. Dehydration d in Sinan its amount varies from: .71 is dant compound t > Water is the most abundan Pp ; (DUHS-2022) . 0 9, C10%1020% | FLARE | TOPICS : A CamScanner KDP | PRACTICE BOOK Biological Molegy)q, GT Toe spe memes cm Rogers OAT ihydroxyacetong ”",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3a37d2d9",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Phenolphthalein is used as an indicator in acid base titration. For which of the following acid base titration it is used as an indicator:",
+      "option_a": "Strong base and strong acid",
+      "option_b": "Weak acid and weak base",
+      "option_c": "Strong acid and weak base",
+      "option_d": "Very weak base and strong acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3bb5608b",
@@ -602,6 +674,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-478a9a99",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Boiling point of which of the following carboxylic acid will be greater?",
+      "option_a": "Propanoic acid",
+      "option_b": "Butanoic acid",
+      "option_c": "Pentanoic acid",
+      "option_d": "Methanoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4a9c2abc",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following statements is false about the acid-strength of etiengy, 3",
+      "option_a": "Acetic acid is a stronger acid than monochloroacetic acid Fry (20:",
+      "option_b": "Acetic acid is a stronger acid than Propionic acid. \"i",
+      "option_c": "Acetic acid is a weaker acid than trichloroacetic acid",
+      "option_d": "Acetic acid is a weaker acid than formic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4ba3aff8",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -636,6 +732,30 @@
       "option_d": "Br CH,COOH",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4e73f30a",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "The strength of the organic acids and chloro substituted acids is measured by pK scale such that smaller 'value of pKa corresponds to",
+      "option_a": "Stronger acid :",
+      "option_b": "Weaker acid x",
+      "option_c": "Mild acid .",
+      "option_d": "Very weak acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-53175f64",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Acetic acid is weak acid than sulphuric acid because of which of the following reasons? p UHS (2023)",
+      "option_a": "It decomposes on increasing temperature",
+      "option_b": "It has less degree of ionization",
+      "option_c": "It has -COOH group",
+      "option_d": "It has more inductive effect",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-55a4df9b",
@@ -720,6 +840,30 @@
       "option_d": "HCl I A 45. Organic compound used in making flavours and essences: : Acetone L] 46. The acid present in tomatoes is: Co ’ i Tataric acid So",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-602bce17",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "The correct of the following structure according to TUPAC of the given structure is: CH; - CH, - CH- CH - CH, - COOH kn,",
+      "option_a": "4-Amino-3-chlorohexaneoic acid",
+      "option_b": "3-Amino-4-chlorohexaneoic acid",
+      "option_c": "4-Amino-5-chlorohexaneoic acid",
+      "option_d": "2-Amino-3-chlorohexancoic acid STEED Toeaede A Reinhtor Lutes! S—",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-603a9ff0",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "When Ks|Fe(CN)e] is dissolved in a solution of salt, then it produces J",
+      "option_a": "Simple ions only _",
+      "option_b": "Complex ions only",
+      "option_c": "Complex ions and simple ions",
+      "option_d": "Weak acid HCN",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-61bf0507",
@@ -938,6 +1082,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7d7edfa5",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "In higher plants inorganic compounds are ssanedfog om",
+      "option_a": "Soil",
+      "option_b": "Environment — ¢) Water d) Species xX 81. RNA has the nitrogenous base uracil SN a) Adenine b) Guanine",
+      "option_c": "Cytosine",
+      "option_d": "Thymine T 82. lysosomes are bounded by AL a) Thin membrane b) Double membrane Nr ¢) Single membrane QD d) None of above",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7e18257f",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -948,6 +1104,18 @@
       "option_d": "Propan-1-o]",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7edfd807",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which one of following salt is an acidic salt;",
+      "option_a": "NaNO;",
+      "option_b": "K:S0: ¢) NaClO; - | 1",
+      "option_c": "+4",
+      "option_d": "+5 4/4 Berta",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-82099f04",
@@ -1094,6 +1262,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-95d752c6",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A compound is oxidized to X, by further oxidation of X if resulting compound js butyric acid, starting compound can be:",
+      "option_a": "Butanol",
+      "option_b": "Butanoic acid",
+      "option_c": "Butanone",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9618a150",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1130,6 +1310,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-99773bce",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following is formed when formaldehyde is treated with oxidizing mixture? (H2S04 + K2Cr207)? DUHS (2023)",
+      "option_a": "Methanol .",
+      "option_b": "Methanoic acid",
+      "option_c": "Acetone ’",
+      "option_d": "Acetaldehyde 0.117 What is the IUPAC name of stearic acid? DUHS (2023) A. Hexanoic acid B. Octadecanoic acid C. Octanoic acid D. Hexadecanoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9a59ba7f",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1140,6 +1332,18 @@
       "option_d": "pKb",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9cbe0afd",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Organic acid without carboxylic acid group",
+      "option_a": "Picric acid *",
+      "option_b": "Oxalic acid",
+      "option_c": "Ascorbic acid i",
+      "option_d": "Vinegar",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9d5f83c8",
@@ -1274,6 +1478,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b6f9c795",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "HOOC - COOH has IUPAC name D Bor 5.5 A UH§",
+      "option_a": "Acetic acid",
+      "option_b": "Oxalic acid LL",
+      "option_c": "Diethanoic acid",
+      "option_d": "Ethandioic acid E. Benzoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b797481a",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1370,6 +1586,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c62f2b72",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following is more soluble in water? Sak",
+      "option_a": "Ethanoic acid",
+      "option_b": "Propanoic acid",
+      "option_c": "Butanoic acid",
+      "option_d": "Methanoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c89bd959",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Methyl magnesium bromide upon reaction with COz produces”",
+      "option_a": "Methanoic acid",
+      "option_b": "Ethanoic acid",
+      "option_c": "Propanoic acid",
+      "option_d": "Butanoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c93e9567",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1380,6 +1620,18 @@
       "option_d": "Both Aand B",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cb03835f",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Organic acid which cannot obtained by hydrolysis of fats",
+      "option_a": "Succinic acid",
+      "option_b": "Acetic acid",
+      "option_c": "Butyric acid",
+      "option_d": "Propionic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-cc942147",
@@ -1454,6 +1706,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d58c1760",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following will give iodoform reaction on the treatment with Na:CO & I? ; DUHS (2023)",
+      "option_a": "Methanol ¥",
+      "option_b": "Acetic acid",
+      "option_c": "Acetic anhydride",
+      "option_d": "Acetone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d7cd2df8",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1464,6 +1728,18 @@
       "option_d": "Both",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-da8e9fc4",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Benzene in presence of AICI gives acetophenone when reacts with MDCAT (2011)",
+      "option_a": "Acetyl chloride",
+      "option_b": "Acetic acid - !",
+      "option_c": "Ethyl benzene",
+      "option_d": "Ethanoic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-db716fb7",
@@ -1514,6 +1790,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e0b5fe4c",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following is formed when acetone is oxidized? DUHS (2023)",
+      "option_a": "Formic acid A",
+      "option_b": "Ethanoic acid",
+      "option_c": "Propanoic acid",
+      "option_d": "Butyric acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e814aa01",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1536,6 +1824,18 @@
       "option_d": "Palmitic acid Sucrose",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ecf3fe5b",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Dry distillation of which of the following can be done to produce acetone? puHS 202",
+      "option_a": "Calcium acetate",
+      "option_b": "Calcium formate y",
+      "option_c": "Ethyl acetate",
+      "option_d": "Acetic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ed32b0a0",
@@ -1598,6 +1898,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f8998bdb",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following mixture will constitute the buffer solution? SZABMU (2024) 6CO; + 6H,0 —2 5. CHR Os +60;",
+      "option_a": "Acetic acid & sodium acetate \"",
+      "option_b": "Acetic acid & ammonia i",
+      "option_c": "Acetic acid and ammonium acetate",
+      "option_d": "Ammonia & ammonium acetate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f8b562da",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1622,6 +1934,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-fba4e7ad",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "DY 1 aqueous sulphuric acid in the presence of HgSOs to form:",
+      "option_a": "Acetone 7 LB t ETEA (2022) 5 . 1-Propano 1 Ls ie which is consi D. Acctaldchyde Ql berizEHE IS: P ich is considered to be the active agent in the nitration of i ETEA (2022) A.NO\"2",
+      "option_b": "NO\" NO»",
+      "option_c": "NO*",
+      "option_d": "NHO'",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-fc771c4f",
       "subject": "Chemistry",
       "chapter": "Acids, Bases and Salts",
@@ -1644,6 +1968,18 @@
       "option_d": "Between 7 and 14",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fe435b69",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which one is carboxylic acid os .",
+      "option_a": "Carbolic acid",
+      "option_b": "Picric Acid",
+      "option_c": "Carbonic Acid",
+      "option_d": "Palmitic acid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fe701119",

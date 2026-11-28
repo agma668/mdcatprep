@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 217,
+  "count": 324,
   "questions": [
     {
       "key": "acad-0d81440c",
@@ -48,6 +48,18 @@
       "option_d": "4",
       "correct_answer": "B",
       "source": "Keyed collection"
+    },
+    {
+      "key": "acad-26b8d3fb",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Indicate which of the statements regarding the last reaction of glycolysis is NOT correct:",
+      "option_a": "it generates ATP",
+      "option_b": "it generates enolpyruvate",
+      "option_c": "pyruvate is formed",
+      "option_d": "it is catalyzed by the enzyme enolase E) it is an exergonic reaction",
+      "correct_answer": "A",
+      "source": "Keyed collection · chapter placed from the question text"
     },
     {
       "key": "acad-2dcc56a1",
@@ -122,6 +134,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-65220a25",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "[Bioenergetics] The light-dependent reactions of photosynthesis occur in the",
+      "option_a": "mitochondrial matrix",
+      "option_b": "cytosol",
+      "option_c": "nuclear envelope",
+      "option_d": "thylakoid membranes",
+      "correct_answer": "D",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-8e52decc",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -194,6 +218,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-ccff1778",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The process that serves to accumulate energy using carbon dioxide and water and producing oxygen and glucose is:",
+      "option_a": "photosynthesis",
+      "option_b": "cytokinesis",
+      "option_c": "none of the other alternatives is correct",
+      "option_d": "anaerobic respiration E) aerobic respiration",
+      "correct_answer": "D",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-d799c639",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -218,6 +254,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-e5dd1522",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Carbon monoxide is formed when carbon is burnt in the limited supply of oxygen. Why is that so? • carbon reacts with carbon monoxide • carbon reacts with carbon dioxide • carbon monoxide is reduced • carbon is oxidized incompletely Correct Answer: D",
+      "option_a": "SO4-2",
+      "option_b": "S8",
+      "option_c": "Na2SO3",
+      "option_d": "SO2Cl2 Answer = A (the only ion) 1. F is resolved into its rectangular components. What happens as the angle theta from the x- axis is increased from 0 to 90? A. Fx decreases, Fy decreases B. Fx increases, Fy decreases C. Fx decreases, Fy increases D. Fx increases, Fy increases",
+      "correct_answer": "D",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-e890bff0",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -240,6 +288,78 @@
       "option_d": "Mitochondrial matrix",
       "correct_answer": "B",
       "source": "Keyed collection"
+    },
+    {
+      "key": "acadprac-007ad059",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Muscle cell contraction requires a considerable amount of ATP, both to break the bonds between actin and myosin and to allow the return of Ca² ⁺ ions to the sarcoplasmic reticulum. The ATP used in contraction is produced:",
+      "option_a": "From phosphocreatine, cellular respiration, and glycolysis associated with lactic acid fermentation, depending on the duration of muscle activity",
+      "option_b": "Exclusively from cellular respiration",
+      "option_c": "Exclusively from glycolysis associated with lactic acid fermentation",
+      "option_d": "Only from phosphocreatine, which can phosphorylate ADP to form ATP by donating its phosphate group E) In the presence of O ₂ , only from cellular respiration, while in the absence of O ₂ , only from glycolysis associated with lactic acid fermentation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-00d5c9ac",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the dark phase of photosynthesis:",
+      "option_a": "oxidative phosphorylation happens",
+      "option_b": "the Krebs cycle takes place",
+      "option_c": "carbon fixation occurs",
+      "option_d": "ATP is produced E) NADPH is reduced",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-01f56e22",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Fats and proteins can be used as respiratory fuel. Which of the following serves as common molecule produced through their catabolism? (NUMS-2024)",
+      "option_a": "Acetyl CoA ;",
+      "option_b": "Pyruvate :",
+      "option_c": "G;P J >",
+      "option_d": "Lactate $ 29 % CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-03950593",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which process is responsible for the transformation of carbon dioxide (CO 2 ) into oxygen?",
+      "option_a": "Decomposition",
+      "option_b": "Decombustion",
+      "option_c": "Cellular respiration",
+      "option_d": "Inverse photosynthesis E) Photosynthesis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-04234dc8",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "If a muscle cell is using both fatty acid and glucose as an energy source, what is true about ATP production? (both fatty acid and glucose have same number of carbons)",
+      "option_a": "More ATP 1s derived from fatty acids",
+      "option_b": "More ATP is derived from glucose",
+      "option_c": "ATP is only derived from glucose",
+      "option_d": "ATP is produced only through fermentation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-04904edd",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The enzyme responsible for the fixation of carbon during the Calvin cycle is called:",
+      "option_a": "ATP synthase",
+      "option_b": "RuBisCo",
+      "option_c": "carbonic phosphatase",
+      "option_d": "enolase E) pyruvate kinase",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-06f90718",
@@ -386,6 +506,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-103dbf38",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Site of pyruvate decarboxylation in mitochondria is:",
+      "option_a": "Outer membrane",
+      "option_b": "Inner membrane",
+      "option_c": "Matrix",
+      "option_d": "Inter-membrane space",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-11759464",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "A molecule of chlorophyll a has ____ pyrrole ring which forms __ porphyrin ring. A LA B. 4.1 Con D. 16.4 0.76 Photosystem I has chlorophyll ‘a’ molecules which absorb maximum light of:",
+      "option_a": "680 nm",
+      "option_b": "700 nm",
+      "option_c": "780 nm",
+      "option_d": "580 nm ().77 Which of the following is used in baking? A. Acrobic respiration B. Anacrobic respiration C. External respiration",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1198097b",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -396,6 +540,30 @@
       "option_d": "Catalase Cyan | I Se J J SS SAECO AIO WEL 2 0° 82s bi Ser =, | TOPIC.2 cpeTi ag CamScanner rE RA RE . K DP PRACTICE BOOK Bioenergetics EE Er Fy 7 FAT (0.58 Phosphorylation of ADP durmg glycolysis occurs via: Substraie fevel phosphor lation Before entering Krebs cycle, the pyruvate decarboxylated into: | Acctaldehyde During respiratory chain of cellular respiration, cytochrome ¢\" oxidizes: ¢. Cytochrome “a 0. Coenzyme Q y (0.61 Which of the following is the final acceptor of electron in respiratory chain? Electron transport chain in mitochondria is used to: ().63 Which of the following types of mammalian cell does not carry out oxidative phosphorylation? § C_Oxyntic cell 1) Cardiac muscle cell is The stage of cellular respiration producing maximum ATP: : ().65 ATP formation through oxidative phosphorylation involves: : Fermentation He",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-129b33eb",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Indicate which of the following statements about glycolysis is WRONG.",
+      "option_a": "The net yield of glycolysis is 2 ATP and 2 NADH per molecule of glucose",
+      "option_b": "Glycolysis can only occur in the presence of oxygen",
+      "option_c": "Glycolysis includes ten different chemical reactions",
+      "option_d": "During glycolysis, a molecule of glucose is split into two molecules of pyruvate E) The first steps of glycolysis consume energy while the subsequent ones produce it",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-13015142",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The step of Calvin Cycle during which five molecules of Glyceraldehyde 3-phosphate (G31) are converted in Ribulose 1,5-Phosphate by utilizing 3 molecules of ATP is: (SZAMBU-2024)",
+      "option_a": "Fixation",
+      "option_b": "Reduction",
+      "option_c": "Regeneration",
+      "option_d": "Phosphorylation : (2.142 Which of the following does net take place during cyclic phosphorylation of the light dependent reaction of photosynthesis? (SZAMBU-2024) A. ATP synthesis -B. Light Absorption C. Photoexcitation of electrons ’ D. Phatolysis of water",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1301d842",
@@ -422,6 +590,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-17b717b3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "During photosynthesis, COy works as: (NUMS-2022)",
+      "option_a": "Proton donor -",
+      "option_b": "Electron donor . C Proton accepter ‘ D. Source of (J, (0.83 In the process of photosynthesis, water acts as: © (NUMS-2022) A. Proton acceptor ) B. Electron donor",
+      "option_c": "CO: reducer",
+      "option_d": "CO; accepter",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-18f6f416",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -434,6 +614,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1d9d76f8",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "How may ATP molecules are = iho all cells",
+      "option_a": "32 ATP e 36 ATP",
+      "option_b": "with oxygen",
+      "option_c": "without glucose [——— a",
+      "option_d": "without oxygen ge RE lie,",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1dda9b20",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -444,6 +636,18 @@
       "option_d": "Electron transport chain",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1f7594d1",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The action spectrum of photosynthesis was described in 1883 by:",
+      "option_a": "Robert Hill",
+      "option_b": "M. Calvin :",
+      "option_c": "TW Engelmann",
+      "option_d": "Hatch and Slack",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-21dbf30d",
@@ -506,6 +710,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-24524409",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is the function of the Golgi apparatus?",
+      "option_a": "Modify and sort proteins",
+      "option_b": "Produce glucose from CO 2 , H 2 O, and solar energy",
+      "option_c": "Synthesize ATP molecules through aerobic respiration",
+      "option_d": "Synthesize ATP molecules through anaerobic respiration E) Synthesize ADP molecules through anaerobic respiration",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-245e4b8e",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which is associated with the Calvin cycle? . oR RT fi",
+      "option_a": "ATP production i",
+      "option_b": "Oxygen production a Sr",
+      "option_c": "Carbon dioxide fixation",
+      "option_d": "Carbon dioxide production gg) EE",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-25b6fd5d",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -528,6 +756,18 @@
       "option_d": "Plastocyanin",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2719795a",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "* Which of the following can perform anaerobic respiration? CE ERR RE",
+      "option_a": "Bacteria oo",
+      "option_b": "Yeast Gs",
+      "option_c": "Skeletal muscles , + DAIABC Ee ©",
+      "option_d": "8% :0 Een ARR Ee",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-27c25ad3",
@@ -590,6 +830,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2c69d181",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Photolysis of water, occurs at PSII but NOT PSI, what is the main reason behind this difference?",
+      "option_a": "Absorbed energy difference of two Photosystems",
+      "option_b": "Chlorophyll a structure",
+      "option_c": "Chlorophyll b structure",
+      "option_d": "Morphology of thalloid membranes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2d00a589",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -600,6 +852,18 @@
       "option_d": "NADPH+H",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-307b3a2f",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In last step of Krchs cycle, malate produces oxaloacetate through: » ]",
+      "option_a": "NAD’ mediated oxidation",
+      "option_b": "Hydration",
+      "option_c": "NAD* niediated decarboxylation:",
+      "option_d": "Oxidative decarboxylation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-315fd9ca",
@@ -638,6 +902,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-33bffb43",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Lind product of Calvin cycle is: (NUMy",
+      "option_a": "3-phosphoglycerate",
+      "option_b": "1-3 hisphosphoglycerate 0)",
+      "option_c": "Glyceraldehyde 3-phosphate",
+      "option_d": "Glucose (0.98 Light independent phase of photosynthesis involves: — (SZABMU.y, A. Formation of energy rich carbohydrates B. Hydrolysis pri ecu ) C. ATP generation D. Production @ reducing molecules",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-340ebd76",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -660,6 +936,18 @@
       "option_d": "Cellular respiration",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3704d3f3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which of the following enzymes is necessary for both alcoholic fermentation and pyruvate oxidative decarboxylation?",
+      "option_a": "Pyruvate dehydrogenase",
+      "option_b": "Alcohol dehydrogenase",
+      "option_c": "DNA topoisomerase",
+      "option_d": "Lactate dehydrogenase E) Pyruvate decarboxylase",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3837923d",
@@ -770,6 +1058,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-44946b85",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Two NADH molecules produced in cytosol during glycolysis enter mitochondria in the form of:",
+      "option_a": "NADH",
+      "option_b": "FADH;",
+      "option_c": "Pyruvate",
+      "option_d": "Acetyl Co-A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-44ab3e1c",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "0018 [15 20120 120 100 Is 9 EER EXE [ok [18 [00 0) 10 503.0 [40 10 105 [40 00 Following are questions on the above passage",
+      "option_a": "Sulfide (§*) ph\"",
+      "option_b": "Carbon dioxide (CO,) << .",
+      "option_c": "Ferric iron (Fe) “ yA,",
+      "option_d": "Oxygen (Oy) WN",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-45c3aa57",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In mammals, how is the process of glucose oxidation in the absence of oxygen defined?",
+      "option_a": "Glycogenesis",
+      "option_b": "Glycogenolysis",
+      "option_c": "Beta - oxidation",
+      "option_d": "Pentose Phosphate Pathway E) Lactic acid fermentation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-47141bbf",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -780,6 +1104,42 @@
       "option_d": "19ATP { + Q.71 The Krebs cycle is also known as: 3 Glycolate cycle 2C compound",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-47854559",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The element whose electrons are excited during light reactions of photosynthesis is: 5 (SZABMU-2022)",
+      "option_a": "Carbon :",
+      "option_b": "Hydrogen : 0.96",
+      "option_c": "Magnesium",
+      "option_d": "Nitrogen - : i a 7b Light reaction of photosynthesis takes place in: (DUHS-2022) py A. Cristae i B. Stroma So C. Cisternae D. Thylakoid MER ht eee eee eee eee etre ee ER 5 : he] TOPIC-2 25 0",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-48b682ad",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Photosynthesis occurs with light:",
+      "option_a": "infrared",
+      "option_b": "ultraviolet",
+      "option_c": "only green",
+      "option_d": "only red E) of the visible spectrum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4c4313fd",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which of the following is correct sequence for the movement of electrons during non-cycling . Ler i photophosphorylation? gs LS Shin",
+      "option_a": "P680 — P700 — water — NADP! .\"",
+      "option_b": "Water — P700 — P68O — NADY: ~~» 7nd",
+      "option_c": "Water — P680 — P700 — NADP\"",
+      "option_d": "P680 —» P700 — NADP\" = water 0 / © t (.30 Which statement is not true about the noncyclic electron pathway? EAR 2 3 A. It absorbs photons into PS-| B. It is a long pathway Sd C. It produces ATP D. Carbon dioxide fixation pa",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4c456879",
@@ -818,6 +1178,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-513982da",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "A the end of the photosynthesis process, the plant will have produced:",
+      "option_a": "6 molecules of carbon dioxide and 6 molecules of oxygen",
+      "option_b": "6 molecules of glucose and 1 molecule of oxygen",
+      "option_c": "6 molecules of carbon dioxide and 6 molecules of water",
+      "option_d": "1 molecule of glucose and 6 molecules of carbon dioxide E) 1 molecule of glucose and 6 molecules of oxygen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-536cb1dd",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -852,6 +1224,18 @@
       "option_d": "CO:",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5738bae9",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is the fundamental role of mitochondria?",
+      "option_a": "Synthesize ATP molecules through the process of anaerobic respiration",
+      "option_b": "Synthesize ATP molecules through the process of aerobic respiration",
+      "option_c": "Synthesize ADP molecules through the process of anaerobic respiration",
+      "option_d": "Synthesize GTP molecules through the process of anaerobic respiration E) Synthesize ADP molecules through the process of aerobic respiration",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-57a37883",
@@ -900,6 +1284,18 @@
       "option_d": "Respiratory chain",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5b2e33e3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The amount of encrgy present in bonds of glucose which is converted into ATP during anacrobic respiration is: 1BU-2",
+      "option_a": "2%",
+      "option_b": "4% (SZAMBU 2024) 0.136 Which D. 36% Which option is correct about a chlorophyll molecule? : (UHS-204) A Chemical formula C55H7006N4M in with ni > 2 B. Porphyrin ring with nitroge",
+      "option_c": "Methyl group of seco",
+      "option_d": "g rogen in centre",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5c014d0e",
@@ -962,6 +1358,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6244ee7d",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The input of Krebs cycle for one glucose molecules is:",
+      "option_a": "2 Acetyl CoA, 2 ADP, 2 Pi, 6 NAD + , 2 FAD",
+      "option_b": "2 Acetyl CoA, 2 ADP, 2 Pi, 3 NAD + , 2 FAD",
+      "option_c": "1 Acetyl CoA, 1 ADP, 1 Pi, 1 NAD + , 1 FAD",
+      "option_d": "2 Acetyl CoA, 4 ADP, 2 Pi, 12 NAD + , 2 FAD",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-62d8ec04",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -998,6 +1406,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-66b2a987",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Composition of exhaled air is: Oxygen Carbon dioxide",
+      "option_a": "21% 0.04%",
+      "option_b": "16% 4%",
+      "option_c": "19.6% 50%",
+      "option_d": "16% 54%",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-673e99d6",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1010,6 +1430,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-68395dba",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In Krebs cycle, FADH 2 is produced during the conversion of:",
+      "option_a": "Citrate to isocitrate",
+      "option_b": "Isocitrate to α - ketoglutarate",
+      "option_c": "Succinate to fumarate",
+      "option_d": "Malate to oxaloacetate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6877f37e",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1020,6 +1452,18 @@
       "option_d": "Chlorophyll ‘b’ ) Q.59 Basic structure of all chlorophylls comprises: Plastocyanin",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-688018a7",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The process in which carbon from CO; is incorporated into organic molecules [CH A aint",
+      "option_a": "Glycolysis .",
+      "option_b": "Calvin cycle . co EE",
+      "option_c": "Krebs cycle *",
+      "option_d": "Light dependent reactions. ~~. © NE",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-691a488d",
@@ -1044,6 +1488,30 @@
       "option_d": "Oxidative phosphorylation",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6af231da",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In mitochondring ATE synthase is located oa its: (SZABMU-2023)",
+      "option_a": "Outer Membrane",
+      "option_b": "Inter membrane space",
+      "option_c": "Inner membrane ’",
+      "option_d": "Matrix",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6b498aaa",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Tail attached to ring is called",
+      "option_a": "Irons Wa a. porphyrin 3 - I",
+      "option_b": "Sulphur 7. py b. tallies = ANE f",
+      "option_c": "Nitrogeg . c. phytoliih © HEE por",
+      "option_d": "Magnes lesium av d. nostale “+ -— sey # grit Chlorophyll mainly absorbs red",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6bc3a112",
@@ -1082,6 +1550,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-711d0cba",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the carbon cycle, green plants:",
+      "option_a": "need oxygen to oxidize carbon dioxide",
+      "option_b": "use sulfur to oxidize carbon dioxide to glucose",
+      "option_c": "reduce carbon dioxide to glucose",
+      "option_d": "use atmospheric nitrogen only E) produce fructose exclusively",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-712fc8b8",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "If oxygen is available, complete breakdown of glucose produces ATP molecules in prokaryotes. # (NUMS-2022)",
+      "option_a": "20",
+      "option_b": "36",
+      "option_c": "38",
+      "option_d": "40",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-736b55a4",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1104,6 +1596,42 @@
       "option_d": "Primary electron acceptor of PSI",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-75f07fbe",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "To perform photosynthesis, a plant requires:",
+      "option_a": "carbon dioxide and water",
+      "option_b": "carbon dioxide and oxygen",
+      "option_c": "nitrogen and water",
+      "option_d": "oxygen and water E) carbon dioxide and nitrogen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7da5b459",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "NADH is oxidized during: po oN TNE na SEs",
+      "option_a": "Glycolysis",
+      "option_b": "Krebseycle HE ha ET",
+      "option_c": "Lactic acid fermentation .",
+      "option_d": "Dark reactions: ©. GC SC a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7f79e017",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "During cyclic photophosphorylation, electrons pass from all except:",
+      "option_a": "Photosystem | J",
+      "option_b": "Ferredoxin",
+      "option_c": "Photosystem 11",
+      "option_d": "Cytochrome complex",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7fecdefd",
@@ -1152,6 +1680,30 @@
       "option_d": "Conversion of 1,3- bisphosphoglycerate to 3- phosphoglycerate",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-82a63114",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The reddish color of the algae is di",
+      "option_a": "Chlorophyll",
+      "option_b": "Phycoerythrin",
+      "option_c": "Saprophytes",
+      "option_d": "Flagella",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-85172e76",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Indicate which of the following statements about plant species is FALSE.",
+      "option_a": "In most known plant species, the light phase of photosynthesis and the Calvin cycle occur in the same cells",
+      "option_b": "Many plant species that live in tropical climates physically or temporally separate the light phase of photosynthesis from the Calvin cycle",
+      "option_c": "In some plant species, carbon fixation occurs in cells different from those where the light phase takes place",
+      "option_d": "In many known plant species, to a greater or lesser extent, the phenomenon of photorespiration occurs E) In all known plant species, the light phase of photosynthesis and carbon fixation occur in the same cells",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-85c02af2",
@@ -1214,6 +1766,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-89484e3d",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the formation of acetyl CoA from pyruvic acid in mitochondria, pyruvic acid gets: {",
+      "option_a": "Oxidized only",
+      "option_b": "Decarboxylated only",
+      "option_c": "Reduced and isomerized",
+      "option_d": "Both oxidized and decarboxylated",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8ad1fd83",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1274,6 +1838,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-90ea951f",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Following is/are obtained during cyclic photophosphorylation: <",
+      "option_a": "ATP",
+      "option_b": "NADPH, .",
+      "option_c": "O",
+      "option_d": "All A,B,C QOI8 Before entering the Krebs cycle, the pyruvate is first decarboxylated and oxidized into: ; - A. Alpha ketogluteric acid 3 © B. Glyceric acid ; C. Citric acid D. Acetic acid :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9193dd05",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1284,6 +1860,30 @@
       "option_d": "Cytoplasm",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-91dd314b",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Light reaction Of Photosynth, it",
+      "option_a": "Granum f ! Bh",
+      "option_b": "Stroma",
+      "option_c": "Mitochendria ) Lo Se 1 Leucoplast © ChlorepinTle. Jand e are",
+      "option_d": "Krebs cycle 3 r Lo iral cored",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-928c3cc8",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "8. Which of the following is the substrate of the Krebs Cycle?",
+      "option_a": "Dopamine",
+      "option_b": "Acetyl - CoA",
+      "option_c": "Glucose",
+      "option_d": "ATP E) Lactate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-93d6b0a5",
@@ -1322,6 +1922,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-975df2aa",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which substance necessary for a plant's photosynthesis is directly derived from the atmosphere?",
+      "option_a": "Hydrogen",
+      "option_b": "Nitrogen",
+      "option_c": "Carbon dioxide",
+      "option_d": "Oxygen E) Water",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-97b39ab3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The number of carbon atoms present in ribulose: ; AG B.4 i C5 D.3 : Q.I5 ATP molecules required for the synthesis of a glucose molecule in the Benson-Calvin cycle are: :",
+      "option_a": "36",
+      "option_b": "12",
+      "option_c": "38 A",
+      "option_d": "18 : : ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-97cd852c",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "During which of the following processes does NAD + get reduced to NADH?",
+      "option_a": "Calvin cycle",
+      "option_b": "Krebs cycle",
+      "option_c": "Alcoholic fermentation",
+      "option_d": "Oxidative phosphorylation E) Lactic acid fermentation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-981de418",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1346,6 +1982,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-99729128",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The light-dependent reactions of photosynthesis occur mainly in the:",
+      "option_a": "Stroma",
+      "option_b": "Thylakoid membranes",
+      "option_c": "Cytosol",
+      "option_d": "Mitochondrial matrix",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-99b02c9a",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The cycle of tricarboxylic acids produces:",
+      "option_a": "cAMP",
+      "option_b": "FAD",
+      "option_c": "acetyl - CoA",
+      "option_d": "ATP E) NADH",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9b2d19f9",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1356,6 +2016,18 @@
       "option_d": "Krebs cycle e. Calvin cycle",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9bf8f89a",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The Krebs Cycle is also defined as:",
+      "option_a": "formic acid cycle",
+      "option_b": "citric acid cycle",
+      "option_c": "nitrous acid cycle",
+      "option_d": "hydrochloric acid cycle E) iodide acid cycle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9c436722",
@@ -1382,6 +2054,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9dff92cd",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is the gas mainly responsible for the greenhouse effect?",
+      "option_a": "Carbon dioxide",
+      "option_b": "Oxygen",
+      "option_c": "Nitrogen",
+      "option_d": "Neon E) Argon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9e62ffa3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Chlorophyll converts light rs zero",
+      "option_a": "Increases BY",
+      "option_b": "Decreases",
+      "option_c": "Remains unchanged",
+      "option_d": "None of these : Tricks And Hints For ETEA SVRCESE PAGE 57 ===== i RL i true “i JE =o folowing is not Cc. Css Hrz 0s N, Mg ge a. water dro on of water? d. Cys HuOsNs M §% 4 stomata ps come out through",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9ebad606",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1394,6 +2090,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a16af93e",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Special complex whieh is present tw dr reaction of",
+      "option_a": "ATP synthase complex b, “Eb | :",
+      "option_b": "ADPsynthetase Ca YR",
+      "option_c": "ADP synthase complesx",
+      "option_d": "NADP 5 d. AMP complex /",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a21fa763",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1404,6 +2112,18 @@
       "option_d": "4% . Q.28 Light can work in chloroplast only if it is: Polarized",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a6c129e8",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "© The source of oxygen released during photosynthesis is: .",
+      "option_a": "Water",
+      "option_b": "CO» .",
+      "option_c": "Glucose",
+      "option_d": "Oxidation of chlorophyll y :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a740c06a",
@@ -1466,6 +2186,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-abc41ff4",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "All of the followings are differences between Chl. ‘a’ and ‘b” except: 5",
+      "option_a": "Chl.a has different types while Chl.b has single type :",
+      "option_b": "Chl. have functional group _CH; but ChLb has-CHO",
+      "option_c": "Chl. is necessary pigment but ChLb is accessory pigments : s",
+      "option_d": "Chl is present in antenna complex while Chlb is in reaction center cati y chlorophyll bis: .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ad10b364",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1524,6 +2256,18 @@
       "option_d": "[toccurs mside mitochondina | Q.55 The type of phosphorylation which involves the transfer of electrons from NADI to . Coenzyme Q in the inner mitochondrial membrane is called: !",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-af0bb30c",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which of the following processes occurs in the cytosol of the cell?",
+      "option_a": "Kreb’s Cycle",
+      "option_b": "Electron Transport Chain",
+      "option_c": "Glycolysis",
+      "option_d": "Pyruvic acid oxidation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-af18fbdc",
@@ -1598,6 +2342,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b4bd6951",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The light phase of photosynthesis:",
+      "option_a": "can occur both in the presence and absence of light",
+      "option_b": "takes place in the stroma of the chloroplast",
+      "option_c": "consists of the Calvin cycle",
+      "option_d": "includes the water photolysis E) occurs in the mitochondria",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b57cc12f",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1622,6 +2378,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b83d1cbf",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which of the following is not a type of phosphorylation in hiological systems?",
+      "option_a": "Subarate level phosphorylation",
+      "option_b": "Reductive phosphar lation Oxidative phosphorylation D. Photophosphery lation (0.74 In ATP, high energy bond is the one which links: Co A. Adenine with phosphate B. Adenine with ribose",
+      "option_c": "Ribose with phosphate",
+      "option_d": "Phasphate with phosphate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b870af06",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1632,6 +2400,18 @@
       "option_d": "Pyruvic acid oxidation",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b91d5588",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the chlorophyll photosynthesis, oxygen:",
+      "option_a": "is a product of the light phase",
+      "option_b": "is produced during the Calvin cycle",
+      "option_c": "is a reactant of the light phase",
+      "option_d": "is a product of the dark phase E) is a reactant of the dark phase",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-bcf1d971",
@@ -1646,6 +2426,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bda8d57a",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "aTp formation occurs during all of the following steps of aerobic respiration except: ie",
+      "option_a": "Glycolysis",
+      "option_b": "Krebs cycle",
+      "option_c": "Pyruvic acid oxidation",
+      "option_d": "Electron transport chain .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-be039c7d",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1656,6 +2448,18 @@
       "option_d": "pe 1 NENT ETRE Cin oo Lr Wiad ces Rigo ren flow system E Tel nt ed B nsubstanee A and substance Jo deends Aa=dp iq, change By lie ay curals Woe the sane dareeion n Lon He th sSece Te | i 1 oo — 212 . ORE i Cc. the fact that al birds hye Jd oun Hy . small lungs all of the above only over distances less than 22. The efficiency of gills jn gp approximately derived from i ) coe over thegills Co blood within the gills remals have trachent tubes? the blood aandb IE 23. | In amphibians, air is foreeq Le co into the langs, notdrawn into the S20 | A s eall ow 11-00 = bird breathes, oxygen lungs; this is called: be thin : Ain\" a negative pressure brea 4 Lten «phylloo in CL . v “fo o {air breathing? Lo PTET ST Sauls c positive pressure breathing ~ IIRRE oF UH] ‘ icestrial brzathing ~~ terrestrial brs gr 3 1 wary Lier si 24. Gas exchange” rough ~~ 17. The rus pintory control center skin and the gas exchanged 5 ~T ci vumans is | cated in the occurring in the nngs or | [S—_ ¢ whe pres A : fe reptiles y- We inseets tae 4 D [¥ The schangs of'pases i 25. Yhé brain regulates the ate ~ = tween inicerstitial fluid and the which you breath by monitoring i a a Pen | a Cop ess ce nill €. CO2 and H+ >) All of the-above sat i Fite om ‘n the lung where 26. Dome-shaged part under Coca me Cp ives takes place jg chest is called J ( Ezznchs . ‘ diaphrag.n a interplenra_, 4 “ alveoli takes cd Tr cizaczicd or'the lung ang ) Process a plants which is Coleen seid the i aalt of: PIACe Surin Jay time 009 tee meeles of the lungs relaxing ) called . fens tased pressure of (he b respiration ured fluid ¢ photosynthesis EC rantzaction of the mug), of d Anacrobicrespiration fe 8. Tiny thin walled due es ) fo bie abo Correct surrounded by capii ar of ne Te hiss of bias, Cxhibiy which are present in Jungs - ---HEenpiratory “MMicien, y birds are callea to a alvegl AUITERt HOW of Blood 4, bh. brone ceita lung San . nehi - ’ q Parabropehi ‘ bronchioles . re N | i 1 p | Al D \\ epithelia [RESREI Ee —. SL filter foceion particles ig or | oo BN f FE enter in . ; Lo i ' ER 0. i . . A [ST ER RR [I BON EE ’ Cool Respiration see vie Boo] Tok Co Lo . is known as eben, Ca | le conEnT i rin LL Glveolate is converted into ¢ Le : Nh Levine with in CE Tren Te dale . Sine [PR ERRE (IE EI] RENEE sehendn ERR FRTIT EIS ERTL ERR PL no :: Ribs are elevated when co molt Laleaeo - between ribs are 43, Br haivision of br cis are -— . : 2 led a Copel Lobron hich - [RN bh Or — Zo oexp onded rl — - - . - 1 AN - N",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-be184eed",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Air contains percentage of carbon dioxide. . : CAL0.04-0.05 B.0.01-0.02 ~ bi 0 i C. 0.06-0.08 - D.0.03-0.04 | gr d 12 Carotenoids absorb strongly: : BER fo Q.",
+      "option_a": "Red to orange .",
+      "option_b": "Yellow green Ee : £ ; in",
+      "option_c": "Yellow red . 3",
+      "option_d": "Blue violet on EAT El Ray ium is central part of: iy, . PR ae A ire © ¢. Pyrrole ring i D. Hydrophobic parte. pe SA i fre oo. TOPIC2 g : er a A Tage : SRR Ce Se ae",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-be63c765",
@@ -1680,6 +2484,18 @@
       "option_d": "Dark reactions only",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c2235df9",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The cytochromes are involved in the process:",
+      "option_a": "of cellular respiration",
+      "option_b": "of protein synthesis",
+      "option_c": "of the Krebs cycle",
+      "option_d": "of glycolysis E) of organic acid synthesis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c3158930",
@@ -1778,6 +2594,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ca33a2fb",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the electron transport",
+      "option_a": "cytochrome c a. Aerobic respiration",
+      "option_b": "cytochrome a b. Anaerobic respiration",
+      "option_c": "oxygen g Photosynthesis",
+      "option_d": "FAD BothA&B",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cb02916f",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1788,6 +2616,18 @@
       "option_d": "Ferredoxin - Q.43 A statement that is true about non-cyclic photophosphorylation: First electron donor is water",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cb7c2490",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which of the following is NOT one of the metabolic pathways that lead to complete oxidation of glucose?",
+      "option_a": "Acetate synthesis",
+      "option_b": "Glycolysis",
+      "option_c": "Oxidative phosphorylation",
+      "option_d": "The C3 cycle E) Citric acid cycle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ccd95bfb",
@@ -1814,6 +2654,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cec607f9",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What happens during glycolysis?",
+      "option_a": "Glucose is converted into ATP",
+      "option_b": "Glucose is converted into molecules of pyruvate",
+      "option_c": "Glycogen is converted into glucose",
+      "option_d": "Glucose is converted into lactic acid E) Glycogen is converted into ATP",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ceff213e",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is the function of mitochondria in a cell?",
+      "option_a": "Disperse heat",
+      "option_b": "Produce ATP",
+      "option_c": "Produce only heat",
+      "option_d": "Produce carbon dioxide E) Produce oxygen",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cf13e359",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "During the preparatory phase of glycolysis:",
+      "option_a": "NAD+ is reduced",
+      "option_b": "FAD is reduced",
+      "option_c": "two molecules of ATP are consumed",
+      "option_d": "four molecules of ATP are produced E) oxygen is consumed",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cf2a93fe",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1838,6 +2714,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d1211bfe",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The PS 11 during light reactions receives electrons from splitting: (UHS-2024)",
+      "option_a": "Water :",
+      "option_b": "Plastoquinone",
+      "option_c": "Plastocyanin",
+      "option_d": "Ferredoxin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d124320f",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Respiration in Pseudontonas bacteria is: : (UHS-2024)",
+      "option_a": "Aerobic p :",
+      "option_b": "Anaerobic ;",
+      "option_c": "Facultative 3",
+      "option_d": "Microaerophilic 3",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d14f1de2",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the Krebs cycle oxaloacetic c. broken into oneearbon fragment",
+      "option_a": "Pyruvicacid",
+      "option_b": "Citrieacid most of the energy removed from",
+      "option_c": "AcetyllCoA the glucose molecule has been",
+      "option_d": "Succimicacid/ transferred to:",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d44888c7",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1848,6 +2760,30 @@
       "option_d": "Photo-excitation of electrons",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d5c358aa",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In absence of oxygen lactic acid fermentation occur in skeletal muscles of human because: .",
+      "option_a": "It require to reduce muscles pH",
+      "option_b": "It help to regenerate NAD+ for glycolysis",
+      "option_c": "It helps to increase amount of ATP in the cell",
+      "option_d": "It is essential for muscles contraction",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d62a6e69",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "During oxidative phosphorylation:",
+      "option_a": "water is the final electron acceptor",
+      "option_b": "the proton gradient - driven passage is coupled with ATP synthesis by the ATP synthase enzyme",
+      "option_c": "the energy released from electron transport is used to pump hydrogen ions into the intermembrane space against the gradient",
+      "option_d": "the electron carriers are contained in the outer mitochondrial membrane E) water is the electron donor",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d7052f1f",
@@ -1922,6 +2858,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-df5f5e55",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "“Which of the following can perform anaerobic respiration? : sii ey ae",
+      "option_a": "Bacteria",
+      "option_b": "Yeast (ey aR fe ¢",
+      "option_c": "Skeletal muscles : +",
+      "option_d": "AILAB,C. © Seid he Ree",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-df7f6d61",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1982,6 +2930,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e3220dc7",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is the name given to that biochemical process that involves the use of glucose in the absence of oxygen?",
+      "option_a": "Fermentation",
+      "option_b": "Autotrophic metabolism",
+      "option_c": "Heterotrophic metabolism",
+      "option_d": "Aerobic metabolism E) Chemiosynthesis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e49ca860",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -1992,6 +2952,66 @@
       "option_d": "Glucose-6-phosphatase",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e6f1ad33",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The oxygen that we introduce into our organism through respiration serves for:",
+      "option_a": "to perform anabolic reactions",
+      "option_b": "to oxidize complex organic compounds in order to obtain energy through cellular respiration",
+      "option_c": "to lighten the body",
+      "option_d": "to oxidize complex organic compounds in order to obtain energy through fermentation E) to neutralize carbon dioxide",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e70071a4",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the yeast, how is the oxidative process of glucose in the absence of oxygen defined?",
+      "option_a": "Beta - oxidation",
+      "option_b": "Glycogenolysis",
+      "option_c": "Alcoholic fermentation",
+      "option_d": "Glycogenesis E) Pentose Phosphate Pathway",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e8d432b7",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Glycolysis is the common stage in both aerobic and anaerobic respiration and it occurs of the cell. (AJK-2019)",
+      "option_a": "Chloroplast",
+      "option_b": "Inner membrane of mitochondria",
+      "option_c": "Mitochondrial matrix",
+      "option_d": "Cytoplasm",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ea618ec4",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "NADPH; is produced in photosynthesis during: : . sal fh",
+      "option_a": "Dark reaction *'B. Pseudo cyclic photophosphorylation + + © Le ee C. Non-cytlic photophosphorylation D. Cyelic photophosphorylation ER na 0.32 Z-scheme is another name used for: FEE RARE dy A. Cyclic photophosphorylation",
+      "option_b": "Calvincycle ~~ cE TL a",
+      "option_c": "Non-cyclic photophosphorylation",
+      "option_d": "Oxidative phosphorylation SIE 7 fa (0.33 Which is not true for dark reaction? ey A. Docs not require light directly . B. It uses ATP or STE C. Also called Z-scheme D, GsP is produced EE i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ead4d5b2",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Chlorophyll and accessory pigments absorb light and transfer the energy, that initiates the light reactions. What is the order of energy transfer? . (SZAMBU-2024-Reconduct)",
+      "option_a": "Chlorophyll b — Carotenoids — Chlorophyll a",
+      "option_b": "Chlorophyll b — Carotenoids — Chlorophyll'b . © 7",
+      "option_c": "Chlorophyll a — Chlorophyll b — Carotenoids .",
+      "option_d": "Carotenoid — Chlorophyll b — Chlorophyll a {",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ebdac522",
@@ -2042,6 +3062,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f11a07f9",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Lactic acid fermentation:",
+      "option_a": "Allows NADH to be oxidized",
+      "option_b": "Produces carbon dioxide",
+      "option_c": "Produces ATP",
+      "option_d": "Allows FAD to be reduced E) Uses oxygen as a reactant",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f43e3e85",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In conditions optimal and in the presence of oxygen, how many molecules of ATP does the complete oxidation of a glucose molecule produce?",
+      "option_a": "30 - 32",
+      "option_b": "18 - 20",
+      "option_c": "20 - 22",
+      "option_d": "50 - 52 E) 40 - 42",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f45f9a19",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -2054,6 +3098,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f46a6f5b",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The range of visible light is from: ' (ETEA-2022)",
+      "option_a": "300-650 nm Ce",
+      "option_b": "350-700 nm C_ 380-750 nm D. 430-790 nm (Q.85 Which scientist among the following hypothesized that plant splits water to release oxygen as by-product? : (ETEA-2022) A. Van Neil B. Lysenko :",
+      "option_c": "Calvin ©",
+      "option_d": "Krebs",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f6622ba2",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "6. How is that biochemical process defined through which two neurons communicate with each other?",
+      "option_a": "Enzymatic digestion",
+      "option_b": "Cellular respiration",
+      "option_c": "Chlorophyll photosynthesis",
+      "option_d": "Glycolysis E) Synapse",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f72a8269",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -2064,6 +3132,18 @@
       "option_d": "Carl Worse",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f7770160",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The reddish color of s due to",
+      "option_a": "Chlorophyll",
+      "option_b": "Phycoerythrin",
+      "option_c": "Soon",
+      "option_d": "BAYS",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f78527a6",
@@ -2090,6 +3170,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f84c56f3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The process of ATP 5 : —1 strockiril ley / ss of ATP synthesis through a combination of clectrocheniical and osm is known as: Ten",
+      "option_a": "Fermentation",
+      "option_b": "Coenzyme Q : I2y",
+      "option_c": "Cytochrome ¢",
+      "option_d": "Cytochrome HI",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f91485cb",
       "subject": "Biology",
       "chapter": "Bioenergetics",
@@ -2112,6 +3204,18 @@
       "option_d": "Conversion of 1,3- bisphosphoglycerat® to 3- phosphoglycerate",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fb92dce1",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The gas most present in the air we breathe is:",
+      "option_a": "carbon dioxide",
+      "option_b": "nitrogen",
+      "option_c": "argon",
+      "option_d": "oxygen E) water vapor",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fc48813e",
@@ -2160,6 +3264,174 @@
       "option_d": "Respiration",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "found-1e84c66f",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is the fundamental role of mitochondria? respiration",
+      "option_a": "Synthesize ATP molecules through the process of anaerobic respiration",
+      "option_b": "Synthesize ATP molecules through the process of aerobic respiration",
+      "option_c": "Synthesize ADP molecules through the process of anaerobic respiration",
+      "option_d": "Synthesize GTP molecules through the process of anaerobic respiration",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-27929b56",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Photorespiration",
+      "option_a": "decreases the efficiency of photosynthesis",
+      "option_b": "increases the efficiency of photosynthesis",
+      "option_c": "occurs when carbon dioxide is bound to ribulose",
+      "option_d": "occurs mainly in areas with little sunlight and a very cold climate",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-3352ddb0",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The coenzyme NAD+: oxidizing to NADH",
+      "option_a": "is capable of acquiring two electrons and a proton by reducing to NADH",
+      "option_b": "is capable of acquiring two molecules of ATP",
+      "option_c": "is reduced during the light phase of photosynthesis",
+      "option_d": "is reduced by the electron transport chain",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-403f91e4",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The Phanerogamic plants: Q257. Plants: consume it through cellular respiration",
+      "option_a": "reproduce asexually produce oxygen through photosynthesis and consume it through cellular respiration",
+      "option_b": "cannot reproduce perform only anabolic reactions",
+      "option_c": "all reproduce through tubers do not perform cellular respiration but only photosynthesis",
+      "option_d": "are equipped with flowers consume oxygen through photosynthesis and produce it through cellular respiration",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-457e2644",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "What is transported in the respiratory chain?",
+      "option_a": "Electrons",
+      "option_b": "Ubiquinone",
+      "option_c": "NADH",
+      "option_d": "Protons",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-79e904b5",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Indicate which of the following statements about plant species is FALSE. photosynthesis and carbon fixation occur in the same cells",
+      "option_a": "In most known plant species, the light phase of photosynthesis and the Calvin cycle occur in the same cells",
+      "option_b": "Many plant species that live in tropical climates physically or temporally separate the light phase of photosynthesis from the Calvin cycle",
+      "option_c": "In some plant species, carbon fixation occurs in cells different from those where the light phase takes place",
+      "option_d": "In many known plant species, to a greater or lesser extent, the phenomenon of photorespiration occurs",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-8a2bd125",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which of the following are types of stem cells? Q613. RuBisCo is",
+      "option_a": "Pseudopotent an electron transport chain coenzyme",
+      "option_b": "Equipotent fundamental for the initiation of the light-dependent phase",
+      "option_c": "Totipotent an enzyme involved in the Krebs cycle",
+      "option_d": "Limited a fundamental enzyme for the Calvin cycle",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-922818df",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "In the Krebs cycle, the enzyme succinyl-CoA synthetase to modify succinyl-CoA requires",
+      "option_a": "Only GDP",
+      "option_b": "GDP + Pi",
+      "option_c": "NAD+",
+      "option_d": "ATP",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-a7ca61f6",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Muscle cell contraction requires a considerable amount of ATP, both to break the bonds between actin and myosin and to allow the return of Ca²⁺ ions to the sarcoplasmic reticulum. The ATP used in contraction is produced: the absence of O₂, only from glycolysis associated with lactic acid fermentation",
+      "option_a": "From phosphocreatine, cellular respiration, and glycolysis associated with lactic acid fermentation, depending on the duration of muscle activity",
+      "option_b": "Exclusively from cellular respiration",
+      "option_c": "Exclusively from glycolysis associated with lactic acid fermentation",
+      "option_d": "Only from phosphocreatine, which can phosphorylate ADP to form ATP by donating its phosphate group",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-be516933",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Which process is responsible for the transformation of carbon dioxide (CO2) into oxygen?",
+      "option_a": "Decomposition",
+      "option_b": "Decombustion",
+      "option_c": "Cellular respiration",
+      "option_d": "Inverse photosynthesis",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-cf37c4ec",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The anabolic reactions: consequent energy and ATP consumption",
+      "option_a": "are exclusively those of chlorophyll photosynthesis",
+      "option_b": "consist of the synthesis of macromolecules, with consequent energy consumption and ATP production",
+      "option_c": "consist of the breakdown of complex organic molecules into simpler ones, with consequent energy release and ATP consumption",
+      "option_d": "consist of the breakdown of complex organic molecules into simpler ones, with consequent energy release and ATP production",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-e6450842",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "Indicate which of the following statements about glycolysis is WRONG. subsequent ones produce it",
+      "option_a": "The net yield of glycolysis is 2 ATP and 2 NADH per molecule of glucose",
+      "option_b": "Glycolysis can only occur in the presence of oxygen",
+      "option_c": "Glycolysis includes ten different chemical reactions",
+      "option_d": "During glycolysis, a molecule of glucose is split into two molecules of pyruvate",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-f76dfda8",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The red muscle fibres",
+      "option_a": "are poorly vascularized",
+      "option_b": "use fermentation as the main pathway for ATP production",
+      "option_c": "are unable to perform cellular respiration",
+      "option_d": "have a low contraction speed and high resistance to fatigue",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-fed6c3a3",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "The Calvin cycle: glucose molecules from CO₂",
+      "option_a": "takes place in the stroma of chloroplasts",
+      "option_b": "takes place on the inner membrane of thylakoids",
+      "option_c": "occurs in eight stages that follow one another cyclically",
+      "option_d": "has its first step catalyzed by the enzyme citrate synthase",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
     },
     {
       "key": "pipe-04db0b52",
@@ -2616,6 +3888,18 @@
       "option_d": "Photolysis of water",
       "correct_answer": null,
       "source": "Question bank — practice (no printed key)"
+    },
+    {
+      "key": "usat-5087e928",
+      "subject": "Biology",
+      "chapter": "Bioenergetics",
+      "question_text": "How many net ATP molecules are formed a t the end of glycolysis from one glucose molecule?",
+      "option_a": "1",
+      "option_b": "2",
+      "option_c": "3",
+      "option_d": "4",
+      "correct_answer": "B",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

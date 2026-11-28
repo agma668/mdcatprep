@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 123,
+  "count": 156,
   "questions": [
     {
       "key": "acad-00cd2ef5",
@@ -615,6 +615,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acadprac-0af33cd1",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The study of rates of chemical @ reactions and the factors that affect o the rates of chemical reactions is + known as: KZ]",
+      "option_a": "Thermodynamics",
+      "option_b": "Stoichiometry",
+      "option_c": "Electrochemistry",
+      "option_d": "Chemical Kinetics )ST.com",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0b92dfa7",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -625,6 +637,18 @@
       "option_d": "At high pressure & low temperature | E. At low pressure & high temperature 'Q79 Ideal gas equation helps to calculate the following property of ideal gas except: | > x BMU (202 Molarity |",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0d2b8d5b",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Two different samples have the same mass and temperature. Equal quantities of energy are i absorbed as heat b; h. Ti i ba &Y Tere: y each. Their final temperatures may be different because the samples ised",
+      "option_a": "Heat capacities",
+      "option_b": "Volumes",
+      "option_c": "Thermal conductivities",
+      "option_d": "Coefficients of expansion",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-0d5411ad",
@@ -687,6 +711,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-124811a5",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "When 2 gas is expanded af constant temperature then it (BUMHS 204)",
+      "option_a": "Absorbs heat",
+      "option_b": "Releases heat",
+      "option_c": "Neither absorbs nor releases heat",
+      "option_d": "None of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-192347c1",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "A substance with a high specific heat capacity will: i",
+      "option_a": "Heat up quickly Sl",
+      "option_b": "Cool down quickly a",
+      "option_c": "Require a large amount of heat to-change its temperature Sia ? . Bf Er",
+      "option_d": "Require a small amount of heat to change its temperature : i i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2278184f",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -711,6 +759,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-28576576",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The molar specific heat of an ideal gas at constant volume (Cy) is: : 4",
+      "option_a": "Greater than the molar specific heat at constant pressure (Cp)",
+      "option_b": "Less than the molar specific heat at constant pressure (Cp)",
+      "option_c": "Equal to the molar specific heat at constant pressure (Cr) § :",
+      "option_d": "Zero ‘ : . cs od in internal energy (AU) is:",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-293301fb",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -721,6 +781,42 @@
       "option_d": "Differential method",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2d414b50",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The amount of heat required to raise the temperature of 10 moles of water from 70K to 80K (molar heat capacity of water 75.24 J/mole K) is:",
+      "option_a": "0.7524 J",
+      "option_b": "7524 J",
+      "option_c": "95.24 J",
+      "option_d": "572.4 J 10. A thermos flask approximates which type of system? A. Open B. Isolated C. Closed D. None",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2dcc5d0b",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Which law introduces the concept of thermal equilibrium?",
+      "option_a": "First law",
+      "option_b": "Second law ;",
+      "option_c": "Zeroth law",
+      "option_d": "Third law 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3330dde7",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Which law governs the principle that energy cannot be created or destroyed in a thermodynamic system?",
+      "option_a": "Zeroth law",
+      "option_b": "Second law",
+      "option_c": "First law",
+      "option_d": "Third law",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-35371ac2",
@@ -747,6 +843,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3afa2c3d",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "In which process, the change in internal energy of the system is zero : fis",
+      "option_a": "Isochoric process 4",
+      "option_b": "Isobaric process iE",
+      "option_c": "Adiabatic process ©",
+      "option_d": "Isothermal process b",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3b9566df",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -757,6 +865,18 @@
       "option_d": "Silicates .",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-44dbdaee",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The amount of heat required to raise the temperature of one mole of substance throngs : Kelvin is called =",
+      "option_a": "Specific heat",
+      "option_b": "Specific heat at constant volume oi",
+      "option_c": "Molar specific heat *",
+      "option_d": "Heat capacity 4 5d",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4551517f",
@@ -831,6 +951,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-4f821b46",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "In which process work done Is maximum, when gas expand. {",
+      "option_a": "Isothermal",
+      "option_b": "Adiabatic. ]",
+      "option_c": "Isobaric :",
+      "option_d": "Isochorie )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4fb6c70a",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "If two system X and Y heated are in thermal cquilibri ach 553 constant pressure, and Ait Ir If X is heated at constant volume and ¥ Is to he systems X and Y and internal ly maintained at thermal equilibrium, then heat 0 2",
+      "option_a": "Q:=Qyand U, =U, nal energy U stored in the systems X and Y are € C.Qi<Qand Uy <U, -",
+      "option_b": "Qc= Quand U, < Uy a Te Been energy of a body is maximum i “ ge og 3 crature Is",
+      "option_c": "-273K B27 K ©",
+      "option_d": "J§3 °C Hey pressed at a constant temperature, Its internal energy 5 Toreasios . F pe hic and then decreases z",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-55a0d9d6",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -841,6 +985,18 @@
       "option_d": "All of the above",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-57dae55b",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Two different samples of gases have the same mass and temperature. Equal quantities of energy are absorbed as heat by each. Their final temperatures may be different because the samples have different:",
+      "option_a": "Thermal conductivities",
+      "option_b": "Densities",
+      "option_c": "Coefficients of expansion",
+      "option_d": "Heat capacities",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-609abfed",
@@ -865,6 +1021,18 @@
       "option_d": "8 moles",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6832170e",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "In an isobaric process, the work done is equal to:",
+      "option_a": "PV",
+      "option_b": "Zero",
+      "option_c": "U",
+      "option_d": "Q - U",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6b1e9563",
@@ -903,6 +1071,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6c00d3d0",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "For adiabatic contraction: : -D:-300J g i",
+      "option_a": "T increases 1 qe. 2 1% : be x ‘ a uti < AQ = zero :",
+      "option_b": "Mechanical energy comes into $53\" 4 ¢ it : D. ps > Pit of molar specific heat is same as ( All of these i A. Entropy hat of i {oe",
+      "option_c": "Internal energy B. General gas constant he",
+      "option_d": "Pressure ; a ol Unit-5 : el CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6d451635",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -939,6 +1119,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-704da3d0",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The conditions for application of Boyle's law holds good in: (Zag,",
+      "option_a": "Adiabatic process",
+      "option_b": "Isothermal process + ThA Pacis",
+      "option_c": "Isobaric process",
+      "option_d": "Isocharic process",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7089b869",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -963,6 +1155,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7b630f0f",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The molar specific heat at constant pressure (Cp) is always greater than Cv because:",
+      "option_a": "Work is done during expansion at constant pressure",
+      "option_b": "Additional heat is used to perform work against external pressure",
+      "option_c": "Internal energy decreases at constant pressure",
+      "option_d": "Gas molecules move faster",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7e06f38b",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -973,6 +1177,18 @@
       "option_d": "Voltage is connected to X input and the time base is switched on",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7fe350c9",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "If 1 mole of an ideal gas is heated at constant pressure, then: : : Se",
+      "option_a": "Qp=CAT",
+      "option_b": "Qu=CAT Ly L",
+      "option_c": "Q,= CoAT",
+      "option_d": "Qu=CAT : Ee",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-81912fb8",
@@ -987,6 +1203,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-891ffb8a",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Which PV curve shown in the figure is isobaric (curves A, B, C, D shown from a common point)?",
+      "option_a": "A",
+      "option_b": "B",
+      "option_c": "C",
+      "option_d": "D 38. In an adiabatic process, PV = constant; the value '' is: A. Cv/Cp B. R/Cv - 1 C. 1 - R/Cv D. 1 + R/Cv 39. For an ideal gas undergoing an isobaric process, the heat supplied (Q) is given by: A. Q = nCpT B. Q = nRT C. Q = nCvT D. Q = PV",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8d583a90",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Which property of water helps to 5 maintain the integrity of cell a membranes?",
+      "option_a": "Specific heat capacity",
+      "option_b": "Hydrogen bonding",
+      "option_c": "Cohesion and adhesion",
+      "option_d": "Hydrophobic exclusion",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8e53dd92",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -997,6 +1237,18 @@
       "option_d": "energy Ans (Energy)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-90a9ed24",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The concept of temperature is related to",
+      "option_a": "Zeroth law of thermodynamics",
+      "option_b": "Sccond law of thermodynamics !",
+      "option_c": "First law of thermodynamics iets",
+      "option_d": "Third law of thermodynamics",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-923ba884",
@@ -1035,6 +1287,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9ef682cb",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "In which process the entire of heat — supplied to the gas is converted to the @ internal energy of the gas? e",
+      "option_a": "Isochoric process =",
+      "option_b": "isobaric process [e]",
+      "option_c": "isothermal process @",
+      "option_d": "adiabatic process &.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9f45e510",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Which one of the following processes has greater slope in a P-V diagram (V along x-axis and P along y-axis)?",
+      "option_a": "Isothermal process",
+      "option_b": "Adiabatic process",
+      "option_c": "Process carried out at constant pressure",
+      "option_d": "All have same slope",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a05cfa74",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "During an isothermal expansion of an ideal gas, the work done by the gas is 200 J. The heat absorbed by the gas is:",
+      "option_a": "0 J",
+      "option_b": "200 J",
+      "option_c": "100 J",
+      "option_d": "400 J",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a5368ff7",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -1045,6 +1333,18 @@
       "option_d": "Capsules",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-abed0502",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The temperature of the system decreases in the process of J ‘ i",
+      "option_a": "Free expansion od",
+      "option_b": "Adiabatic expansion iE",
+      "option_c": "Isothermal expansion",
+      "option_d": "Isothermal compression EL",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ad77026b",
@@ -1119,6 +1419,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b7ceb2c5",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The capacitance C is charged through a resistor R. The time constant of the charging circuit is",
+      "option_a": "Square root of adiabatic elasticity",
+      "option_b": "Adiabatic elasticity",
+      "option_c": "Isothermal elasticity",
+      "option_d": "Square root of isothermal elasticity",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ba1c49ce",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -1153,6 +1465,18 @@
       "option_d": "CaCO3 � H2O",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bfd0e360",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "A quantity of an ideal gas is compressed to half its initial volume. The process may be adiabatic, isothermal, or isobaric. Rank those three processes in order of the work required of an external agent, least to greatest.",
+      "option_a": "Adiabatic, isothermal, isobaric",
+      "option_b": "Isothermal, adiabatic, isobaric",
+      "option_c": "Adiabatic isobaric, isothermal",
+      "option_d": "Isobaric, isothermal, adiabatic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c3308daa",
@@ -1191,6 +1515,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-db1ff27a",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Heat neither enters nor leave a system then its temperature: al",
+      "option_a": "Must remain same’",
+      "option_b": "May fall i",
+      "option_c": "Mayrise",
+      "option_d": "BothB&C 24",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dbe0927a",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The process in which no external work is performed is called: (SINDH 2023)",
+      "option_a": "Isobaric 4",
+      "option_b": "Isochoric §",
+      "option_c": "Isothermal",
+      "option_d": "Adiabatic 5 i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dddea056",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -1215,6 +1563,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e54d9c0c",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "An object of weight W is hanged with the help of two strings. Tension T1 and T2 act along the strings and all the forces act in their usual directions. Which of the vector addition diagram is correct?",
+      "option_a": "isobaric process. 0 V",
+      "option_b": "adiabatic process.",
+      "option_c": "isochoric process.",
+      "option_d": "isothermal process.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e701c468",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "1'law of thermodynamics is consequence of conservation of",
+      "option_a": "Work y",
+      "option_b": "Heat L i",
+      "option_c": "Energy :",
+      "option_d": "All of these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e797d461",
       "subject": "Physics",
       "chapter": "Heat and Thermodynamics",
@@ -1225,6 +1597,18 @@
       "option_d": "9/2 R",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-eb31de4c",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "Molar specific heat at constant volume is the application of",
+      "option_a": "Isobaric process",
+      "option_b": "Isochoric process",
+      "option_c": "Adiabatic process",
+      "option_d": "Isothermal process",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ecbf443e",
@@ -1489,6 +1873,18 @@
       "option_d": "adiabatic process &. @ >",
       "correct_answer": null,
       "source": "Question bank — practice (no printed key)"
+    },
+    {
+      "key": "usat-6fa2656d",
+      "subject": "Physics",
+      "chapter": "Heat and Thermodynamics",
+      "question_text": "The mathematical for mula F = ma belongs to ________.",
+      "option_a": "Newton’s First Law",
+      "option_b": "Newton’s Second Law",
+      "option_c": "Newton’s Third Law",
+      "option_d": "Newton’s Law of Interference",
+      "correct_answer": "B",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

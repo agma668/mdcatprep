@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 37,
+  "count": 42,
   "questions": [
     {
       "key": "acad-05300de3",
@@ -96,6 +96,18 @@
       "option_d": "Symmetry �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0338cf18",
+      "subject": "Physics",
+      "chapter": "Light and Optics",
+      "question_text": "A highly paramagnetic ion among the following is:",
+      "option_a": "Propyl ethanoate",
+      "option_b": "Ethyl propanoate",
+      "option_c": "Isopropyl acetate",
+      "option_d": "Isopropyl ethanoate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-06df36fa",
@@ -218,6 +230,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-818e1a6c",
+      "subject": "Physics",
+      "chapter": "Light and Optics",
+      "question_text": "Balmer series lies in that region of electromagnetic wave spectrum, which is known as: 2",
+      "option_a": "Visible region",
+      "option_b": "Ul.raviolet region F is,",
+      "option_c": "Invisible region",
+      "option_d": "Infra-red region Ix",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-82f413e4",
       "subject": "Physics",
       "chapter": "Light and Optics",
@@ -242,6 +266,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8807c816",
+      "subject": "Physics",
+      "chapter": "Light and Optics",
+      "question_text": "In a hydrogen spectrum, the Balmer series, is in the",
+      "option_a": "Visible region",
+      "option_b": "Infra-red region",
+      "option_c": "Ultra-violet region",
+      "option_d": "Radio region",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-96545880",
       "subject": "Physics",
       "chapter": "Light and Optics",
@@ -252,6 +288,18 @@
       "option_d": "Spectrometry K",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-983aeb1c",
+      "subject": "Physics",
+      "chapter": "Light and Optics",
+      "question_text": "Which of the following series of hydrogen spectrum lies in visible repo? (a =",
+      "option_a": "Balmer",
+      "option_b": "Bracket > ABMT ol",
+      "option_c": "Lyman Fs",
+      "option_d": "Paschen ha",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-991be89f",
@@ -456,6 +504,18 @@
       "option_d": "Paschen",
       "correct_answer": null,
       "source": "Question bank — practice (no printed key)"
+    },
+    {
+      "key": "usat-284f5f2b",
+      "subject": "Physics",
+      "chapter": "Light and Optics",
+      "question_text": "Which one of the following mechanisms is exhibited by a n oil film f loating on water surface with powerful color pattern ?",
+      "option_a": "Diffraction of light",
+      "option_b": "Interference of light",
+      "option_c": "Reflection of light",
+      "option_d": "Refraction of light",
+      "correct_answer": "B",
+      "source": "Official USAT sample paper (HEC) · chapter placed from the question text"
     }
   ]
 }

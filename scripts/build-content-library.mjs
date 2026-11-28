@@ -10,7 +10,9 @@
 // script reads its own output back and fails the run if the record count does
 // not match the source banks. A row whose chapter is an extraction bucket rather
 // than a syllabus chapter is filed under `_unfiled` with its original bucket
-// label kept, never guessed into a chapter.
+// label kept. Placement happens earlier, in the bank generators: a mixed row
+// whose own wording supports one chapter past a measured floor is already
+// chaptered by the time it reaches here (scripts/lib/chapter-placer.mjs).
 //
 // Usage: node --experimental-strip-types scripts/build-content-library.mjs
 
@@ -335,7 +337,7 @@ for (const [subject, bucket] of unfiled) {
     tests: MEDICAL_TESTS,
     unfiled: true,
     buckets: Object.fromEntries([...bucket.buckets.entries()].sort()),
-    note: 'These rows carry an extraction bucket instead of a syllabus chapter. They are filed here rather than guessed into one; lib/topicals.ts excludes the same rows from the public pages.',
+    note: "These rows carry an extraction bucket instead of a syllabus chapter: the source printed none, and the question's own wording did not support one clearly enough to place it. They are filed here rather than guessed into one; lib/topicals.ts excludes the same rows from the public pages.",
   }, bucket.rows.map((q) => ({ ...q, chapter: neutralLabel(q.chapter) })));
 }
 for (const { year, subject, rows } of papers.values()) {

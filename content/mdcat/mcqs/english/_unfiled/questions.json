@@ -15,7 +15,7 @@
   "buckets": {
     "Mixed Bank": 294
   },
-  "note": "These rows carry an extraction bucket instead of a syllabus chapter. They are filed here rather than guessed into one; lib/topicals.ts excludes the same rows from the public pages.",
+  "note": "These rows carry an extraction bucket instead of a syllabus chapter: the source printed none, and the question's own wording did not support one clearly enough to place it. They are filed here rather than guessed into one; lib/topicals.ts excludes the same rows from the public pages.",
   "count": 294,
   "questions": [
     {

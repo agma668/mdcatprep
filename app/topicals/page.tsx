@@ -133,10 +133,11 @@ export default function TopicalsHubPage() {
             </p>
             <p className="text-xs text-[var(--steel-500)] max-w-3xl">
               Not shown: {TOPICALS_EXCLUDED_COUNT.toLocaleString("en-US")} extracted questions whose
-              source never assigned them a syllabus chapter, plus one keyless mock file. They are not a
-              chapter and cannot be scored, so they are withheld rather than sorted by guessing — which
-              is also why chapter depth is uneven: a chapter shows only the questions actually written
-              for it, and we do not pad a thin chapter with unclassified items.
+              source never assigned them a syllabus chapter and whose own wording did not support one
+              clearly enough to place them, plus one keyless mock file. They are not a chapter and
+              cannot be scored, so they are withheld rather than sorted by guessing — which is also why
+              chapter depth is uneven: a chapter shows only the questions its source wrote for it, plus
+              the mixed-compilation items a page marks as placed from their wording.
             </p>
           </div>
         </section>

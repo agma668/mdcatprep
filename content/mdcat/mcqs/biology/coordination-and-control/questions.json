@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 381,
+  "count": 591,
   "questions": [
     {
       "key": "acad-22d3bfa8",
@@ -171,6 +171,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-7ee0d831",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The hypothalamus - pituitary axis is:",
+      "option_a": "the system indicating the function of the neurohypophysis in storage and release of hormones produced by the hypothalamus",
+      "option_b": "the signalling cascade that leads to the secretion of neurotransmitters by some neurons",
+      "option_c": "none of the other alternatives is correct",
+      "option_d": "the signalling cascade through which the hypothalamus and adenohypophysis control the activity of many other body glands E) the system through which hormones secreted by various body glands control the central nervous system",
+      "correct_answer": "D",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-8223d3b7",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -315,6 +327,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-01ef4d2a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is not correct about myelin sheath?",
+      "option_a": "Composed of specialized lipids",
+      "option_b": "Responsible for saltatory conduction :",
+      "option_c": "Conduct impulses :",
+      "option_d": "Absent on nodes of Ranvier Q.I1 Myelin sheath: ; : A. Is found in all axons B.Is found in all dendron 3 C. Speeds up conduction D. Is proteinaceous :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-02de31f2",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -325,6 +349,18 @@
       "option_d": "Motor neuron only",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-03871d67",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "2. Which sentence is NOT correct regarding the nervous system?",
+      "option_a": "It is composed of the brain, spinal cord, and nerves",
+      "option_b": "Presents cells called neurons",
+      "option_c": "Controls both voluntary and involuntary bodily functions",
+      "option_d": "It is responsible for the transmission of electrical signals in the body E) Secrete hormones into the bloodstream",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-043d3e94",
@@ -339,6 +375,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-046d0fb0",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is NOT correct regarding neurotransmitters?",
+      "option_a": "Acetylcholine is a neurotransmitter",
+      "option_b": "They are stored in vesicles within the axon terminals",
+      "option_c": "They are chemical messengers that transmit signals between neurons",
+      "option_d": "They bind to specific receptors on the receiving neuron E) They are released only by sensory neurons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-048b5eab",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -349,6 +397,18 @@
       "option_d": "Synaptic knob",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-04e40733",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "7. The sensory receptors present in the dermis responsible for the detection of vibratory and pressure stimuli are called:",
+      "option_a": "Pacinian corpuscles",
+      "option_b": "Meissner corpuscles",
+      "option_c": "Ruffini corpuscles",
+      "option_d": "free nerve endings E) Merkel receptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-04f7cb11",
@@ -363,6 +423,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0585ffdd",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "In human myelinated fibers nerve impulse travels at meters per second. (UHS-2024)",
+      "option_a": "100-120",
+      "option_b": "130-150",
+      "option_c": "160-180 :",
+      "option_d": "190-210",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-05a3b14a",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -373,6 +445,42 @@
       "option_d": "Arthritis",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0636f983",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is NOT correct regarding reflexes?",
+      "option_a": "Help protect the body from potential harm",
+      "option_b": "In the reflex arc, an interneuron is present",
+      "option_c": "Are mediated by the spinal cord",
+      "option_d": "Involve conscious brain processing E) Are automatic responses to stimuli",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-07f73fa2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Endorphins are produced in: - (NUMS-2023)",
+      "option_a": "Brain Eg",
+      "option_b": "Adrenal gland",
+      "option_c": "Stomach : g",
+      "option_d": "Thymus *",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-08167801",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is most abundant type of neurons in CNS?",
+      "option_a": "Sensor neurons",
+      "option_b": "Associative peurans",
+      "option_c": "Motor neurons",
+      "option_d": "Neuraglial cells : :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-08aa7bc4",
@@ -387,6 +495,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-08caa0ea",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which one of the following are also known as efferent neurons?",
+      "option_a": "Sensory ;",
+      "option_b": "Associative :",
+      "option_c": "Motor )",
+      "option_d": "Mixed FR QI3 Regeneration is possible in all parts of neurons except: : Hind A. Dendron B. Axon 5 Ci Dendrites * D. Cell body lope TOPCgY Tao i 87: CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-092a7ef7",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -397,6 +517,18 @@
       "option_d": "Thyroxine (Ans was Erythropoietin)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-092c83a8",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Female menstrual cycle is controlled by: 2",
+      "option_a": "Progesterone",
+      "option_b": "Gonadotropin :",
+      "option_c": "Estrogen",
+      "option_d": "1CSH io",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-093fe0ba",
@@ -447,6 +579,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0adf8a41",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Non-neuronal cells encapsulating mainly axons of peripheral neurons arc:",
+      "option_a": "Microglia :",
+      "option_b": "Oligodendrocytes’",
+      "option_c": "Astrocytes",
+      "option_d": "Schwann’s cell",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0ae8b1a3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following parts of the nervous system controls functions such as respiration, blood circulation, swallowing, and digestion?",
+      "option_a": "Spinal cord",
+      "option_b": "Mesencephalon",
+      "option_c": "Hypothalamus",
+      "option_d": "Cerebellum E) Telencephalon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0b5e91c2",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -483,6 +639,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0d97408d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "In the muscles that require very precise control, such as those responsible for eye movement:",
+      "option_a": "all the muscle fibres of all the muscles involved in the movement are controlled by a single motor neuron",
+      "option_b": "there are very large motor units",
+      "option_c": "a single motor neuron controls few muscle fibres",
+      "option_d": "a single motor neuron controls many muscle fibres E) a muscle fibre is controlled by many motor neurons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0e1deb09",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What are the so - called \"Merkel corpuscles\"?",
+      "option_a": "Visual receptors",
+      "option_b": "Tactile receptors",
+      "option_c": "Olfactory receptors",
+      "option_d": "Auditory receptors E) Gustatory receptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0e557a8e",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -505,6 +685,42 @@
       "option_d": "Nuclei",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0ef0337f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which part of the brain is responsible for the sensation of pleasure, SEALE rage and sexual arousal? DL 2024)",
+      "option_a": "Hippocampus",
+      "option_b": "Amygdala )",
+      "option_c": "Hypothalamus",
+      "option_d": "Cerebellum ©. (Q.213 During complex activity of (light, birds required the coordination of many skeletal muscles { which part of their brain has to be well developed? (NUMS-2024) A. Amygdala B. Cerebrum C. Cerebellum D. Thalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-0f9c88a3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is not correct about myelin sheath? : 5",
+      "option_a": "Composed of specialized lipids",
+      "option_b": "Responsible for saltatory conduction :",
+      "option_c": "Conduct impulses -",
+      "option_d": "Absent on nodes of Ranvier .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-10370740",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following hormones of the pituitary gland regulate the menstrual cycle? (PMC 20,",
+      "option_a": "Follicle stimulating hormone and estrogen . . a",
+      "option_b": "Luteinizing hormone and estrogen el",
+      "option_c": "Follicle stimulating hormone and Luteinizing hormone :",
+      "option_d": "Estrogen and progesterone E",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-10491cfe",
@@ -531,6 +747,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1167ee2b",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Glucagon is produced by:",
+      "option_a": "the liver",
+      "option_b": "the stomach",
+      "option_c": "the adrenal gland",
+      "option_d": "the pancreas E) the gonads",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-117b726b",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -541,6 +769,42 @@
       "option_d": "Synaptic vesicles",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1200fdef",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What results in production of large quantities of urine and great thirst? ST",
+      "option_a": "Lack of aldosterone",
+      "option_b": "Lack of oxytocin . i] ah",
+      "option_c": "Lack of ADH",
+      "option_d": "Qver-secretion of oxytocin 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-12b1ee33",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which e Ne hE T an individual touches a hot object?",
+      "option_a": "_Recepipr petiron » Motor Neuron — Sensory Neuron — Effector b} to terneuron — Sensory Neuron — Motor Neuron — Effector Ee ensory Neuron — Interneuron — Motor Neuron — Effector d. tor = Sensory Neuron — Motor Neuron — Interneuron — Effector",
+      "option_b": "Antidotes",
+      "option_c": "Antibodies",
+      "option_d": "Antihistamines",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-12c64a54",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is NOT a hormone produced by the adenohypophysis?",
+      "option_a": "Cortisol",
+      "option_b": "Growth hormone",
+      "option_c": "Prolactin",
+      "option_d": "Follicle - stimulating hormone E) Luteinizing hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-136ae157",
@@ -579,6 +843,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-14fb3a9d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The growth of stem or root increases due to growth of",
+      "option_a": "Lateral meristern",
+      "option_b": "Apical meristem",
+      "option_c": "Intercalary meristem",
+      "option_d": "Girth meristem",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-157b9da9",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What are the so - called \"Meissner corpuscles\"?",
+      "option_a": "Gustatory receptors",
+      "option_b": "Tactile receptors",
+      "option_c": "Auditory receptors",
+      "option_d": "Olfactory receptors E) Visual receptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1585e09a",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -601,6 +889,18 @@
       "option_d": "Behind the thalamus «Q26 Total number of nerves in humans are: : 86 2227 Activation of parasympathetic nervous system leads to: Peristalsis inhibition vw 128 This is not a similarity between nervous and chemical coordination: Both may respond to internal stimuli Z 29 Pick the gland that have both exocrine as well as endocrine cells: Adrenal’ OLOGY MDCAT EARLIER PREP UNIT-8 ’ PAGE 20F 4 Pa SET TET As Col LET ds sme: SE ET REEVE IIR . o EEE PSY SCO",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-160d1bec",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The hormone which increases the secretion of pancreatic juice is: (MDCAT-2015)",
+      "option_a": "Secretin",
+      "option_b": "Thyroxine",
+      "option_c": "Gastrin",
+      "option_d": "Parathormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-16437136",
@@ -627,6 +927,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-16efcccc",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which axon would transmit an action potential most rapidly? (SZABMU-202)",
+      "option_a": "1 mm diameter neuron lacking myelin",
+      "option_b": "| mm diameter neuron with myelin i +",
+      "option_c": "2 mm diameter neuron lacking myelin",
+      "option_d": ".2 mm diameter neuron with myelin ]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-17709673",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following hormones IS NOT produced by the adrenal cortex?",
+      "option_a": "Androgens",
+      "option_b": "Corticosterone",
+      "option_c": "Cortisol",
+      "option_d": "Aldosterone E) Adrenaline",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1922711d",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -651,6 +975,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-19b1ded9",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The pressure receptors that receive deep pressure stimulus in human body are called: (UHS-200)",
+      "option_a": "Meissner Corpuscles",
+      "option_b": "Pacinian Corpuseles",
+      "option_c": "Red blood Corpuscles :",
+      "option_d": "Cholesterol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1ab4e2bc",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -661,6 +997,18 @@
       "option_d": "Osmosis",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1c1ae7d0",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The diurnal rhythm of our body such as the sleep-wake cycle is regulated by the hormone:",
+      "option_a": "Calcitonin .",
+      "option_b": "Adrenaline",
+      "option_c": "Prolactin",
+      "option_d": "Melatonin A RICIVRITET 172 T\\7 ANSWER KEY 3 ZAURAK J) JURY 8 VI ANY Lj a 0 BE A Bell o ETE Vc] CBE Rls Bl BOE i BEE A BAN os BEE ; BO a CBS C BE: FETE ea 5 ~ IN + C BEN C Bl ON ; ETE 6 D 5 ee] Bl CBs b TE 0 TN 7 J 17 B Ya ich ; BP E87 EN 7 BN v KR",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1c4f070a",
@@ -699,6 +1047,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-20b9ea27",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which ene of the following is common to all neurons? (PMC-2020) i",
+      "option_a": "A cell body which contains a nucleus",
+      "option_b": "Presence of node of Ranvier",
+      "option_c": "A thick myelin sheath",
+      "option_d": "Presence of Schwann cells",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-21164c03",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -711,6 +1071,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2156d497",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following hormones has as its main function to raise calcium levels in the blood?",
+      "option_a": "Parathormone",
+      "option_b": "Progesterone",
+      "option_c": "Glucagon",
+      "option_d": "Thyroxine E) Calcitonin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2180e586",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -721,6 +1093,42 @@
       "option_d": "Cerebellum",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-22571eba",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which part of the brain is actively used by mathematician trying to formulate a new equation? . (NUMS-2024)",
+      "option_a": "Hippocampus",
+      "option_b": "Cerebrum",
+      "option_c": "Amygdala",
+      "option_d": "Pons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2287a39a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Where is insulin produced?",
+      "option_a": "In the adrenal glands",
+      "option_b": "In the hypothalamus",
+      "option_c": "In the thyroid",
+      "option_d": "In the alpha cells of the pancreas E) In the beta cells of the pancreas",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-22fe657f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The diagram shows part of the nitrogen cycle.",
+      "option_a": "Supply nutrients to the cell body",
+      "option_b": "Transmit impulses towards the spinal cord",
+      "option_c": "Facilitate rapid transmission of impulses",
+      "option_d": "Assist in the metabolism of the cell body",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-230e75fc",
@@ -759,6 +1167,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-26d6587e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "8. Which sentence is correct regarding the hypothalamus?",
+      "option_a": "Produces hormones that regulate blood sugar levels",
+      "option_b": "Act as a link between the nervous system and the endocrine system",
+      "option_c": "Produces prolactin",
+      "option_d": "Controls the body's response to stress E) Is an endocrine gland responsible for producing insulin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-27d9fbf6",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -769,6 +1189,18 @@
       "option_d": "Estrogen",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2801e9e3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "From which of the following parts of the nervous system do emotions, memory, and learning mainly depend?",
+      "option_a": "The brainstem",
+      "option_b": "The corpus callosum",
+      "option_c": "The spinal cord",
+      "option_d": "The limbic system E) The pituitary gland",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2887ebe5",
@@ -783,6 +1215,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-293733f4",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following option correctly depicts neurosecretory hormone?",
+      "option_a": "Oxytocin and ADH",
+      "option_b": "ACT Hand LH",
+      "option_c": "ICSH and TRF",
+      "option_d": "TSH and STH i 46 The pituitary gland is also called as: : : { 3 A. pr midna B. Hypophysis cerebri C. Neurohypophysis D. Epiphyses cerebri",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-29bb2f33",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -795,6 +1239,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-29fc658a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "In a wooden crate of very ripe apples, the fruit seller by mistake placed som, fresh,",
+      "option_a": "The release of ethylene by the very ripe apples",
+      "option_b": "The release of auxin by the very ripe apples ¢. The release of cytokinins by the very ripe apples d. The release of gibberellins by the very ripe apples",
+      "option_c": "Pain receptor",
+      "option_d": "Reflex re a 19)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2a1a6a72",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -805,6 +1261,18 @@
       "option_d": "Co-dominance Rh-Blood Group Point mutation",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2aa305ca",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Sleep wake cycle is controlled by which part of hrain? (SZAMBU-2024-reconduct)",
+      "option_a": "Hypothalamus",
+      "option_b": "Hippocampus",
+      "option_c": "Thalamus",
+      "option_d": "Amygdalae ‘",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2b60190d",
@@ -829,6 +1297,18 @@
       "option_d": "Far point",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-2cdaa736",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Myeclinated, single and long [iber that takes message towards the cell body is:",
+      "option_a": "Dendron",
+      "option_b": "Axon",
+      "option_c": "Dendrite",
+      "option_d": "Soma ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2d4f4bed",
@@ -867,6 +1347,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2f03b644",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Select the hormone which increases the activity of parietal and chief cells: (SZABMU-201)",
+      "option_a": "Cholecystokinin",
+      "option_b": "Secretin",
+      "option_c": "Gastrin",
+      "option_d": "Acetylcholine",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2fe5bc4e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Preparing the body for the \"fight-or-flight” response is the role of:",
+      "option_a": "Sympathetic nervous system",
+      "option_b": "Autonomic nervous system",
+      "option_c": "Parasympathetic nervous system",
+      "option_d": "Somatic nervous system",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-303d42bd",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -877,6 +1381,42 @@
       "option_d": "All of these",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3058f3aa",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The resting membrane potential of neuron is measured about: (ETEA-2022) © 1",
+      "option_a": "-30 millivolts :",
+      "option_b": "50 millivolts : ss fi",
+      "option_c": "70 millivolts",
+      "option_d": "100 millivolts SRN: i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-30b51ebf",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "impulses jump across synapse in the form of chemical messenger such as: (AIK !",
+      "option_a": "Glutamine",
+      "option_b": "Arginine i",
+      "option_c": "Leucine",
+      "option_d": "Dopamine 3 1 © (0.127 The neurotransmitter active outside CONS (Central Nervous System) is: (UHS.207 1 A Acetylcholine B. Dopamine : E C Glutamate DD Serotonin ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-313c94a8",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is correct regarding the pituitary gland?",
+      "option_a": "It is located in the thoracic cavity",
+      "option_b": "It produces ADH",
+      "option_c": "It regulates body temperature",
+      "option_d": "It is also known as \"mother gland\" E) It produces insulin to regulate blood sugar levels",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-32fdbe0d",
@@ -927,6 +1467,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-36229add",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Hypothalamus produces all of the following except: ! : ~— §",
+      "option_a": "CRE",
+      "option_b": "TRF cl 7",
+      "option_c": "ADH :",
+      "option_d": "ACTH A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-36767151",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "6. Indicate which of the statements about electrical synapses is true.",
+      "option_a": "The postsynaptic terminal has specific receptors for the neurotransmitter",
+      "option_b": "Use chemical messengers",
+      "option_c": "Generate an immediate response",
+      "option_d": "Are more complex than chemical synapses E) Present a synaptic cleft between the two terminals",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-37d76660",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "9. Which of those listed is the neurotransmitter involved in the control of intestinal movement?",
+      "option_a": "Dopamine",
+      "option_b": "Norepinephrine",
+      "option_c": "Acetylcholine",
+      "option_d": "Serotonin E) Adenosine",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-382a561d",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -949,6 +1525,18 @@
       "option_d": "Heart and blood vessels",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3a3a6831",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Hormones involved in ossification of bones: : : yond La",
+      "option_a": "Calcitonin :",
+      "option_b": "Oxytocin ‘ Lie, i pe",
+      "option_c": "Thyroxin i )",
+      "option_d": "Parathormone* . . : Q. High level of TSH can be seen in all conditions except:: rset nL O Bren coe B. Growth. Tail Brain differentiation D. High thyroxin level in bl EET",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3ad85446",
@@ -975,6 +1563,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3c65cb54",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A person continuously faces water imbalance in body due to damage of which part of the brain?",
+      "option_a": "Amygdala",
+      "option_b": "Thalamus",
+      "option_c": "Medulla",
+      "option_d": "Hypothalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3d6331fc",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "0. Which of the following brain functional areas is associated with the comprehension of spoken and written language?",
+      "option_a": "Prefrontal cortex",
+      "option_b": "Primary motor cortex",
+      "option_c": "Wernicke's area",
+      "option_d": "Premotor cortex E) Supplementary motor area",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3dca68c9",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -999,6 +1611,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3e88ada7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Where are the Kupffer cells located?",
+      "option_a": "Hepatic sinusoids",
+      "option_b": "In the myocardium",
+      "option_c": "In the neuronal dendrites",
+      "option_d": "In the soma of neurons E) In the myelin sheath",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4019c046",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Grey matter is composed of: 5",
+      "option_a": "Schwann cells",
+      "option_b": "Neuron fibres",
+      "option_c": "Cell bodies of neuron",
+      "option_d": "Nissl's granules ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-40835ad0",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "7. What structures compose the brainstem?",
+      "option_a": "Pituitary gland and amygdala",
+      "option_b": "Mesencephalon, pons, and spinal cord",
+      "option_c": "Amygdala and thalamus",
+      "option_d": "Hypothalamus and spinal cord E) Thalamus and hypothalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-409d185a",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1009,6 +1657,18 @@
       "option_d": "Two consecutive cardiac muscle cells",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-42821151",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "1. Which sentence is correct regarding the pineal gland?",
+      "option_a": "Regulates the organism's response to stress",
+      "option_b": "Is responsible for insulin production",
+      "option_c": "Produces MSH hormone",
+      "option_d": "Controls the body's water balance E) Produces melatonin, which regulates sleep - wake cycles",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-42c324aa",
@@ -1047,6 +1707,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-435ffa1b",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following option correctly depicts neurosecretory hormone? Sd",
+      "option_a": "Oxytocin and ADH ©",
+      "option_b": "ACTHand LIT i",
+      "option_c": "ICSH and TRF Dp. TSHand 51 H Cy Tn 46 The pituitary gland is also called as: : . . : : SE ° A. Aenohypophysis B. Hypophysis cerebri C. Neurohypophysis",
+      "option_d": "Epiphyses cercbri",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-437ff5fa",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which one of the following is not a tropic hormone?",
+      "option_a": "TSH i : . :",
+      "option_b": "GH .",
+      "option_c": "ACTHE . § 3 :",
+      "option_d": "ADH 8",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4494f81e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Endorphins are produced in: - = 3 \"",
+      "option_a": "Brain : (NUMS-2023)",
+      "option_b": "Adrenal gland",
+      "option_c": "Stomach : ; :",
+      "option_d": "Thymus : ().165 The hormone -res sible 3 ; ) characteristics is Boone INEUIIRTEP of sperm celis and male secondary sexu Eg A. Estrogen : 4% (NUMS-2023) C. Testosterone SEY D. i : Ip . . XIN: :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-46c3c2fa",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1083,6 +1779,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-493c42e0",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which one of the following is exclusively a mineralocorticoid?",
+      "option_a": "Cortisol",
+      "option_b": "Aldosterone : :",
+      "option_c": "Corticosterone :",
+      "option_d": "Andie i y ; ie",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-49a7886d",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1093,6 +1801,18 @@
       "option_d": "Serotonin oxidase i",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4a11d222",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Taste buds on the tongue are example of: (MDCAT- 2014)",
+      "option_a": "Thermoreceptors",
+      "option_b": "Pressure receptors",
+      "option_c": "Photoreceptors",
+      "option_d": "Chemoreceptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4b025274",
@@ -1129,6 +1849,42 @@
       "option_d": "Saltatory impulse",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4bd379d5",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Cortisol is commonly also called:",
+      "option_a": "Stress hormone",
+      "option_b": "Luteinizing hormone",
+      "option_c": "Sex hormone",
+      "option_d": "Antidiuretic hormone E) Love hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4befe3a2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Pick out the pressure receptors. (MDCAT. 20, 3",
+      "option_a": "Chemoreceptors",
+      "option_b": "Photoreceptors",
+      "option_c": "Mechanoreceptors",
+      "option_d": "Thermoreceptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4c21e4f2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Congenital under secretion of thyroxin causes: - 4 3",
+      "option_a": "Grave's disease",
+      "option_b": "Myxedema",
+      "option_c": "Addison’s disease : :",
+      "option_d": "Cretinism A ’",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4cfa0cec",
@@ -1179,6 +1935,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5148fa7e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following cell types DOES NOT belong to the nervous system?",
+      "option_a": "Schwann cells",
+      "option_b": "Oligodendrocytes",
+      "option_c": "Microglia",
+      "option_d": "Astrocytes E) Chondrocytes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-52bb1226",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1191,6 +1959,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-530aac3d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which hormone is released into the blood in the greatest quantity by the thyroid?",
+      "option_a": "Insulin",
+      "option_b": "Thyroxine",
+      "option_c": "Glucagon",
+      "option_d": "Follicle - stimulating hormone E) Oxytocin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5361dc7e",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1201,6 +1981,18 @@
       "option_d": "epithalamus 3",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-538926ba",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Part of motor neuron which makes a synapse with sarcolemma is:",
+      "option_a": "Motor unit",
+      "option_b": "Axon ;",
+      "option_c": "Dendron",
+      "option_d": "Dendron and axon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-53ed2b8b",
@@ -1239,6 +2031,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-55c6885d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "An electric motor is used to operate an elevator. The motor does 140,000 J of",
+      "option_a": "0.50milliwatts",
+      "option_b": "2.0 watts",
+      "option_c": "2.0 kilowatts",
+      "option_d": "9.8 megawatts",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5646962f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which part of the heart's conducting system delays the impulse from atria to the ventri-",
+      "option_a": "Sino-atrial node",
+      "option_b": "Atrio-ventricular node",
+      "option_c": "Purkinje fibers",
+      "option_d": "Atrio-ventricular",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-57baac26",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The largest number of the cell bodies of neurons are found in:",
+      "option_a": "Brain",
+      "option_b": "Spinal cord ’",
+      "option_c": "Sensory organs",
+      "option_d": "Effectors X",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-57d94a78",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1263,6 +2091,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5a54c591",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following parts of the nervous system facilitates communication between the hemispheres of the telencephalon, allowing them to process information in a coordinated manner?",
+      "option_a": "Corpus callosum",
+      "option_b": "Cerebellum",
+      "option_c": "Mesencephalon",
+      "option_d": "Hypothalamus E) Thalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5baccef4",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A long extension of nerve cell is called: i © (NUMS-2022) E",
+      "option_a": "Axon 3",
+      "option_b": "Auxins i",
+      "option_c": "Schwann cells :",
+      "option_d": "Dendrites i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5bcd42f9",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Vagus nerve arises from region.",
+      "option_a": "Cervical",
+      "option_b": "Tracts",
+      "option_c": "Ganglia ~~ ;",
+      "option_d": "Nuelei 039 Theincorrect statement regarding hormones is: r : : an B. Initiate biochemical reaction A. Endocrine secretion i Lo D. Transported by blood g C. Organic in nature",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5cdffd80",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1275,6 +2139,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-5d687205",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "4. Which of the listed ones are the main neurotransmitters involved in the stress response?",
+      "option_a": "Adrenaline, noradrenaline and cortisol",
+      "option_b": "Only adrenaline and cortisol",
+      "option_c": "Adrenaline, noradrenaline and glucagon",
+      "option_d": "Only adrenaline and noradrenaline E) Only noradrenaline and cortisol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5d7ed9ce",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The adrenal hormone is produced:",
+      "option_a": "from the cortex of the adrenal gland",
+      "option_b": "from the posterior lobe of the pituitary gland",
+      "option_c": "from the pancreatic islets",
+      "option_d": "from the medulla of the adrenal gland E) from the anterior lobe of the pituitary gland",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-5e114844",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "As motor speeds up th",
+      "option_a": "Offriction |g, © val",
+      "option_b": "Increase of reg; Stan",
+      "option_c": "Back emf Increase",
+      "option_d": "Allof these",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-5e8d71c8",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1285,6 +2185,18 @@
       "option_d": "All of the above",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-5f044288",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The groups of ribosomes associated with RER in a neuron: ?",
+      "option_a": "Meissner’s corpuscles",
+      "option_b": "Nissl’s granules x",
+      "option_c": "Pacinian corpuscles \\",
+      "option_d": "Dorsal root ganglion",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5f1e1edc",
@@ -1323,6 +2235,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6176023f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The branch of the autonomic nervous system t a n u",
+      "option_a": "Sympathetic D) Somatic nerve",
+      "option_b": "V agus nerve .",
+      "option_c": "Intensity A) Nature",
+      "option_d": "Any of above",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-61eda970",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1333,6 +2257,30 @@
       "option_d": "Short and thin, often highly branched",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-625901d1",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Term master gland is used for: ol Ne ;",
+      "option_a": "Anterior pituitary",
+      "option_b": "Median pituitary :",
+      "option_c": "Posterior pituitary",
+      "option_d": "Pituitary gland .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-629d6593",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is correct regarding the adrenal glands?",
+      "option_a": "Produce hormones that regulate calcium levels in the blood",
+      "option_b": "Secrete hormones involved in the body's stress response",
+      "option_c": "Secrete LH",
+      "option_d": "Are responsible for the production of insulin E) Are located in the neck",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-63302549",
@@ -1383,6 +2331,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-67c6fd54",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is a type of endocrine gland?",
+      "option_a": "Lacrimal gland",
+      "option_b": "Salivary gland",
+      "option_c": "Mammary gland",
+      "option_d": "Sebaceous gland E) Thyroid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-685eb060",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1419,6 +2379,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6aafa22f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Neurons are cells adapted for the rapid transmission of electrical impulses, To do this, thiy have long thin processes called: 3 (PMC-2020)",
+      "option_a": "Axons",
+      "option_b": "Myelin sheath",
+      "option_c": "Dendrites",
+      "option_d": "Schwann cell :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6ae4b286",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1429,6 +2401,18 @@
       "option_d": "Sodium / potassium ]",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6b644ce3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The regulation of renal activity:",
+      "option_a": "affects only blood pressure",
+      "option_b": "is modulated by a negative feedback mechanism involving the ADH hormone",
+      "option_c": "is modulated only by the renin - angiotensin - aldosterone system",
+      "option_d": "is solely controlled by the hypothalamus that produces the ADH hormone E) is modulated by a positive feedback mechanism involving the ADH hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6b93149d",
@@ -1443,6 +2427,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6ba774c0",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is correct regarding the thyroid?",
+      "option_a": "Secretes hormones that control metabolism",
+      "option_b": "Is located in the abdomen",
+      "option_c": "Produces growth hormone",
+      "option_d": "Mainly regulates the body's water balance E) Regulates blood glucose levels",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6c380e53",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What are the so - called \"Pacini corpuscles\"?",
+      "option_a": "Tactile receptors",
+      "option_b": "Auditory receptors",
+      "option_c": "Olfactory receptors",
+      "option_d": "Visual receptors E) Gustatory receptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-6d0259e6",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1453,6 +2461,42 @@
       "option_d": "Noradrenaline",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-6d052d75",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is NOT correct regarding the autonomic nervous system (ANS) ?",
+      "option_a": "Transmits sensory information from the body to the CNS",
+      "option_b": "Controls involuntary bodily functions",
+      "option_c": "Is divided into sympathetic and parasympathetic",
+      "option_d": "Controls respiratory frequency E) Regulates heart rate and digestion",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6e1074c3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The total number of cranial nerves in human body are: (ETEA-2023 Retake) i",
+      "option_a": "12 pairs",
+      "option_b": "24 pairs",
+      "option_c": "31 pairs ‘",
+      "option_d": "62 pairs (.178 Which part of the brain plays a key role in long term memory? (ETEA-2023 Retake) A. Thalamus B. Hippocampus i C.‘Hypothalamus D. Amygdala .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-6f24cc70",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What function does the follicle - stimulating hormone have in women?",
+      "option_a": "Reduction of glucose in the blood",
+      "option_b": "Maturation of egg cells",
+      "option_c": "Increase of glucose in the blood",
+      "option_d": "Muscle contractions during childbirth E) Production of testosterone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-6f3395e6",
@@ -1527,6 +2571,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7208e717",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is not a part of human eye orbit? < (SZAMBU-2024)",
+      "option_a": "Sphenoid - ll ~",
+      "option_b": "Ethmoid Lo ;",
+      "option_c": "Zygomatic SR",
+      "option_d": "Lacrimal ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7298bed1",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1551,6 +2607,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-73707288",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is not secreted by thyroid gland? : cL :",
+      "option_a": "Thyroxin",
+      "option_b": "Tri-idothyronin Co",
+      "option_c": "Calcitonin",
+      "option_d": "Glucagon - ne",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-73df7d0a",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1563,6 +2631,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-73e63540",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The chemical nature of myelin sheath is: 5 hid",
+      "option_a": "Proteins shy TR: C. Ny-containing polysaccharides F D. Vitamin derivatives Thermoregulatory center in the body is found in: : ba A se ; pg",
+      "option_b": "Hypothalamus",
+      "option_c": "Adrenal gland ’",
+      "option_d": "Pituitary ! i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-74614a69",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1573,6 +2653,18 @@
       "option_d": "All of the above",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7659e34a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "7. The sympathetic nervous system uses as the main neurotransmitter:",
+      "option_a": "prolactin",
+      "option_b": "calcitonin",
+      "option_c": "melatonin",
+      "option_d": "noradrenaline E) glucagon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-76d5e223",
@@ -1609,6 +2701,54 @@
       "option_d": "Near Point",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-78128c8e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The pancreatic islets, also called \"Langherans islands,\" are endocrine structures that release various hormones including:",
+      "option_a": "follicle - stimulating hormone",
+      "option_b": "insulin and glucagon",
+      "option_c": "growth hormone (GH)",
+      "option_d": "somatostatin and CRH E) antidiuretic hormone (ADH)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-781b62be",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "a of attachment af the nerve ta the muscle is ciizg a junction, oH",
+      "option_a": "Neuro-muscular",
+      "option_b": "Mechanical ii",
+      "option_c": "Chemical",
+      "option_d": "Synaptic ~ :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7843cee5",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "\" The junction between two neurons is: C(NUMS-202)",
+      "option_a": "Impulse",
+      "option_b": "Synapse",
+      "option_c": "Axon",
+      "option_d": "Cleft g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-79792179",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following describes the comprehensive pathway of reflex are? 2",
+      "option_a": "Prick on finger — Sensory nerve — Medulla — Motor nerve == Arm Muscle :",
+      "option_b": "Prick on finger — Sensory nerve — Spinal cord — Motor nerve — Finger muscles",
+      "option_c": "Prick on finger — Sensory nerve = Cerebrum — Mator nerve — Finger muscle",
+      "option_d": "Prick on finger — Sensory nerve — Cerebellum — Motor nerve — Finger muscle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-79a11cd1",
@@ -1683,6 +2823,54 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7c853622",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Spinal cord comes out from the cranium though an opening Known as: (hums",
+      "option_a": "Foramen magnam",
+      "option_b": "Lumen",
+      "option_c": "Ganglion",
+      "option_d": "Agetabulun {",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7dd85fe3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The neuron is said to be polarized when the: (FTEA-2023 Retaky)",
+      "option_a": "Inside of the plasma membrane has a negative energy compared to the outside",
+      "option_b": "Inside of the plasma membrane has a positive energy compared to the outside",
+      "option_c": "Inside of the plasma membrane has same energy compared to the outside",
+      "option_d": "Positive charge moves inside the neuron",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7df30272",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The resting membrane potential is:",
+      "option_a": "Epinephrine",
+      "option_b": "Acetylcholine D. Serotonin",
+      "option_c": "Perimetrium",
+      "option_d": "Endometrium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7e9dbae4",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Lymphatic system contains all of the organs/structures except:",
+      "option_a": "Lymphoid masses",
+      "option_b": "Lymph vessels",
+      "option_c": "Adrenaline -- Noradrenaline",
+      "option_d": "Insulin -- Glucagon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7ec1d5b5",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1707,6 +2895,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7fdf3768",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following structures DOES NOT belong to the brain?",
+      "option_a": "Cerebellum",
+      "option_b": "Mesencephalon",
+      "option_c": "Varolius Bridge",
+      "option_d": "Brain E) Spinal cord",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-800c256b",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1717,6 +2917,30 @@
       "option_d": "Stray endings",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8018390c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "is considered ns chief structural and functional unit of nervous system, (ETEA-2019)",
+      "option_a": "Cell",
+      "option_b": "Neuron",
+      "option_c": "Nephron",
+      "option_d": "Brain",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-802b533e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The set of muscle fibres innervated by the same neuron is called:",
+      "option_a": "myofibril",
+      "option_b": "neuromuscular junction",
+      "option_c": "sarcomere",
+      "option_d": "motor unit E) motor plate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-80e70d5c",
@@ -1731,6 +2955,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-81270135",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The type of neuron that carries nerve impulse from tissue and organ to the spinal cord and brain is:",
+      "option_a": "Sensory neuron",
+      "option_b": "Motor neuron",
+      "option_c": "Intermediate neuron",
+      "option_d": "Associative neuron",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-81a49893",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1741,6 +2977,18 @@
       "option_d": "Gravitational phenomenon",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8226ac9e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Potato arise from_________ c. Stem branches",
+      "option_a": "Primary root d. Adventitiuos root",
+      "option_b": "Lateral root",
+      "option_c": "Telencephalon b. Medulla Oblongata",
+      "option_d": "Cerebellum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-83d53a0f",
@@ -1779,6 +3027,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8470a2e2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which one of the following is only glucocorticoid? A",
+      "option_a": "Cortisol",
+      "option_b": "Aldosterone :",
+      "option_c": "Corticosterone Fh,",
+      "option_d": "Androgen : :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-84f06af2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which part of the brain plays a key role in long term memory? (ETEA-2023 Retake)",
+      "option_a": "Thalamus",
+      "option_b": "Hippocampus :",
+      "option_c": "Hypothalamus",
+      "option_d": "Amygdala y",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8528d1f3",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1815,6 +3087,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8641e6df",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A person quickly withdraws their hand touching a hot iron. This type of reflex is best classified as:",
+      "option_a": "Cranial reflex",
+      "option_b": "Spinal reflex",
+      "option_c": "Hormonal reflex",
+      "option_d": "Conditional reflex",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-86b9b331",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1825,6 +3109,30 @@
       "option_d": "Hyperpolarization of neuron",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-8770850f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "6. Which of the following hormones IS NOT involved in the regulation of the menstrual cycle?",
+      "option_a": "Progesterone",
+      "option_b": "Leptin",
+      "option_c": "Follicle - stimulating hormone",
+      "option_d": "Estrogen E) Luteinizing hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8776536f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which one of the following is only glucocorticoid? : to i",
+      "option_a": "Cortisol !",
+      "option_b": "Aldosterone co",
+      "option_c": "Corticosterone oF iy",
+      "option_d": "Androgen Nd",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-87c4af97",
@@ -1875,6 +3183,54 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8ab66861",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What is the function of a fish's lateral line?",
+      "option_a": "To maintain balance",
+      "option_b": "To detect vibrations and pressure changes",
+      "option_c": "To perceive sounds",
+      "option_d": "To perceive smells E) To perceive vision",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8ae0fc6c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Medulla Oblongata is a part of: : ; (UHS-203)",
+      "option_a": "Forebrain ©",
+      "option_b": "Midbrain 5",
+      "option_c": "Hind brain",
+      "option_d": "Hippocampus :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8cfa9fba",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following cell types is NOT typical of the nervous system?",
+      "option_a": "Microglia",
+      "option_b": "Astrocytes",
+      "option_c": "Oligodendrocytes",
+      "option_d": "Neurons E) Fibroblasts",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8e4c92f7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following cell types contribute to forming the blood - brain barrier?",
+      "option_a": "Oligodendrocytes",
+      "option_b": "Astrocytes",
+      "option_c": "Interneurons",
+      "option_d": "Sensory neurons E) Schwann cells",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8f55101d",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1885,6 +3241,18 @@
       "option_d": "Brisk Walk",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-901a1f1b",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The function of the structure labelled as Y is to: f ’ wv",
+      "option_a": "Supply nutrients to the celLbody : =",
+      "option_b": "Transmit impulses towa spinal co nN",
+      "option_c": "Facilitate rapid transmis: X Ises <",
+      "option_d": "Assist in the metaiflism of th dy aB",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-90389f73",
@@ -1947,6 +3315,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9217c90e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A person entering an empty room suddenly finds a snake right in front of the opening of door. Which one of the following is likely to happen in his neuro-hormonal control system?",
+      "option_a": "Sympathetic nervous system is activated resulting in release of epinephrine and nor-cpinephrine",
+      "option_b": "Neurotransmitter activates the parasympathetic division of brain",
+      "option_c": "Hypothalamus activities the parasympathetic division of brain",
+      "option_d": "Rest system is activated",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-92218e09",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -1969,6 +3349,30 @@
       "option_d": "Muscle Motor neuron Brain Sensory neuron",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-92c2f851",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is NOT correct regarding the nervous system of vertebrates?",
+      "option_a": "Vertebrates have a brain and spinal cord",
+      "option_b": "The nervous system of vertebrates allows for complex behaviors and cognitive abilities",
+      "option_c": "Vertebrates have a centralized nervous system",
+      "option_d": "All vertebrates possess differently developed sensory organs E) All vertebrates possess the same sensory organs",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-92e4dd87",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Non-neuronal cells encapsulating mainly axons of peripheral neurons are:",
+      "option_a": "Microglia",
+      "option_b": "Oligodendrocytes”",
+      "option_c": "Astrocytes",
+      "option_d": "Schwann's eell",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-92ebceba",
@@ -1995,6 +3399,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9624c60c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is a primary cell involved in cellular immune response?",
+      "option_a": "Stem cell",
+      "option_b": "T cell",
+      "option_c": "Neuron",
+      "option_d": "Erythrocyte E) Hepatocyte",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-963243dc",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2017,6 +3433,18 @@
       "option_d": "Recovery Period",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-98677926",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Where are the tactile receptors responsible for the sensation of skin pressure and pain located?",
+      "option_a": "Clear layer",
+      "option_b": "Granular layer",
+      "option_c": "Cornified layer",
+      "option_d": "Basal layer E) Spiny layer",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-992b036c",
@@ -2139,6 +3567,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9e3d95df",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The spiny look of neurons is due to their:",
+      "option_a": "Myelin sheath",
+      "option_b": "Axon",
+      "option_c": "Dendron",
+      "option_d": "Dendrites",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9e976b31",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2163,6 +3603,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-9ec2e653",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "1. Which of the following is NOT a peptide hormone?",
+      "option_a": "Corticotropin",
+      "option_b": "Erythropoietin",
+      "option_c": "Insulin",
+      "option_d": "Estradiol E) Growth hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-9ecfff00",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "7. Which hormone plays a fundamental role in the regulation of the counter current multiplication mechanism?",
+      "option_a": "ADH",
+      "option_b": "Insulin",
+      "option_c": "FSH",
+      "option_d": "Parathyroid hormone E) Thyroid hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-9f1bb01b",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2175,6 +3639,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a09919c1",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Diabetes insipidus is associated with:",
+      "option_a": "Insulin 2",
+      "option_b": "Glucagon",
+      "option_c": "Glucocorticoid",
+      "option_d": "Vasopressin ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a0a8e29c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The adenohypophysis produces all the hormones listed EXCEPT:",
+      "option_a": "follicle - stimulating hormone",
+      "option_b": "prolactin",
+      "option_c": "oxytocin",
+      "option_d": "thyroid - stimulating hormone E) growth hormone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a0cf409e",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2185,6 +3673,18 @@
       "option_d": "Bean shaped",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a12f152e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Destruction of all beta ceils in the pancreas would cause: (LUMMHC-2014)",
+      "option_a": "Glucagon secretion to stop and a decrease in blood glucose",
+      "option_b": "Glucagon secretion to stop and an increase in blood glucose : dln secretion to stop and an increase in bloat ghee : Insulin secret d a decrease in blood glucose : 015 nsulin secretion to stop an MDCAT-2015 . 3 “cells of pancreas secrete a hormone known as: : eit @ 1D ) : A. Glucagon B. Gastrin /",
+      "option_c": "Insulin :",
+      "option_d": "Rennin ’ AE E Topic 5 g Si 107 : i {> : CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a1b6585d",
@@ -2211,6 +3711,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a2980248",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Female menstrual cycle is controlled by: . ) -",
+      "option_a": "Progesterone .",
+      "option_b": "Gonadotropin .",
+      "option_c": "Estrogen",
+      "option_d": "ICSH . i .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a3a3a453",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which one of the following gives a tree-like appearance to neurons? :",
+      "option_a": "Dendron",
+      "option_b": "Soma E",
+      "option_c": "Dendrites",
+      "option_d": "Axons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a48b33e8",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2221,6 +3745,18 @@
       "option_d": "Same in number of ions",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a4b8cc3d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The pituitary gland on the onsct of puberty releases a hormone which stimulates development of primary follicles:",
+      "option_a": "FSH C. LI",
+      "option_b": "Estrogen D. Progesterone (.28 Peak level of progesterone is developed during: A. Follicular stage",
+      "option_c": "Proliferative stage B. Secretory stage",
+      "option_d": "Menstrual stage 0.29 Major source of transmission of syphilis is: A. Blood transfusion C. Insect bite B. Contaminated water * D. Sexual contact",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a4eee30a",
@@ -2271,6 +3807,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a64c317d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "6. The meninges are arranged concentrically and are named, from the outside to the inside:",
+      "option_a": "arachnoid and pia mater",
+      "option_b": "pia mater and dura mater",
+      "option_c": "arachnoid, dura mater and pia mater",
+      "option_d": "arachnoid and dura mater E) dura mater, arachnoid and pia mater",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a6ffc917",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2293,6 +3841,42 @@
       "option_d": "Nerves",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a7672695",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Where is vasopressin produced?",
+      "option_a": "In the alpha cells of the pancreas",
+      "option_b": "In the hypothalamus",
+      "option_c": "In the beta cells of the pancreas",
+      "option_d": "In the adrenal glands E) In the thyroid",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a76f9bb7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Stimulus of touch, pain, cold and heat are recognized differently because:",
+      "option_a": "For cach sensation, different form of nerve impulse is generated",
+      "option_b": "Different receptors are present for detection of stimuli",
+      "option_c": "All nerves send their impulse to same pan of brain .",
+      "option_d": "Each stimulus acts on different parts of body",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a78b874b",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Hyper functioning of anterior pituitary causes all except: : !",
+      "option_a": "Hyperthyroidism 2",
+      "option_b": "Gigantism",
+      "option_c": "Hypercorticalsteriodism",
+      "option_d": "Diabetes insipidus 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-aa3ad504",
@@ -2331,6 +3915,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-aab06c45",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Where is oxytocin produced?",
+      "option_a": "In the beta cells of the pancreas",
+      "option_b": "In the adrenal glands",
+      "option_c": "In the thyroid",
+      "option_d": "In the alpha cells of the pancreas E) In the hypothalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-aba41357",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2341,6 +3937,18 @@
       "option_d": "Sexual maturity - Q.51 Source of progesterone during pregnancy is: Primary follicle :",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-abb31915",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Velocity of nerve impulse in axon depends upon all except:",
+      "option_a": "Diameter",
+      "option_b": "Length",
+      "option_c": "Myelin sheath",
+      "option_d": "Axoplasm",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ac5ca9ca",
@@ -2415,6 +4023,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b151d7a7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is correct regarding the endocrine system?",
+      "option_a": "It is composed of glands that produce hormones",
+      "option_b": "It is made up of exocrine glands",
+      "option_c": "It is responsible for the transport of oxygen in the organism",
+      "option_d": "It mainly regulates voluntary movements E) It is made up of neurons and synapses",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b189a438",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2425,6 +4045,54 @@
       "option_d": "Nucleic acid in nature © Q.33 Master control center of endocrine system is: . Posterior pituitary",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b2dd2036",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Select the hormone which increases the activity of parietal and chief cells: (SZABMU-20",
+      "option_a": "Cholecystokinin",
+      "option_b": "Secretin",
+      "option_c": "Gastrin",
+      "option_d": "Acetylcholine",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b32b1775",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "High level of TSH can be seen ini all conditions except: rs ee",
+      "option_a": "Stress",
+      "option_b": "Low thyroxin in blood",
+      "option_c": "Growth and development ; |",
+      "option_d": "Low TRF level 4 ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b337b286",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A person continuously faces water im of the brain?",
+      "option_a": "Amygdala",
+      "option_b": "Thalamus",
+      "option_c": "Medulla",
+      "option_d": "Hypothalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b3b39f2b",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What function do nociceptors have?",
+      "option_a": "Perception of movement",
+      "option_b": "Perception of pain",
+      "option_c": "Perception of smell",
+      "option_d": "Perception of colour s E) Perception of taste",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b3f1202c",
@@ -2449,6 +4117,18 @@
       "option_d": "Thalamus 6",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b729943c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "If a medicine block the entry of calcium ions in axon terminal, what would you expect",
+      "option_a": "Action potential stops traveling",
+      "option_b": "Calcium ions movement produce no effect in conduction of nerve impulse in nervous system",
+      "option_c": "Resting membrane potential become unable to achieve",
+      "option_d": "Action potential remain unable to transfer between one to other neuron",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-b74f2fb3",
@@ -2535,6 +4215,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bac2f8cc",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Identify the correct option with respect to the direction of conduction of nerve impulses by cytoplasmic processes of neurons: : Dendron_ |. Axon i",
+      "option_a": "Away from cell body | Away from cell body",
+      "option_b": "| Towards cell body © Away from cell body",
+      "option_c": "- Towards cull body [DT Away from cell body ©",
+      "option_d": "Saltatory impulse",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-bb195df6",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following structures DOES NOT compose the diencephalon?",
+      "option_a": "Neurohypophysis",
+      "option_b": "Thalamus",
+      "option_c": "Peduncle",
+      "option_d": "Pituitary gland E) Hypothalamus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bc2174ca",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2545,6 +4249,18 @@
       "option_d": "Associative neuron",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bce9cfa1",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "It is not a function of neuroglia for neurons:",
+      "option_a": "Nutrition",
+      "option_b": "Protection",
+      "option_c": "Conduction",
+      "option_d": "Myelination",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-bd93b43c",
@@ -2559,6 +4275,78 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-be51caf8",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Tumor in beta cells result in all except: )",
+      "option_a": "More insulin production ©",
+      "option_b": "Low glucose in blood 3",
+      "option_c": "Destruction of alpha cells",
+      "option_d": "Low calcium in blood = © Q«9 Which of the following is not secreted by thyroid gland? 6 ; : A. Thyroxin B. Tri-idothyronin dE ; C. Calcitonin D. Glucagon",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-bf4e1a57",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The type of receptors present in the hypothalamus are:",
+      "option_a": "Mechanoreceptors",
+      "option_b": "Chemoreceptors . .",
+      "option_c": "Photoreceptors",
+      "option_d": "Pressure receptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c04ae4bc",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "9. Which of the following hormones collaborates with parathormone and has a hypocalcemic effect?",
+      "option_a": "Oxytocin",
+      "option_b": "Insulin",
+      "option_c": "Calcitonin",
+      "option_d": "Melatonin E) Adrenaline",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c1846e24",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Sleep wake cycle is controlled by which part of brain? (SZAMBU-2024-reconduct)",
+      "option_a": "Hypothalamus",
+      "option_b": "Hippocampus",
+      "option_c": "Thalamus",
+      "option_d": "Amygdalae",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c1ff6533",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "6. The stomach produces one of the following hormones, which one?",
+      "option_a": "Ghrelin",
+      "option_b": "Prolactin",
+      "option_c": "Aldosterone",
+      "option_d": "Cortisol E) Oxytocin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c30aafc6",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A ncuron is said to be polarized when the:",
+      "option_a": "Inside of the membrane is electrically neg",
+      "option_b": "Inside of the membrane is electrically posif",
+      "option_c": "Electrical potential is equal on both sides",
+      "option_d": "Positive ions are continuously moving into",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c3c06ce1",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2571,6 +4359,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c3f6421a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Responsible for the movements of the intestinal muscle is:",
+      "option_a": "the central nervous system",
+      "option_b": "the autonomic nervous system",
+      "option_c": "the medulla or bulb",
+      "option_d": "the spinal cord E) the cerebellum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c495c349",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is the auditory relay Centre and Centre that controls reflex move- ment of eyes?",
+      "option_a": "Forebrain",
+      "option_b": "Cerebellum",
+      "option_c": "Midbrain",
+      "option_d": "Cerebrum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c4ced17d",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2581,6 +4393,18 @@
       "option_d": "Slow and inveluntary",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c4feb1e7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Melatonin is a hormone composed of a modified amino acid. Such substance:",
+      "option_a": "regulates the sleep - wake cycle and seasonal rhythm",
+      "option_b": "regulates only the sleep - wake cycle",
+      "option_c": "is produced almost exclusively during daytime hours",
+      "option_d": "is produced by melanocytes E) is produced by the pituitary gland",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c5002d7b",
@@ -2605,6 +4429,18 @@
       "option_d": "Respiration",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c5c6beaf",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "9. Which of the following statements about the meninges is INCORRECT?",
+      "option_a": "They are also known as dura mater, arachnoid, and pia mater",
+      "option_b": "They are mainly composed of connective tissue",
+      "option_c": "They are three overlapping membranes",
+      "option_d": "They envelop the brain E) They constitute the sheath of nerve fibres",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c60fd03f",
@@ -2703,6 +4539,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c91bf410",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Hormones involved in ossification of bones: . 4 :",
+      "option_a": "Calcitonin 5",
+      "option_b": "Oxytocin 3",
+      "option_c": "Thyroxin",
+      "option_d": "Parathormone* i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cabf535d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "1. Which of the following statements about myelin is correct?",
+      "option_a": "Wraps the cerebrum",
+      "option_b": "Is a hormone that regulates the circadian rhythm",
+      "option_c": "Is formed by three overlapping membranes",
+      "option_d": "Is produced by the spinal cord E) Constitutes the sheath of nerve fibres",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cb0095d8",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2727,6 +4587,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cb345cf1",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Stimulus of touch, pain, cold and heature recognized differently because:",
+      "option_a": "For each sensation, different form of nerve impulse is generated",
+      "option_b": "Different receptors are present for detection of stimuli",
+      "option_c": "All nerves send their impulse to same part of brain",
+      "option_d": "Each stimulus acts on different parts of body",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cb364ff2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "7. Which sentence is NOT correct regarding the central nervous system (CNS) ?",
+      "option_a": "Controls language",
+      "option_b": "Controls only voluntary movements",
+      "option_c": "Is composed of the brain and spinal cord",
+      "option_d": "Is protected by the skull and vertebral column E) Is responsible for processing and integrating information",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cb9f33a8",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What is the function of the cones in the retina of the eye?",
+      "option_a": "Perception of movement",
+      "option_b": "Responsible for the colour of the iris",
+      "option_c": "Perception of ocular pressure",
+      "option_d": "Perception of colour s E) Perception of pain",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-cbcecc2f",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2739,6 +4635,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cccbfe3c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of those listed is the neurotransmitter that regulates sleep and mood?",
+      "option_a": "Dopamine",
+      "option_b": "Adenosine",
+      "option_c": "Norepinephrine",
+      "option_d": "Acetylcholine E) Serotonin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ccddf9c5",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The growth hormone (GH) is produced by:",
+      "option_a": "bone marrow",
+      "option_b": "thymus",
+      "option_c": "adenohypophysis",
+      "option_d": "Langerhans islands E) adrenal cortex",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-cd670695",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Norepinephrine is a hormone produced:",
+      "option_a": "in the adrenal medulla",
+      "option_b": "in the adenohypophysis",
+      "option_c": "in the thyroid",
+      "option_d": "in the endocrine pancreas E) in the thymus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ce61ac8b",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2749,6 +4681,18 @@
       "option_d": "Parkinson's discasc .",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-cfa3a4b5",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "7. Which sentence is correct regarding the pancreas?",
+      "option_a": "Is responsible for the production of melatonin",
+      "option_b": "Produces ACTH",
+      "option_c": "Controls the body's stress response",
+      "option_d": "Is an exclusively endocrine gland E) Produces hormones that regulate sugar levels in the blood",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d02d4642",
@@ -2775,6 +4719,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d16b0305",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The hormone commonly associated with love is:",
+      "option_a": "Oxytocin",
+      "option_b": "Cortisol",
+      "option_c": "Glucagon",
+      "option_d": "Thyroxine E) Insulin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d21a9042",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Whi te matter in nervous system is made of",
+      "option_a": "Dendrites",
+      "option_b": "Myelinated axons",
+      "option_c": "Cell bodies",
+      "option_d": "Unmyelinated axons",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d22586c6",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2797,6 +4765,18 @@
       "option_d": "Many incoming fiber of same neurons",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d393e350",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following produce response? : (MBCA !",
+      "option_a": "Effectors",
+      "option_b": "Olfactory receptors he 1",
+      "option_c": "Meissner’s corpuscles",
+      "option_d": "Nociceptors",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d44ac11c",
@@ -2833,6 +4813,18 @@
       "option_d": "Hippocampus",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d6f82a6f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which part of the brain is responsible for the sensation of pleasure, punishment, fear, rage and sexual arousal? (SZAMBU-2024)",
+      "option_a": "Hippocampus",
+      "option_b": "Amygdala",
+      "option_c": "Hypothalamus",
+      "option_d": "Cerebellum ; ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d84b809c",
@@ -2883,6 +4875,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-daaadb1e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What stimulates the follicle - stimulating hormone in males?",
+      "option_a": "Sperm production",
+      "option_b": "Stress response",
+      "option_c": "Increase in blood glucose",
+      "option_d": "Progesterone production E) Hair production",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dbf369df",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Insufficient thyroxine in adults leads to:",
+      "option_a": "Dwarfism",
+      "option_b": "Myxedema",
+      "option_c": "Cretinism",
+      "option_d": "Grave's disease ]",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dbfbe1c9",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What brings membrane potential to threshold? (ETEA-2023 Retake)",
+      "option_a": "Influx of sodium ions across the post synaptic membrane",
+      "option_b": "Outflow of odium ions across the post synaptic membrane etn",
+      "option_c": "outflow of calcium ions across the post synaptic membrane",
+      "option_d": "Influx of potassiunt ions the post synaptic membrane Q.I91 Site of the production of neurotransmitter is: (NUMS-2023) A. Post synaptic neuron |B. Presynaptic neuron C. Synaptic elert D. Dendrite",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-deae82bc",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2893,6 +4921,30 @@
       "option_d": "Control of heartbeat and respiration",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-dedb4aa2",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Term master gland is used for: Co",
+      "option_a": "Anterior pituitary",
+      "option_b": "Median pituitary",
+      "option_c": "Posterior pituitary",
+      "option_d": "Pituitary gland : 7",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-dfc4fff0",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "3. Which sentence is NOT correct regarding the peripheral nervous system (PNS)?",
+      "option_a": "It is responsible for processing and integrating information",
+      "option_b": "The SNA is divided into sympathetic and parasympathetic",
+      "option_c": "It consists of nerves that connect the CNS to the rest of the body",
+      "option_d": "It transmits sensory information to the CNS",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-dfd0db9b",
@@ -2955,6 +5007,78 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e25d17d7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Hormone secreted in bulk due to decreased water content of blood is: (INUMS-2023)",
+      "option_a": "ADH",
+      "option_b": "Oxytocin }",
+      "option_c": "Glucagon ]",
+      "option_d": "Thyroxin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e276a7ab",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The aldosterone hormone is produced:",
+      "option_a": "by the pancreatic islets",
+      "option_b": "by the cortex of the adrenal gland",
+      "option_c": "by the medulla of the adrenal gland",
+      "option_d": "by the posterior lobe of the pituitary gland E) by the anterior lobe of the pituitary gland",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e2c8e82e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is NOT correct regarding the \"fight or flight\" response?",
+      "option_a": "Involves the release of stress hormones",
+      "option_b": "Is mainly controlled by the sympathetic nervous system",
+      "option_c": "Is a physiological response to stress or perceived threats",
+      "option_d": "One of the neurotransmitters is adrenaline E) Promotes relaxation and conserves energy",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e472d380",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "4. The hormone that stimulates the thyroid to produce T3 and T4 hormones is called:",
+      "option_a": "MSH",
+      "option_b": "GH",
+      "option_c": "ACTH",
+      "option_d": "TSH E) LH",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e4d655de",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Activation of parasympathetic nervous system leads to: 3% HAN",
+      "option_a": "Bladder contraction",
+      "option_b": "Pupil dilation . - eh",
+      "option_c": "Heartbeat acceleration",
+      "option_d": "Peristalsis inhibition :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e5b9170d",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "For the impulse to. transfer from presynaptic to post synaptic neuron, the substance 7) required is; an ml (LUMMHC-2015)",
+      "option_a": "Sodium wo",
+      "option_b": "Potassium. ELE ia 1 -",
+      "option_c": "Protein Rts —",
+      "option_d": "Calcium SRL - Gn 1 5 TopiC.5 = ST i SE 08g",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e85ec2b8",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2965,6 +5089,18 @@
       "option_d": "Ishall took her her nice car. | has not wrote this article.",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e899069e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What results in production of large quantities of urine and great thirst? yi",
+      "option_a": "Lack of aldosterone",
+      "option_b": "Lack of oxytocin 3 i f",
+      "option_c": "Lack of ADH ;",
+      "option_d": "Over-secretion of oxytocin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-e984d78e",
@@ -2979,6 +5115,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-ea9beb87",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "At least how many saccharide units must be present in polysaccharide?",
+      "option_a": "1",
+      "option_b": "2",
+      "option_c": "10",
+      "option_d": "11 199. A doctor taps below the knee and the leg kicks forward. What does this show? A. A conditional response B. Voluntary muscle contractions C. An involuntary reflex to external stimuli D. A delayed response due to brain processing",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-eb809996",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which onc of the following are also known as efferent neu rons?",
+      "option_a": "Sensory",
+      "option_b": "Associative o :",
+      "option_c": "Motor a : D. Mixed ie © QI3 Regeneration is possible in all parts of neurons except Lo A. Dendron ~- B. Axon oo : C. Dendrites Re ©",
+      "option_d": "Cellbody : Lo TOPIC.5 PETE TR : RE gr",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-eb8d70a4",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -2989,6 +5149,18 @@
       "option_d": "Endocrine cells",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ecd185b4",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "8. Which of the following substances is the main neurotransmitter of the parasympathetic nervous system?",
+      "option_a": "Parathyroid hormone",
+      "option_b": "Vasopressin",
+      "option_c": "Acetylcholine",
+      "option_d": "Aldosterone E) Insulin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ecff843b",
@@ -3015,6 +5187,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-edf2f03a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The junction between two consecutive neurons where information is transmitted from one neuron to the next is called:",
+      "option_a": "Node of Ranvier",
+      "option_b": "Synapse",
+      "option_c": "Axon terminal",
+      "option_d": "Dendrite cleft",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ee16eea9",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What stimulates luteinizing hormone in women?",
+      "option_a": "Ovulation",
+      "option_b": "Reduction of glucose in the blood",
+      "option_c": "Stress response",
+      "option_d": "Increase of glucose in the blood E) Contractions of muscles during childbirth",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ee3f22c6",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -3039,6 +5235,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-eecb62c8",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A simple reflex arc can produce a rapid response before conscious awareness because integration may occur in the:",
+      "option_a": "Spinal cord MDCAT 2026 Guess Paper - Practice Only Page 7",
+      "option_b": "Hemoglobin",
+      "option_c": "DNA fragments",
+      "option_d": "Bile salts",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-ef1f6935",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -3049,6 +5257,18 @@
       "option_d": "Stimulation of tactile receptors",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-efce02eb",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Myeclinated, single and long fiber that takes message towards the cell body is:",
+      "option_a": "Dendron",
+      "option_b": "Axon",
+      "option_c": "Dendrite",
+      "option_d": "Soma",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f03eaa1d",
@@ -3073,6 +5293,30 @@
       "option_d": "All of these E ander 66. In mammals fertilization both internal and external epAd 67. The ear of mammals is divided ipod ‘ into ag A sixparts yo. A Ts “wo shared 68. The skin of mammalsis We, so 23. 3h bi he following is true of provided with sweat glands for",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f245c50c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Where is glucagon produced?",
+      "option_a": "In the hypothalamus",
+      "option_b": "In the thyroid",
+      "option_c": "In the alpha cells of the pancreas",
+      "option_d": "In the adrenal glands E) In the beta cells of the pancreas",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f350e71e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Diabetes insipidus is associated with: : : : CL",
+      "option_a": "Insulin .",
+      "option_b": "Glucagon",
+      "option_c": "Glucocorticoid",
+      "option_d": "Vasopressin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f39fafd3",
@@ -3159,6 +5403,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f88de235",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is correct regarding the reproductive endocrine glands?",
+      "option_a": "Produce sex hormones involved in reproduction",
+      "option_b": "Produce hormones that control the body's water balance",
+      "option_c": "Are responsible for producing growth hormones",
+      "option_d": "Produce FSH and LH E) Regulate mainly the organism's stress response",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f8b12df1",
       "subject": "Biology",
       "chapter": "Coordination and Control",
@@ -3193,6 +5449,66 @@
       "option_d": "Presence of thyroxin",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fc00ae5e",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "_ The central nervous system of chordates is:",
+      "option_a": "Ventral :",
+      "option_b": "Ventral and hollow",
+      "option_c": "Lateral",
+      "option_d": "Dorsal and hollow",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fc4d0cf7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is correct regarding the parathyroid glands?",
+      "option_a": "Control the organism's stress response",
+      "option_b": "Are responsible for producing growth hormones",
+      "option_c": "Secrete calcitonin to control calcium levels",
+      "option_d": "Secrete parathormone to regulate calcium levels in the blood E) Produce hormones that regulate blood sugar levels",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fc5250ba",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following causes the hyperpolarization across neurolemma?",
+      "option_a": "Distribution of charge",
+      "option_b": "Influx of Na* 4",
+      "option_c": "Late closing of K” channels",
+      "option_d": "Outward diffusion of Na™ Q-23 Which one of the following sets of ions is necessary for transmission of nerve impulse? A. Na and K° £ B. Ca’ and Na’ C.Ca™ and R* i D. Na” and Mg\" i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fc77c1fd",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "6. Which sentence is NOT correct regarding the spinal cord?",
+      "option_a": "Its task is to transmit signals between the brain and the body",
+      "option_b": "Stimulates digestion",
+      "option_c": "It is protected by the vertebral column",
+      "option_d": "It is innervated by the spinal nerves E) It is a long cylindrical bundle of nerve fibres",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fd1eea8f",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "‘The hormones which works mostly on the basis of positive feedback mechanism:",
+      "option_a": "ADH 5",
+      "option_b": "Insulin 5 wo :",
+      "option_c": "Oxytocin reg",
+      "option_d": "Aldosterone :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-fda5438d",
@@ -3265,6 +5581,210 @@
       "option_d": "Synaptic knob ' Q.36 Which of the following ion helps in releasing acetylcholine at synaptic cleft? Ca\"",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-fefe51a7",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Stimulation of the parasympathetic nervous system increases: ;",
+      "option_a": "Peristalsis",
+      "option_b": "Rate of blood flow x",
+      "option_c": "Heart rate he",
+      "option_d": "Breathing rate",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "ext-587322c3",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Yellow matter Which structures would not be innervated by the sympathetic nervous system? Q.62 The number of nerves In a human Is: Q.63 The CSF Is similar In com position to: S . In id . I n d ,a yz1ng u, Q.64 The branch of the autonomic nervous system t a n u Q.65 Q,66 Q.67 It • 5 Is the",
+      "option_a": "Skeletal muscles 86 6) 33 D Sympathetic",
+      "option_b": "smooth musdtes Nucleus pulposus h t 1 d ces the \"flight or fight'\" response V agus nerve",
+      "option_c": "Glands 43 ynov,a u Parasympathetic",
+      "option_d": "None of these 12 Blood plasma Somatic nerve",
+      "correct_answer": "A",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
+      "key": "extprac-59c2150a",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following hormones stimulate the secretion of pancreatic juice from the pancreas?",
+      "option_a": "Secretin",
+      "option_b": "Pepsinogen",
+      "option_c": "Gastrin",
+      "option_d": "Both Gastrin and Secretin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "found-12b1e607",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following are taste receptors?",
+      "option_a": "Photoreceptors",
+      "option_b": "Thermoreceptors",
+      "option_c": "Merkel cells",
+      "option_d": "Taste buds",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-16346fc5",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The spinal nerves",
+      "option_a": "are part of the central nervous system because they originate from the spinal cord",
+      "option_b": "innervate all parts of the body",
+      "option_c": "are part of the somatic nervous system",
+      "option_d": "are only motor",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-49638c58",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The regulation of renal activity: ADH hormone the ADH hormone",
+      "option_a": "affects only blood pressure",
+      "option_b": "is modulated by a negative feedback mechanism involving the ADH hormone",
+      "option_c": "is modulated only by the renin-angiotensin-aldosterone system",
+      "option_d": "is solely controlled by the hypothalamus that produces the",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-5bfd4f95",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The hormone EPO",
+      "option_a": "is produced by the stomach",
+      "option_b": "is produced by the thyroid gland",
+      "option_c": "is produced by the kidneys",
+      "option_d": "is produced by the pancreas",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-6dda00fc",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The semilunar valves",
+      "option_a": "are controlled by the nervous system",
+      "option_b": "are located within the veins",
+      "option_c": "are found between the ventricles and the major arteries",
+      "option_d": "prevent blood from flowing back into the atria",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-7286a88c",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The hypothalamus-pituitary axis is: body glands control the central nervous system",
+      "option_a": "the system indicating the function of the neurohypophysis in storage and release of hormones produced by the hypothalamus",
+      "option_b": "the signalling cascade that leads to the secretion of neurotransmitters by some neurons",
+      "option_c": "none of the other alternatives is correct",
+      "option_d": "the signalling cascade through which the hypothalamus and adenohypophysis control the activity of many other body glands",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-73802d02",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following cells is nucleus-free?",
+      "option_a": "Neuron",
+      "option_b": "Erythrocyte",
+      "option_c": "Leukocyte",
+      "option_d": "Spermatozoon",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-7dc456ea",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following are photoreceptors?",
+      "option_a": "Rods and cones",
+      "option_b": "Taste buds",
+      "option_c": "Pacinian corpuscles",
+      "option_d": "Meissner's corpuscles",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-900e1322",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What is a nephron?",
+      "option_a": "A cell of the locomotor apparatus",
+      "option_b": "An organ of the central nervous system",
+      "option_c": "A gland of the digestive apparatus",
+      "option_d": "The functional unit of the kidney",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-91852118",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "What is ACTH and what functions does it have? GH, secreted by the anterior lobe of the pituitary, whose function is to regulate the growth of the organism",
+      "option_a": "It is the adrenocorticotropic hormone, or corticotropin, produced by the anterior pituitary. It stimulates the adrenal cortex which in turn produces glucocorticoids",
+      "option_b": "It is the adrenocorticotropic hormone, which is produced by the intermediate pituitary and stimulates cortisol production",
+      "option_c": "Corticotropin, the hormone produced by the adrenal cortex, stimulates the production of corticosteroids by cells contained in the medulla of the adrenal gland",
+      "option_d": "It is the hormone produced by the pituitary that stimulates the production of T4 and T3 by the thyroid. The plasma levels of T4 and T3 regulate the production of",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-a3ff3059",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "The telencephalon",
+      "option_a": "is composed of two cerebral hemispheres",
+      "option_b": "has the task of filtering information from sensory neurons conducting them to the superior centers of the brain",
+      "option_c": "has as its main function the maintenance of homeostasis",
+      "option_d": "regulates circadian rhythms",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-ae51ca95",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which of the following is an exocrine gland?",
+      "option_a": "Salivary gland",
+      "option_b": "Pineal gland",
+      "option_c": "Adrenal gland",
+      "option_d": "Pituitary gland",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-f405b0ad",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "A simple reflex arc can produce a rapid response before conscious awareness because integration may occur in the: MDCAT 2026 Guess Paper - Practice Only Page 8",
+      "option_a": "Spinal cord",
+      "option_b": "Retina",
+      "option_c": "Liver",
+      "option_d": "Kidney",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-fc05ec81",
+      "subject": "Biology",
+      "chapter": "Coordination and Control",
+      "question_text": "Which sentence is NOT correct regarding neurons?",
+      "option_a": "They are found only in the brain and spinal cord",
+      "option_b": "They present the pyrenophore",
+      "option_c": "They are specialized cells that conduct nerve impulses",
+      "option_d": "They are the basic structure of the nervous system",
+      "correct_answer": "A",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
     },
     {
       "key": "pipe-062ab7d9",

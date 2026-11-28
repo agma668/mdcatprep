@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 170,
+  "count": 256,
   "questions": [
     {
       "key": "acad-135d0d74",
@@ -221,6 +221,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-dbd8eaf6",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What type of muscle tissue constitutes the heart?",
+      "option_a": "Smooth voluntary muscle tissue",
+      "option_b": "None of the alternatives is correct",
+      "option_c": "Striated involuntary muscle tissue",
+      "option_d": "Smooth involuntary muscle tissue E) Striated voluntary muscle tissue",
+      "correct_answer": "C",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-ed92bf4a",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -317,6 +329,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-05774060",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The calcium source in smooth muscles is: E 2 ee",
+      "option_a": "Intracellular",
+      "option_b": "Extracellular 3",
+      "option_c": "Stored in SR",
+      "option_d": "Stored IER Quy The smallest contractile part of a skeletal muscle is: pepe Fe : A. My ofilament ova, Myolibe vel f C. Microfilament : b-parcomer Gan? gy: edd IS Which bang does not change its length during cle aig ? LH i o Hood : D. 2 ard Lands - § 335 ; CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-07230777",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "You must have often heard about the hamstring injury of players. Which of the following is : correct about hamstring muscles? : i oo (NUMS-2024) -",
+      "option_a": "IUis an extensive muscle ge!",
+      "option_b": "Its insertion is on tibia -",
+      "option_c": "Originate from pelvic girdle and top of femur",
+      "option_d": "Originate from ilium and femur - > Topi.",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-079774e7",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -365,6 +401,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0a8717b3",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What is rheumatoid arthritis?",
+      "option_a": "A condition due to excessive growth of bone cells in the joints",
+      "option_b": "A disorder characterized by inflammation of the muscles and tendons",
+      "option_c": "A viral infection of the joints",
+      "option_d": "A chronic systemic inflammatory disease that affects both small and large joints E) A disease caused by excessive production of collagen in the joints",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-0bd8a0a8",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -375,6 +423,18 @@
       "option_d": "8% | ‘85. More abundant isotope of an.element is one with Odd mass no. 212-Quetia Pro Medical . | Nw y I of he WIE ir” Meme Nalem Ul r [0 firey LA oo L or pr - 7 il CT Rit 1 1 Which allow Ihe mundles lo pull an bones A Tendons nn Cartltage C Ligamaonls 1 0D Veins Visceral muache is also called [ ’ A Cardiac muscle 0D. Mane 39, How many chambers in Amphiblans heart Six 40, Mulrtenl absorption 1akes place during digestion occurs B Small Intestino D, Windpipe",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-0c42e2d0",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "How is the progressive decline of muscle mass and strength defined, a natural and inexorable process linked to the physiological aging of the human body?",
+      "option_a": "Sarcolemma",
+      "option_b": "Osteopenia",
+      "option_c": "Arrhythmia",
+      "option_d": "Sarcopenia E) Osteoporosis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-0c76dfb7",
@@ -401,6 +461,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0eab3ec2",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "How is chronic systemic inflammation that affects both small and large joints defined?",
+      "option_a": "Arthrosis",
+      "option_b": "Sarcopenia",
+      "option_c": "Osteoporosis",
+      "option_d": "Arthritis E) Osteopenia",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-10ea0f0c",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -411,6 +483,18 @@
       "option_d": "Pivotal joint �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-110e3bcf",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The majority of muscles of our body are: ;",
+      "option_a": "Smooth",
+      "option_b": "Cardiac : : C Skeletal D. None of these ; . QA Each musele fiber is surrounded by a membrane which is cajfed: eel \\. Sarcomere ? B. Twitch fiher",
+      "option_c": "Sarcolemma",
+      "option_d": "Capsule 4",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-12da00d7",
@@ -437,6 +521,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-173be843",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "A patient having trouble moving his arm above his head and when he extends his arm he feels immense pain. What kind of joint is having a problem?",
+      "option_a": "Ball socket joint",
+      "option_b": "Hinge joint",
+      "option_c": "Gliding joint",
+      "option_d": "Pivot joint (Correct ans is ball & socket) 14) A bacteria moving with flagella . What kind of movement is that? B) Flagellary C) Ciliatery (flagellar movement was right)",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-175a5e51",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -461,6 +557,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-1a5502a0",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Joint that is immoveable:",
+      "option_a": "Sutures",
+      "option_b": "Saddle = id # ki",
+      "option_c": "Ball and Sccket",
+      "option_d": "Pubic s i : g 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-1c0b7018",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Ball and socket joint involves: jo",
+      "option_a": "Distal end of humerus",
+      "option_b": "Proximal end of the femur Lose",
+      "option_c": "Proximal end of tibia",
+      "option_d": "Distal end of the fibula Enki 0.56 Among the following, identify an example of autoimmune disorder: é 7 i A. Osteoarthritis B. Gouty arthritis ' ah €. Rheumatoid arthritis , D. Spondylitis Fan",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1c440557",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -471,6 +591,18 @@
       "option_d": "Multistage joint",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1d4f45e5",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "All of the following are true regarding muscle contraction except: Sh x ’",
+      "option_a": "band shortens",
+      "option_b": "A band remains unchanged co",
+      "option_c": "Z-lines gets closer",
+      "option_d": "M-line disappears .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1eb14070",
@@ -497,6 +629,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2481b1e8",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "When a muscle is at rest, what blocks myosin from binding to actin? :",
+      "option_a": "Tropomyaosin",
+      "option_b": "Tubulin in",
+      "option_c": "Troponin",
+      "option_d": "Sarcomere -",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2664e7d0",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Knee and elbow joints are examples of: hs 5",
+      "option_a": "Ball and socket joint",
+      "option_b": "Cartilaginous joints a",
+      "option_c": "Hinge joint",
+      "option_d": "Fibrous joint )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2ac09e3a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Choose the correct, for muscle in relaxed position: - 3 (N UMS-2024)",
+      "option_a": "Exposed binding sites on actin",
+      "option_b": "Broad H-zone in sarcomere )",
+      "option_c": "Formation of cross bridges",
+      "option_d": "Ca*?released in cytosol",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-2cac4e81",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -509,6 +677,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-2e54bd6a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following bones is involved in the knee joint?",
+      "option_a": "Tibia",
+      "option_b": "Ulna",
+      "option_c": "Humerus",
+      "option_d": "Radius E) Clavicle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3207c015",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The length of myofibril from one Z-band to the next Z-band is known as: :",
+      "option_a": "Sarcomere",
+      "option_b": "Sarcoplasm",
+      "option_c": "Sarcolemma",
+      "option_d": "Muscle Fiber « 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-32638392",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -519,6 +711,54 @@
       "option_d": "TnC binds to calcium ion.",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-3576cb4f",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "To which tissue do adipocytes belong?",
+      "option_a": "Nervous tissue",
+      "option_b": "Smooth muscle tissue",
+      "option_c": "Adipose tissue",
+      "option_d": "Epithelial tissue E) Striated muscle tissue",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-37a028d9",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following function is not associated with nasal cavity?",
+      "option_a": "Filtration i",
+      "option_b": "pH adjustment. ‘",
+      "option_c": "Moistening E or pian adjustment 0.51 A complex cartilaginous structure surrounding the upper end of the trachea: 5 A. Larynx B. Esophagus o : Epiglottis C. Pharynx",
+      "option_d": "Epig if \" : @ 08527x 3 Jase, hinge-like action and serves as 8 lid which automatically covers the museularly controlled cartilage, hing ; : i opening of the larynx is called: ; . i A hdd re B. Esophageal sphincter ec ie Te D. Respiratory valve IRE : 2 il ; EAT Toric ; : : ht CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3826dc58",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Contractile protein of skeletal muscle cells involving ATPase activity is: :",
+      "option_a": "Actin",
+      "option_b": "Myosin Ty",
+      "option_c": "Troponin :",
+      "option_d": "Tropomyosin .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-3a7be397",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Choose the correct, for muscle in relaxed position: ] . (NUMS-2024)",
+      "option_a": "Exposed binding sites on actin",
+      "option_b": "Broad H-zone in sarcomere . ’",
+      "option_c": "Formation of cross bridges",
+      "option_d": "Ca\"? released in cytosol ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-3b2f80ba",
@@ -545,6 +785,90 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-40d7ca32",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following muscles is NOT an accessory inspiratory muscle?",
+      "option_a": "Sternocleidomastoid muscle",
+      "option_b": "Large masseter",
+      "option_c": "Serratus",
+      "option_d": "Diaphragm E) Small pectoral",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4a9e1b5a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Vocal cords are bands stretched across the mucous membrane io the glottis, Co",
+      "option_a": "Two thick edge canilaginous",
+      "option_b": "Two thin edge fibrous",
+      "option_c": "Two thin edge muscular",
+      "option_d": "Two pairs of thick edge fibrous i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4acaa69a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "All of the following are true regarding muscle contraction except: : 5",
+      "option_a": "1 band shortens",
+      "option_b": "A band remains unchanged 4",
+      "option_c": "Z-lines gets closer",
+      "option_d": "M-line disappears",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4ceff499",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "In muscle fibers, T-tubules are extension of the sarcolemma that penetrate into the cell's interior. What is their main function during muscle contraction?",
+      "option_a": "Unblock actin's binding sites",
+      "option_b": "Conduct nerve impulses deep into the muscle cell",
+      "option_c": "Synthesize glycogen in the sarcoplasm",
+      "option_d": "Store calcium ions within the sarcoplasmic",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4e4980ca",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "How is the condition where there is wear and aging of the joints called?",
+      "option_a": "Osteoarthritis",
+      "option_b": "Osteomalacia",
+      "option_c": "Sarcopenia",
+      "option_d": "Osteopenia E) Arthritis",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4eb47864",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The protein filament which binds to the calcium: “aha a",
+      "option_a": "Actin",
+      "option_b": "Myosin : :",
+      "option_c": "Troponin",
+      "option_d": "Tropomyosin ! t",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-4ecf9b22",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following skeletal disorder is an example of autoimmune disorder? (UHS-2024)",
+      "option_a": "Sciatica",
+      "option_b": "Spondylosis",
+      "option_c": "Rheumatoid arthritis",
+      "option_d": "Rickets i Q:124 Which of the following is NOT a bone of upper limb? (UHS-2024) A. Humerus B. Ulna C. Femur > € D. Radius",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-50a12123",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -555,6 +879,18 @@
       "option_d": "trabeculae",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-50da7042",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The branching network-like arrangement of cardiac muscles is called:",
+      "option_a": "Epimysium",
+      "option_b": "Syndesmosis",
+      "option_c": "Gomphosis",
+      "option_d": "Sarcolemma E. Syncytium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-517accd1",
@@ -591,6 +927,30 @@
       "option_d": "Muscle fibres distributed throughout the heart walls",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-53e920c9",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following is a structural unit of skeletal muscles? :",
+      "option_a": "Myofilament",
+      "option_b": "Muscle fiber .",
+      "option_c": "My ofibril",
+      "option_d": "arcomere i Pa",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-56876444",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The temporal bone is located in:",
+      "option_a": "the skull",
+      "option_b": "the lower limb",
+      "option_c": "the pelvis",
+      "option_d": "the foot E) the upper limb",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-58c005ae",
@@ -653,6 +1013,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-60ae93be",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following statements about the structure of striated muscles is FALSE?",
+      "option_a": "In striated muscles, myosin and actin are organized respectively into thick and thin filaments",
+      "option_b": "The activation of striated muscles is always controlled by the autonomic nervous system and, therefore, they are involuntary",
+      "option_c": "The fibres of striated muscles have an average diameter of 10 - 100 μm",
+      "option_d": "Striated muscles are composed of cylindrical and polynucleated fibres E) The movements of striated muscles are controlled by the central nervous system",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-60bb5096",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Cross bridges form between:",
+      "option_a": "Troponin and tropomy osin",
+      "option_b": "Actin filaments and myosin heads",
+      "option_c": "Calcium and sodium",
+      "option_d": "Sarcolemma and sarcoplasmic reticulum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-622e796c",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "When the skeletal muscle © \\ (SZAMBU2455",
+      "option_a": "Closer, distant",
+      "option_b": "Closer, shorten ; Lo",
+      "option_c": "Enlarged, distant . .",
+      "option_d": "Enlarged, shorten : i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-63f2b339",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -711,6 +1107,18 @@
       "option_d": "Lungs. Abdominal cavity",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-692748b0",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "By the fusion of ilium, ischium and pubis in the pelvic girdle, joint is formed, (SZAMBU-2024)",
+      "option_a": "Ball and socket joint",
+      "option_b": "Cartilaginous joint",
+      "option_c": "Fibrous joint \"",
+      "option_d": "Synovial joint .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-70974099",
@@ -773,6 +1181,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7a7e1fda",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What do we call the cell surface membrane of a muscle fiber? (PMC-2020)",
+      "option_a": "Sarcolemma",
+      "option_b": "Sarcoplasm i",
+      "option_c": "Plasma membrane p",
+      "option_d": "Myofibrils",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7c1eba2d",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Onde 4 Seimpk ie A LC: itis regulation ) NE sperm enn, i 3 / changes are responsible fo. fra Ra £ Spi Ay not fertilize the ovum, w hat > Selective Permeation through oyu fri o Checific spatial arrangement of corona radiata cells © : i hange i the membrane zona pellucida ; : Q a - Ovum releases toxic substances thereby killing other sperms Muscle jg derived from: : . x :",
+      "option_a": "Mesoderm :",
+      "option_b": "Endoderm ai 2 Ectodery, + D.All of these : “4 The dark bands or A-bands of a skeletal muscle are known as: A. Isotropic bands B. Intercalated dise 3",
+      "option_c": "Anisotropic bands .",
+      "option_d": "Cross bridges Quis The motogp unit is best described as: x A. All the nerve fibers and muscle fibers in a'single muscle bundle i B. One Muscle fiber and its single nerve fiber in ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-7d397e07",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -795,6 +1227,18 @@
       "option_d": "Myofibrils : i",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-7e586997",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Hinge joint is present between which of the following bones? (UHS-2022",
+      "option_a": "Humerus and radio-ulna",
+      "option_b": "Femur and pectoral girdle )",
+      "option_c": "Femur and acetabulum ~~",
+      "option_d": "Humerus and pectoral girdle",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-7f182c57",
@@ -821,6 +1265,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-83881598",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "1tis not present in the sarcoplasm of skeletal myocytes: ae »",
+      "option_a": "Creatine phosphate",
+      "option_b": "Hemoglobin Coad",
+      "option_c": "Myoglobin",
+      "option_d": "Glycogen Hie 5 Qs During contraction of skeletal muscle, movement of calcium ions is from: ’ Ne = A. SR to sarcoplasny B. Sarcoplysm 1 SR : eo C. ECF 10 sarcoplasm D.SR 10 ECF 2 os a eto Ch en LE CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-8515d8ee",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -845,6 +1301,78 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-8b8486c3",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following is not related to cardiac muscles? : a i",
+      "option_a": "Branching appearance",
+      "option_b": "Pumps blo i Rad",
+      "option_c": "drregular stripes",
+      "option_d": "Locatian is So Ea",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8cdae88e",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "How is the reduction in bone mass produced physiologically with the passing of years defined?",
+      "option_a": "Osteoporosis",
+      "option_b": "Osteochondrosis",
+      "option_c": "Arthritis",
+      "option_d": "Osteopenia E) Osteomalacia",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8d7da877",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "You must have often heard about the hamstring injury of players. Which of the following is 4 correct about hamstring muscles? (NUMS-2024)",
+      "option_a": "Itis an extensive muscle",
+      "option_b": "Its insertion is on tibia",
+      "option_c": "Originate from pelvic girdle and top of femur",
+      "option_d": "Originate from ilium and femur or Co ers hn CEU RCA GSR A ian ol : 268 { CamScanner",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8dda1500",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following is an example of joint called ‘suture’? + (NUMS-2022",
+      "option_a": "Intervertebral discs",
+      "option_b": "Skull bones ) be = eh BA 0 D. Pubic symphysis y ; 0 ends of bones are covered with hyaline cartilage and held toge : surrounding tube like capsule of dense fibrous tissue: . ran by A. Cartilaginous joint B ial joi 2",
+      "option_c": ".Fibrous joints",
+      "option_d": "bat liad f i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8f9dbb53",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "An elderly person can more easily incur a bone fracture compared to a young person. Based on this assumption, which cell can be presumed to reduce its activity more with aging?",
+      "option_a": "The osteocyte",
+      "option_b": "The osteoclast",
+      "option_c": "The osteoblast",
+      "option_d": "The osteon E) The periosteum",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-91c10cb6",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "A muscle protein that has 3 polypeptides: i",
+      "option_a": "Actin",
+      "option_b": "Myosin 1",
+      "option_c": "Troponin",
+      "option_d": "Tropomyosin :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-921a9c7f",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -855,6 +1383,18 @@
       "option_d": "Pivot joint (Correct ans is ball & socket)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-93127c0c",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The contractile units of myofibrils are called sarcomeres\". Their margins are called:",
+      "option_a": "Z lines",
+      "option_b": "M lines",
+      "option_c": "I bands",
+      "option_d": "H zone E) A bands",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9c2d8b1b",
@@ -881,6 +1421,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a3eaf3e2",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What is the name of the neck bone that supports the head?",
+      "option_a": "Sternum",
+      "option_b": "Occipital bone",
+      "option_c": "Cervical vertebra",
+      "option_d": "Atlas E) Epistropheus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a5d21af9",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -891,6 +1443,30 @@
       "option_d": "Ligament",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-a60eee4a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following type of cartilage is most abundant in human body? -* (NUMS-2023) -",
+      "option_a": "Fibrous",
+      "option_b": "Hyaline . 1:8",
+      "option_c": "Elastic :",
+      "option_d": "Flexible : :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-a7b36d1f",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Mature bone cells are called: N (SZABMU-2023)",
+      "option_a": "Osteoblasts",
+      "option_b": "Osteocytes",
+      "option_c": "Osteoclasts",
+      "option_d": "Chondrocytes",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-a803a1e7",
@@ -915,6 +1491,18 @@
       "option_d": "Tendon",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-acf63c77",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Irregular striations and involuntary control is ed id a i (UHS-2023)",
+      "option_a": "Cardiac muscle cells",
+      "option_b": "Fibroelastic cartilage ce",
+      "option_c": "Skeletal muscle cells",
+      "option_d": "Smooth muscle cells 91 Which feature is possessed by smooth muscles? (SZABMU-2023) A. Multinucleate cells B. Contractile sarcomeres 2 C. Uninucleate cells D. Striated appearance J",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ad2d1e35",
@@ -965,6 +1553,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-b2b16248",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Sequence of nerve impulse initiation leading to muscle contraction: (SZAMBU-2024-Reconduct) } L Nerve impulse travels through sarcolemma to the T-tubules",
+      "option_a": "Ball and socket joint",
+      "option_b": "Cartilaginous joint",
+      "option_c": "Fibrous joint ©",
+      "option_d": "Synovial joim + -",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-b6854047",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1011,6 +1611,30 @@
       "option_d": "Fibrous joint © Q40 Skeletal muscle fibers in humans contain: .",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-b8e65c13",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "When the skeletal muscle contracts (SZAMBUS 53",
+      "option_a": "Closer, distant",
+      "option_b": "Closer, shorten",
+      "option_c": "Enlarged, distant :",
+      "option_d": "Enlarged, shorten y J",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-b9b7eb93",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The cell membrane of muscle cell is: (UHS-2023)",
+      "option_a": "Sarcoplasm",
+      "option_b": "Sarcolemma ¢",
+      "option_c": "Sarcomere",
+      "option_d": "Myofibrils 8",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ba6539cb",
@@ -1073,6 +1697,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bed06260",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "In the bronchi, what types of cells constitute the epithelium?",
+      "option_a": "Falciform cells and ciliated cells",
+      "option_b": "Muscular cells and ciliated cells",
+      "option_c": "Bone cells and ciliated cells",
+      "option_d": "Squamous cells and ciliated cells E) Caliciform cells and ciliated cells",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c0bf4583",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1097,6 +1733,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c25e0ac3",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following structures are added to mRNA during its maturation process in eukaryotes?",
+      "option_a": "Plasma membrane",
+      "option_b": "Tail and cap",
+      "option_c": "Cell walls",
+      "option_d": "Actin and myosin filaments E) Oligonucleotides",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c2dacef8",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What type of muscle tissue constitutes the bladder?",
+      "option_a": "Voluntary striated muscle tissue",
+      "option_b": "Adipose tissue",
+      "option_c": "Smooth muscle tissue",
+      "option_d": "Connective tissue E) Involuntary striated muscle tissue",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c3d99717",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1119,6 +1779,30 @@
       "option_d": "Osteoblasts",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c5c3a8d4",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "ATP is not required for:",
+      "option_a": "Muscle contraction",
+      "option_b": "Detachment of myosin heads",
+      "option_c": "Pumping of Ca +2 back to SR",
+      "option_d": "Attachment of myosin heads",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c9067998",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Joint between costal arch and sternum is: ious ; : 2",
+      "option_a": "Fibrous : ai 5 : f X",
+      "option_b": "Cartil g 5",
+      "option_c": "Ball and Socket : :",
+      "option_d": "Simswa : a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c9d0978e",
@@ -1157,6 +1841,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-cf12f9ef",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Pelvic and pectoral joint is an example of; 3 §",
+      "option_a": "Ball and socket joint i",
+      "option_b": "Fibrous joint p J :",
+      "option_c": "Hinge joint :",
+      "option_d": "Pivot joint :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d006895a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "_ Cartilage rings present in trachea which prevent it from collapsing and keep the air passige way open, are: 4 :",
+      "option_a": "‘0’ shaped",
+      "option_b": "C\" shaped 5 i :",
+      "option_c": "*D’ shaped 1 -",
+      "option_d": "‘G’ shaped 2",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d140825b",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Joint that is immoveable: : Co a Ea",
+      "option_a": "Sutures",
+      "option_b": "Saddle BE ERA INCE",
+      "option_c": "Ball nd Socket",
+      "option_d": "Pubic symphysis Ak fea Q:13 Joint between costal arch and sternum is: ; : — ) Le A. Fibrous . . B. Cartilasi fe 2 eT A . . Cartila Pt se © C.Balland Socket . D. Synoviel ; i a",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-d34229c1",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1167,6 +1887,18 @@
       "option_d": "Myosin �",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-d64c107f",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Calcium ions released during a muscle fiber contraction attach with: - >",
+      "option_a": "Myosin :",
+      "option_b": "Tropomyosin i",
+      "option_c": "Actin",
+      "option_d": "Troponin :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-d7ab551c",
@@ -1217,6 +1949,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-deb7628a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following is a connective tissue? ae (BUMHS-2023) ©",
+      "option_a": "Cartilage g",
+      "option_b": "Epithelium : )",
+      "option_c": "Muscle",
+      "option_d": "Nerve $",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e1031b16",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1227,6 +1971,18 @@
       "option_d": "WBCs",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e16438b6",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The diaphragm is considered a muscle:",
+      "option_a": "both inspiratory and expiratory",
+      "option_b": "skeletal",
+      "option_c": "cardiac",
+      "option_d": "expiratory E) inspiratory",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-e1728639",
@@ -1253,6 +2009,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e60da82b",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Long bones are composed of compact bone tissue mainly in which part of the bone structure?",
+      "option_a": "Predominantly in their epiphysis, but on the surface of long bones there is a thin layer of compact bone in the diaphysis",
+      "option_b": "Predominantly in their diaphysis, but on the surface of long bones there is a thin layer of compact bone in the epiphysis",
+      "option_c": "Diaphysis",
+      "option_d": "Epiphysis E) Long bones do not contain compact bone tissue",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e75a7c48",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1277,6 +2045,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e8d67769",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Number of bones present in vertebral column: he 1G 2",
+      "option_a": "24",
+      "option_b": "26 ‘ :",
+      "option_c": "33",
+      "option_d": "35 i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-ea1283e2",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "= Which feature is absent in cardiac muscles? (NUMS-2023)",
+      "option_a": "Intercalated discs",
+      "option_b": "Multinucleated cells",
+      "option_c": "Light and dark bands",
+      "option_d": "Contractile sarcomeres",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-edcd91e1",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1287,6 +2079,42 @@
       "option_d": "Chancre : : Q.30 Genital soreness and ulcers are the symptoms of:",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-eecf6953",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following bones is an example of a short bone?",
+      "option_a": "Scapula",
+      "option_b": "Skull bones",
+      "option_c": "Clavicle",
+      "option_d": "Vertebra E) Femur",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-efc21c2c",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Skeleton of marine shelled sarcodians give clues to possible deposit of: (DUHS-2022)",
+      "option_a": "Potassium",
+      "option_b": "Magnesium :",
+      "option_c": "Chromium",
+      "option_d": "Calcium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f1852623",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "A myosin molecule has polypeptide chain/s in its tail which terminates in globular heads, respectively.",
+      "option_a": "2,2 . C.4,4 . .",
+      "option_b": "4,2 D.1,2 . ©",
+      "option_c": "Myoglobin B. Myosin",
+      "option_d": "Actin",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f4953aa5",
@@ -1313,6 +2141,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f60ebf3a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "9. What is the main function of the trapezius muscle?",
+      "option_a": "To raise and rotate the scapula",
+      "option_b": "To flex the knee",
+      "option_c": "To extend the forearm",
+      "option_d": "To contract the abdomen E) To flex the vertebral column",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f621cf22",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1323,6 +2163,18 @@
       "option_d": "Physical contact",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-f651978d",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Rods and cones are located in the:",
+      "option_a": "Actin and myosin",
+      "option_b": "Collagen and elastin",
+      "option_c": "Tubulin and keratin",
+      "option_d": "DNA and RNA",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-f6bf91c7",
@@ -1349,6 +2201,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f90e90d7",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which type of myosin is mainly involved in muscle contraction?",
+      "option_a": "Myosin I",
+      "option_b": "Non - conventional myosin",
+      "option_c": "Myosin II",
+      "option_d": "Myosin VIII E) Myosin III",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-f92a1366",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "How is a qualitative alteration of bone mass due to defective mineralization of the protein matrix defined?",
+      "option_a": "Arthritis",
+      "option_b": "Osteoporosis",
+      "option_c": "Osteomalacia",
+      "option_d": "Osteochondrosis E) Osteopenia",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-f9f58428",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1361,6 +2237,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-faf7cf39",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "An object of mass 25 kg is dropped on an elastic spring which compresses by 4.9 cm. What",
+      "option_a": "10 N/cm",
+      "option_b": "50 N/cm",
+      "option_c": "100 N/cm",
+      "option_d": "150 N/cm",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-fe1d5440",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "To which tissue of the organism do glial cells belong?",
+      "option_a": "Nervous tissue",
+      "option_b": "Epithelial tissue",
+      "option_c": "Adipose tissue",
+      "option_d": "Connective tissue E) Muscle tissue",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-fe5760db",
       "subject": "Biology",
       "chapter": "Support and Movement",
@@ -1371,6 +2271,138 @@
       "option_d": "Telophase 66, Tendons connect None of the above",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "ext-365c259b",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "A calcium ion is part of an enzyme that binds actin to myos1n CJ Channels in the muscle fiber open in the presence of a Ca•' to let actln into the fiber OJ A calcium ion causes actin to be released from the Z•line so it can contract Q.25 Skeletal musde whose contract.Ion bends a joint is called: Q.26 Which of the following is not a flexor muscle? Q.27 A skeletal muscle whose.contraction extends or stretches a body part Is called: AJ Extensor",
+      "option_a": "Extensor Bicep",
+      "option_b": "Antagonistic O) None of these Brachialis Antagonistic",
+      "option_c": "Flexer Brachioradifus Flexer",
+      "option_d": "Tricep",
+      "correct_answer": "B",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
+      "key": "found-05339606",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following statements is correct? of skeletal muscle",
+      "option_a": "Smooth muscle tissue cells have one peripheral nucleus, while striated skeletal muscle cells have one central nucleus",
+      "option_b": "Smooth muscle tissue cells are longer than striated muscle cells",
+      "option_c": "Smooth muscle tissue cells have one nucleus, usually central and oval, while striated skeletal muscle cells have more peripheral nuclei",
+      "option_d": "The contraction of smooth muscle cells is voluntary",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-08703718",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "It is called epiphysis",
+      "option_a": "a joint that allows limited movement",
+      "option_b": "the central part of long bones",
+      "option_c": "a joint that allows wide movement",
+      "option_d": "the articulation between skull bones",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-0a8ba7cf",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following bones is part of the forearm?",
+      "option_a": "Femur",
+      "option_b": "Tibia",
+      "option_c": "Radius",
+      "option_d": "Humerus",
+      "correct_answer": "C",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-38f2bfc5",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What is rheumatoid arthritis? the joints",
+      "option_a": "A condition due to excessive growth of bone cells in the joints",
+      "option_b": "A disorder characterized by inflammation of the muscles and tendons",
+      "option_c": "A viral infection of the joints",
+      "option_d": "A chronic systemic inflammatory disease that affects both small and large joints",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-7fe7a1a0",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What does osteomalacia entail? the passing of years",
+      "option_a": "A reduction in bone mass values, to the point of causing fractures even from minimal trauma",
+      "option_b": "A qualitative alteration of bone mass due to a defect in mineralization of the protein matrix",
+      "option_c": "When there is a quantitative alteration of bone mass due to a defect in demineralization of the protein matrix",
+      "option_d": "When there is a quantitative alteration of muscle mass",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-99a7f070",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following statements is FALSE?",
+      "option_a": "T tubules start from the plasma membrane and go towards the interior of the muscle cell",
+      "option_b": "The plasma membrane of muscle cells is called the sarcolemma",
+      "option_c": "Troponin and tropomyosin are associated with thin filaments",
+      "option_d": "Thick filaments are made up of actin molecules",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-acbdfa6a",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following statements about the structure of striated muscles is FALSE? central nervous system",
+      "option_a": "In striated muscles, myosin and actin are organized respectively into thick and thin filaments",
+      "option_b": "The activation of striated muscles is always controlled by the autonomic nervous system and, therefore, they are involuntary",
+      "option_c": "The fibres of striated muscles have an average diameter of 10 -100 μm",
+      "option_d": "Striated muscles are composed of cylindrical and polynucleated fibres",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-acc00464",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "What is osteoarthritis? joints",
+      "option_a": "A disorder characterized by inflammation of the muscles and tendons",
+      "option_b": "A disease caused by wear and aging of the joints",
+      "option_c": "A disease caused by excessive production of collagen in the joints",
+      "option_d": "A chronic systemic inflammatory disease that affects both small and large joints",
+      "correct_answer": "B",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-bf747b53",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "Which of the following bones is part of the thigh?",
+      "option_a": "Tibia",
+      "option_b": "Ulna",
+      "option_c": "Metacarpal",
+      "option_d": "Femur",
+      "correct_answer": "D",
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
+    },
+    {
+      "key": "found-e414aae9",
+      "subject": "Biology",
+      "chapter": "Support and Movement",
+      "question_text": "The sphenoid bone is",
+      "option_a": "a muscle of the chest",
+      "option_b": "a facial muscle",
+      "option_c": "a bone of the foot",
+      "option_d": "a bone of the hand",
+      "correct_answer": null,
+      "source": "Founder bank — mixed past-paper compilation · chapter placed from the question text"
     },
     {
       "key": "pipe-079dc58b",

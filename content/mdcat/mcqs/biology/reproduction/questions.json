@@ -11,7 +11,7 @@
     "ETEA",
     "Shifa"
   ],
-  "count": 196,
+  "count": 240,
   "questions": [
     {
       "key": "acad-0794cc21",
@@ -207,6 +207,18 @@
       "source": "Keyed collection"
     },
     {
+      "key": "acad-dd4431a3",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "[Reproduction] Sperm are produced in the",
+      "option_a": "vas deferens",
+      "option_b": "seminiferous tubules",
+      "option_c": "prostate",
+      "option_d": "epididymis",
+      "correct_answer": "B",
+      "source": "Keyed collection · chapter placed from the question text"
+    },
+    {
       "key": "acad-e926bc9f",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -229,6 +241,18 @@
       "option_d": "Seminiferous wbules — Epididymis — Sperm duct — urethra",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-02439e4a",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "3. From the fusion of two gametes, you get:",
+      "option_a": "the follicle",
+      "option_b": "the polar body",
+      "option_c": "the spermatozoon",
+      "option_d": "the zygote E) the oocyte",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-03bbc74c",
@@ -267,6 +291,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-0e1a2e70",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "In a menstrual cycle of 24 days, which of the following will be the day of ovulation?",
+      "option_a": "14\" day A",
+      "option_b": "7\" day zl",
+      "option_c": "10\" day .",
+      "option_d": "6\" day : &",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-10b2de3c",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Which layer of uterus undergoes cyclic changes during menstrua cy ?",
+      "option_a": "Mesoderm",
+      "option_b": "Myometrium",
+      "option_c": "Perimetrium",
+      "option_d": "Endometrium i .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-1299c20f",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -277,6 +325,18 @@
       "option_d": "lleum & colon",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-1a7484f9",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "First menstrual cycle starts at puberty. This is termed as: . :",
+      "option_a": "Menopause",
+      "option_b": "Menarche",
+      "option_c": "Metrorrhagia ¢",
+      "option_d": "Andropause ;",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-1a974234",
@@ -327,6 +387,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-20c49893",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Female reproductive system consists of all of the followings EXCEPT: Ry (UHS-204) Fp",
+      "option_a": "Ovaries :",
+      "option_b": "Oviduct Ea SalE cL",
+      "option_c": "Cervix _ oe .D.Seminiferous tubules ~~ J coe oQuI29 Corpus luteum during female reproductive cycle produces: - EERO (UHS-2024) } i. A. Testosterone i B. Follicle stimulating hormone ~~ \"~~ = foot CC gi Ny Luteinizing hormone ) Co ) ~~",
+      "option_d": "Progesterone ON SE ; : Re ue to the process of follicle atresia: : so . } (UHS20? CAC bree E i kc A * D. Follicle starts to mature, ~~ = © 0S",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-23150d4d",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -337,6 +409,30 @@
       "option_d": "capitulo, ¢. Diploid Coconut d d ok, - Itis an undergroun seme is short, thickened ang egg tha Sum containing food materig], NO Tn Eupherhin the inflorescence a Rhizome Bulb Mil ae eagpe ~ 100. Which of the following type “of these is found in iris: [EET “ind rotinated flowers the stem is Hy Co, re - - — Zi wh GRR © eum gests im belongs to “ Nome: AY ys) go Com Ny A. u _ pa gn aris: ) 102. Organisms in this ki - nn $e made of prokaryotic ce 1: TY adicspereonion se Jb Hamme [is - Sa ET foc Fungi Bs Morera i Rar _ By - 5 [ef J EO 103. Ovary i$ oblique in: J - Id sie m consists of: ¢ Leguminosae aE «8 Graminae ; oF 8 Som e 104. Raphanussati cus iy the’ | Lo i botanical name gf “Sot | —. a Turnip Tipdt Mustard y",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-26017e26",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Glands of the male reproductive system are: ; ’ i",
+      "option_a": "Prostate and seminal vesicle",
+      "option_b": "Seminal vesicles and Corpus luteum .",
+      "option_c": "Prostate and Corpus luteum",
+      "option_d": "Prostate and Placenta % Q-25 The highly convoluted duct is:. . E . A. Vas deference B. Sperm duet ~~ © : C. Epididymis . D. Urinogenital duct = ©",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-2aef4c9f",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "2. Normally, what percentage of seminal fluid is represented by sperm cells?",
+      "option_a": "43%",
+      "option_b": "80%",
+      "option_c": "67%",
+      "option_d": "7% E) 1%",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-2b7b8385",
@@ -399,6 +495,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-37793ee3",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Conversion of spermatlds Into sperm Is.",
+      "option_a": "Sperm10genesis",
+      "option_b": "Gametogenesis Q.SO Spermatogenesls Is Influenced by. A) Progesterone",
+      "option_c": "Seminiferous tubules",
+      "option_d": "Vasa efferentia C) Spermatogenesis D) Metamorphosis B) STH C) FSH",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-3acf4e3f",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -423,6 +531,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-3dc87425",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The longest part of large intestine is:",
+      "option_a": "i A",
+      "option_b": "Rectum",
+      "option_c": "Colon",
+      "option_d": "Anus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-40951dc9",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -435,6 +555,30 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-41d0342d",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Which hormone triggers the cellular gelease lucose, fatty acid d ami ids i",
+      "option_a": "Glucagons i nn c. Melatonin y =",
+      "option_b": "Anaphase IT",
+      "option_c": "Earthworm b. Bread Mold",
+      "option_d": "H 17. Which best describes the corpus luteum? ydra a. Early Embryo c. Placental Tissue b. Menstrual Discharge d. Ruptered Follicle Page 70",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-429b3e08",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Progesterone is secreted by: g",
+      "option_a": "Corpus luteum >",
+      "option_b": "Ripening follicles",
+      "option_c": "Uterine epithelium :",
+      "option_d": "Fertilized egg",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-4386f1cb",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -445,6 +589,18 @@
       "option_d": "Proliferative phase ’",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-45edb9d8",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The male reproductive structure used to transfer the sperms into the female reproductive tract:",
+      "option_a": "Ljaculatory duct C. Seminal vesicles",
+      "option_b": "Copulatory organ 1). Scrotal sac 0.9 Highly convoluted proximal part of vas deferens is called: A. Vasa efferentia",
+      "option_c": "Epididymis B. Sperm duct",
+      "option_d": "Ejaculatory duct (.10 1tis an example of endocrine gland in male reproductive system: A. Testes C. Seminal vesicle B. Prostate gland",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-4ec19c58",
@@ -469,6 +625,30 @@
       "option_d": "3-7 days",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-4f797a00",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Complete stop of menstrual cycle is called:",
+      "option_a": "Menopause",
+      "option_b": "Menarche 2",
+      "option_c": "Andropause }",
+      "option_d": "Menstruation",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-518e4630",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Shortest phase in the menstruation cycle ist",
+      "option_a": "Ovulatory phase °",
+      "option_b": "Luteal phase BS :",
+      "option_c": "Follicular phase",
+      "option_d": "Menstrual phase ; .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-5324c109",
@@ -579,6 +759,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-6773d4b5",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The end or complete stop of the menstrual cycle is called: 2 ET",
+      "option_a": "Andropause ; 7",
+      "option_b": "Menopause i ; i vl",
+      "option_c": "Menstruation",
+      "option_d": "Menarche 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-67e08d03",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -589,6 +781,18 @@
       "option_d": "Ovulation — Menstruation — Implantation — Fertilization",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-67f2c086",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Corpus luteum secretes the hormones; BUMHS-2022)",
+      "option_a": "Testosterone",
+      "option_b": "Parathormone ox : 3s Sh 14 JOH UY D. Progesterone 8 € Vaca 4 — ws vie r follicie forms a fatty yellow structure on ovary called as: (DUHS-2022) Hn B. Corpus luteum -",
+      "option_c": "Ruptured ovum /",
+      "option_d": "Follicle : 99 ¢, i ‘ CAUSA . A",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-68ac3dd1",
@@ -663,6 +867,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-75799d02",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Shortest phase in the menstruation cycle is :",
+      "option_a": "Ovulatory phase ~~",
+      "option_b": "Luteal phase wT :",
+      "option_c": "Follicular phase",
+      "option_d": "Menstrual phase . : .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-759fe8da",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -685,6 +901,18 @@
       "option_d": "Inhibin ’",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-78c22f15",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The discharge of an ovum or secondary oocyte from the ovary or Graafian follicle is called: .",
+      "option_a": "Fertilization C. Follicle formation :",
+      "option_b": "Pollination D. Ovulation : (0.22 The hormone produced from corpus luteum is: A. Prolactin .",
+      "option_c": "Progesterone . 1B. ISI",
+      "option_d": "LH ’ (0.23 The stage of menstrual cycle that begins after ovulation is: . A. Menstrual stage C. Proliferative stage 1B lollicular stage D. Sceretory stage ().24 During the estrous cycle, what causes ovulation in female: i A Physical mating C. Estrogen 1B. ICSH hormone D. Conception",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-78d8887a",
@@ -711,6 +939,54 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-7e8b2525",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Which one of the following represents the changes be breakdow p or and the ygey, approximately every 28 days involving ovulation with the breakdown and loss of the lining the uterus? : , i (PMC-2p",
+      "option_a": "Ovulation",
+      "option_b": "Uterine cycle Il",
+      "option_c": "Menstrual cycle",
+      "option_d": "Embryo formation : i",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7ef2ad4d",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The sperm has a pH between:",
+      "option_a": "2.1 and 3",
+      "option_b": "13.7 and 14",
+      "option_c": "5 and 4.3",
+      "option_d": "7.2 and 8.4 E) 11.2 and 12.5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-7f0bd9f8",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The sperm maturation site Is: CJ E 'd-d mis",
+      "option_a": "seminlferous tubules pi 1• Y • le",
+      "option_b": "Prepuce D) Seminal ves,c s 3 Loose fold of skin enclrdlng the glans penis is called: Q.S A) Scrotum",
+      "option_c": "Epididymis 8J Prepuce",
+      "option_d": "Membranous Urethra",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-82f22d12",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Which layer of uterus undergoes cyclic changes during menstrual cycle? :",
+      "option_a": "Mesoderm",
+      "option_b": "Myometrium",
+      "option_c": "Perimetrium",
+      "option_d": "Endometrium",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-847aa8f4",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -721,6 +997,18 @@
       "option_d": "Ovulation phase",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-880abead",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "FSH stimulates spermatogenesis by stimulating cells to complete the development © of sperms. (ETEA-202)",
+      "option_a": "Leydig :",
+      "option_b": "Inhibin -",
+      "option_c": "Sertoli -",
+      "option_d": "TSH",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-88430113",
@@ -745,6 +1033,30 @@
       "option_d": "600-800 . ' ‘ Q:5 In males, testosterone is produced by: Basement membranc f Q.6 Sperm duct is another name used for: Ejaculatory duct : Q.7 Secondary spermatocytes give rise to: Spermatozoa : ) i Q.8 The secretion of which gland helps in lubrication of urinogenital duct? Epididymis . | Q.9 Distal opening of uterus is: : Oviduct . ’ ) \" Q.10 Generally, uterus has role in all of the following except: Development : i ) Q.11 Which layer of uterus undergoes cyclic changes during menstrual cycle? Endometrium",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-89a8a892",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Immediate next stage of spermatogonia differentiation is: ; 7 (UHS 207",
+      "option_a": "Secondary spermatocyte",
+      "option_b": "Spermatids ;",
+      "option_c": "Primary spermatocytes",
+      "option_d": "Sperms i : p",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-8a376580",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "During menstrual cycle, after the female gamete is release from the ovary (ovulation), the remains of the follicle secretes: (NUMS-202)",
+      "option_a": "Progesterone",
+      "option_b": "FSH : od 5 LH D. Testosterone % ormal gestation period in human is about days. : NUMS-2 A. 300-320 B. 320-350 2 : ix)",
+      "option_c": "270-280",
+      "option_d": "240-250",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-8ece5666",
@@ -817,6 +1129,18 @@
       "option_d": "progesteron (LH correct ans)",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-9ec8fd43",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "A type of cell in human testes which produces testosterone 4 polled: (MDCAT-2011, 39,4 :",
+      "option_a": "Interstitial cells",
+      "option_b": "Sertoli cells ’ al",
+      "option_c": "Germ cells",
+      "option_d": "Spermatoeytes 2 KEdbicy",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-9ed5c183",
@@ -927,6 +1251,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-a93a710e",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Only Graffian follicle grows with egg. Rest of follicles are destroyed by a process: ;",
+      "option_a": "Follicle atresia",
+      "option_b": "Osteoporosis . i",
+      "option_c": "Ovulation #",
+      "option_d": "Both A and C :",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-a987047d",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1011,6 +1347,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-bbf8cfd6",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Fluid secreted by sertoli cells provides liquid ‘medium, protection and Mahe of (UBS,",
+      "option_a": "Qocyte ©",
+      "option_b": "Sperms 2)",
+      "option_c": "Polar body ‘",
+      "option_d": "Spermatogonia d Ro",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-bdc56989",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1033,6 +1381,30 @@
       "option_d": "Angiosperme J- a.) ~One ype Pe Pr 84. When.calyx and pov: aos rin No bia Tvatymes Ad ps J” distinguishable, they are a ¢. “Threety;ss A / “ / + eollectively called: Se . Feurtypes EA Poof Pinus trecproduces: | | | |B Padicel : ~ 45h ened j / © J | e Frotopiast | = Neoneofthese which the main axis 's elonz.ated",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-bff1d3d3",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Which of the following structures DOES NOT belong to the female genital apparatus?",
+      "option_a": "Fallopian Tubes",
+      "option_b": "Epididymis",
+      "option_c": "Vulva",
+      "option_d": "Ovaries E) Uterus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-c0994acb",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Secondary spermatocytes give rise to: LE",
+      "option_a": "Diploid spermatids C. Diploid sperms",
+      "option_b": "Haploid spermatids D. Spermatozoa : ) i",
+      "option_c": "Bulbourethral B. Prostate ]",
+      "option_d": "Epididymis .",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-c0ae336d",
@@ -1059,6 +1431,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-c45926cc",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The fertilization of ovum takes place in the proximal part of the: hi",
+      "option_a": "Uterus",
+      "option_b": "Placenta - :",
+      "option_c": "Oviduct 5",
+      "option_d": "Vagina SLE",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-c4637210",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1081,6 +1465,18 @@
       "option_d": "Cervix :",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-c7fafcb9",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Each lobule of testis contains tightly coiled seminiferous tubule. A 14 C.4-16 B. 100-400 D. 600-800 . ' ‘ Q:5 In males, testosterone is produced by: P",
+      "option_a": "Germinal epithelium C. Sertoli cells",
+      "option_b": "Interstitial cells D. Basement membranc f",
+      "option_c": "Vas deferens ) B. Oviduct",
+      "option_d": "Ejaculatory duct",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-cfcd7c67",
@@ -1119,6 +1515,42 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-d94a8f92",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "After fertilization, embryo implants itself to th - Perimetrium 0",
+      "option_a": "Lndometrium B Woo part of uterus. 3 C Mesometrium Do. 4 yometrium o21 Cervix is blocked normally by: : berimetrium J AL Layer of tissues 1 Sphincter a a of mucus A Proximal part of cervix",
+      "option_b": "Distal art £ ovi",
+      "option_c": "Proximal part of oviduct",
+      "option_d": "Distal es pth 023 The development of secondary oocyte into ovum is completed in: : A Uterine tube “B. Ovary i C. Uterus D. Graffian follicle . ] 0.2 Pick the correct statement among the followings: I Fertilization Implantation Conception g A Oviduet Uterine tube C. | Fallopian tube Vagina 5",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-d9df3f51",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Which reproductive strategy involves the hatching of eggs outside the female's body?",
+      "option_a": "Parthenogenesis",
+      "option_b": "Ovoviviparity",
+      "option_c": "Hermaphrodism",
+      "option_d": "Viviparity E) Oviparity",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-da39a1f2",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Female reproductive system consists of all of the followings EXCEPT: <(UHS-204)",
+      "option_a": "Ovaries:",
+      "option_b": "Oviduct ? - 5",
+      "option_c": "Cervix i ,",
+      "option_d": "Seminiferous tubules ~~ od",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-dca84267",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1143,6 +1575,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-dde057c3",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Distal opening of uterus is: : i",
+      "option_a": "Epididymis . C.Cervix .",
+      "option_b": "Vagina D. Oviduct . ’ ) \"",
+      "option_c": "Retention of fertilized ovum ! B. Placentation",
+      "option_d": "Development : i )",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-df223ead",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1155,6 +1599,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-e40affbe",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "A significant constant level of testosterone can be seen in male:",
+      "option_a": "Before birth",
+      "option_b": "After puberty x",
+      "option_c": "After birth -",
+      "option_d": "Before puberty",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-e452f00d",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1165,6 +1621,30 @@
       "option_d": "Many of noneofthese « = TT h Tm fe ; Plantation A CL i ose rots a1 La produced from leafless branches i (BP TTR A DE ETT IR Called i io. [EP EE PTT OPENER I Ve Ripronis 1 Primitive vasoulisg paints had Lo Raph Specagio at o Rheem STE do Soorpine . FT TO RE The stem of Sclagineils doo ot - Cefn contain: Aa Foy ei oo ae qeed? EEE ji) ntroding nL Male cametephyte develops I, ation itn : fom Mt es ATL d THT vascular plants? conifers PRS .—- d Sporophvte generation is '",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-e4c05eb1",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Itis the correct passage of sperms from testes to outside: J",
+      "option_a": "Seminiferous tubules — Sperm duet — Epididymis = Urethra §",
+      "option_b": "Sperm duct — Seminiferous tibule — Epididymis — Urethra 4",
+      "option_c": "Epididymis — Seminiferous tubule — Sperm duet — Urethra",
+      "option_d": "Seminiferous tubules — Epididymis — Sperm duct — Urethra Es",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
+      "key": "acadprac-e4f165eb",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Degeneration of corpus luteum is not associated with:",
+      "option_a": "Fertilization does not occur",
+      "option_b": "End of secretory phase",
+      "option_c": "Decline in the level of LH",
+      "option_d": "Rise in progesterone",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-eb0ff5b8",
@@ -1189,6 +1669,18 @@
       "option_d": "Discontinuous process",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "acadprac-ece0ff21",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "‘Fallopian tube’ is another name of mammalian:",
+      "option_a": "Ureter : C. Uterus -",
+      "option_b": "Oviduct ) D. Vagina ‘Q.30 Fertilization of the ovum takes place in: ] ~ A.Proximal part of oviduct )",
+      "option_c": "Proximal part of uterus i B. Distal part of oviduct",
+      "option_d": "Distal part of uterus",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "acadprac-ed2eeff3",
@@ -1263,6 +1755,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-f6a670fd",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "Immediate next stage of spermatogonia differentiation is: oo (UHS-203,",
+      "option_a": "Secondary spermatocyte",
+      "option_b": "Spermatids cr ri",
+      "option_c": "Primary spermatocytes",
+      "option_d": "Sperms ) . E",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-faab4c85",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1287,6 +1791,18 @@
       "source": "Practice (no printed key)"
     },
     {
+      "key": "acadprac-fdc0eb80",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The longest phase of the menstrual cycle is: (ETEA-2022)",
+      "option_a": "Pre-ovulatory phase",
+      "option_b": "Secretary phase :",
+      "option_c": "Ovulatory phase",
+      "option_d": "Menstrual phase",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
+    },
+    {
       "key": "acadprac-fdccd06c",
       "subject": "Biology",
       "chapter": "Reproduction",
@@ -1309,6 +1825,18 @@
       "option_d": "Spermatogonia",
       "correct_answer": null,
       "source": "Practice (no printed key)"
+    },
+    {
+      "key": "extprac-476fef6b",
+      "subject": "Biology",
+      "chapter": "Reproduction",
+      "question_text": "The male reproductive parts of a flower are called the",
+      "option_a": "Gynoecium",
+      "option_b": "Calyx",
+      "option_c": "Androecium",
+      "option_d": "Corolla",
+      "correct_answer": null,
+      "source": "Practice (no printed key) · chapter placed from the question text"
     },
     {
       "key": "pipe-01fbe25e",
