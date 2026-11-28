@@ -188,6 +188,22 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         ],
       },
       {
+        name: 'Fundamental Concepts of Chemistry',
+        topics: [{ name: 'Fundamental Concepts of Chemistry', subtopics: ['Mole concept', 'Stoichiometry', 'Limiting reactants', 'Percentage yield'] }],
+      },
+      {
+        name: 'Gases',
+        topics: [{ name: 'Gases', subtopics: ['Kinetic molecular theory', 'Gas laws', 'Ideal gas equation', 'Real gases'] }],
+      },
+      {
+        name: 'Liquids',
+        topics: [{ name: 'Liquids', subtopics: ['Vapour pressure', 'Boiling point', 'Evaporation', 'Hydrogen bonding'] }],
+      },
+      {
+        name: 'Solids',
+        topics: [{ name: 'Solids', subtopics: ['Crystal structures', 'Crystal lattice', 'Lattice energy'] }],
+      },
+      {
         name: 'Atomic Structure',
         topics: [
           {
@@ -261,6 +277,34 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
             subtopics: ['Alkanes', 'Alkenes', 'Alkynes', 'Aromatic hydrocarbons', 'Combustion'],
           },
         ],
+      },
+      {
+        name: 'Chemistry of Hydrocarbons',
+        topics: [{ name: 'Chemistry of Hydrocarbons', subtopics: ['Alkanes', 'Alkenes', 'Alkynes', 'Benzene and aromatic compounds'] }],
+      },
+      {
+        name: 'Alkyl Halides',
+        topics: [{ name: 'Alkyl Halides', subtopics: ['Nomenclature', 'Structure and reactivity', 'Substitution and elimination'] }],
+      },
+      {
+        name: 'Alcohols and Phenols',
+        topics: [{ name: 'Alcohols and Phenols', subtopics: ['Nomenclature', 'Structure and reactivity', 'Alcohols', 'Phenols'] }],
+      },
+      {
+        name: 'Aldehydes and Ketones',
+        topics: [{ name: 'Aldehydes and Ketones', subtopics: ['Nomenclature', 'Preparation', 'Structure and reactivity'] }],
+      },
+      {
+        name: 'Carboxylic Acids',
+        topics: [{ name: 'Carboxylic Acids', subtopics: ['Preparation', 'Properties', 'Chemical reactions'] }],
+      },
+      {
+        name: 'Macromolecules',
+        topics: [{ name: 'Macromolecules', subtopics: ['Proteins', 'Enzymes', 'Biological macromolecules'] }],
+      },
+      {
+        name: 'Industrial Chemistry',
+        topics: [{ name: 'Industrial Chemistry', subtopics: ['Biocatalysts', 'Adhesives', 'Dyes', 'Polymers'] }],
       },
       {
         name: 'Electrochemistry',
