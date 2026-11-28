@@ -91,3 +91,7 @@ next-env.d.ts
 # re-hosted and never committed. The tracked record of sources is
 # scripts/fetch-papers.mjs; the generated inventory is docs/PAPERS-INVENTORY.md.
 /data/papers/
+
+# Private question corpus — third-party question material, never published (see its README).
+/knowledge-base/questions/private-corpus/*
+!/knowledge-base/questions/private-corpus/README.md
