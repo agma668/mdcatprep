@@ -335,6 +335,14 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         topics: [{ name: 'Vectors and Equilibrium', subtopics: ['Vector addition', 'Rectangular components', 'Scalar product', 'Vector product', 'Equilibrium'] }],
       },
       {
+        name: 'Force and Motion',
+        topics: [{ name: 'Force and Motion', subtopics: ['Newton laws of motion', 'Linear momentum', 'Collisions', 'Projectile motion'] }],
+      },
+      {
+        name: 'Rotational and Circular Motion',
+        topics: [{ name: 'Rotational and Circular Motion', subtopics: ['Angular displacement', 'Angular velocity', 'Angular and linear quantities'] }],
+      },
+      {
         name: 'Kinematics',
         topics: [
           {
@@ -396,6 +404,18 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
             subtopics: ['Reflection', 'Refraction', 'Lenses', 'Diffraction & interference'],
           },
         ],
+      },
+      {
+        name: 'Dawn of Modern Physics',
+        topics: [{ name: 'Dawn of Modern Physics', subtopics: ['Quantum theory', 'Photoelectric effect', 'Wave-particle concepts'] }],
+      },
+      {
+        name: 'Atomic Spectra',
+        topics: [{ name: 'Atomic Spectra', subtopics: ['Atomic spectra', 'Hydrogen spectrum', 'Energy levels'] }],
+      },
+      {
+        name: 'Nuclear Physics',
+        topics: [{ name: 'Nuclear Physics', subtopics: ['Nuclear composition', 'Radioactive decay', 'Half-life', 'Medical uses of radiation'] }],
       },
       {
         name: 'Modern Physics',
