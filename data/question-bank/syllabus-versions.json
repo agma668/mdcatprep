@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "active_reference": "PMDC-2025",
+  "active_reference_status": "provisional",
+  "future_reference": {
+    "name": "PMDC-2027",
+    "status": "awaiting_official_publication",
+    "source_url": null,
+    "published_at": null,
+    "effective_for_exam_year": 2027
+  },
+  "policy": [
+    "Do not assume the 2025 syllabus remains valid for MDCAT 2027.",
+    "Do not silently replace or mutate an older syllabus version.",
+    "When PMDC publishes the 2027 syllabus, archive the 2025 crosswalk and create a separately versioned 2027 crosswalk.",
+    "Preserve original source subject and chapter labels on every question occurrence.",
+    "Reclassify question-level chapter and topic destinations against the applicable exam-year syllabus.",
+    "Keep unresolved or out-of-syllabus questions in review/hold states rather than deleting them."
+  ]
+}
