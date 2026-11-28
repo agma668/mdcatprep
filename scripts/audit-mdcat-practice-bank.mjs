@@ -83,12 +83,23 @@ function readSingleQuoted(source, start) {
   return null;
 }
 const runtimeStemSet = new Set();
+const runtimeFullRecordSet = new Set();
 let runtimeBankRows = 0;
 let runtimeCursor = 0;
 while ((runtimeCursor = runtimeBankRaw.indexOf("question_text: '", runtimeCursor)) >= 0) {
   const parsed = readSingleQuoted(runtimeBankRaw, runtimeCursor + "question_text: '".length);
   if (!parsed) break;
-  runtimeStemSet.add(normalizeStem(parsed.value));
+  const stem = normalizeStem(parsed.value);
+  runtimeStemSet.add(stem);
+  const tail = runtimeBankRaw.slice(parsed.end, parsed.end + 2500);
+  const fieldValue = field => {
+    const fieldIndex = tail.indexOf(`${field}: '`);
+    if (fieldIndex < 0) return "";
+    return normalizeStem(readSingleQuoted(tail, fieldIndex + field.length + 3)?.value ?? "");
+  };
+  const answer = tail.match(/correct_answer:\\s*'([ABCD])'/)?.[1] ?? "";
+  const options = ["option_a", "option_b", "option_c", "option_d"].map(fieldValue);
+  if (answer && options.every(Boolean)) runtimeFullRecordSet.add(JSON.stringify([stem, ...options, answer]));
   runtimeBankRows++;
   runtimeCursor = parsed.end;
 }
@@ -139,9 +150,13 @@ for (let i = 0; i < lines.length; i++) {
     source_question_number: Number(questionMatch[1]),
     stem_fingerprint_fnv1a32: fingerprintStem(normalizedStem),
     existing_topicals_exact_stem_match: runtimeStemSet.has(normalizedStem),
+    existing_topicals_exact_record_match: optionRows.length === 4 && marked.length === 1 && ["A", "B", "C", "D"].every(letter => optionRows.some(option => option[1] === letter && normalizeStem(option[2].replace(/\\s*✓\\s*$/, "")))) && runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(optionRows.find(option => option[1] === letter)[2].replace(/\\s*✓\\s*$/, ""))), marked[0]])),
+    existing_topicals_same_stem_different_record: false,
     content_integrity_flags: [
       ...( /want to look through some mcqs|upcoming tests|grammar tests|sign up|login|subscribe|visit our/i.test(questionMatch[2]) ? ["navigation_or_promotion_text"] : [] ),
       ...( runtimeStemSet.has(normalizedStem) ? ["exact_stem_already_in_runtime_topicals"] : [] ),
+      ...( optionRows.length === 4 && marked.length === 1 && runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(optionRows.find(option => option[1] === letter)?.[2]?.replace(/\\s*✓\\s*$/, "") ?? "")), marked[0]])) ? ["exact_record_already_in_runtime_topicals"] : [] ),
+      ...( optionRows.length === 4 && marked.length === 1 && runtimeStemSet.has(normalizedStem) && !runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(optionRows.find(option => option[1] === letter)?.[2]?.replace(/\\s*✓\\s*$/, "") ?? "")), marked[0]])) ? ["same_stem_different_record_review"] : [] ),
     ],
     option_count: options.length,
     option_letters: options.map(option => option[1]),
@@ -201,6 +216,9 @@ const report = {
     topic_classification_method: "single_leaf_topic_from_deterministic_chapter_mapping",
     existing_topicals_rows_scanned: runtimeBankRows,
     exact_stem_overlap_with_existing_topicals: records.filter(record => record.existing_topicals_exact_stem_match).length,
+    exact_full_record_matches_with_existing_topicals: records.filter(record => record.existing_topicals_exact_record_match).length,
+    same_stem_different_record_candidates: records.filter(record => record.existing_topicals_same_stem_different_record || record.content_integrity_flags.includes("same_stem_different_record_review")).length,
+    unique_four_option_marked_candidates_not_in_existing_topicals: records.filter(record => record.option_count === 4 && record.marked_correct_option_letters.length === 1 && !record.existing_topicals_exact_stem_match).length,
     navigation_or_promotion_records: records.filter(record => record.content_integrity_flags.includes("navigation_or_promotion_text")).length,
     records_with_duplicate_stem_flag: records.filter(record => record.content_integrity_flags.includes("duplicate_stem_occurrence")).length
   },
