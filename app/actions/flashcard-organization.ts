@@ -8,8 +8,8 @@ import { normaliseTags, type CardMeta } from '@/lib/flashcards/organization'
 // Card organization for issue #5, section B. Every query is scoped to the
 // signed-in student; ownership of a deck is re-checked before any card is
 // attached so a forged deck id cannot touch another student's data. All these
-// tables are additive draft-migration objects, so reads fail soft ({} / [])
-// when the migration has not been applied; writes report the real error.
+// tables are additive draft-migration objects, so reads fail soft ({} / []) when
+// the migration has not been applied; writes report the real error.
 
 type Result = { success: boolean; error?: string }
 
@@ -74,9 +74,13 @@ export async function setCardSuspended(cardId: string, suspended: boolean): Prom
   return upsertMeta(cardId, { suspended })
 }
 
-/** Hide a card from study for the next `days` (default 1). */
+/** Hide a card from study for the next `days` (default 1, clamped to 1–30). */
 export async function buryCard(cardId: string, days = 1): Promise<Result> {
-  const safeDays = Math.min(30, Math.max(1, Math.floor(days)))
+  // A non-finite argument would reach new Date(NaN).toISOString() and throw, so
+  // an unusable value falls back to the documented one-day bury instead.
+  const safeDays = Number.isFinite(days)
+    ? Math.min(30, Math.max(1, Math.floor(days)))
+    : 1
   const until = new Date(Date.now() + safeDays * 86_400_000).toISOString()
   return upsertMeta(cardId, { buried_until: until })
 }
@@ -238,4 +242,3 @@ export async function removeCardFromDeck(deckId: string, cardId: string): Promis
   revalidatePath('/dashboard/flashcards')
   return { success: true }
 }
-
