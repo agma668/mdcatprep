@@ -54,3 +54,10 @@ If the exact source corpus, source provenance, or rights basis is unavailable, d
 Created [MDCAT-CHAPTER-CROSSWALK-PILOT.md](MDCAT-CHAPTER-CROSSWALK-PILOT.md), covering all 50 source chapter headings (17 Biology, 20 Chemistry, 13 Physics). It distinguishes safe deterministic aliases from question-level REVIEW and HOLD buckets. Clear examples include Cell Structure and Function → Cell Biology, Inheritance → Genetics, Gases/Liquids/Solids → Basic Concepts → States of Matter, and Waves → Oscillations and Waves. Broad buckets such as Plants, Force and Motion, and Rotational and Circular Motion are not force-mapped wholesale.
 
 This is a taxonomy crosswalk only; it does not yet assign every source question to a topic, validate answer correctness, or grant republication rights. The current product taxonomy is explicitly approximate, so MAP entries still require syllabus validation before runtime import. The 13K+ private/local corpus remains unavailable on tracked main.
+
+
+## Additional progress — PM&DC taxonomy gap closure (2026-11-28)
+
+Inspected the existing repository syllabus reference `knowledge-base/notes/PMDC_2025_Syllabus_Map.md` and found the runtime taxonomy omitted several official syllabus chapters or grouped them too broadly. Extended `lib/mdcat-topics.ts` additively with the missing Biology, Chemistry and Physics destinations, preserving all existing chapter/topic strings for compatibility. Updated `data/question-bank/mdcat-chapter-crosswalk.json` for all 50 source chapter headings. A machine check confirms every non-empty crosswalk destination exists in the runtime taxonomy (zero missing destinations).
+
+This is taxonomy infrastructure, not proof that individual questions have been classified. Source headings that mix concepts, and PMDC units grouped together in the current runtime taxonomy, remain REVIEW/HOLD. No question content was edited or imported.
