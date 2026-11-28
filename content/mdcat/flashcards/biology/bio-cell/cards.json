@@ -1,0 +1,112 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "bio-cell",
+  "title": "The Cell & Organelles",
+  "subject": "Biology",
+  "description": "Organelles, membranes, and the prokaryote/eukaryote split.",
+  "count": 20,
+  "cards": [
+    {
+      "id": "bio-cell-01",
+      "front": "Smallest structural and functional unit of life?",
+      "back": "The cell."
+    },
+    {
+      "id": "bio-cell-02",
+      "front": "Key difference between prokaryotic and eukaryotic cells?",
+      "back": "Prokaryotes (bacteria) lack a true membrane-bound nucleus; eukaryotes have one."
+    },
+    {
+      "id": "bio-cell-03",
+      "front": "Which organelle produces most ATP?",
+      "back": "The mitochondrion — site of (aerobic) cellular respiration.",
+      "hint": "The \"powerhouse\"."
+    },
+    {
+      "id": "bio-cell-04",
+      "front": "Site of photosynthesis in plant cells?",
+      "back": "The chloroplast."
+    },
+    {
+      "id": "bio-cell-05",
+      "front": "Site of protein synthesis?",
+      "back": "Ribosomes (translation)."
+    },
+    {
+      "id": "bio-cell-06",
+      "front": "Which organelle modifies, packages and sorts proteins for secretion?",
+      "back": "The Golgi apparatus."
+    },
+    {
+      "id": "bio-cell-07",
+      "front": "Function of lysosomes?",
+      "back": "Digestive enzymes break down waste, worn-out organelles and pathogens."
+    },
+    {
+      "id": "bio-cell-08",
+      "front": "The fluid mosaic model describes…",
+      "back": "The plasma membrane: a phospholipid bilayer with embedded proteins, selectively permeable."
+    },
+    {
+      "id": "bio-cell-09",
+      "front": "Organelle that makes ribosomal subunits (in eukaryotes)?",
+      "back": "The nucleolus (inside the nucleus)."
+    },
+    {
+      "id": "bio-cell-10",
+      "front": "Which structures organise the spindle during animal cell division?",
+      "back": "Centrioles."
+    },
+    {
+      "id": "bio-cell-11",
+      "front": "Which organelle detoxifies drugs and synthesises lipids?",
+      "back": "Smooth endoplasmic reticulum (SER)."
+    },
+    {
+      "id": "bio-cell-12",
+      "front": "Rough ER is \"rough\" because of…",
+      "back": "Ribosomes studded on its surface (it processes proteins)."
+    },
+    {
+      "id": "bio-cell-13",
+      "front": "Largest organelle in a typical plant cell (apart from the vacuole)?",
+      "back": "The chloroplast in photosynthesis, but overall the central vacuole, which can occupy 90% of the cell volume."
+    },
+    {
+      "id": "bio-cell-14",
+      "front": "Prokaryotic ribosomes are of which size, and why does it matter?",
+      "back": "70S (30S + 50S subunits); because 70S ribosomes are targeted by many antibiotics that spare human 80S ribosomes."
+    },
+    {
+      "id": "bio-cell-15",
+      "front": "What is the glycocalyx / glycoprotein coat on a cell membrane?",
+      "back": "Carbohydrate chains attached to membrane proteins and lipids — used for cell recognition and adhesion."
+    },
+    {
+      "id": "bio-cell-16",
+      "front": "Why are mitochondria described as semi-autonomous?",
+      "back": "They have their own circular DNA and 70S ribosomes and can divide independently of the host cell."
+    },
+    {
+      "id": "bio-cell-17",
+      "front": "Structure that allows adjacent plant cells to exchange cytoplasm?",
+      "back": "Plasmodesmata — cytoplasmic channels through the cell walls."
+    },
+    {
+      "id": "bio-cell-18",
+      "front": "Cells with a high protein-export workload (e.g. pancreatic acinar) are rich in…",
+      "back": "Rough ER, Golgi apparatus and secretory vesicles."
+    },
+    {
+      "id": "bio-cell-19",
+      "front": "What is the function of the peroxisome?",
+      "back": "Breaks down hydrogen peroxide and other toxic peroxides using catalase; involved in lipid metabolism."
+    },
+    {
+      "id": "bio-cell-20",
+      "front": "State the fluid-mosaic model: which \"fluid\" and which \"mosaic\"?",
+      "back": "The lipid bilayer is fluid (molecules move laterally) and proteins/ glycoproteins sit mosaic-like within it."
+    }
+  ]
+}

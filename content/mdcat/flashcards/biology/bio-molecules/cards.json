@@ -1,0 +1,126 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "bio-molecules",
+  "title": "Biological Molecules",
+  "subject": "Biology",
+  "description": "Carbohydrates, proteins, lipids, nucleic acids and enzymes.",
+  "count": 23,
+  "cards": [
+    {
+      "id": "bio-mol-01",
+      "front": "Monomer of carbohydrates?",
+      "back": "Monosaccharides, e.g. glucose."
+    },
+    {
+      "id": "bio-mol-02",
+      "front": "Bond joining two amino acids?",
+      "back": "A peptide bond."
+    },
+    {
+      "id": "bio-mol-03",
+      "front": "Bond joining nucleotides in DNA/RNA?",
+      "back": "A phosphodiester bond."
+    },
+    {
+      "id": "bio-mol-04",
+      "front": "Building blocks of lipids?",
+      "back": "Glycerol + fatty acids."
+    },
+    {
+      "id": "bio-mol-05",
+      "front": "Which biomolecule stores and transmits genetic information?",
+      "back": "Nucleic acids (DNA and RNA)."
+    },
+    {
+      "id": "bio-mol-06",
+      "front": "What are enzymes?",
+      "back": "Protein biological catalysts that lower activation energy; sensitive to temperature and pH."
+    },
+    {
+      "id": "bio-mol-07",
+      "front": "Effect of increasing temperature well past the optimum on an enzyme?",
+      "back": "Denaturation — the active site loses shape and activity drops permanently."
+    },
+    {
+      "id": "bio-mol-08",
+      "front": "Which biomolecule forms cell membranes?",
+      "back": "Phospholipids (a lipid)."
+    },
+    {
+      "id": "bio-mol-09",
+      "front": "Lock-and-key vs induced-fit: which allows active-site shape change?",
+      "back": "Induced fit — the active site moulds around the substrate."
+    },
+    {
+      "id": "bio-mol-10",
+      "front": "Competitive inhibitors compete with the substrate for…",
+      "back": "The enzyme’s active site."
+    },
+    {
+      "id": "bio-mol-11",
+      "front": "Test that confirms the presence of reducing sugars?",
+      "back": "Benedict’s solution (turns brick-red when heated)."
+    },
+    {
+      "id": "bio-mol-12",
+      "front": "Biuret solution detects which biomolecule?",
+      "back": "Protein (turns purple/violet)."
+    },
+    {
+      "id": "bio-mol-13",
+      "front": "Which atoms make up a protein, and what is the monomer?",
+      "back": "C, H, O, N (and sometimes S); the monomer is an α-amino acid."
+    },
+    {
+      "id": "bio-mol-14",
+      "front": "Disaccharide made of glucose + galactose?",
+      "back": "Lactose (milk sugar)."
+    },
+    {
+      "id": "bio-mol-15",
+      "front": "What does strong acid do to a polysaccharide like starch?",
+      "back": "Hydrolyses it into monosaccharides (e.g. glucose)."
+    },
+    {
+      "id": "bio-mol-16",
+      "front": "Enzyme that breaks the peptide bonds in a protein, and where is it made?",
+      "back": "Protease/trypsin — made in the pancreas, works in the small intestine."
+    },
+    {
+      "id": "bio-mol-17",
+      "front": "An unpaired peptide bond forms between which two functional groups?",
+      "back": "The –COOH of one amino acid and the –NH₂ of the next, with elimination of water (condensation)."
+    },
+    {
+      "id": "bio-mol-18",
+      "front": "Which polysaccharide is stored in the liver and muscles of animals?",
+      "back": "Glycogen."
+    },
+    {
+      "id": "bio-mol-19",
+      "front": "What is the monomer of starch and of cellulose?",
+      "back": "Both are α-glucose (starch) but cellulose is β-glucose — hence their different structure and digestibility."
+    },
+    {
+      "id": "bio-mol-20",
+      "front": "What happens to enzyme activity at extreme pH?",
+      "back": "The enzyme denatures — its active site loses shape and the reaction rate drops to near zero."
+    },
+    {
+      "id": "bio-mol-21",
+      "front": "Which test detects a reducing sugar using Fehling’s / Benedict’s solution?",
+      "back": "Fehling’s solution turns brick-red with reducing sugars on heating (Benedict’s similar)."
+    },
+    {
+      "id": "bio-mol-22",
+      "front": "Difference between saturated and unsaturated fatty acids?",
+      "back": "Saturated: no C=C double bonds (solid, animal fats). Unsaturated: at least one C=C (liquid oils, plant)."
+    },
+    {
+      "id": "bio-mol-23",
+      "front": "What is the role of enzymes as biological catalysts?",
+      "back": "Lower the activation energy of reactions, speeding them up, without being used up in the process."
+    }
+  ]
+}

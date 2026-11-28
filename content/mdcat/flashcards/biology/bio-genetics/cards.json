@@ -1,0 +1,128 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "bio-genetics",
+  "title": "Genetics & Reproduction",
+  "subject": "Biology",
+  "description": "Cell division, inheritance, DNA and the continuity of life.",
+  "count": 23,
+  "cards": [
+    {
+      "id": "bio-gen-01",
+      "front": "Diploid chromosome number in human somatic cells?",
+      "back": "46 (23 pairs)."
+    },
+    {
+      "id": "bio-gen-02",
+      "front": "Chromosome number in human gametes?",
+      "back": "23 (haploid)."
+    },
+    {
+      "id": "bio-gen-03",
+      "front": "Mitosis produces…",
+      "back": "Two genetically identical diploid daughter cells (growth and repair)."
+    },
+    {
+      "id": "bio-gen-04",
+      "front": "Meiosis produces…",
+      "back": "Four genetically different haploid gametes."
+    },
+    {
+      "id": "bio-gen-05",
+      "front": "Define a gene.",
+      "back": "A segment of DNA that codes for one trait — the unit of heredity."
+    },
+    {
+      "id": "bio-gen-06",
+      "front": "Fertilisation produces a…",
+      "back": "Zygote (fusion of sperm and egg)."
+    },
+    {
+      "id": "bio-gen-07",
+      "front": "Genotype with two identical alleles is called…",
+      "back": "Homozygous (two different alleles = heterozygous)."
+    },
+    {
+      "id": "bio-gen-08",
+      "front": "Cross Aa × Aa — what fraction shows the recessive phenotype?",
+      "back": "1/4 (aa).",
+      "hint": "Punnett square gives AA : Aa : Aa : aa."
+    },
+    {
+      "id": "bio-gen-09",
+      "front": "Law of segregation says…",
+      "back": "The two alleles of a gene separate during gamete formation; each gamete gets one."
+    },
+    {
+      "id": "bio-gen-10",
+      "front": "Sex of a human child is determined by…",
+      "back": "The father’s sperm — X gives a girl (XX), Y gives a boy (XY)."
+    },
+    {
+      "id": "bio-gen-11",
+      "front": "Where does DNA replication occur in the cell cycle?",
+      "back": "S phase (of interphase, before mitosis)."
+    },
+    {
+      "id": "bio-gen-12",
+      "front": "DNA base pairing rules?",
+      "back": "A–T and G–C (in RNA, A pairs with U)."
+    },
+    {
+      "id": "bio-gen-13",
+      "front": "How many chromosomes are present at the start of meiosis in a human cell?",
+      "back": "46 (in the parent cell; each gamete ends with 23)."
+    },
+    {
+      "id": "bio-gen-14",
+      "front": "Which phase of meiosis produces crossing over (recombination)?",
+      "back": "Prophase I — homologous chromosomes pair and exchange segments."
+    },
+    {
+      "id": "bio-gen-15",
+      "front": "Griffith experiment revealed which phenomenon?",
+      "back": "Transformation — the transfer of genetic material (DNA) from one bacterium to another."
+    },
+    {
+      "id": "bio-gen-16",
+      "front": "What is a frameshift mutation?",
+      "back": "Insertion or deletion of bases that shifts the reading frame of the codons."
+    },
+    {
+      "id": "bio-gen-17",
+      "front": "A monohybrid cross of two heterozygotes gives a phenotype ratio of…",
+      "back": "3:1 (dominant:recessive).",
+      "hint": "Aa × Aa."
+    },
+    {
+      "id": "bio-gen-18",
+      "front": "Genetic disorder caused by a single-gene mutation and carried on the autosome?",
+      "back": "e.g. sickle-cell anaemia or cystic fibrosis (recessive)."
+    },
+    {
+      "id": "bio-gen-19",
+      "front": "What is a karyotype?",
+      "back": "An organised photograph/array of an individual’s chromosomes arranged by size and shape."
+    },
+    {
+      "id": "bio-gen-20",
+      "front": "RNA differs from DNA in which three ways?",
+      "back": "Uses uracil (not thymine), single-stranded usually, sugar is ribose (not deoxyribose)."
+    },
+    {
+      "id": "bio-gen-21",
+      "front": "Where does transcription occur, and where does translation occur?",
+      "back": "Transcription in the nucleus; translation on ribosomes in the cytoplasm."
+    },
+    {
+      "id": "bio-gen-22",
+      "front": "Codons are read in triplets; how many possible codon combinations are there?",
+      "back": "64 (4³); 61 code for amino acids and 3 are stop codons."
+    },
+    {
+      "id": "bio-gen-23",
+      "front": "A person of blood group AB has which genotype?",
+      "back": "Both alleles are expressed (IAIB) — codominance."
+    }
+  ]
+}

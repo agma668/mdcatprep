@@ -1,0 +1,172 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "chem-reactions",
+  "title": "Energetics, Equilibrium & Organic",
+  "subject": "Chemistry",
+  "description": "Energy changes, rates, acids/bases, electrochemistry, hydrocarbons.",
+  "count": 32,
+  "cards": [
+    {
+      "id": "chem-rx-01",
+      "front": "Exothermic vs endothermic — sign of ΔH?",
+      "back": "Exothermic: ΔH negative (heat released); endothermic: ΔH positive (heat absorbed)."
+    },
+    {
+      "id": "chem-rx-02",
+      "front": "What does a catalyst do?",
+      "back": "Lowers activation energy and speeds up the reaction without being consumed."
+    },
+    {
+      "id": "chem-rx-03",
+      "front": "State Le Chatelier’s principle.",
+      "back": "A system at equilibrium responds to a stress (concentration, pressure, temperature) so as to reduce it."
+    },
+    {
+      "id": "chem-rx-04",
+      "front": "At dynamic equilibrium…",
+      "back": "Forward and reverse rates are equal; concentrations stay constant."
+    },
+    {
+      "id": "chem-rx-05",
+      "front": "pH of an acidic / neutral / basic solution?",
+      "back": "Below 7 acidic, exactly 7 neutral, above 7 basic."
+    },
+    {
+      "id": "chem-rx-06",
+      "front": "Brønsted–Lowry: acid vs base?",
+      "back": "Acid donates H⁺; base accepts H⁺."
+    },
+    {
+      "id": "chem-rx-07",
+      "front": "Strong acid example and why \"strong\"?",
+      "back": "HCl — it ionises almost completely in water."
+    },
+    {
+      "id": "chem-rx-08",
+      "front": "At which electrode does oxidation happen?",
+      "back": "The anode (reduction at the cathode)."
+    },
+    {
+      "id": "chem-rx-09",
+      "front": "General formula of alkanes and of alkenes?",
+      "back": "Alkanes: CnH2n+2 (saturated); alkenes: CnH2n (unsaturated, C=C)."
+    },
+    {
+      "id": "chem-rx-10",
+      "front": "Functional group of alcohols / carboxylic acids?",
+      "back": "Alcohols: –OH; carboxylic acids: –COOH."
+    },
+    {
+      "id": "chem-rx-11",
+      "front": "What is cracking?",
+      "back": "Breaking large hydrocarbons into smaller, more useful ones (petrol, alkenes)."
+    },
+    {
+      "id": "chem-rx-12",
+      "front": "Which gas turns limewater milky?",
+      "back": "Carbon dioxide (CO₂)."
+    },
+    {
+      "id": "chem-rx-13",
+      "front": "In electrolysis, the electric current drives…",
+      "back": "A non-spontaneous reaction."
+    },
+    {
+      "id": "chem-rx-14",
+      "front": "Which reaction is used to harden vegetable oil into margarine?",
+      "back": "Hydrogenation — adding H₂ across C=C double bonds (Ni catalyst)."
+    },
+    {
+      "id": "chem-rx-15",
+      "front": "State Hess’s law.",
+      "back": "The enthalpy change of a reaction is the same whether it takes place in one step or in several — an application of the conservation of energy."
+    },
+    {
+      "id": "chem-rx-16",
+      "front": "What does entropy (S) measure?",
+      "back": "The randomness or disorder of a system."
+    },
+    {
+      "id": "chem-rx-17",
+      "front": "Value of the Gibbs free-energy change at chemical equilibrium?",
+      "back": "ΔG = 0.",
+      "hint": "The system is at minimum free energy."
+    },
+    {
+      "id": "chem-rx-18",
+      "front": "State the first law of thermodynamics and its mathematical form.",
+      "back": "Energy is conserved — it converts between forms but is never created or destroyed; mathematically dE = q + w."
+    },
+    {
+      "id": "chem-rx-19",
+      "front": "How does a catalyst speed up a reaction?",
+      "back": "It lowers the activation energy by providing an alternative pathway; it does not change ΔH or shift the equilibrium position."
+    },
+    {
+      "id": "chem-rx-20",
+      "front": "On what does the rate constant (k) depend?",
+      "back": "On temperature — not on concentration, volume or pressure."
+    },
+    {
+      "id": "chem-rx-21",
+      "front": "Unit of the rate constant for a first-order and a second-order reaction?",
+      "back": "s⁻¹ for first order; L mol⁻¹ s⁻¹ (dm³ mol⁻¹ s⁻¹) for second order."
+    },
+    {
+      "id": "chem-rx-22",
+      "front": "The rate-determining step of a multi-step reaction is…",
+      "back": "The slowest step of the mechanism."
+    },
+    {
+      "id": "chem-rx-23",
+      "front": "Approximate heat of neutralisation of a strong acid with a strong base?",
+      "back": "About −57.4 kJ/mol (heat released when 1 mole of water forms)."
+    },
+    {
+      "id": "chem-rx-24",
+      "front": "Which factor alone changes the value of Kc at equilibrium?",
+      "back": "Temperature — pressure and concentration changes do not change Kc."
+    },
+    {
+      "id": "chem-rx-25",
+      "front": "Conditions that maximise ammonia yield in the Haber process?",
+      "back": "High pressure, low temperature, and continual removal of ammonia; the catalyst is iron (Fe)."
+    },
+    {
+      "id": "chem-rx-26",
+      "front": "When does Kp equal Kc?",
+      "back": "When the number of moles of gas is the same on both sides, e.g. H₂ + I₂ ⇌ 2HI."
+    },
+    {
+      "id": "chem-rx-27",
+      "front": "During rusting, which electrode behaviour does iron show?",
+      "back": "It acts as the anode — iron is oxidised (loses electrons)."
+    },
+    {
+      "id": "chem-rx-28",
+      "front": "What is the purpose of the salt bridge in a galvanic cell?",
+      "back": "It transfers ions to maintain electrical neutrality between the two half-cells, preventing charge build-up."
+    },
+    {
+      "id": "chem-rx-29",
+      "front": "Standard electrode potential assigned to the standard hydrogen electrode (SHE)?",
+      "back": "0.00 V; other electrodes are measured against it."
+    },
+    {
+      "id": "chem-rx-30",
+      "front": "Standard enthalpy of formation of an element in its standard state?",
+      "back": "Zero; carbon’s most stable standard form is graphite."
+    },
+    {
+      "id": "chem-rx-31",
+      "front": "What does a bomb calorimeter measure?",
+      "back": "The enthalpy (heat) of combustion of a substance."
+    },
+    {
+      "id": "chem-rx-32",
+      "front": "Catalysts for the Haber process and the Contact process?",
+      "back": "Iron (Fe) for the Haber process; vanadium pentoxide (V₂O₅) for the Contact process."
+    }
+  ]
+}

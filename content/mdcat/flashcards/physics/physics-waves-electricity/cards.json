@@ -1,0 +1,171 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "physics-waves-electricity",
+  "title": "Waves, Light & Electricity",
+  "subject": "Physics",
+  "description": "Wave behaviour, optics, Ohm’s law, magnetism, modern physics.",
+  "count": 32,
+  "cards": [
+    {
+      "id": "phy-wv-01",
+      "front": "Wave equation?",
+      "back": "v = fλ (speed = frequency × wavelength)."
+    },
+    {
+      "id": "phy-wv-02",
+      "front": "Sound is what kind of wave?",
+      "back": "Longitudinal mechanical — it needs a medium."
+    },
+    {
+      "id": "phy-wv-03",
+      "front": "Light is what kind of wave?",
+      "back": "Transverse electromagnetic — needs no medium."
+    },
+    {
+      "id": "phy-wv-04",
+      "front": "Speed of light in vacuum?",
+      "back": "≈ 3 × 10⁸ m/s."
+    },
+    {
+      "id": "phy-wv-05",
+      "front": "What is dispersion?",
+      "back": "Splitting white light into its colour spectrum (e.g. by a prism)."
+    },
+    {
+      "id": "phy-wv-06",
+      "front": "Image formed by a plane mirror?",
+      "back": "Virtual, upright, same size, laterally inverted."
+    },
+    {
+      "id": "phy-wv-07",
+      "front": "Three ways heat transfers — which works through vacuum?",
+      "back": "Conduction, convection, radiation — only radiation needs no medium."
+    },
+    {
+      "id": "phy-el-01",
+      "front": "Ohm’s law in symbols?",
+      "back": "V = IR."
+    },
+    {
+      "id": "phy-el-02",
+      "front": "Current — formula and unit?",
+      "back": "I = charge ÷ time, amperes (A)."
+    },
+    {
+      "id": "phy-el-03",
+      "front": "Resistors in series vs parallel?",
+      "back": "Series: they add. Parallel: total is less than the smallest single resistance."
+    },
+    {
+      "id": "phy-el-04",
+      "front": "Ammeter and voltmeter — how is each connected?",
+      "back": "Ammeter in series; voltmeter in parallel."
+    },
+    {
+      "id": "phy-el-05",
+      "front": "Magnetic poles rule?",
+      "back": "Like poles repel, unlike poles attract."
+    },
+    {
+      "id": "phy-el-06",
+      "front": "Who discovered electromagnetic induction?",
+      "back": "Michael Faraday."
+    },
+    {
+      "id": "phy-el-07",
+      "front": "Photon energy formula?",
+      "back": "E = hf — energy is proportional to frequency."
+    },
+    {
+      "id": "phy-el-08",
+      "front": "Define half-life.",
+      "back": "Time for half the radioactive nuclei in a sample to decay."
+    },
+    {
+      "id": "phy-el-09",
+      "front": "SI units: force, energy, power, pressure, current?",
+      "back": "newton (N), joule (J), watt (W), pascal (Pa), ampere (A)."
+    },
+    {
+      "id": "phy-el-10",
+      "front": "kilo / centi / milli / micro multipliers?",
+      "back": "10³, 10⁻², 10⁻³, 10⁻⁶."
+    },
+    {
+      "id": "phy-wv-11",
+      "front": "Interference of waves produces what pattern?",
+      "back": "Constructive and destructive interference — bright and dark fringes in light."
+    },
+    {
+      "id": "phy-wv-12",
+      "front": "What is diffraction of light?",
+      "back": "Bending/spreading of waves around obstacles or through a slit comparable to the wavelength."
+    },
+    {
+      "id": "phy-wv-13",
+      "front": "Polarisation proves that light is…",
+      "back": "A transverse wave (only transverse waves can be polarised)."
+    },
+    {
+      "id": "phy-wv-14",
+      "front": "The electromagnetic spectrum order from lowest to highest frequency?",
+      "back": "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
+    },
+    {
+      "id": "phy-wv-15",
+      "front": "A vibrating tuning fork creates which type of wave?",
+      "back": "A longitudinal sound wave (compressions and rarefactions)."
+    },
+    {
+      "id": "phy-wv-16",
+      "front": "The Doppler effect is the change in…",
+      "back": "Observed frequency of a wave due to relative motion between source and observer."
+    },
+    {
+      "id": "phy-el-11",
+      "front": "Power dissipated in a resistor?",
+      "back": "P = IV = I²R = V²/R."
+    },
+    {
+      "id": "phy-el-12",
+      "front": "Kirchhoff’s junction (current) rule states…",
+      "back": "The sum of currents entering a junction equals the sum leaving (charge conservation)."
+    },
+    {
+      "id": "phy-el-13",
+      "front": "The direction of the magnetic field around a current-carrying wire?",
+      "back": "Given by the right-hand grip rule — concentric circles around the wire."
+    },
+    {
+      "id": "phy-el-14",
+      "front": "Faraday’s law of induction states…",
+      "back": "The induced EMF is proportional to the rate of change of magnetic flux."
+    },
+    {
+      "id": "phy-el-15",
+      "front": "A transformer works only on…",
+      "back": "AC (alternating current) — it needs a changing flux to induce EMF."
+    },
+    {
+      "id": "phy-el-16",
+      "front": "Photoelectric effect: the emitted electrons depend on…",
+      "back": "Frequency of light (above threshold). Intensity affects the number emitted, not their energy."
+    },
+    {
+      "id": "phy-el-17",
+      "front": "De Broglie wavelength of a particle is…",
+      "back": "λ = h/p (Planck constant over momentum)."
+    },
+    {
+      "id": "phy-el-18",
+      "front": "Which nuclear process releases energy in the Sun?",
+      "back": "Nuclear fusion — hydrogen nuclei fuse to form helium."
+    },
+    {
+      "id": "phy-el-19",
+      "front": "Bohr’s model says the energy of electron orbits is…",
+      "back": "Quantised — electrons can only occupy fixed energy levels, emitting/absorbing photons on transitions."
+    }
+  ]
+}

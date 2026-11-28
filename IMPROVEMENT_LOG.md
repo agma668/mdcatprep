@@ -1,5 +1,32 @@
 # Improvement Log — Apex Pakistan / MED Prep
 
+## 2026-11-28 — Every question has a home in the repo, filed by test and chapter
+
+**Content existed only inside compiled banks.** 16,647 medical questions, 542 questions for the
+other tests, 343 flashcards and 52 notes units were reachable only by reading 130k-line generated
+TS files, so nobody could see what the platform actually holds, or where a new question belongs.
+The founder asked for a browsable library: test → flashcards / past papers / notes / MCQs → subject
+→ chapter.
+
+**`content/` is generated, not hand-written.** `scripts/build-content-library.mjs` files every row
+of every bank into `content/<test>/<kind>/<subject>/<chapter>/`, plus `_index.json` with the counts
+per chapter and the reconciliation. Re-running it rewrites the tree; adding content means adding to
+the bank and rebuilding, so the library can never drift from what the app serves.
+
+**Three rules had to survive the filing.** Six medical tests share one paper, so their questions
+live once under `mdcat/` and each record lists the tests it serves rather than being copied six
+times. 6,835 rows carry an extraction bucket instead of a chapter (Mixed Bank, an unlabelled mock
+set, a PDF filename) — they sit in `_unfiled/` with the bucket kept, never guessed into a chapter.
+The 2,663 rows in "Past Paper <year>" sets keep their source label and every file says the year is
+the source set's name, not a verified official sitting — the same caveat lib/topicals.ts already
+carries. A bucket label that named a coaching brand was neutralised, matching the banks' rule for
+question text.
+
+**Checked.** The builder reads its own output back and fails unless records equal bank rows and
+every key is unique: 17,189 records, 17,189 unique keys, 154 files, 8.6 MB. `tsc` clean, eslint
+clean on the new script, `next build` green. No route, query or component changed, so there is no
+live smoke to run for this commit.
+
 ## 2026-11-27 — The catalogue stops offering a LUMS prep space that does not exist
 
 **The LUMS card contradicted itself.** `/exams` rendered "Beta access", "No learning tools are

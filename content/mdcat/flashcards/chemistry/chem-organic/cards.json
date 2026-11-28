@@ -1,0 +1,161 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "chem-organic",
+  "title": "Organic Chemistry Essentials",
+  "subject": "Chemistry",
+  "description": "Functional groups, isomerism, reactions of hydrocarbons and alcohol chemistry.",
+  "count": 30,
+  "cards": [
+    {
+      "id": "chem-org-01",
+      "front": "Define a functional group.",
+      "back": "The reactive part of a molecule that gives a family (homologous series) its characteristic reactions."
+    },
+    {
+      "id": "chem-org-02",
+      "front": "Structural isomers are compounds that…",
+      "back": "Share the same molecular formula but differ in the arrangement of atoms (e.g. butane and isobutane, both C₄H₁₀)."
+    },
+    {
+      "id": "chem-org-03",
+      "front": "Markovnikov's rule predicts…",
+      "back": "In HX addition to an unsymmetrical alkene, H goes to the carbon with MORE hydrogens (X to the carbon with fewer)."
+    },
+    {
+      "id": "chem-org-04",
+      "front": "Product of complete combustion of any hydrocarbon?",
+      "back": "Carbon dioxide (CO₂) and water (H₂O)."
+    },
+    {
+      "id": "chem-org-05",
+      "front": "Substitution vs addition — which reaction is typical of alkanes?",
+      "back": "Alkanes: substitution (e.g. halogenation in UV light). Alkenes: addition across the C=C."
+    },
+    {
+      "id": "chem-org-06",
+      "front": "How is ethanol oxidised to ethanoic acid in the lab?",
+      "back": "Heating with acidified potassium dichromate(VI) (K₂Cr₂O₇/H₂SO₄) — orange to green."
+    },
+    {
+      "id": "chem-org-07",
+      "front": "Ester + functional groups formed from alcohol + carboxylic acid?",
+      "back": "An ester (–COO–) plus water; the reaction is esterification, catalysed by concentrated H₂SO₄."
+    },
+    {
+      "id": "chem-org-08",
+      "front": "Which gas is produced when a carbonate reacts with an acid?",
+      "back": "Carbon dioxide (fizzing; turns limewater milky)."
+    },
+    {
+      "id": "chem-org-09",
+      "front": "What is a homologous series?",
+      "back": "A family of compounds with the same general formula, same functional group, and a constant –CH₂– gradation in physical properties."
+    },
+    {
+      "id": "chem-org-10",
+      "front": "Test to distinguish an alkene from an alkane?",
+      "back": "Bromine water: decolourises (orange → colourless) with an alkene, stays orange with an alkane."
+    },
+    {
+      "id": "chem-org-11",
+      "front": "IUPAC name of CH₃–CH₂–OH?",
+      "back": "Ethanol."
+    },
+    {
+      "id": "chem-org-12",
+      "front": "Why does catenation happen in carbon?",
+      "back": "Carbon atoms bond strongly to each other (C–C bonds), forming long chains and rings — the basis of organic chemistry."
+    },
+    {
+      "id": "chem-org-13",
+      "front": "IUPAC name of CH₃–CH(Cl)–CH₂–CH₂–CHO?",
+      "back": "4-chloropentanal — numbering starts from the –CHO carbon."
+    },
+    {
+      "id": "chem-org-14",
+      "front": "IUPAC name of neopentane and of isopropyl alcohol?",
+      "back": "Neopentane = 2,2-dimethylpropane; isopropyl alcohol = 2-propanol."
+    },
+    {
+      "id": "chem-org-15",
+      "front": "Why are terminal alkynes acidic?",
+      "back": "Because the terminal carbon is sp hybridised (50% s-character), which stabilises the acetylide anion of the deprotonated alkyne."
+    },
+    {
+      "id": "chem-org-16",
+      "front": "SN1 vs SN2 — order of alkyl-halide reactivity?",
+      "back": "SN1: tertiary > secondary > primary (stable carbocation); SN2: primary > secondary > tertiary (least steric hindrance)."
+    },
+    {
+      "id": "chem-org-17",
+      "front": "Reagent that dehydrohalogenates an alkyl halide to an alkene?",
+      "back": "Alcoholic KOH (elimination); aqueous KOH gives substitution to the alcohol instead."
+    },
+    {
+      "id": "chem-org-18",
+      "front": "What does the Lucas test distinguish?",
+      "back": "Primary, secondary and tertiary alcohols — a tertiary alcohol reacts fastest (clouding immediately)."
+    },
+    {
+      "id": "chem-org-19",
+      "front": "Oxidation products of a primary vs a secondary alcohol?",
+      "back": "A primary alcohol oxidises to an aldehyde and then a carboxylic acid; a secondary alcohol oxidises to a ketone."
+    },
+    {
+      "id": "chem-org-20",
+      "front": "Why is phenol more acidic than ethanol, and how does it react with NaOH?",
+      "back": "Because its conjugate base (phenoxide) is resonance-stabilised; phenol reacts with NaOH while most alcohols do not."
+    },
+    {
+      "id": "chem-org-21",
+      "front": "Which compounds give a positive iodoform test and what is the yellow precipitate?",
+      "back": "Compounds with the CH₃–CO– group (and ethanol) give a positive test; the yellow precipitate is iodoform (CHI₃)."
+    },
+    {
+      "id": "chem-org-22",
+      "front": "Which test gives a silver mirror and which compound class does it identify?",
+      "back": "Tollens’ test ([Ag(NH₃)₂]⁺OH⁻) — it detects aldehydes, which reduce the reagent to silver metal."
+    },
+    {
+      "id": "chem-org-23",
+      "front": "Which test is given by BOTH aldehydes and ketones?",
+      "back": "The 2,4-dinitrophenylhydrazine (2,4-DNPH) test — both form 2,4-dinitrophenylhydrazones."
+    },
+    {
+      "id": "chem-org-24",
+      "front": "Gas evolved when a carboxylic acid reacts with a carbonate or bicarbonate?",
+      "back": "Carbon dioxide (CO₂), a colourless gas that fizzes off."
+    },
+    {
+      "id": "chem-org-25",
+      "front": "Order of acid strength: carboxylic acid, phenol, water, ethanol?",
+      "back": "Carboxylic acid > phenol > water > ethanol."
+    },
+    {
+      "id": "chem-org-26",
+      "front": "What is the Clemmensen reduction and what does it convert?",
+      "back": "Treatment of a carbonyl compound with zinc amalgam and concentrated HCl, reducing the C=O to a CH₂ (alkane) group."
+    },
+    {
+      "id": "chem-org-27",
+      "front": "What are macromolecules built from, and what kind of polymer is nylon 6,6?",
+      "back": "Macromolecules are built from small repeating units called monomers; nylon 6,6 is a polyamide (condensation) polymer."
+    },
+    {
+      "id": "chem-org-28",
+      "front": "Which functional group acts as the chromophore in dyes?",
+      "back": "The azo group (–N=N–); amino, hydroxyl and sulfonic groups are auxochromes."
+    },
+    {
+      "id": "chem-org-29",
+      "front": "How is a carboxylic acid prepared from a Grignard reagent?",
+      "back": "By reacting RMgX with carbon dioxide (CO₂), followed by acid hydrolysis."
+    },
+    {
+      "id": "chem-org-30",
+      "front": "What kind of compounds are fats (glycerides)?",
+      "back": "Esters of long-chain carboxylic acids with propane-1,2,3-triol (glycerol)."
+    }
+  ]
+}

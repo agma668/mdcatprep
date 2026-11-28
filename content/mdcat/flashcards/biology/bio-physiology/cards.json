@@ -1,0 +1,146 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "bio-physiology",
+  "title": "Human Physiology",
+  "subject": "Biology",
+  "description": "Digestion, circulation, breathing, nerves, hormones, homeostasis.",
+  "count": 27,
+  "cards": [
+    {
+      "id": "bio-phy-01",
+      "front": "Enzyme in saliva and what it digests?",
+      "back": "Salivary amylase — digests starch into maltose."
+    },
+    {
+      "id": "bio-phy-02",
+      "front": "Which organ produces bile, and where is it stored?",
+      "back": "Produced by the liver; stored in the gall bladder."
+    },
+    {
+      "id": "bio-phy-03",
+      "front": "Which vessel carries oxygenated blood away from the heart?",
+      "back": "The aorta."
+    },
+    {
+      "id": "bio-phy-04",
+      "front": "Which vessels carry blood TOWARD the heart?",
+      "back": "Veins (they have valves to stop backflow)."
+    },
+    {
+      "id": "bio-phy-05",
+      "front": "Where does gas exchange happen in the lungs?",
+      "back": "The alveoli (single-cell-thick sacs wrapped in capillaries)."
+    },
+    {
+      "id": "bio-phy-06",
+      "front": "The pacemaker of the heart is the…",
+      "back": "Sinoatrial (SA) node — sets the heartbeat rhythm."
+    },
+    {
+      "id": "bio-phy-07",
+      "front": "Basic functional unit of the kidney?",
+      "back": "The nephron — filters blood to form urine."
+    },
+    {
+      "id": "bio-phy-08",
+      "front": "More ADH in the blood makes urine…",
+      "back": "More concentrated (more water reabsorbed by the collecting duct)."
+    },
+    {
+      "id": "bio-phy-09",
+      "front": "Which part of the brain controls breathing and heart rate?",
+      "back": "The medulla oblongata."
+    },
+    {
+      "id": "bio-phy-10",
+      "front": "Balance and coordination are handled by the…",
+      "back": "Cerebellum."
+    },
+    {
+      "id": "bio-phy-11",
+      "front": "Chemical that crosses a synapse to carry the impulse?",
+      "back": "A neurotransmitter (e.g. acetylcholine)."
+    },
+    {
+      "id": "bio-phy-12",
+      "front": "Insulin vs glucagon — which lowers blood glucose?",
+      "back": "Insulin (from pancreatic β-cells); glucagon raises it."
+    },
+    {
+      "id": "bio-phy-13",
+      "front": "Fight-or-flight hormone?",
+      "back": "Adrenaline (from the adrenal medulla)."
+    },
+    {
+      "id": "bio-phy-14",
+      "front": "Body temperature in humans is regulated by the…",
+      "back": "Hypothalamus (around 37 °C)."
+    },
+    {
+      "id": "bio-phy-15",
+      "front": "The \"master gland\" of the endocrine system?",
+      "back": "The pituitary gland."
+    },
+    {
+      "id": "bio-phy-16",
+      "front": "Sliding filament theory: which filaments slide over which?",
+      "back": "Actin (thin) slides over myosin (thick)."
+    },
+    {
+      "id": "bio-phy-17",
+      "front": "Where does most chemical digestion of fats occur, and which substance emulsifies them?",
+      "back": "In the small intestine, using bile (from the liver, stored in the gall bladder) to emulsify fats."
+    },
+    {
+      "id": "bio-phy-18",
+      "front": "Which vitamin is absorbed with fat in the small intestine?",
+      "back": "Fat-soluble vitamins (A, D, E, K)."
+    },
+    {
+      "id": "bio-phy-19",
+      "front": "The volume of air breathed in and out in a normal quiet breath is called?",
+      "back": "Tidal volume (about 0.5 L in an adult)."
+    },
+    {
+      "id": "bio-phy-20",
+      "front": "Where is the respiratory centre in the brain that keeps a regular breathing rhythm?",
+      "back": "In the medulla oblongata (and the pons modulate it)."
+    },
+    {
+      "id": "bio-phy-21",
+      "front": "Which part of the nephron reabsorbs most of the glucose and amino acids?",
+      "back": "The proximal convoluted tubule (PCT)."
+    },
+    {
+      "id": "bio-phy-22",
+      "front": "Which hormone triggers the release of calcium from bone into the blood?",
+      "back": "Parathyroid hormone (PTH) — raises blood calcium."
+    },
+    {
+      "id": "bio-phy-23",
+      "front": "Through which vessel does oxygenated blood from the lungs enter the heart?",
+      "back": "The pulmonary vein (which is unusual — veins usually carry deoxygenated blood)."
+    },
+    {
+      "id": "bio-phy-24",
+      "front": "Which region of the brain controls temperature, hunger and thirst?",
+      "back": "The hypothalamus."
+    },
+    {
+      "id": "bio-phy-25",
+      "front": "During inhalation, the diaphragm does what?",
+      "back": "Contracts and flattens, increasing the chest volume and decreasing pressure so air rushes in."
+    },
+    {
+      "id": "bio-phy-26",
+      "front": "What is the correct sequence of the cardiac cycle?",
+      "back": "Atrial systole → ventricular systole → the whole heart relaxes (diastole)."
+    },
+    {
+      "id": "bio-phy-27",
+      "front": "Where does fertilisation normally occur in a human?",
+      "back": "In the fallopian tube (oviduct), within the first day after ovulation."
+    }
+  ]
+}

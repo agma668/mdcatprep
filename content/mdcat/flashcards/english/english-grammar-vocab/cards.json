@@ -1,0 +1,91 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "english-grammar-vocab",
+  "title": "English Grammar & Vocabulary",
+  "subject": "English",
+  "description": "Grammar rules, prepositions, synonyms/antonyms, sentence patterns.",
+  "count": 16,
+  "cards": [
+    {
+      "id": "eng-01",
+      "front": "He/she/it + present simple verb takes which ending?",
+      "back": "–s (she goes); negatives use doesn’t + base verb."
+    },
+    {
+      "id": "eng-02",
+      "front": "Past forms: buy, go, see?",
+      "back": "bought, went, saw (past participles: bought, gone, seen)."
+    },
+    {
+      "id": "eng-03",
+      "front": "Structure of the passive voice?",
+      "back": "Object + be + past participle + (by + agent)."
+    },
+    {
+      "id": "eng-04",
+      "front": "Who vs which vs whose?",
+      "back": "who = people, which = things, whose = possession."
+    },
+    {
+      "id": "eng-05",
+      "front": "Present perfect structure?",
+      "back": "have/has + past participle."
+    },
+    {
+      "id": "eng-06",
+      "front": "First conditional structure?",
+      "back": "If + present simple, will + base verb."
+    },
+    {
+      "id": "eng-07",
+      "front": "\"an hour\" but \"a house\" — why?",
+      "back": "A/an depends on the SOUND, not the letter: \"hour\" starts with a vowel sound."
+    },
+    {
+      "id": "eng-08",
+      "front": "Fixed preposition: \"succeed ___\"?",
+      "back": "succeed in."
+    },
+    {
+      "id": "eng-09",
+      "front": "Fixed preposition: \"prevent ___ doing something\"?",
+      "back": "prevent from."
+    },
+    {
+      "id": "eng-10",
+      "front": "Synonym of \"abundant\"?",
+      "back": "Plentiful."
+    },
+    {
+      "id": "eng-11",
+      "front": "Synonym of \"diligent\"?",
+      "back": "Hardworking."
+    },
+    {
+      "id": "eng-12",
+      "front": "Antonym of \"ancient\"?",
+      "back": "Modern."
+    },
+    {
+      "id": "eng-13",
+      "front": "Antonym of \"victory\"?",
+      "back": "Defeat."
+    },
+    {
+      "id": "eng-14",
+      "front": "\"Too weak ___ walk\" — which word completes it?",
+      "back": "to (\"too … to\" pattern)."
+    },
+    {
+      "id": "eng-15",
+      "front": "Where does a paragraph’s main idea usually live?",
+      "back": "In the topic (usually first) sentence."
+    },
+    {
+      "id": "eng-16",
+      "front": "Physician vs physicist vs pharmacist?",
+      "back": "Physician = medical doctor; physicist = physics scientist; pharmacist = dispensing medicines."
+    }
+  ]
+}

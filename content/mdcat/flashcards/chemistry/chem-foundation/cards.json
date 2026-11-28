@@ -1,0 +1,165 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "chem-foundation",
+  "title": "Atomic Structure & Bonding",
+  "subject": "Chemistry",
+  "description": "Atoms, isotopes, periodic basics, and every bond type.",
+  "count": 30,
+  "cards": [
+    {
+      "id": "chem-atom-01",
+      "front": "What defines an element’s identity?",
+      "back": "Its atomic number (number of protons)."
+    },
+    {
+      "id": "chem-atom-02",
+      "front": "Mass number equals…",
+      "back": "Protons + neutrons."
+    },
+    {
+      "id": "chem-atom-03",
+      "front": "Isotopes differ in the number of…",
+      "back": "Neutrons (same protons)."
+    },
+    {
+      "id": "chem-atom-04",
+      "front": "Electron shell capacities in order?",
+      "back": "2, 8, 18, 32."
+    },
+    {
+      "id": "chem-atom-05",
+      "front": "Which particles sit in the nucleus?",
+      "back": "Protons (+) and neutrons (0); electrons (−) orbit in shells."
+    },
+    {
+      "id": "chem-bond-01",
+      "front": "Metal + non-metal usually forms which bond?",
+      "back": "Ionic — electrons are transferred; strong attraction between oppositely charged ions (e.g. NaCl)."
+    },
+    {
+      "id": "chem-bond-02",
+      "front": "Non-metal + non-metal usually forms which bond?",
+      "back": "Covalent — electron pairs are shared (e.g. H₂O, CO₂)."
+    },
+    {
+      "id": "chem-bond-03",
+      "front": "What holds metallic structures together?",
+      "back": "Delocalised electrons around metal cations (metallic bond)."
+    },
+    {
+      "id": "chem-bond-04",
+      "front": "Why does water have an unusually high boiling point?",
+      "back": "Hydrogen bonding between molecules (H bonded to electronegative O)."
+    },
+    {
+      "id": "chem-bond-05",
+      "front": "A dative (co-ordinate) bond is one where…",
+      "back": "Both shared electrons come from the same atom, e.g. NH₄⁺."
+    },
+    {
+      "id": "chem-bond-06",
+      "front": "Which bond type conducts electricity when molten or dissolved?",
+      "back": "Ionic compounds (ions become mobile)."
+    },
+    {
+      "id": "chem-bond-07",
+      "front": "Why are metals good conductors?",
+      "back": "Delocalised electrons carry charge through the lattice."
+    },
+    {
+      "id": "chem-atom-06",
+      "front": "Maximum number of electrons a shell with quantum number n can hold?",
+      "back": "2n².",
+      "hint": "Shell capacity formula."
+    },
+    {
+      "id": "chem-atom-07",
+      "front": "The azimuthal (secondary) quantum number l decides what about an orbital?",
+      "back": "The subshell and the shape of the orbital; l runs from 0 to n − 1.",
+      "hint": "s, p, d, f…"
+    },
+    {
+      "id": "chem-atom-08",
+      "front": "How many orbitals are in a subshell, and how many electrons does the d subshell hold?",
+      "back": "2l + 1 orbitals; the d subshell (l = 2) has 5 orbitals holding 10 electrons."
+    },
+    {
+      "id": "chem-atom-09",
+      "front": "State Hund’s rule.",
+      "back": "Every orbital of a given subshell is singly occupied before any pairing of electrons."
+    },
+    {
+      "id": "chem-atom-10",
+      "front": "State Pauli’s exclusion principle.",
+      "back": "No two electrons in an atom can have the same set of four quantum numbers."
+    },
+    {
+      "id": "chem-atom-11",
+      "front": "In which region of the spectrum does the Balmer series of hydrogen fall?",
+      "back": "The visible region; Lyman is ultraviolet, while Paschen, Brackett and Pfund are infrared."
+    },
+    {
+      "id": "chem-atom-12",
+      "front": "What did J. J. Thomson measure about the electron?",
+      "back": "Its charge-to-mass (e/m) ratio, using cathode rays."
+    },
+    {
+      "id": "chem-atom-13",
+      "front": "An element with the configuration 1s² 2s² 2p¹ belongs to which group?",
+      "back": "Group IIIA — three valence electrons in the outermost shell.",
+      "hint": "Boron is the second-period member."
+    },
+    {
+      "id": "chem-atom-14",
+      "front": "Why are most transition-metal compounds coloured?",
+      "back": "Because of d–d electronic transitions: electrons absorb visible light as they jump between split d orbitals."
+    },
+    {
+      "id": "chem-atom-15",
+      "front": "Oxidation state of manganese in KMnO₄ and of chromium in K₂Cr₂O₇?",
+      "back": "Mn is +7 in KMnO₄; Cr is +6 in K₂Cr₂O₇."
+    },
+    {
+      "id": "chem-atom-16",
+      "front": "Most electronegative element in the periodic table?",
+      "back": "Fluorine — its small size and high nuclear charge pull bonding electrons strongly."
+    },
+    {
+      "id": "chem-bond-08",
+      "front": "Shape and hybridisation of the nitrogen in ammonia (NH₃)?",
+      "back": "Trigonal pyramidal; nitrogen is sp³ with one lone pair (3 bond pairs + 1 lone pair)."
+    },
+    {
+      "id": "chem-bond-09",
+      "front": "Why is O₂ paramagnetic according to molecular orbital theory?",
+      "back": "O₂ has two unpaired electrons in its molecular orbitals — which only MOT can explain, not VBT or VSEPR."
+    },
+    {
+      "id": "chem-bond-10",
+      "front": "Geometry, bond angle and dipole of BF₃?",
+      "back": "Trigonal planar with 120° bond angle, sp² hybridisation, and zero dipole moment because the dipoles cancel."
+    },
+    {
+      "id": "chem-bond-11",
+      "front": "When is a bond called covalent rather than ionic?",
+      "back": "When the electronegativity difference (ΔEN) is less than 1.7; a very large ΔEN gives a predominantly ionic bond."
+    },
+    {
+      "id": "chem-bond-12",
+      "front": "How many sigma and pi bonds make up a C≡C triple bond?",
+      "back": "1 sigma + 2 pi bonds.",
+      "hint": "One head-on overlap plus two sideways overlaps."
+    },
+    {
+      "id": "chem-bond-13",
+      "front": "How do sigma bonds form, and where is their electron density maximum?",
+      "back": "Sigma bonds form by linear (head-on) overlap of orbitals, with maximum electron density along the line joining the two nuclei."
+    },
+    {
+      "id": "chem-bond-14",
+      "front": "Why do the lower alkali metals react so vigorously with water?",
+      "back": "Because of their high electropositivity — they lose their outer electron very easily."
+    }
+  ]
+}

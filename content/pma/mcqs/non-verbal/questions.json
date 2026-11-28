@@ -1,0 +1,132 @@
+{
+  "test": "pma",
+  "kind": "mcqs",
+  "subject": "Non-Verbal",
+  "chapter": "Non-Verbal",
+  "tests": [
+    "PMA"
+  ],
+  "count": 10,
+  "questions": [
+    {
+      "key": "pma-nv-001",
+      "question_text": "In this 2×2 matrix, the shape in each row gains one side from left to right. Which option completes the matrix at the bottom-right?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "A",
+      "explanation": "Top row: triangle (3 sides) → square (4 sides). The bottom row must follow the same rule: square (4 sides) → pentagon (5 sides), which is option A. B repeats the square, C drops back to a triangle, and D replaces it with a circle.",
+      "difficulty": "medium",
+      "topic": "Matrix Reasoning"
+    },
+    {
+      "key": "pma-nv-002",
+      "question_text": "Each frame in the series removes one filled dot. What does the next frame look like?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "B",
+      "explanation": "The frame shows 8 dots with 6 filled. Removing one filled dot per step means the next frame has exactly 5 filled dots: option B. A removes two, C repeats the current frame unchanged, and D adds one.",
+      "difficulty": "easy",
+      "topic": "Series Completion"
+    },
+    {
+      "key": "pma-nv-003",
+      "question_text": "The arrow rotates 45° clockwise in each frame. Which option is the next frame in the series?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "A",
+      "explanation": "The frames show the arrow at 0°, 45° and 90°. Continuing the 45° clockwise turn puts the next arrow at 135°: option A. B returns to 0°, C repeats 90°, and D points at 270°.",
+      "difficulty": "medium",
+      "topic": "Series by Rotation"
+    },
+    {
+      "key": "pma-nv-004",
+      "question_text": "Select the mirror image of this flag when the mirror is placed on the dashed line.",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "A",
+      "explanation": "A vertical mirror flips left and right, so the pennant moves from the right of the pole to the left while staying at the top: option A. B is the original, unmirrored flag, C is rotated 90°, and D is rotated 180° — rotation is not reflection.",
+      "difficulty": "medium",
+      "topic": "Mirror Images"
+    },
+    {
+      "key": "pma-nv-005",
+      "question_text": "Each shape in the series gains one side. Which shape comes next?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "A",
+      "explanation": "The series runs 3 → 4 → 5 sides, so the next shape has 6 sides: the hexagon in option A. B is a circle, C a square, and D a triangle.",
+      "difficulty": "easy",
+      "topic": "Polygon Series"
+    },
+    {
+      "key": "pma-nv-006",
+      "question_text": "Four arrows make up this rotation series. Which option points in the SAME direction as the FIRST arrow?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "B",
+      "explanation": "The first arrow lies flat and points right (0°). Option A is tilted to 135°, option B is the flat right-pointing arrow, option C stands at 90°, and option D points at 270° — so B matches the first arrow.",
+      "difficulty": "medium",
+      "topic": "Series by Rotation"
+    },
+    {
+      "key": "pma-nv-007",
+      "question_text": "This arrow series advances by a quarter turn each frame. Which option points in the SAME direction as the LAST arrow?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "D",
+      "explanation": "A quarter turn is 90°, so the frames run 0°, 90°, 180° and 270°. The LAST arrow points at 270°: option D. A is at 135° (not part of this series), B is at 0°, and C repeats the second frame at 90°.",
+      "difficulty": "medium",
+      "topic": "Series by Rotation"
+    },
+    {
+      "key": "pma-nv-008",
+      "question_text": "How many dots in this pattern are FILLED?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "B",
+      "explanation": "Count the amber dots: exactly 5 of the 8 are filled. Option A shows 4, option B shows 5, option C shows 6, and option D shows 7 — so B.",
+      "difficulty": "easy",
+      "topic": "Counting Figures"
+    },
+    {
+      "key": "pma-nv-009",
+      "question_text": "Each frame in this series adds one filled dot. Which option is the next frame?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "D",
+      "explanation": "The frame shows 6 of the 8 dots filled. Adding one makes 7 filled: option D. Option A shows 4, B shows 5, and C repeats the current frame at 6.",
+      "difficulty": "medium",
+      "topic": "Series Completion"
+    },
+    {
+      "key": "pma-nv-010",
+      "question_text": "Exactly half of the eight dots are filled. Which option shows the same — 4 filled and 4 empty?",
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "correct_answer": "A",
+      "explanation": "Half of 8 is 4. Option A shows 4 filled and 4 empty; B shows 5, C shows 6, and D shows 7 filled. Option A is the only one where exactly half are filled.",
+      "difficulty": "easy",
+      "topic": "Halves & Proportion"
+    }
+  ]
+}

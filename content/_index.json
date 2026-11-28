@@ -1,0 +1,588 @@
+{
+  "generated_at": "2026-11-28T16:53:05.709Z",
+  "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
+  "schema": {
+    "question": {
+      "key": "stable bank id",
+      "subject": "string",
+      "chapter": "string",
+      "question_text": "string",
+      "option_a": "string",
+      "option_b": "string",
+      "option_c": "string",
+      "option_d": "string",
+      "correct_answer": "'A' | 'B' | 'C' | 'D' | null — null means the source printed no key",
+      "source": "string",
+      "explanation": "optional string",
+      "difficulty": "optional string",
+      "topic": "optional string (banks without a chapter taxonomy)"
+    },
+    "chapter_file": "test, kind, subject, chapter, count, questions[]"
+  },
+  "totals": {
+    "questions": 17189,
+    "medical_questions": 16647,
+    "medical_chaptered": 7149,
+    "medical_unfiled": 6835,
+    "medical_past_paper_sets": 2663,
+    "other_bank_questions": 542,
+    "flashcards": 343,
+    "flashcard_decks": 13,
+    "notes_units": 52,
+    "files": 154,
+    "bytes": 8995619
+  },
+  "banks": [
+    {
+      "source": "lib/topicals-bank.ts",
+      "rows": 3721,
+      "owner": "content/mdcat/mcqs"
+    },
+    {
+      "source": "lib/founder-bank.ts",
+      "rows": 1941,
+      "owner": "content/mdcat"
+    },
+    {
+      "source": "lib/pipeline-bank.ts",
+      "rows": 10985,
+      "owner": "content/mdcat/mcqs"
+    },
+    {
+      "source": "lib/usat-comprehensive-bank.ts",
+      "rows": 417,
+      "owner": "content/hec-usat-m/mcqs"
+    },
+    {
+      "source": "lib/nust-questions.ts",
+      "rows": 81,
+      "owner": "content/nust-net/mcqs"
+    },
+    {
+      "source": "lib/pma-questions.ts",
+      "rows": 41,
+      "owner": "content/pma/mcqs"
+    },
+    {
+      "source": "lib/nums-psych-bank.ts",
+      "rows": 3,
+      "owner": "content/nums/mcqs"
+    }
+  ],
+  "reconciliation": {
+    "expected_question_records": 17189,
+    "written_question_records": 17189,
+    "unique_keys": 17189,
+    "ok": true
+  },
+  "tests": {
+    "mdcat": {
+      "label": "MDCAT",
+      "note": "PMDC syllabus — all Pakistan",
+      "bank": "medical",
+      "owner": "mdcat"
+    },
+    "nums": {
+      "label": "NUMS",
+      "note": "National University of Medical Sciences",
+      "bank": "medical",
+      "owner": "mdcat"
+    },
+    "uhs": {
+      "label": "UHS",
+      "note": "University of Health Sciences, Lahore",
+      "bank": "medical",
+      "owner": "mdcat"
+    },
+    "szabmu": {
+      "label": "SZABMU",
+      "note": "Shaheed Zulfiqar Ali Bhutto Medical University",
+      "bank": "medical",
+      "owner": "mdcat"
+    },
+    "etea": {
+      "label": "KMU ETEA",
+      "note": "Khyber Pakhtunkhwa entry test",
+      "bank": "medical",
+      "owner": "mdcat"
+    },
+    "shifa": {
+      "label": "Shifa (STMU)",
+      "note": "Shifa Tameer-e-Millat — PMDC-aligned paper",
+      "bank": "medical",
+      "owner": "mdcat"
+    },
+    "hec-usat-m": {
+      "label": "HEC USAT-M",
+      "note": "HEC scholarship test — Balochistan / ex-FATA, own bank",
+      "bank": "usat",
+      "owner": "hec-usat-m"
+    },
+    "nust-net": {
+      "label": "NUST NET",
+      "note": "NET Engineering & CS — maths, physics, English",
+      "bank": "nust",
+      "owner": "nust-net"
+    },
+    "giki": {
+      "label": "GIKI",
+      "note": "Own test — physics, maths, English (shared NET bank)",
+      "bank": "nust",
+      "owner": "nust-net"
+    },
+    "lums": {
+      "label": "LUMS SBASSE",
+      "note": "No LUMS paper — SAT, ACT or LCAT",
+      "bank": null,
+      "owner": null
+    },
+    "pma": {
+      "label": "PMA Long Course",
+      "note": "Verbal + Non-Verbal + Academic initials test",
+      "bank": "pma",
+      "owner": "pma"
+    },
+    "issb": {
+      "label": "ISSB",
+      "note": "Focused Verbal & Non-Verbal reasoning practice; not the full ISSB selection process",
+      "bank": "pma",
+      "owner": "pma"
+    }
+  },
+  "medical_chapters": {
+    "biology": {
+      "subject": "Biology",
+      "chapters": [
+        {
+          "chapter": "Acellular Life",
+          "slug": "acellular-life",
+          "questions": 50
+        },
+        {
+          "chapter": "Biotechnology",
+          "slug": "biotechnology",
+          "questions": 59
+        },
+        {
+          "chapter": "Body Fluids And Circulation",
+          "slug": "body-fluids-and-circulation",
+          "questions": 80
+        },
+        {
+          "chapter": "Digestion",
+          "slug": "digestion",
+          "questions": 86
+        },
+        {
+          "chapter": "Enzymes",
+          "slug": "enzymes",
+          "questions": 70
+        },
+        {
+          "chapter": "Evolution",
+          "slug": "evolution",
+          "questions": 54
+        },
+        {
+          "chapter": "Inheritance",
+          "slug": "inheritance",
+          "questions": 439
+        },
+        {
+          "chapter": "Reproduction",
+          "slug": "reproduction",
+          "questions": 196
+        },
+        {
+          "chapter": "Respiration",
+          "slug": "respiration",
+          "questions": 115
+        },
+        {
+          "chapter": "Cell Biology",
+          "slug": "cell-biology",
+          "questions": 507
+        },
+        {
+          "chapter": "Biological Molecules",
+          "slug": "biological-molecules",
+          "questions": 627
+        },
+        {
+          "chapter": "Bioenergetics",
+          "slug": "bioenergetics",
+          "questions": 217
+        },
+        {
+          "chapter": "Coordination and Control",
+          "slug": "coordination-and-control",
+          "questions": 381
+        },
+        {
+          "chapter": "Homeostasis",
+          "slug": "homeostasis",
+          "questions": 220
+        },
+        {
+          "chapter": "Support and Movement",
+          "slug": "support-and-movement",
+          "questions": 170
+        },
+        {
+          "chapter": "Ecology",
+          "slug": "ecology",
+          "questions": 181
+        }
+      ]
+    },
+    "chemistry": {
+      "subject": "Chemistry",
+      "chapters": [
+        {
+          "chapter": "Alcohols And Phenols",
+          "slug": "alcohols-and-phenols",
+          "questions": 74
+        },
+        {
+          "chapter": "Aldehydes And Ketones",
+          "slug": "aldehydes-and-ketones",
+          "questions": 66
+        },
+        {
+          "chapter": "Alkyl Halides",
+          "slug": "alkyl-halides",
+          "questions": 60
+        },
+        {
+          "chapter": "Atomic Structure",
+          "slug": "atomic-structure",
+          "questions": 250
+        },
+        {
+          "chapter": "Chemical Equilibrium",
+          "slug": "chemical-equilibrium",
+          "questions": 131
+        },
+        {
+          "chapter": "Hydrocarbons",
+          "slug": "hydrocarbons",
+          "questions": 61
+        },
+        {
+          "chapter": "Liquids",
+          "slug": "liquids",
+          "questions": 33
+        },
+        {
+          "chapter": "Basic Concepts",
+          "slug": "basic-concepts",
+          "questions": 237
+        },
+        {
+          "chapter": "Chemical Bonding",
+          "slug": "chemical-bonding",
+          "questions": 240
+        },
+        {
+          "chapter": "Chemical Energetics",
+          "slug": "chemical-energetics",
+          "questions": 84
+        },
+        {
+          "chapter": "Acids, Bases and Salts",
+          "slug": "acids-bases-and-salts",
+          "questions": 167
+        },
+        {
+          "chapter": "s and p Block Elements",
+          "slug": "s-and-p-block-elements",
+          "questions": 237
+        },
+        {
+          "chapter": "Organic Chemistry",
+          "slug": "organic-chemistry",
+          "questions": 289
+        },
+        {
+          "chapter": "Electrochemistry",
+          "slug": "electrochemistry",
+          "questions": 79
+        }
+      ]
+    },
+    "physics": {
+      "subject": "Physics",
+      "chapters": [
+        {
+          "chapter": "Current Electricity",
+          "slug": "current-electricity",
+          "questions": 88
+        },
+        {
+          "chapter": "Electromagnetic Induction",
+          "slug": "electromagnetic-induction",
+          "questions": 115
+        },
+        {
+          "chapter": "Force And Motion",
+          "slug": "force-and-motion",
+          "questions": 313
+        },
+        {
+          "chapter": "Rotational And Circular Motion",
+          "slug": "rotational-and-circular-motion",
+          "questions": 93
+        },
+        {
+          "chapter": "Waves",
+          "slug": "waves",
+          "questions": 219
+        },
+        {
+          "chapter": "Work And Energy",
+          "slug": "work-and-energy",
+          "questions": 228
+        },
+        {
+          "chapter": "Measurements",
+          "slug": "measurements",
+          "questions": 51
+        },
+        {
+          "chapter": "Dynamics",
+          "slug": "dynamics",
+          "questions": 107
+        },
+        {
+          "chapter": "Heat and Thermodynamics",
+          "slug": "heat-and-thermodynamics",
+          "questions": 123
+        },
+        {
+          "chapter": "Light and Optics",
+          "slug": "light-and-optics",
+          "questions": 37
+        },
+        {
+          "chapter": "Modern Physics",
+          "slug": "modern-physics",
+          "questions": 67
+        },
+        {
+          "chapter": "Electricity and Magnetism",
+          "slug": "electricity-and-magnetism",
+          "questions": 165
+        },
+        {
+          "chapter": "Fluid Dynamics",
+          "slug": "fluid-dynamics",
+          "questions": 83
+        }
+      ]
+    }
+  },
+  "unfiled": {
+    "Biology": {
+      "questions": 4006,
+      "buckets": {
+        "Mixed Bank": 3928,
+        "unlabelled mock set (source label withheld: coaching brand)": 78
+      }
+    },
+    "Chemistry": {
+      "questions": 1135,
+      "buckets": {
+        "Mixed Bank": 1135
+      }
+    },
+    "Physics": {
+      "questions": 1195,
+      "buckets": {
+        "500 MOST POWERFUL MCQS FOR MDCAT 2026 with key.p": 188,
+        "Mixed Bank": 1007
+      }
+    },
+    "English": {
+      "questions": 294,
+      "buckets": {
+        "Mixed Bank": 294
+      }
+    },
+    "Mathematics": {
+      "questions": 142,
+      "buckets": {
+        "Mixed Bank": 142
+      }
+    },
+    "Reasoning": {
+      "questions": 63,
+      "buckets": {
+        "Mixed Bank": 63
+      }
+    }
+  },
+  "past_paper_sets": {
+    "Past Paper 2021": 109,
+    "Past Paper 2022": 564,
+    "Past Paper 2023": 928,
+    "Past Paper 2024": 368,
+    "Past Paper 2025": 492,
+    "Worksheet": 202
+  },
+  "files": [
+    "README.md",
+    "_index.json",
+    "etea/README.md",
+    "giki/README.md",
+    "hec-usat-m/README.md",
+    "hec-usat-m/flashcards/english/usat-m-vocab/cards.json",
+    "hec-usat-m/flashcards/mathematics/usat-m-core/cards.json",
+    "hec-usat-m/mcqs/biology/questions.json",
+    "hec-usat-m/mcqs/chemistry/questions.json",
+    "hec-usat-m/mcqs/physics/questions.json",
+    "hec-usat-m/mcqs/quantitative/questions.json",
+    "hec-usat-m/mcqs/verbal/questions.json",
+    "issb/README.md",
+    "lums/README.md",
+    "mdcat/README.md",
+    "mdcat/flashcards/biology/bio-cell/cards.json",
+    "mdcat/flashcards/biology/bio-genetics/cards.json",
+    "mdcat/flashcards/biology/bio-molecules/cards.json",
+    "mdcat/flashcards/biology/bio-physiology/cards.json",
+    "mdcat/flashcards/chemistry/chem-foundation/cards.json",
+    "mdcat/flashcards/chemistry/chem-organic/cards.json",
+    "mdcat/flashcards/chemistry/chem-reactions/cards.json",
+    "mdcat/flashcards/english/eng-vocab/cards.json",
+    "mdcat/flashcards/english/english-grammar-vocab/cards.json",
+    "mdcat/flashcards/physics/physics-motion/cards.json",
+    "mdcat/flashcards/physics/physics-waves-electricity/cards.json",
+    "mdcat/mcqs/biology/_unfiled/questions.json",
+    "mdcat/mcqs/biology/acellular-life/questions.json",
+    "mdcat/mcqs/biology/bioenergetics/questions.json",
+    "mdcat/mcqs/biology/biological-molecules/questions.json",
+    "mdcat/mcqs/biology/biotechnology/questions.json",
+    "mdcat/mcqs/biology/body-fluids-and-circulation/questions.json",
+    "mdcat/mcqs/biology/cell-biology/questions.json",
+    "mdcat/mcqs/biology/coordination-and-control/questions.json",
+    "mdcat/mcqs/biology/digestion/questions.json",
+    "mdcat/mcqs/biology/ecology/questions.json",
+    "mdcat/mcqs/biology/enzymes/questions.json",
+    "mdcat/mcqs/biology/evolution/questions.json",
+    "mdcat/mcqs/biology/homeostasis/questions.json",
+    "mdcat/mcqs/biology/inheritance/questions.json",
+    "mdcat/mcqs/biology/reproduction/questions.json",
+    "mdcat/mcqs/biology/respiration/questions.json",
+    "mdcat/mcqs/biology/support-and-movement/questions.json",
+    "mdcat/mcqs/chemistry/_unfiled/questions.json",
+    "mdcat/mcqs/chemistry/acids-bases-and-salts/questions.json",
+    "mdcat/mcqs/chemistry/alcohols-and-phenols/questions.json",
+    "mdcat/mcqs/chemistry/aldehydes-and-ketones/questions.json",
+    "mdcat/mcqs/chemistry/alkyl-halides/questions.json",
+    "mdcat/mcqs/chemistry/atomic-structure/questions.json",
+    "mdcat/mcqs/chemistry/basic-concepts/questions.json",
+    "mdcat/mcqs/chemistry/chemical-bonding/questions.json",
+    "mdcat/mcqs/chemistry/chemical-energetics/questions.json",
+    "mdcat/mcqs/chemistry/chemical-equilibrium/questions.json",
+    "mdcat/mcqs/chemistry/electrochemistry/questions.json",
+    "mdcat/mcqs/chemistry/hydrocarbons/questions.json",
+    "mdcat/mcqs/chemistry/liquids/questions.json",
+    "mdcat/mcqs/chemistry/organic-chemistry/questions.json",
+    "mdcat/mcqs/chemistry/s-and-p-block-elements/questions.json",
+    "mdcat/mcqs/english/_unfiled/questions.json",
+    "mdcat/mcqs/mathematics/_unfiled/questions.json",
+    "mdcat/mcqs/physics/_unfiled/questions.json",
+    "mdcat/mcqs/physics/current-electricity/questions.json",
+    "mdcat/mcqs/physics/dynamics/questions.json",
+    "mdcat/mcqs/physics/electricity-and-magnetism/questions.json",
+    "mdcat/mcqs/physics/electromagnetic-induction/questions.json",
+    "mdcat/mcqs/physics/fluid-dynamics/questions.json",
+    "mdcat/mcqs/physics/force-and-motion/questions.json",
+    "mdcat/mcqs/physics/heat-and-thermodynamics/questions.json",
+    "mdcat/mcqs/physics/light-and-optics/questions.json",
+    "mdcat/mcqs/physics/measurements/questions.json",
+    "mdcat/mcqs/physics/modern-physics/questions.json",
+    "mdcat/mcqs/physics/rotational-and-circular-motion/questions.json",
+    "mdcat/mcqs/physics/waves/questions.json",
+    "mdcat/mcqs/physics/work-and-energy/questions.json",
+    "mdcat/mcqs/reasoning/_unfiled/questions.json",
+    "mdcat/notes/biology/acellular-life/notes.md",
+    "mdcat/notes/biology/bioenergetics/notes.md",
+    "mdcat/notes/biology/biological-molecules/notes.md",
+    "mdcat/notes/biology/biotechnology/notes.md",
+    "mdcat/notes/biology/cell-structure-and-function/notes.md",
+    "mdcat/notes/biology/circulation/notes.md",
+    "mdcat/notes/biology/coordination-and-control/notes.md",
+    "mdcat/notes/biology/digestion/notes.md",
+    "mdcat/notes/biology/enzymes/notes.md",
+    "mdcat/notes/biology/evolution/notes.md",
+    "mdcat/notes/biology/homeostasis/notes.md",
+    "mdcat/notes/biology/immunity/notes.md",
+    "mdcat/notes/biology/inheritance/notes.md",
+    "mdcat/notes/biology/reproduction/notes.md",
+    "mdcat/notes/biology/respiration/notes.md",
+    "mdcat/notes/biology/support-and-movement/notes.md",
+    "mdcat/notes/chemistry/alcohols-and-phenols/notes.md",
+    "mdcat/notes/chemistry/aldehydes-ketones/notes.md",
+    "mdcat/notes/chemistry/alkyl-halides/notes.md",
+    "mdcat/notes/chemistry/atomic-structure/notes.md",
+    "mdcat/notes/chemistry/carboxylic-acids/notes.md",
+    "mdcat/notes/chemistry/chemical-bonding/notes.md",
+    "mdcat/notes/chemistry/chemical-equilibrium/notes.md",
+    "mdcat/notes/chemistry/chemistry-of-hydrocarbons/notes.md",
+    "mdcat/notes/chemistry/electrochemistry/notes.md",
+    "mdcat/notes/chemistry/fundamental-concepts/notes.md",
+    "mdcat/notes/chemistry/fundamental-principles-of-organic-chemistry/notes.md",
+    "mdcat/notes/chemistry/gases/notes.md",
+    "mdcat/notes/chemistry/industrial-chemistry/notes.md",
+    "mdcat/notes/chemistry/liquids/notes.md",
+    "mdcat/notes/chemistry/macromolecules/notes.md",
+    "mdcat/notes/chemistry/reaction-kinetics/notes.md",
+    "mdcat/notes/chemistry/s-and-p-block-elements/notes.md",
+    "mdcat/notes/chemistry/solids/notes.md",
+    "mdcat/notes/chemistry/thermochemistry/notes.md",
+    "mdcat/notes/chemistry/transition-elements-and-coordination-chemistry/notes.md",
+    "mdcat/notes/physics/alternating-current/notes.md",
+    "mdcat/notes/physics/atomic-spectra/notes.md",
+    "mdcat/notes/physics/current-electricity/notes.md",
+    "mdcat/notes/physics/dawn-of-modern-physics/notes.md",
+    "mdcat/notes/physics/electromagnetic-induction/notes.md",
+    "mdcat/notes/physics/electromagnetism/notes.md",
+    "mdcat/notes/physics/electronics/notes.md",
+    "mdcat/notes/physics/electrostatics/notes.md",
+    "mdcat/notes/physics/fluid-dynamics/notes.md",
+    "mdcat/notes/physics/force-motion/notes.md",
+    "mdcat/notes/physics/nuclear-physics/notes.md",
+    "mdcat/notes/physics/rotational-circular-motion/notes.md",
+    "mdcat/notes/physics/thermodynamics/notes.md",
+    "mdcat/notes/physics/vectors-equilibrium/notes.md",
+    "mdcat/notes/physics/waves-oscillations/notes.md",
+    "mdcat/notes/physics/work-energy/notes.md",
+    "mdcat/past-papers/2021/biology/questions.json",
+    "mdcat/past-papers/2021/chemistry/questions.json",
+    "mdcat/past-papers/2022/biology/questions.json",
+    "mdcat/past-papers/2022/chemistry/questions.json",
+    "mdcat/past-papers/2023/biology/questions.json",
+    "mdcat/past-papers/2023/chemistry/questions.json",
+    "mdcat/past-papers/2024/biology/questions.json",
+    "mdcat/past-papers/2024/chemistry/questions.json",
+    "mdcat/past-papers/2025/biology/questions.json",
+    "mdcat/past-papers/2025/chemistry/questions.json",
+    "mdcat/past-papers/worksheet/biology/questions.json",
+    "mdcat/past-papers/worksheet/chemistry/questions.json",
+    "mdcat/past-papers/worksheet/physics/questions.json",
+    "nums/README.md",
+    "nums/mcqs/psychology/psychological-scenarios/scenarios.json",
+    "nust-net/README.md",
+    "nust-net/mcqs/chemistry/questions.json",
+    "nust-net/mcqs/english/questions.json",
+    "nust-net/mcqs/mathematics/questions.json",
+    "nust-net/mcqs/physics/questions.json",
+    "pma/README.md",
+    "pma/mcqs/academic/questions.json",
+    "pma/mcqs/non-verbal/questions.json",
+    "pma/mcqs/verbal/questions.json",
+    "shifa/README.md",
+    "szabmu/README.md",
+    "uhs/README.md"
+  ]
+}
