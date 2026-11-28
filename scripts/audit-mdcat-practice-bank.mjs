@@ -55,11 +55,42 @@ while ((chapterMatch = chapterBlock.exec(taxonomyRaw))) {
   }
 }
 
+const runtimeBankPath = path.join(root, "lib/topicals-bank.ts");
+const runtimeBankRaw = readFileSync(runtimeBankPath, "utf8");
+const normalizeStem = value => String(value ?? "").toLowerCase().normalize("NFKC").replace(/[^a-z0-9]+/g, " ").trim();
+function readSingleQuoted(source, start) {
+  let value = "";
+  let escaped = false;
+  for (let index = start; index < source.length; index++) {
+    const character = source[index];
+    if (escaped) {
+      value += character === "n" ? "\n" : character === "r" ? "\r" : character === "t" ? "\t" : character;
+      escaped = false;
+      continue;
+    }
+    if (character === "\\\\") { escaped = true; continue; }
+    if (character === "'") return { value, end: index + 1 };
+    value += character;
+  }
+  return null;
+}
+const runtimeStemSet = new Set();
+let runtimeBankRows = 0;
+let runtimeCursor = 0;
+while ((runtimeCursor = runtimeBankRaw.indexOf("question_text: '", runtimeCursor)) >= 0) {
+  const parsed = readSingleQuoted(runtimeBankRaw, runtimeCursor + "question_text: '".length);
+  if (!parsed) break;
+  runtimeStemSet.add(normalizeStem(parsed.value));
+  runtimeBankRows++;
+  runtimeCursor = parsed.end;
+}
+
 const raw = readFileSync(sourcePath, "utf8");
 const lines = raw.split(/\r?\n/);
 let subject = null;
 let chapter = null;
 const records = [];
+const stemOccurrenceLines = new Map();
 
 for (let i = 0; i < lines.length; i++) {
   const subjectMatch = lines[i].match(/^##\s+(Biology|Chemistry|Physics)\b/);
@@ -76,6 +107,10 @@ for (let i = 0; i < lines.length; i++) {
     !/^###\s+/.test(lines[end])) end++;
 
   const block = lines.slice(i, end);
+  const normalizedStem = normalizeStem(questionMatch[2]);
+  const stemLines = stemOccurrenceLines.get(normalizedStem) ?? [];
+  stemLines.push(i + 1);
+  stemOccurrenceLines.set(normalizedStem, stemLines);
   const chapterMapping = crosswalkRows.get(`${subject}|${normalize(chapter)}`);
   const chapterMappingStatus = chapterMapping?.status ?? "missing_crosswalk";
   const canonicalTopics = chapterMappingStatus === "map" ? (taxonomyRows.get(chapterMapping.candidateChapter) ?? []) : [];
@@ -93,6 +128,12 @@ for (let i = 0; i < lines.length; i++) {
     subject,
     source_chapter: chapter,
     source_question_number: Number(questionMatch[1]),
+    normalized_stem: normalizedStem,
+    existing_topicals_exact_stem_match: runtimeStemSet.has(normalizedStem),
+    content_integrity_flags: [
+      ...( /want to look through some mcqs|upcoming tests|grammar tests|sign up|login|subscribe|visit our/i.test(questionMatch[2]) ? ["navigation_or_promotion_text"] : [] ),
+      ...( runtimeStemSet.has(normalizedStem) ? ["exact_stem_already_in_runtime_topicals"] : [] ),
+    ],
     option_count: options.length,
     option_letters: options.map(option => option[1]),
     marked_correct_option_letters: marked,
@@ -108,6 +149,11 @@ for (let i = 0; i < lines.length; i++) {
   });
   i = end - 1;
 }
+for (const record of records) {
+  if ((stemOccurrenceLines.get(record.normalized_stem) ?? []).length > 1 && !record.content_integrity_flags.includes("navigation_or_promotion_text")) {
+    record.content_integrity_flags.push("duplicate_stem_occurrence");
+  }
+}
 
 const countBy = selector => records.reduce((counts, record) => {
   const key = selector(record);
@@ -120,6 +166,8 @@ const report = {
   source_path: "knowledge-base/questions/MDCAT_Practice_Questions.md",
   crosswalk_path: "data/question-bank/mdcat-chapter-crosswalk.json",
   crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
+  runtime_topicals_path: "lib/topicals-bank.ts",
+  runtime_topicals_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(runtimeBankRaw)}\\0`).update(runtimeBankRaw).digest("hex"),
   taxonomy_path: "lib/mdcat-topics.ts",
   taxonomy_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(taxonomyRaw)}\0`).update(taxonomyRaw).digest("hex"),
   crosswalk_status: crosswalk.status,
@@ -140,7 +188,11 @@ const report = {
     mapped_to_chapter: records.filter(record => record.mapped_chapter).length,
     topic_classification_status: countBy(record => record.topic_classification_status),
     topic_classified: records.filter(record => record.mapped_topic).length,
-    topic_classification_method: "single_leaf_topic_from_deterministic_chapter_mapping"
+    topic_classification_method: "single_leaf_topic_from_deterministic_chapter_mapping",
+    existing_topicals_rows_scanned: runtimeBankRows,
+    exact_stem_overlap_with_existing_topicals: records.filter(record => record.existing_topicals_exact_stem_match).length,
+    navigation_or_promotion_records: records.filter(record => record.content_integrity_flags.includes("navigation_or_promotion_text")).length,
+    records_with_duplicate_stem_flag: records.filter(record => record.content_integrity_flags.includes("duplicate_stem_occurrence")).length
   },
   records
 };
