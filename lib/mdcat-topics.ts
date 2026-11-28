@@ -25,6 +25,10 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
     icon: '🧬',
     chapters: [
       {
+        name: 'Acellular Life',
+        topics: [{ name: 'Acellular Life', subtopics: ['Viruses', 'Viral structure and classification'] }],
+      },
+      {
         name: 'Cell Biology',
         topics: [
           {
@@ -80,6 +84,22 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         ],
       },
       {
+        name: 'Circulation',
+        topics: [{ name: 'Circulation', subtopics: ['Human heart', 'Cardiac cycle', 'Blood vessels', 'Blood circulation'] }],
+      },
+      {
+        name: 'Immunity',
+        topics: [{ name: 'Immunity', subtopics: ['Lymphatic system', 'Specific defence mechanisms'] }],
+      },
+      {
+        name: 'Respiration',
+        topics: [{ name: 'Respiration', subtopics: ['Human respiratory system', 'Gas exchange'] }],
+      },
+      {
+        name: 'Digestion',
+        topics: [{ name: 'Digestion', subtopics: ['Human digestive system', 'Digestion and absorption'] }],
+      },
+      {
         name: 'Homeostasis',
         topics: [
           {
@@ -105,6 +125,10 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
             ],
           },
         ],
+      },
+      {
+        name: 'Biotechnology',
+        topics: [{ name: 'Biotechnology', subtopics: ['Biotechnology and health', 'Applications of biotechnology'] }],
       },
       {
         name: 'Genetics',
@@ -182,6 +206,10 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         ],
       },
       {
+        name: 'Reaction Kinetics',
+        topics: [{ name: 'Reaction Kinetics', subtopics: ['Rate of reaction', 'Factors affecting reaction rate', 'Order of reaction', 'Rate constant'] }],
+      },
+      {
         name: 'Chemical Energetics',
         topics: [
           {
@@ -216,6 +244,10 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
             subtopics: ['Alkali metals', 'Alkaline earth metals', 'Halogens', 'Noble gases'],
           },
         ],
+      },
+      {
+        name: 'Transition Elements',
+        topics: [{ name: 'Transition Elements', subtopics: ['Transition element properties', 'Characteristic reactions'] }],
       },
       {
         name: 'Organic Chemistry',
@@ -253,6 +285,10 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
             subtopics: ['SI units', 'Significant figures', 'Errors & uncertainties', 'Vernier & screw gauge'],
           },
         ],
+      },
+      {
+        name: 'Vectors and Equilibrium',
+        topics: [{ name: 'Vectors and Equilibrium', subtopics: ['Vector addition', 'Rectangular components', 'Scalar product', 'Vector product', 'Equilibrium'] }],
       },
       {
         name: 'Kinematics',
@@ -325,6 +361,14 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
             subtopics: ['Photoelectric effect', 'Atomic models', 'Nuclear physics', 'Radioactivity'],
           },
         ],
+      },
+      {
+        name: 'Alternating Current',
+        topics: [{ name: 'Alternating Current', subtopics: ['AC through resistors', 'AC through capacitors', 'AC through inductors', 'Phase relationships'] }],
+      },
+      {
+        name: 'Electronics',
+        topics: [{ name: 'Electronics', subtopics: ['PN junction', 'Rectification', 'Electronic components'] }],
       },
       {
         name: 'Electricity and Magnetism',
