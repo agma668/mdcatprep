@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "source": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+  "status": "proposed_review_required",
+  "note": "Preserve original chapter labels. MAP rows are proposed deterministic aliases only; REVIEW and HOLD rows must not be force-assigned. Validate against the applicable official PM&DC syllabus before runtime ingestion.",
+  "subjects": {
+    "Biology": [
+      [
+        "Acellular Life",
+        null,
+        "hold",
+        "Current taxonomy has no clear dedicated viruses/prions/viroids chapter."
+      ],
+      [
+        "Bioenergetics",
+        "Bioenergetics",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Biological Molecules",
+        "Biological Molecules",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Biotechnology",
+        "Genetics",
+        "review",
+        "Question-level check; confirm syllabus placement."
+      ],
+      [
+        "Body Fluids and Circulation",
+        null,
+        "hold",
+        "Current taxonomy lacks a dedicated transport/circulation chapter."
+      ],
+      [
+        "Cell Structure and Function",
+        "Cell Biology",
+        "map",
+        "Direct concept match; retain original label."
+      ],
+      [
+        "Coordination and Control",
+        "Coordination and Control",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Digestion",
+        null,
+        "hold",
+        "Current taxonomy lacks a dedicated digestion chapter."
+      ],
+      [
+        "Enzymes",
+        "Biological Molecules",
+        "map",
+        "Map as Enzymes topic under Biological Molecules."
+      ],
+      [
+        "Evolution",
+        "Ecology",
+        "review",
+        "Confirm syllabus placement; do not assume whole-bucket equivalence."
+      ],
+      [
+        "Hemostasis",
+        null,
+        "hold",
+        "Requires confirmed circulation chapter and question-level placement."
+      ],
+      [
+        "Immunity",
+        null,
+        "hold",
+        "Current taxonomy lacks a dedicated immunity chapter."
+      ],
+      [
+        "Inheritance",
+        "Genetics",
+        "map",
+        "Direct concept match."
+      ],
+      [
+        "Plants",
+        null,
+        "hold",
+        "Mixed concepts may span bioenergetics, reproduction and plant structure."
+      ],
+      [
+        "Reproduction",
+        "Reproduction",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Respiration",
+        "Bioenergetics",
+        "review",
+        "Separate cellular respiration from human respiratory/gas-exchange questions."
+      ],
+      [
+        "Support and Movement",
+        "Support and Movement",
+        "map",
+        "Direct match."
+      ]
+    ],
+    "Chemistry": [
+      [
+        "Alcohols and Phenols",
+        "Organic Chemistry",
+        "map",
+        "Organic functional-group chapter."
+      ],
+      [
+        "Aldehydes and Ketones",
+        "Organic Chemistry",
+        "map",
+        "Organic functional-group chapter."
+      ],
+      [
+        "Alkyl Halides",
+        "Organic Chemistry",
+        "map",
+        "Organic functional-group chapter."
+      ],
+      [
+        "Atomic Structure",
+        "Atomic Structure",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Basic Concept",
+        "Basic Concepts",
+        "map",
+        "Canonical pluralized chapter label."
+      ],
+      [
+        "Carboxylic Acid",
+        "Organic Chemistry",
+        "map",
+        "Organic functional-group chapter."
+      ],
+      [
+        "Chemical Bonding",
+        "Chemical Bonding",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Chemical Equilibrium",
+        "Chemical Equilibrium",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Electrochemistry",
+        "Electrochemistry",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Fundamental Principles of Organic Chemistry",
+        "Organic Chemistry",
+        "map",
+        "Direct parent chapter."
+      ],
+      [
+        "Gases",
+        "Basic Concepts",
+        "map",
+        "States of Matter topic."
+      ],
+      [
+        "Hydrocarbons",
+        "Organic Chemistry",
+        "map",
+        "Hydrocarbons and Fuels topic."
+      ],
+      [
+        "Industrial Chemistry",
+        null,
+        "hold",
+        "Verify current syllabus inclusion and chapter destination."
+      ],
+      [
+        "Liquids",
+        "Basic Concepts",
+        "map",
+        "States of Matter topic."
+      ],
+      [
+        "Macromolecules",
+        "Organic Chemistry",
+        "review",
+        "Inspect question content; avoid biological macromolecule misrouting."
+      ],
+      [
+        "Reaction Kinetics",
+        null,
+        "hold",
+        "Current taxonomy lacks a dedicated kinetics chapter."
+      ],
+      [
+        "s and p Block Elements",
+        "s and p Block Elements",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Solids",
+        "Basic Concepts",
+        "map",
+        "States of Matter topic."
+      ],
+      [
+        "Thermochemistry",
+        "Chemical Energetics",
+        "map",
+        "Direct concept match."
+      ],
+      [
+        "Transition Elements",
+        null,
+        "review",
+        "Retain distinct label pending syllabus crosswalk."
+      ]
+    ],
+    "Physics": [
+      [
+        "Atomic Spectra",
+        "Modern Physics",
+        "map",
+        "Modern/atomic physics topic."
+      ],
+      [
+        "Current Electricity",
+        "Electricity and Magnetism",
+        "map",
+        "Electric circuits topic."
+      ],
+      [
+        "Dawn of Modern Physics",
+        "Modern Physics",
+        "map",
+        "Direct parent chapter."
+      ],
+      [
+        "Electromagnetic Induction",
+        "Electricity and Magnetism",
+        "map",
+        "Direct topic match."
+      ],
+      [
+        "Electromagnetism",
+        "Electricity and Magnetism",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Electronics",
+        "Electricity and Magnetism",
+        "review",
+        "Check exact topics and syllabus scope."
+      ],
+      [
+        "Electrostatics",
+        "Electricity and Magnetism",
+        "map",
+        "Direct topic match."
+      ],
+      [
+        "Force and Motion",
+        null,
+        "review",
+        "Question-level split between kinematics and dynamics."
+      ],
+      [
+        "Nuclear Physics",
+        "Modern Physics",
+        "map",
+        "Direct topic match."
+      ],
+      [
+        "Rotational and Circular Motion",
+        null,
+        "review",
+        "Question-level split; do not force whole bucket into one leaf."
+      ],
+      [
+        "Thermodynamics",
+        "Heat and Thermodynamics",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Waves",
+        "Oscillations and Waves",
+        "map",
+        "Direct match."
+      ],
+      [
+        "Work and Energy",
+        "Work and Energy",
+        "map",
+        "Direct match."
+      ]
+    ]
+  }
+}
