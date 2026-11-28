@@ -4,6 +4,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { queueSize, summariseReviewState, type FlashcardSummary } from './dashboard.ts'
+import type { CardMeta } from './organization.ts'
 import type { ReviewRow } from './types.ts'
 
 const NOW = new Date('2026-11-09T12:00:00Z')
@@ -21,6 +22,10 @@ function row(over: Partial<ReviewRow & { fsrs_state?: string }>): ReviewRow {
     times_wrong: 0,
     ...over,
   } as ReviewRow
+}
+
+function meta(over: Partial<CardMeta> & { card_id: string }): CardMeta {
+  return { starred: false, suspended: false, buried_until: null, tags: [], ...over }
 }
 
 test('cards with no row are new; rows are counted as reviewed', () => {
@@ -93,4 +98,44 @@ test('queue size caps new cards at the limit but never caps due reviews', () => 
   assert.equal(queueSize(summary, 20), 30)
   assert.equal(queueSize(summary, 0), 10)
   assert.equal(queueSize(summary, 100), 60)
+})
+
+test('suspended and buried cards leave the queue but stay in the totals', () => {
+  const byCard: Record<string, ReviewRow> = {
+    suspended: row({ card_id: 'suspended', due_at: new Date(NOW.getTime() - 1000).toISOString() }),
+    buried: row({ card_id: 'buried', due_at: new Date(NOW.getTime() + 86_400_000).toISOString() }),
+    active: row({ card_id: 'active', due_at: new Date(NOW.getTime() - 1000).toISOString() }),
+  }
+  const metaByCard: Record<string, CardMeta> = {
+    suspended: meta({ card_id: 'suspended', suspended: true }),
+    buried: meta({
+      card_id: 'buried',
+      buried_until: new Date(NOW.getTime() + 3_600_000).toISOString(),
+    }),
+    fresh: meta({ card_id: 'fresh', suspended: true }),
+  }
+  const summary = summariseReviewState(
+    ['suspended', 'buried', 'active', 'fresh', 'new'],
+    byCard,
+    NOW,
+    metaByCard
+  )
+  assert.equal(summary.totalCards, 5)
+  assert.equal(summary.reviewedCount, 3)
+  assert.equal(summary.dueCount, 1) // only 'active'
+  assert.equal(summary.upcoming.length, 0) // 'buried' is out of the horizon
+  assert.equal(summary.newCount, 1) // only 'new'; 'fresh' is suspended
+})
+
+test('a bury stops suppressing a card once its window has passed', () => {
+  const byCard: Record<string, ReviewRow> = {
+    a: row({ card_id: 'a', due_at: new Date(NOW.getTime() - 1000).toISOString() }),
+  }
+  const metaByCard: Record<string, CardMeta> = {
+    a: meta({
+      card_id: 'a',
+      buried_until: new Date(NOW.getTime() - 60_000).toISOString(),
+    }),
+  }
+  assert.equal(summariseReviewState(['a'], byCard, NOW, metaByCard).dueCount, 1)
 })
