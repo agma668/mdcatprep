@@ -69,7 +69,7 @@ const report = {
   schema_version: 1,
   generated_at: new Date().toISOString(),
   source_path: "knowledge-base/questions/MDCAT_Practice_Questions.md",
-  source_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(raw)}\\0`).update(raw).digest("hex"),
+  source_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(raw)}\0`).update(raw).digest("hex"),
   syllabus_context: {
     active_reference: "PMDC-2025",
     status: "provisional_until_official_2027_syllabus_is_published",
