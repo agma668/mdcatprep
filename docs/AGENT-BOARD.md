@@ -159,3 +159,6 @@ Closed on this branch: **A1** (`26fe9ff`), **A5** (`26fe9ff`), **A8** (`f6b5297`
 - A2, A3 (one brand name, one access sentence) and A4/C9 (custom domain) are founder decisions; the SEO work that depends on a canonical host cannot start before them.
 - C3 and C4 write to Supabase `edweb` and need explicit approval plus a non-production test target.
 - A6 and A9 belong to their current owners (Antigravity, Claude); D1 is shared with Claude.
+}
+
+**[Question-bank work — 2026-11-28]**: Compared `lib/mdcat-topics.ts` against the repository's PM&DC 2025 syllabus map. Added missing Biology, Chemistry and Physics chapter destinations additively, retained existing keys, and aligned the 50-heading source crosswalk. A validation pass found zero crosswalk destinations missing from the runtime taxonomy. Details: `docs/MDCAT-CHAPTER-CROSSWALK-PILOT.md` and `docs/TOPICALS-13K-REFINEMENT.md`. **Not yet done:** assigning individual questions, QA, rights review, or importing the 13K+ private/local corpus.
