@@ -12,6 +12,7 @@ import { createHash } from "node:crypto";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourcePath = path.join(root, "knowledge-base/questions/MDCAT_Practice_Questions.md");
 const outputPath = path.join(root, "data/question-bank/audits/mdcat-practice-bank-inventory.json");
+const reconciliationOutputPath = path.join(root, "data/question-bank/audits/mdcat-existing-bank-reconciliation.json");
 const crosswalkPath = path.join(root, "data/question-bank/mdcat-chapter-crosswalk.json");
 const crosswalk = JSON.parse(readFileSync(crosswalkPath, "utf8"));
 const normalize = value => String(value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -97,7 +98,7 @@ while ((runtimeCursor = runtimeBankRaw.indexOf("question_text: '", runtimeCursor
     if (fieldIndex < 0) return "";
     return normalizeStem(readSingleQuoted(tail, fieldIndex + field.length + 3)?.value ?? "");
   };
-  const answer = tail.match(/correct_answer:\\s*'([ABCD])'/)?.[1] ?? "";
+  const answer = tail.match(/correct_answer:\s*'([ABCD])'/)?.[1] ?? "";
   const options = ["option_a", "option_b", "option_c", "option_d"].map(fieldValue);
   if (answer && options.every(Boolean)) runtimeFullRecordSet.add(JSON.stringify([stem, ...options, answer]));
   runtimeBankRows++;
@@ -151,7 +152,7 @@ for (let i = 0; i < lines.length; i++) {
     stem_fingerprint_fnv1a32: fingerprintStem(normalizedStem),
     existing_topicals_exact_stem_match: runtimeStemSet.has(normalizedStem),
     existing_topicals_exact_record_match: optionRows.length === 4 && marked.length === 1 && ["A", "B", "C", "D"].every(letter => optionRows.some(option => option[1] === letter && normalizeStem(option[2].replace(/\\s*✓\\s*$/, "")))) && runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(optionRows.find(option => option[1] === letter)[2].replace(/\\s*✓\\s*$/, ""))), marked[0]])),
-    existing_topicals_same_stem_different_record: false,
+    existing_topicals_same_stem_different_record: optionRows.length === 4 && marked.length === 1 && runtimeStemSet.has(normalizedStem) && !runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(optionRows.find(option => option[1] === letter)?.[2]?.replace(/\s*✓\s*$/, "") ?? "")), marked[0]])),
     content_integrity_flags: [
       ...( /want to look through some mcqs|upcoming tests|grammar tests|sign up|login|subscribe|visit our/i.test(questionMatch[2]) ? ["navigation_or_promotion_text"] : [] ),
       ...( runtimeStemSet.has(normalizedStem) ? ["exact_stem_already_in_runtime_topicals"] : [] ),
@@ -227,4 +228,29 @@ const report = {
 
 mkdirSync(path.dirname(outputPath), { recursive: true });
 writeFileSync(outputPath, JSON.stringify(report, null, 2) + "\n", "utf8");
-console.log(JSON.stringify(report.totals, null, 2));
+const reconciliation = {
+  generated_at: report.generated_at,
+  source_path: report.source_path,
+  runtime_topicals_path: "lib/topicals-bank.ts",
+  runtime_topicals_git_blob_sha: report.runtime_topicals_git_blob_sha,
+  totals: {
+    source_occurrences: records.length,
+    runtime_topicals_rows_scanned: runtimeBankRows,
+    exact_stem_overlap: records.filter(record => record.existing_topicals_exact_stem_match).length,
+    exact_full_record_matches: records.filter(record => record.existing_topicals_exact_record_match).length,
+    same_stem_different_record_review: records.filter(record => record.existing_topicals_same_stem_different_record).length,
+    four_option_marked_candidates_not_in_runtime_bank: records.filter(record => record.option_count === 4 && record.marked_correct_option_letters.length === 1 && !record.existing_topicals_exact_stem_match).length,
+    navigation_or_promotion_records: records.filter(record => record.content_integrity_flags.includes("navigation_or_promotion_text")).length,
+    duplicate_stem_occurrences: records.filter(record => record.content_integrity_flags.includes("duplicate_stem_occurrence")).length
+  },
+  occurrence_ids: {
+    exact_full_record_matches: records.filter(record => record.existing_topicals_exact_record_match).map(record => record.source_occurrence_id),
+    same_stem_different_record_review: records.filter(record => record.existing_topicals_same_stem_different_record).map(record => record.source_occurrence_id),
+    four_option_marked_candidates_not_in_runtime_bank: records.filter(record => record.option_count === 4 && record.marked_correct_option_letters.length === 1 && !record.existing_topicals_exact_stem_match).map(record => record.source_occurrence_id),
+    navigation_or_promotion_records: records.filter(record => record.content_integrity_flags.includes("navigation_or_promotion_text")).map(record => record.source_occurrence_id),
+    duplicate_stem_occurrences: records.filter(record => record.content_integrity_flags.includes("duplicate_stem_occurrence")).map(record => record.source_occurrence_id)
+  },
+  policy: "Exact record matches are duplicate candidates, not deletion instructions. Same-stem/different-record rows require human comparison. No source record is removed or imported."
+};
+writeFileSync(reconciliationOutputPath, JSON.stringify(reconciliation, null, 2) + "\n", "utf8");
+console.log(JSON.stringify({ ...report.totals, reconciliation: reconciliation.totals }, null, 2));
