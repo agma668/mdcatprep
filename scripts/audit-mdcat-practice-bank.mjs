@@ -143,6 +143,18 @@ for (let i = 0; i < lines.length; i++) {
   else if (options.length === 4) structuralStatus = "four_options_marking_missing_or_ambiguous";
   else if (options.length === 0) structuralStatus = "answer_only_no_options";
 
+  const normalizedOptions = ["A", "B", "C", "D"].map(letter => {
+    const option = options.find(row => row[1] === letter);
+    return option ? normalizeStem(option[2].replace(/\s*✓\s*$/, "")) : "";
+  });
+  const comparableFullRecord = options.length === 4 && marked.length === 1 &&
+    new Set(options.map(option => option[1])).size === 4 && normalizedOptions.every(Boolean);
+  const sourceFullRecordKey = comparableFullRecord
+    ? JSON.stringify([normalizedStem, ...normalizedOptions, marked[0]])
+    : null;
+  const exactRecordMatch = sourceFullRecordKey !== null && runtimeFullRecordSet.has(sourceFullRecordKey);
+  const sameStemDifferentRecord = comparableFullRecord && runtimeStemSet.has(normalizedStem) && !exactRecordMatch;
+
   records.push({
     source_occurrence_id: `MDCAT_Practice_Questions.md:L${i + 1}`,
     source_line: i + 1,
@@ -151,13 +163,13 @@ for (let i = 0; i < lines.length; i++) {
     source_question_number: Number(questionMatch[1]),
     stem_fingerprint_fnv1a32: fingerprintStem(normalizedStem),
     existing_topicals_exact_stem_match: runtimeStemSet.has(normalizedStem),
-    existing_topicals_exact_record_match: options.length === 4 && marked.length === 1 && ["A", "B", "C", "D"].every(letter => options.some(option => option[1] === letter && normalizeStem(option[2].replace(/\s*✓\s*$/, "")))) && runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(options.find(option => option[1] === letter)[2].replace(/\s*✓\s*$/, ""))), marked[0]])),
-    existing_topicals_same_stem_different_record: options.length === 4 && marked.length === 1 && runtimeStemSet.has(normalizedStem) && !runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(options.find(option => option[1] === letter)?.[2]?.replace(/\s*✓\s*$/, "") ?? "")), marked[0]])),
+    existing_topicals_exact_record_match: exactRecordMatch,
+    existing_topicals_same_stem_different_record: sameStemDifferentRecord,
     content_integrity_flags: [
       ...( /want to look through some mcqs|upcoming tests|grammar tests|sign up|login|subscribe|visit our/i.test(questionMatch[2]) ? ["navigation_or_promotion_text"] : [] ),
       ...( runtimeStemSet.has(normalizedStem) ? ["exact_stem_already_in_runtime_topicals"] : [] ),
-      ...( options.length === 4 && marked.length === 1 && runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(options.find(option => option[1] === letter)?.[2]?.replace(/\s*✓\s*$/, "") ?? "")), marked[0]])) ? ["exact_record_already_in_runtime_topicals"] : [] ),
-      ...( options.length === 4 && marked.length === 1 && runtimeStemSet.has(normalizedStem) && !runtimeFullRecordSet.has(JSON.stringify([normalizedStem, ...["A", "B", "C", "D"].map(letter => normalizeStem(options.find(option => option[1] === letter)?.[2]?.replace(/\s*✓\s*$/, "") ?? "")), marked[0]])) ? ["same_stem_different_record_review"] : [] ),
+      ...( exactRecordMatch ? ["exact_record_already_in_runtime_topicals"] : [] ),
+      ...( sameStemDifferentRecord ? ["same_stem_different_record_review"] : [] ),
     ],
     option_count: options.length,
     option_letters: options.map(option => option[1]),
