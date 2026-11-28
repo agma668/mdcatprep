@@ -80,3 +80,15 @@ Run `node scripts/audit-mdcat-practice-bank.mjs` to regenerate `data/question-ba
 PMDC 2025 remains a provisional working reference only. The repository now records PMDC 2027 as `awaiting_official_publication` in `data/question-bank/syllabus-versions.json`. Do not claim the 2025 syllabus is final for the 2027 exam. When the official 2027 syllabus is published, create a separately versioned crosswalk, compare additions/removals/renames, and re-evaluate question-level classifications without overwriting the 2025 mapping or original source labels.
 
 This audit is a structural inventory, not topic classification, answer verification, rights clearance, or import approval. The wider 13K+ local/private corpus remains unavailable through tracked main and must be audited separately when supplied.
+
+
+## Chapter-level occurrence mapping — 2026-11-28
+
+Applied the machine-readable crosswalk to each of the 3,594 source occurrences using subject + normalized source chapter. The resulting inventory records:
+
+- **2,564 MAP** occurrences with a deterministic destination chapter.
+- **949 REVIEW** occurrences with candidate destinations and rationale retained, but no final mapped chapter assigned.
+- **81 HOLD** occurrences with no forced destination.
+- **0 topic-level classifications**; this is a chapter-level pass only.
+
+The inventory remains metadata-only and retains source line IDs, source chapter labels, structural flags and syllabus version. Regenerate it with `node scripts/audit-mdcat-practice-bank.mjs`. The 2025 mapping remains provisional pending the official PMDC 2027 syllabus; do not treat these chapter destinations as final for 2027.
