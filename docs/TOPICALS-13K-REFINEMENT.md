@@ -92,3 +92,23 @@ Applied the machine-readable crosswalk to each of the 3,594 source occurrences u
 - **0 topic-level classifications**; this is a chapter-level pass only.
 
 The inventory remains metadata-only and retains source line IDs, source chapter labels, structural flags and syllabus version. Regenerate it with `node scripts/audit-mdcat-practice-bank.mjs`. The 2025 mapping remains provisional pending the official PMDC 2027 syllabus; do not treat these chapter destinations as final for 2027.
+
+
+## Topic assignment and runtime-bank reconciliation — 2026-11-28
+
+The 50-row chapter crosswalk was applied to the tracked 3,594 source occurrences. **2,564** deterministic chapter mappings each resolve to a chapter with exactly one canonical leaf topic in `lib/mdcat-topics.ts`; these records now carry that topic label in the audit inventory. **949** remain REVIEW and **81** HOLD. This is a conservative chapter-derived assignment; it does not claim semantic subtopic classification from question wording.
+
+The source was compared with **3,721** existing `lib/topicals-bank.ts` rows:
+
+- **1,549** normalized question-stem overlaps.
+- **1,485** exact full-record matches using normalized stem + ordered A–D option text + marked correct-option letter.
+- **58** same-stem/different-record candidates that need human comparison; do not auto-merge or overwrite.
+- **19** structurally complete four-option/one-mark candidates without an exact stem match in the existing runtime bank.
+- **17** promotional/navigation strings were detected where question stems should be.
+- **9** duplicate-stem groups (18 occurrences) remain after excluding those promotional strings.
+
+Occurrence IDs and comparison methodology are in `data/question-bank/audits/mdcat-existing-bank-reconciliation.json`. Exact record matches are duplicate candidates only; they are not deletion instructions. The 19 unique candidates still require rights clearance and content QA before any public import.
+
+**Runtime integration constraint:** `TopicalsQuestion` in `lib/topicals-bank.ts` stores `chapter` but no `topic` property; `lib/topicals.ts` groups and serves public pages by chapter. Therefore this audit's topic labels are metadata only and do not yet create topic-level website pages. Do not modify the live bank or public navigation until the data-quality and rights gates are satisfied.
+
+The inventory script now emits both the metadata inventory and the separate existing-bank reconciliation report. Run `node scripts/audit-mdcat-practice-bank.mjs` to regenerate both outputs from current source, crosswalk, taxonomy and runtime-bank files.
