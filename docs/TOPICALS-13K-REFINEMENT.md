@@ -61,3 +61,22 @@ This is a taxonomy crosswalk only; it does not yet assign every source question 
 Inspected the existing repository syllabus reference `knowledge-base/notes/PMDC_2025_Syllabus_Map.md` and found the runtime taxonomy omitted several official syllabus chapters or grouped them too broadly. Extended `lib/mdcat-topics.ts` additively with the missing Biology, Chemistry and Physics destinations, preserving all existing chapter/topic strings for compatibility. Updated `data/question-bank/mdcat-chapter-crosswalk.json` for all 50 source chapter headings. A machine check confirms every non-empty crosswalk destination exists in the runtime taxonomy (zero missing destinations).
 
 This is taxonomy infrastructure, not proof that individual questions have been classified. Source headings that mix concepts, and PMDC units grouped together in the current runtime taxonomy, remain REVIEW/HOLD. No question content was edited or imported.
+
+
+## Tracked source inventory — 2026-11-28
+
+A read-only parser and metadata-only occurrence inventory were added for `knowledge-base/questions/MDCAT_Practice_Questions.md`.
+
+- 3,594 question occurrences found: Biology 1,439; Chemistry 939; Physics 1,216.
+- All 50 source chapter declarations reconcile exactly with the parsed occurrence counts.
+- Structural status: 1,566 four-option records with exactly one marked option; 7 four-option records without a marked option; 1,980 answer-only records; 41 records with only 1–3 options.
+- Every record has an Answer line, but an answer line is not proof of a correct or even directly matchable key. No academic answer verification has been performed.
+- Stable source occurrence references use the original source path and line number. The inventory stores metadata only; original stems, options, answers and explanations remain untouched in the source file.
+
+Run `node scripts/audit-mdcat-practice-bank.mjs` to regenerate `data/question-bank/audits/mdcat-practice-bank-inventory.json`.
+
+## MDCAT 2027 syllabus versioning rule
+
+PMDC 2025 remains a provisional working reference only. The repository now records PMDC 2027 as `awaiting_official_publication` in `data/question-bank/syllabus-versions.json`. Do not claim the 2025 syllabus is final for the 2027 exam. When the official 2027 syllabus is published, create a separately versioned crosswalk, compare additions/removals/renames, and re-evaluate question-level classifications without overwriting the 2025 mapping or original source labels.
+
+This audit is a structural inventory, not topic classification, answer verification, rights clearance, or import approval. The wider 13K+ local/private corpus remains unavailable through tracked main and must be audited separately when supplied.
