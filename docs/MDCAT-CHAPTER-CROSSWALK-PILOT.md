@@ -87,3 +87,14 @@ The current `lib/mdcat-topics.ts` is a product taxonomy whose own comments descr
 ## Current limitation
 
 The GitHub-tracked combined Markdown source declares 3,594 records and the pilot audit reconciles the 3,594 question markers. The separate CSV is listed in the knowledge-base index but its large-file contents were not returned by the repository file reader in this session. The 13K+ private/local corpus and its manifest are still not present on tracked `main`. This pilot therefore classifies source chapter labels, not the full 13K+ question records.
+
+
+## Revision — checked against the repository's PM&DC 2025 syllabus map (2026-11-28)
+
+The initial proposal above was a preliminary alias sketch. It is superseded wherever it conflicts with the official-unit map in `knowledge-base/notes/PMDC_2025_Syllabus_Map.md`. In particular, **Acellular Life, Enzymes, Evolution, Circulation, Immunity, Respiration, Digestion and Biotechnology are distinct Biology units**; enzymes must not be folded into Biological Molecules, and respiration questions must be checked to distinguish the human respiratory system from cellular respiration in Bioenergetics.
+
+Chemistry now has explicit destinations for Fundamental Concepts, Gases, Liquids, Solids, Reaction Kinetics, Transition Elements, Hydrocarbons, Alkyl Halides, Alcohols and Phenols, Aldehydes and Ketones, Carboxylic Acids, Macromolecules and Industrial Chemistry. Physics now has explicit destinations for Vectors and Equilibrium, Force and Motion, Rotational and Circular Motion, Alternating Current, Electronics, Dawn of Modern Physics, Atomic Spectra and Nuclear Physics. Existing broad runtime chapters are retained where needed for backwards compatibility.
+
+The runtime taxonomy was extended additively in `lib/mdcat-topics.ts`; no question records, stems, options or answer keys were edited. The machine-readable crosswalk at `data/question-bank/mdcat-chapter-crosswalk.json` now has all 50 source-heading entries, and a destination check found **zero crosswalk destinations missing from the runtime taxonomy**. Rows marked REVIEW/HOLD still require question-level review and are not automatic ingestion instructions.
+
+Important: the syllabus map itself notes source-PDF layout defects (including the Liquids unit and combined Biology row). Keep its caveats and use the official unit names, not a literal OCR/table-row interpretation.
