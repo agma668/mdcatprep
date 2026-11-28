@@ -222,3 +222,15 @@ This policy governs every public question, explanation, note, flashcard, mock, e
 - [ ] Replace the unsafe stem-only ingest path only after the read-only reports and release manifest are reviewed. Do not run ingest-topicals-v2.mjs as-is.
 
 **Current blocker:** the tracked repository records conflicting corpus totals (including 16,272 total / 13,879 private in a 2026-11-23 snapshot), while the underlying data/MCQS_FINAL corpus and its manifest are not present on tracked main. The exact 13K+ records therefore cannot yet be inspected or classified through the connected repository. Do not claim the full corpus is sorted until the actual source files are available and every occurrence is reconciled.
+
+
+### Taxonomy progress — 2026-11-28
+
+- [x] Compare the existing runtime taxonomy with the repository's PM&DC 2025 syllabus map.
+- [x] Add missing official chapter destinations without deleting or renaming existing topic keys.
+- [x] Create/update a machine-readable crosswalk for all 50 source chapter headings.
+- [x] Validate that every non-empty crosswalk destination exists in `lib/mdcat-topics.ts` (zero missing destinations).
+- [ ] Apply the crosswalk to individual question occurrences, with mixed/uncertain records held for review.
+- [ ] Add regression tests for taxonomy integrity and occurrence-to-topic coverage.
+
+**Scope note:** This completes taxonomy preparation only. It does not classify all 3,594 questions, inspect the unavailable 13K+ corpus, validate academic answers, or clear source rights.
