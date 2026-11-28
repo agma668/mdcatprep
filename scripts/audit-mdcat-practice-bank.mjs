@@ -18,30 +18,30 @@ let chapter = null;
 const records = [];
 
 for (let i = 0; i < lines.length; i++) {
-  const subjectMatch = lines[i].match(/^##\\s+(Biology|Chemistry|Physics)\\b/);
+  const subjectMatch = lines[i].match(/^##\s+(Biology|Chemistry|Physics)\b/);
   if (subjectMatch) { subject = subjectMatch[1]; chapter = null; continue; }
-  const chapterMatch = lines[i].match(/^###\\s+(.+?)\\s+\\((\\d+)\\s+Questions?\\)/);
+  const chapterMatch = lines[i].match(/^###\s+(.+?)\s+\((\d+)\s+Questions?\)/);
   if (chapterMatch) { chapter = chapterMatch[1]; continue; }
-  const questionMatch = lines[i].match(/^\\s*\\*\\*Q(\\d+)\\.\\*\\*\\s*(.*)$/);
+  const questionMatch = lines[i].match(/^\s*\*\*Q(\d+)\.\*\*\s*(.*)$/);
   if (!questionMatch) continue;
 
   let end = i + 1;
   while (end < lines.length &&
-    !/^\\s*\\*\\*Q\\d+\\.\\*\\*/.test(lines[end]) &&
-    !/^##\\s+(Biology|Chemistry|Physics)\\b/.test(lines[end]) &&
-    !/^###\\s+/.test(lines[end])) end++;
+    !/^\s*\*\*Q\d+\.\*\*/.test(lines[end]) &&
+    !/^##\s+(Biology|Chemistry|Physics)\b/.test(lines[end]) &&
+    !/^###\s+/.test(lines[end])) end++;
 
   const block = lines.slice(i, end);
-  const options = block.map(line => line.match(/^\\s*\\*\\*([A-D])\\.\\*\\*\\s*(.*)$/)).filter(Boolean);
-  const marked = block.map(line => line.match(/^\\s*\\*\\*([A-D])\\.\\*\\*.*✓/)).filter(Boolean).map(match => match[1]);
-  const answerPresent = block.some(line => /^\\s*\\*\\*Answer:\\*\\*/i.test(line));
+  const options = block.map(line => line.match(/^\s*\*\*([A-D])\.\*\*\s*(.*)$/)).filter(Boolean);
+  const marked = block.map(line => line.match(/^\s*\*\*([A-D])\.\*\*.*✓/)).filter(Boolean).map(match => match[1]);
+  const answerPresent = block.some(line => /^\s*\*\*Answer:\*\*/i.test(line));
   let structuralStatus = "incomplete_option_set";
   if (options.length === 4 && marked.length === 1) structuralStatus = "four_option_marked_candidate";
   else if (options.length === 4) structuralStatus = "four_options_marking_missing_or_ambiguous";
   else if (options.length === 0) structuralStatus = "answer_only_no_options";
 
   records.push({
-    source_occurrence_id: `MDCAT_Practice_Questions.md:L${i + 1}`,
+    source_occurrence_id: \`MDCAT_Practice_Questions.md:L\${i + 1}\`,
     source_line: i + 1,
     subject,
     source_chapter: chapter,
@@ -76,7 +76,7 @@ const report = {
   totals: {
     question_occurrences: records.length,
     by_subject: countBy(record => record.subject),
-    by_source_chapter: countBy(record => `${record.subject} :: ${record.source_chapter}`),
+    by_source_chapter: countBy(record => \`\${record.subject} :: \${record.source_chapter}\`),
     by_structural_status: countBy(record => record.structural_status),
     option_count_distribution: countBy(record => String(record.option_count)),
     records_with_answer_text: records.filter(record => record.answer_text_present).length,
@@ -86,5 +86,5 @@ const report = {
 };
 
 mkdirSync(path.dirname(outputPath), { recursive: true });
-writeFileSync(outputPath, JSON.stringify(report, null, 2) + "\\n", "utf8");
+writeFileSync(outputPath, JSON.stringify(report, null, 2) + "\n", "utf8");
 console.log(JSON.stringify(report.totals, null, 2));
