@@ -177,7 +177,7 @@ const report = {
   crosswalk_path: "data/question-bank/mdcat-chapter-crosswalk.json",
   crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
   runtime_topicals_path: "lib/topicals-bank.ts",
-  runtime_topicals_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(runtimeBankRaw)}\\0`).update(runtimeBankRaw).digest("hex"),
+  runtime_topicals_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(runtimeBankRaw)}\0`).update(runtimeBankRaw).digest("hex"),
   taxonomy_path: "lib/mdcat-topics.ts",
   taxonomy_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(taxonomyRaw)}\0`).update(taxonomyRaw).digest("hex"),
   crosswalk_status: crosswalk.status,
