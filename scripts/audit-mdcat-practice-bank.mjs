@@ -37,7 +37,7 @@ while ((chapterMatch = chapterBlock.exec(taxonomyRaw))) {
     const character = taxonomyRaw[index];
     if (quoted) {
       if (escaped) escaped = false;
-      else if (character === "\\\\") escaped = true;
+      else if (character === "\\") escaped = true;
       else if (character === "'") quoted = false;
       continue;
     }
@@ -46,7 +46,7 @@ while ((chapterMatch = chapterBlock.exec(taxonomyRaw))) {
     if (character === "]") {
       depth--;
       if (depth === 0) {
-        const topics = [...taxonomyRaw.slice(blockStart, index).matchAll(/name:\\s*'([^']+)'/g)].map(match => match[1]);
+        const topics = [...taxonomyRaw.slice(blockStart, index).matchAll(/name:\s*'([^']+)'/g)].map(match => match[1]);
         taxonomyRows.set(chapterName, topics);
         chapterBlock.lastIndex = index + 1;
         break;
