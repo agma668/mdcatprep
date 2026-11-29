@@ -63,6 +63,33 @@ Sampling 400 blank-option rows puts roughly **824** of the 3,788 within reach of
 already holds; the rest need a page image. No option, key or question was filled in, merged or
 voted on at any point.
 
+## Provenance dry run (prototype, same day)
+
+Before adding pointers to the pipeline, the mapping was prototyped end to end without writing
+anything into a bank. Every one of the 16,272 rows was offered a document + page from four sources,
+strongest first: the curated export twin, the row's own past-paper link, a page-marked text
+extraction, and finally the page-scan folders.
+
+| Outcome | Rows | Share |
+| --- | ---: | ---: |
+| document + page assigned | 15,495 | 95.2% |
+| …verified (the row's own options sit next to the matched stem) | 13,292 | 81.7% |
+| …unverified (stem matched, options not confirmed) | 2,203 | 13.5% |
+| …page scan actually on disk | 308 | 1.9% |
+| document only, no page | 715 | 4.4% |
+| nothing found | 62 | 0.4% |
+
+Curation does most of the work: the curated export carries a page for all 8,971 of its rows, 8,956
+pipeline ids match it one-for-one and all of those verify. Text search adds 7,252 more, of which
+4,336 verify against the row's own options; the other 2,201 matched a stem but not its options and
+are flagged, not counted as covered. Two independent pointers exist for 2,391 rows — a curated page
+and a past-paper link — and where they name the same document they agree on the page in **1,068 of
+1,068** cases, which is the strongest accuracy evidence in the run.
+
+The remaining gap is honest: 252 distinct source documents, 62 rows with no traceable document, and
+page scans for only five papers (BUMHS 2023, BUMHS 400, KMU 2024, UHS 2024 and the key crops), which
+is why just 308 rows can carry an image path.
+
 ## Next actions
 
 1. Give the pipeline per-row provenance — `source_page` / `source_image` — the one blocker behind
