@@ -67,13 +67,13 @@ for (const r of rows) {
 }
 
 // ── B. the row's own paper link ──────────────────────────────────────────────
-let bFilled = 0;
+
 for (const r of rows) {
   if (r.page || !r.paper || !r.paper.file) continue;
   r.file = r.paper.file;
   r.page = r.paper.page ?? null;
   r.via = 'B:paper-link';
-  bFilled += 1;
+
 }
 
 // ── C. page-marked text corpora ──────────────────────────────────────────────
@@ -142,7 +142,7 @@ const phrasesOf = (r) => {
   if (ow.length >= 5) out.push(ow.slice(0, 6).join(' '));
   return out.filter((p) => p.split(' ').length >= 5);
 };
-let cFilled = 0;
+
 for (const r of rows) {
   if (r.page) continue;
   const phrases = phrasesOf(r);
@@ -173,7 +173,7 @@ for (const r of rows) {
   r.phrase = hit.phrase.split(' ').length;
   r.verified = optHits >= 2;
   r.pageVerified = r.verified;
-  cFilled += 1;
+
 }
 
 // ── D. image folders ─────────────────────────────────────────────────────────
@@ -205,7 +205,7 @@ const familyFor = (file) => {
   if (/uhs/.test(t)) return 'uhs2024';
   return null;
 };
-let dFilled = 0;
+
 for (const r of rows) {
   if (r.image || !r.file || !r.page) continue;
   const fam = familyFor(r.file);
