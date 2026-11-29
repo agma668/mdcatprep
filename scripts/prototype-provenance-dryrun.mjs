@@ -217,7 +217,6 @@ for (const r of rows) {
     null;
   if (found) {
     r.image = found;
-    dFilled += 1;
   }
 }
 
