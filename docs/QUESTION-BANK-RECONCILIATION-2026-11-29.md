@@ -90,6 +90,29 @@ The remaining gap is honest: 252 distinct source documents, 62 rows with no trac
 page scans for only five papers (BUMHS 2023, BUMHS 400, KMU 2024, UHS 2024 and the key crops), which
 is why just 308 rows can carry an image path.
 
+## Syllabus diff against the 2025 PM&DC curriculum
+
+The curriculum PDF held in the corpus has now been read (text layer, 25 pages) and compared with the
+47 repository labels — the first time the two have been set against each other.
+
+| Subject | Syllabus units | Have a repository label | Missing from the banks |
+| --- | ---: | ---: | ---: |
+| Biology | 16 | 15 | 1 — Immunity |
+| Chemistry | 20 | 14 | 6 — Gases, Solids, Reaction Kinetics, Transition Elements, Macromolecules, Industrial Chemistry |
+| Physics | 16 | 10 | 6 — Vectors & Equilibrium, Electrostatics, Alternating Current, Electronics, Atomic Spectra, Nuclear Physics |
+| English | 3 | 0 | 3 |
+| Logical Reasoning | 6 | 0 | 6 |
+| **Total** | **61** | **39 (64%)** | **22** |
+
+Nine bank labels map to no syllabus unit: Acids/Bases and Salts, Dynamics, Ecology, Kinematics, Light
+and Optics, Measurements, plus three that are really second names (Genetics, Oscillations and Waves,
+Work And Energy). In other words the gap runs both ways — 22 syllabus units have no chapter, and
+chapters exist for topics the 2025 curriculum does not list.
+
+Two caveats are part of the result: one syllabus unit (Chemistry 4) has no name in the PDF text layer
+and is listed from its learning outcomes, and four matches are readings rather than exact names. This
+is the **2025** curriculum; PMDC 2027 is unpublished, so no claim here extends to it.
+
 ## Next actions
 
 1. Give the pipeline per-row provenance — `source_page` / `source_image` — the one blocker behind
