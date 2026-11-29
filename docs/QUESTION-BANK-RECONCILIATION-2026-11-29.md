@@ -56,8 +56,8 @@ Every headline above was re-tested against the source texts, and four things cha
 | 13 published–published duplicate pairs | confirmed; 12 are ties on every delivery criterion, 1 is settled by key and readiness |
 | 978 concatenated blocks | confirmed — 945 are an option list printed inside the stem; a re-extraction job, not a splitting job |
 | 3,390 blank-option rows | **3,788** — the flag skipped 398 rows whose first option was the blank one |
-| 24 figure rows | confirmed; 3 can be settled from text already held, 21 need an image |
-| "47 canonical chapters" | **not a syllabus** — a repository string count (52 raw labels minus 5 set labels, incl. 2 case variants and 4 aliases); PMDC 2027 is unpublished |
+| 24 figure rows | confirmed; **0** resolvable from the 268 stored page scans or any `source_image` — 12 are one page fetch away, 12 have no identified source paper |
+| "47 canonical chapters" | **not a syllabus** — a repository string count (52 raw labels minus 5 set labels, incl. 2 case variants and 4 aliases). The 2025 PM&DC curriculum PDF is held in the corpus but has not been extracted; PMDC 2027 is unpublished |
 
 Sampling 400 blank-option rows puts roughly **824** of the 3,788 within reach of text the corpus
 already holds; the rest need a page image. No option, key or question was filled in, merged or
