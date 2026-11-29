@@ -19,6 +19,8 @@ import type {
   ReviewStatePayload,
 } from '@/lib/flashcards/types'
 
+import { getCardMeta } from './flashcard-organization'
+
 // Flashcard review actions. Card CONTENT is static (shipped in code); only
 // per-student review state is persisted, into flashcard_reviews (RLS: a
 // student can only ever read/write rows with their own student_id).
@@ -284,7 +286,12 @@ export interface FlashcardDashboardPayload {
 export async function getFlashcardDashboard(): Promise<FlashcardDashboardPayload> {
   const state = await getFlashcardReviewState()
   const cardIds = allCardIds()
-  const summary = summariseReviewState(cardIds, state.byCard)
+  // Suspended and actively buried cards are not work to do, so the queue
+  // summary needs the student's organisation metadata. getCardMeta() fails soft
+  // to {} when the draft migration is unapplied, which leaves the previous
+  // behaviour (every card counted) intact rather than erroring.
+  const metaByCard = await getCardMeta()
+  const summary = summariseReviewState(cardIds, state.byCard, new Date(), metaByCard)
   const dailyNewLimit = await readDailyNewLimit()
   return {
     summary,

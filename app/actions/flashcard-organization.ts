@@ -74,9 +74,13 @@ export async function setCardSuspended(cardId: string, suspended: boolean): Prom
   return upsertMeta(cardId, { suspended })
 }
 
-/** Hide a card from study for the next `days` (default 1). */
+/** Hide a card from study for the next `days` (default 1, clamped to 1–30). */
 export async function buryCard(cardId: string, days = 1): Promise<Result> {
-  const safeDays = Math.min(30, Math.max(1, Math.floor(days)))
+  // A non-finite argument would reach new Date(NaN).toISOString() and throw, so
+  // an unusable value falls back to the documented one-day bury instead.
+  const safeDays = Number.isFinite(days)
+    ? Math.min(30, Math.max(1, Math.floor(days)))
+    : 1
   const until = new Date(Date.now() + safeDays * 86_400_000).toISOString()
   return upsertMeta(cardId, { buried_until: until })
 }
