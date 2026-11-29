@@ -27,9 +27,9 @@ outside git.
   row with a published one; **13 pair two rows that are both in a published tier**, which is the one
   duplicate class the banks cannot see. **707 near-duplicate pairs** at Jaccard ≥ 0.80 (584
   clusters, 1,241 questions) form the larger, fuzzier layer.
-- **6 answer conflicts**, all of them the *same* question filed under two subjects with different
-  keys — a duplicate decision, not a disputed fact.
-- **3,390** pipeline rows have at least one blank option, **2,216** repeat an option, **978** hold a
+- **0 answer conflicts** survive validation (a first pass reported 6; every one was a stem
+  collision, see the validation section below).
+- **3,788** pipeline rows have at least one blank option, **2,416** repeat an option, **978** hold a
   concatenated block, **620** carry scan noise, **24** point at a figure the site cannot serve.
 - **7,782** pipeline rows have no chapter at all and **7,970** sit in REVIEW; that is the same
   population the public pages already withhold.
@@ -46,14 +46,34 @@ outside git.
 | Site topical records | 3,722 | 3,721 | one of those fields is the type declaration, not a record |
 | Pipeline rows | 16,272 | 16,272 | unchanged |
 
+## Validation pass (same day)
+
+Every headline above was re-tested against the source texts, and four things changed:
+
+| Tested | Result |
+| --- | --- |
+| 6 answer conflicts | **0 real** — 5 are the same letter with different option wording, 1 is two unrelated questions sharing a generic stem; each pair traces to one source question with one printed key |
+| 13 published–published duplicate pairs | confirmed; 12 are ties on every delivery criterion, 1 is settled by key and readiness |
+| 978 concatenated blocks | confirmed — 945 are an option list printed inside the stem; a re-extraction job, not a splitting job |
+| 3,390 blank-option rows | **3,788** — the flag skipped 398 rows whose first option was the blank one |
+| 24 figure rows | confirmed; 3 can be settled from text already held, 21 need an image |
+| "47 canonical chapters" | **not a syllabus** — a repository string count (52 raw labels minus 5 set labels, incl. 2 case variants and 4 aliases); PMDC 2027 is unpublished |
+
+Sampling 400 blank-option rows puts roughly **824** of the 3,788 within reach of text the corpus
+already holds; the rest need a page image. No option, key or question was filled in, merged or
+voted on at any point.
+
 ## Next actions
 
-1. Resolve the 6 answer conflicts by reading the source page — never by voting.
-2. Mark one canonical row per exact-duplicate cluster when the banks are next rebuilt.
+1. Give the pipeline per-row provenance — `source_page` / `source_image` — the one blocker behind
+   blank options, figure rows, concatenated blocks and duplicate arbitration. No row carries it today.
+2. Mark one canonical row per exact-duplicate cluster when the banks are next rebuilt; 12 published–
+   published pairs are ties and need a delivery rule, not a content decision.
 3. Re-read the 978 concatenated blocks from their pages; do not split them by guess.
-4. Treat the 3,390 blank-option rows as unservable until the pages are re-read.
-5. Keep the 7,782 unplaced rows unplaced until a human maps them; the classifier already handles
-   the ones its evidence supports.
+4. Treat the 3,788 blank-option rows as unservable until the pages are re-read.
+5. Keep the 7,782 unplaced rows unplaced until a human maps them, and describe them as matched to a
+   repository label — never as syllabus-validated.
+6. Fetch the PM&DC curriculum document before any copy claims syllabus alignment.
 
 The reproducible audit script is `scripts/audit-corpus-reconciliation.mjs`; it writes its full
 reports into a gitignored folder beside the corpus and is safe to re-run at any time.

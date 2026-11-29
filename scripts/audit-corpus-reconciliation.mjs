@@ -44,7 +44,9 @@ const add = (collection, row, extra = {}) => {
     subject: row.subject || null,
     chapter: row.chapter || row.topic || null,
     stem: String(row.question_text || row.q || row.text || ''),
-    hasOptions: fromArray ? true : Boolean(row.option_a),
+    // Any option field counts, not option A alone: 398 FINAL rows have a blank option_a and a
+    // filled option_b, and testing on option_a let them escape the missing-option flag.
+    hasOptions: fromArray ? true : Boolean(row.option_a || row.option_b || row.option_c || row.option_d),
     opts,
     answer: idx >= 0 ? letters[idx] : null,
     answerText: idx >= 0 ? opts[idx] : '',
@@ -439,6 +441,11 @@ const summary = {
     conflictingStems: stemConflicts.length,
     conflictingStemRows: stemConflicts.reduce((a, g) => a + g.rows.length, 0),
   },
+  taxonomy: {
+    labelSetKind: 'repository-derived',
+    officialSyllabusValidation: 'not performed — no syllabus document in the repository; PMDC 2027 unpublished',
+    labels: [...CANON].sort(),
+  },
   nearDuplicates: {
     rule: 'token-set Jaccard >= 0.80 within first-four-token bucket',
     strict: nearStrict,
@@ -622,7 +629,7 @@ fs.writeFileSync(
     '',
     '## 5. Classification (provisional PMDC taxonomy)',
     '',
-    `Canonical chapter set: **${CANON.size}** labels (the site bank's chapters ∪ the library's topics ∪ the four aliases). A row keeps a mapping only when the label is in that set; a library slug is mapped by slug and marked \`slug\`; everything else stays REVIEW.`,
+    `**Repository-derived label set: ${CANON.size} labels** — the union of the site bank's chapter strings, the library's topic strings and the four alias targets, all read from this repository. This is **not** an official PM&DC syllabus: no syllabus document is stored in the repo, and the 2027 curriculum is unpublished. A row keeps a mapping only when its label is in that set; a library slug is mapped by slug and marked 'slug'; everything else stays REVIEW. "mapped" therefore means *matched a repository label*, never *validated against the syllabus*.`,
     '',
     '| collection | mapped | mapped by slug | REVIEW | REVIEW reasons |',
     '| --- | ---: | ---: | ---: | --- |',
