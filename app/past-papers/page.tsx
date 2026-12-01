@@ -8,6 +8,7 @@ import {
   KIND_DESCRIPTIONS,
   OFFICIAL_PAPER_COUNT,
   PAST_PAPER_COUNT,
+  SITTABLE_PAPERS,
   PAST_PAPER_UNDATED_COUNT,
   PAST_PAPER_YEARS,
   isOfficialKey,
@@ -83,6 +84,42 @@ export default function PastPapersPage() {
               sitting however many colour codes it was printed in, so you can see which sittings exist,
               which carry a key, and how each item relates to the paper that was actually sat.
             </p>
+          </div>
+        </section>
+
+
+        {/* Sittings a student can actually sit, not just read. The count is
+            stated plainly next to the archive count, because "we hold 39 papers"
+            and "you can sit 1" are different claims and the page should not let
+            one imply the other. */}
+        <section className="pb-16">
+          <div className="container-page">
+            <div className="rounded-[var(--radius-lg)] border border-[var(--color-primary)]/25 bg-[var(--color-primary)]/[0.07] p-6 sm:p-8">
+              <h2 className="text-xl font-extrabold tracking-tight text-white">Sit one now</h2>
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/60">
+                {SITTABLE_PAPERS.length} of the {PAST_PAPER_COUNT} sittings we hold can be sat end to
+                end today: the real questions in the printed order, on the clock, marked against the
+                key. The rest are an archive to read until their question sets are digitised, and we
+                label them that way rather than calling every listing a test.
+              </p>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {SITTABLE_PAPERS.map((paper) => (
+                  <li key={paper.paperId}>
+                    <Link
+                      href={paper.href}
+                      className="group flex h-full flex-col justify-between rounded-[var(--radius-md)] border border-white/12 bg-white/[0.05] p-4 transition-colors hover:border-[var(--color-primary)]/45 hover:bg-white/[0.08]"
+                    >
+                      <span className="font-bold text-white">{paper.label}</span>
+                      <span className="mt-1 text-xs leading-relaxed text-white/55">{paper.detail}</span>
+                      <span className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--color-primary-light)]">
+                        Start the sitting
+                        <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </section>
 

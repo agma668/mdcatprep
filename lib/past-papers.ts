@@ -303,3 +303,32 @@ export function papersByExam(): PastPaperGroup[] {
     ),
   }))
 }
+
+/**
+ * Sittings we can put a student through end to end: the full question set is
+ * digitised, the order is the printed order, and the key is the official key.
+ *
+ * Kept as a registry rather than a `sittable: true` flag on PastPaper because
+ * holding a paper is not the same as being able to sit it: we hold 39 sittings
+ * and can currently sit one. When another paper is digitised, add its route
+ * here and every surface that reads this list picks it up.
+ */
+export type SittablePaper = {
+  paperId: string
+  href: string
+  label: string
+  detail: string
+}
+
+export const SITTABLE_PAPERS: SittablePaper[] = [
+  {
+    paperId: 'uhs-2025-d',
+    href: '/past-papers/uhs-2025',
+    label: 'UHS MDCAT 2025 — Paper ID-D',
+    detail: '180 questions in the printed order · 180 minutes · marked against the official key dated 26-10-2025',
+  },
+]
+
+export function sittableFor(paperId: string): SittablePaper | undefined {
+  return SITTABLE_PAPERS.find((p) => p.paperId === paperId)
+}
