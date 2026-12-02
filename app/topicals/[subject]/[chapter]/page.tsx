@@ -8,6 +8,7 @@ import { TOPICALS_SUBJECTS, isSetChapter, topicalChapter } from "@/lib/topicals"
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PUBLIC_NOTES_SUBJECTS } from "@/lib/public-notes";
 import { TopicalDrill } from "@/components/practice/TopicalDrill";
+import { ChapterRevisionList } from "@/components/practice/ChapterRevisionList";
 
 const siteUrl = getSiteUrl();
 
@@ -120,6 +121,8 @@ export default async function TopicalChapterPage({ params }: Props) {
         <section className="pb-16">
           <div className="container-page">
             <TopicalDrill questions={questions} subjectName={s.name} chapterTitle={c.title} />
+
+            <ChapterRevisionList questions={questions} chapterTitle={c.title} />
 
             {/* Lateral links. A drill page used to carry two outbound links — its
                 parent hub and the footer — so the pages holding the deepest
