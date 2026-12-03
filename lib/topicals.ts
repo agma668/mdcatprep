@@ -44,24 +44,8 @@ export const TOPICALS_EXCLUDED_COUNT: number = ALL_ROWS.filter((q) =>
   isUnclassifiedBucket(q.chapter)
 ).length;
 
-/**
- * Public drill eligibility: a usable stem, four non-empty options, and no
- * exact repeated option after whitespace normalization. Case and scientific
- * symbols are deliberately preserved (e.g. TT, Tt and tt remain distinct).
- * This is a serving guard, not a source correction: rejected rows stay in
- * their original source bank for later source-backed repair.
- */
-export function isPubliclyEligibleQuestion(q: TopicalsQuestion): boolean {
-  const stem = q.question_text.trim();
-  const options = [q.option_a, q.option_b, q.option_c, q.option_d].map((value) =>
-    value.replace(/\s+/g, " ").trim()
-  );
-  return (
-    stem.length > 0 &&
-    options.every((option) => option.length > 0) &&
-    new Set(options).size === 4
-  );
-}
+export { isPubliclyEligibleQuestion } from "./question-eligibility";
+import { isPubliclyEligibleQuestion } from "./question-eligibility";
 
 /** Rows withheld because their MCQ structure is incomplete or ambiguous. */
 export const TOPICALS_INELIGIBLE_COUNT: number = ALL_ROWS.filter(
