@@ -5,9 +5,9 @@
 // Output: lib/founder-bank.ts, merged with the existing bank in lib/topicals.ts.
 //
 // HONESTY RULES
-//   * Rows with complete stems/options are served; a row without a printed key is practice-only
-//     and never scored. Incomplete or malformed rows remain in the parsed source file and are
-//     counted by quarantine reason; no answer is guessed.
+//   * Only a key printed in the source PDF is written. A question whose paper printed no key is
+//     left out of the site bank rather than given a guessed answer; those rows stay in the inbox
+//     file and are counted in the report.
 //   * Every row says where it came from. Nothing claims an official sitting: the "Past Paper <year>"
 //     label is the founder's own file name for the set, which is exactly how the existing bank
 //     already treats those sets.
@@ -84,7 +84,12 @@ for (const r of rows) {
   // a mixed bank rather than shown to a student as if it were a named paper.
   r.setLabel = /^(?:biolog\w*|chem\w*|physic\w*|DOC\b|WA\d{4})/i.test(label) ? 'Mixed Bank' : label;
   const placed = r.setLabel === 'Mixed Bank' ? placer.place(r) : null;
-  if (placed) placed// Incomplete records remain untouched in the parsed source JSON and are withheld from
+  if (placed) placedRows += 1;
+  r.chapter = placed ? placed.chapter : r.setLabel;
+  r.placed = Boolean(placed);
+}
+
+// Incomplete records remain untouched in the parsed source JSON and are withheld from
 // the generated public bank with explicit reason counts. Distinct source occurrences are retained.
 const occurrenceIds = createOccurrenceIds(rows);
 const entries = [];
@@ -104,7 +109,7 @@ for (let index = 0; index < rows.length; index += 1) {
   identityQuality[quality] = (identityQuality[quality] || 0) + 1;
   if (r.correct_answer) keyed += 1;
   else skippedNoKey += 1;
-  const yearNote = /^Past Paper (\d{4})$/.exec(r.chapter);
+  const yearNote = /^Past Paper (\\d{4})$/.exec(r.chapter);
   const setLabel = r.setLabel ?? r.chapter;
   const source =
     (yearNote
@@ -141,9 +146,9 @@ const header = `// FOUNDER BANK — questions from the founder's own PDFs, inges
 // data/MCQS_INBOX/parsed/questions.json; hand edits are overwritten. The seams live in lib/topicals.ts,
 // which merges this bank with lib/topicals-bank.ts.
 //
-// HONESTY: every row carries a key that was printed in its source paper — a question whose paper
-// printed no key was left out rather than guessed. \`source\` names the founder's own set; "Past
-// Paper <year>" is that set's file name, not a verified official sitting.
+// HONESTY: printed keys are retained; keyless rows are practice-only and never scored. Incomplete
+// source rows remain in the parsed input and are counted in the ingestion quarantine report.
+// \`source\` names the founder's own set; "Past Paper <year>" is its file name, not a verified sitting.
 
 import type { TopicalsQuestion } from './topicals-bank';
 
@@ -160,7 +165,9 @@ for (const { r } of entries) {
   bySet[k] = (bySet[k] || 0) + 1;
 }
 console.log('written', path.relative(ROOT, OUT));
-console.log('rows', entries.length, '| keyed', keyed.length, '| practice-only (no printed key)', skippedNoKey.length);
+console.log('rows', entries.length, '| keyed', keyed, '| practice-only (no printed key)', skippedNoKey);
+console.log('quarantined (source rows preserved):', JSON.stringify(quarantine));
+console.log('occurrence identity quality:', JSON.stringify(identityQuality));
 if (placedRows) {
   const m = placer.measure();
   console.log(
