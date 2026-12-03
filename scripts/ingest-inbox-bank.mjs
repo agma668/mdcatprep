@@ -21,6 +21,7 @@
 import fs from 'fs';
 import path from 'path';
 import { chapterPlacer } from './lib/chapter-placer.mjs';
+import { createOccurrenceIds, questionEligibilityReason } from './lib/question-occurrence.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const IN = path.join(ROOT, 'data/MCQS_INBOX/parsed/questions.json');
@@ -83,26 +84,27 @@ for (const r of rows) {
   // a mixed bank rather than shown to a student as if it were a named paper.
   r.setLabel = /^(?:biolog\w*|chem\w*|physic\w*|DOC\b|WA\d{4})/i.test(label) ? 'Mixed Bank' : label;
   const placed = r.setLabel === 'Mixed Bank' ? placer.place(r) : null;
-  if (placed) placedRows += 1;
-  r.chapter = placed ? placed.chapter : r.setLabel;
-  r.placed = Boolean(placed);
-}
-
-// Every parsed row is published: a row without a printed key is shown practice-only and is never
-// scored, so it cannot mislead. Rows with a malformed key are dropped instead.
-const publishable = rows.filter((r) => !r.correct_answer || ['A', 'B', 'C', 'D'].includes(r.correct_answer));
-const keyed = publishable.filter((r) => r.correct_answer);
-const skippedNoKey = publishable.filter((r) => !r.correct_answer);
-
-const seen = new Set();
+  if (placed) placed// Incomplete records remain untouched in the parsed source JSON and are withheld from
+// the generated public bank with explicit reason counts. Distinct source occurrences are retained.
+const occurrenceIds = createOccurrenceIds(rows);
 const entries = [];
-for (const r of publishable) {
-  const id = `found-${hash8(r.subject + '|' + r.question_text)}`;
-  if (seen.has(id)) continue;
-  seen.add(id);
+const quarantine = {};
+const identityQuality = {};
+let keyed = 0;
+let skippedNoKey = 0;
+for (let index = 0; index < rows.length; index += 1) {
+  const r = rows[index];
+  if (!r.source || r.publishable === undefined) continue;
+  const reason = questionEligibilityReason(r);
+  if (reason) {
+    quarantine[reason] = (quarantine[reason] || 0) + 1;
+    continue;
+  }
+  const { id, identityQuality: quality } = occurrenceIds[index];
+  identityQuality[quality] = (identityQuality[quality] || 0) + 1;
+  if (r.correct_answer) keyed += 1;
+  else skippedNoKey += 1;
   const yearNote = /^Past Paper (\d{4})$/.exec(r.chapter);
-  // The set label stays what the file said, even when the chapter was placed from the wording: a
-  // placement is our reading, not the paper's name for the question.
   const setLabel = r.setLabel ?? r.chapter;
   const source =
     (yearNote
@@ -114,11 +116,15 @@ for (const r of publishable) {
           : 'Founder bank — subject worksheet') + (r.placed ? PLACED_NOTE : '');
   entries.push({ id, r, source });
 }
+ank — subject worksheet') + (r.placed ? PLACED_NOTE : '');
+  entries.push({ id, r, source });
+}
 
 const body = entries
   .map(
     ({ id, r, source }) => `  {
     key: ${q(id)},
+    source_occurrence_id: ${q(id)},
     subject: ${q(r.subject)},
     chapter: ${q(r.chapter)},
     question_text: ${q(r.question_text)},
