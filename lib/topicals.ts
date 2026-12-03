@@ -44,7 +44,17 @@ export const TOPICALS_EXCLUDED_COUNT: number = ALL_ROWS.filter((q) =>
   isUnclassifiedBucket(q.chapter)
 ).length;
 
-const BANK: TopicalsQuestion[] = ALL_ROWS.filter((q) => !isUnclassifiedBucket(q.chapter));
+export { isPubliclyEligibleQuestion } from "./question-eligibility";
+import { isPubliclyEligibleQuestion } from "./question-eligibility";
+
+/** Rows withheld because their MCQ structure is incomplete or ambiguous. */
+export const TOPICALS_INELIGIBLE_COUNT: number = ALL_ROWS.filter(
+  (q) => !isPubliclyEligibleQuestion(q)
+).length;
+
+const BANK: TopicalsQuestion[] = ALL_ROWS.filter(
+  (q) => !isUnclassifiedBucket(q.chapter) && isPubliclyEligibleQuestion(q)
+);
 
 export type { TopicalsQuestion };
 
