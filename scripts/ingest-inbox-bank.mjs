@@ -21,6 +21,7 @@
 import fs from 'fs';
 import path from 'path';
 import { chapterPlacer } from './lib/chapter-placer.mjs';
+import { createOccurrenceIds, questionEligibilityReason } from './lib/question-occurrence.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const IN = path.join(ROOT, 'data/MCQS_INBOX/parsed/questions.json');
@@ -39,15 +40,6 @@ if (fs.existsSync(IN_E)) {
   for (const r of JSON.parse(fs.readFileSync(IN_E, 'utf8'))) if (r.publishable) rows.push(r);
 }
 
-// Stable id: the same stem always gets the same key, so re-running does not churn the diff.
-function hash8(s) {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 0x01000193) >>> 0;
-  }
-  return h.toString(16).padStart(8, '0');
-}
 const q = (s) => `'${String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 // Set labels come from file names, so they are tidied: duplicate segments collapsed, stray codes
@@ -77,7 +69,8 @@ const placer = chapterPlacer();
 const PLACED_NOTE = ' · chapter placed from the question text';
 let placedRows = 0;
 for (const r of rows) {
-  if (!r.source || r.publishable === undefined) continue;
+  if (r.publishable !== true) { skippedNotPublishable += 1; continue; }
+  if (!r.source) { skippedMissingSource += 1; continue; }
   const label = tidyLabel(r.chapter);
   // A file name that says nothing about the set ("Biologgy", "DOC · 20260917 · WA0021") is filed as
   // a mixed bank rather than shown to a student as if it were a named paper.
@@ -88,21 +81,29 @@ for (const r of rows) {
   r.placed = Boolean(placed);
 }
 
-// Every parsed row is published: a row without a printed key is shown practice-only and is never
-// scored, so it cannot mislead. Rows with a malformed key are dropped instead.
-const publishable = rows.filter((r) => !r.correct_answer || ['A', 'B', 'C', 'D'].includes(r.correct_answer));
-const keyed = publishable.filter((r) => r.correct_answer);
-const skippedNoKey = publishable.filter((r) => !r.correct_answer);
-
-const seen = new Set();
+// Incomplete records remain untouched in the parsed source JSON and are withheld from
+// the generated public bank with explicit reason counts. Distinct source occurrences are retained.
+const occurrenceIds = createOccurrenceIds(rows);
 const entries = [];
-for (const r of publishable) {
-  const id = `found-${hash8(r.subject + '|' + r.question_text)}`;
-  if (seen.has(id)) continue;
-  seen.add(id);
+const quarantine = {};
+const identityQuality = {};
+let keyed = 0;
+let skippedNoKey = 0;
+let skippedNotPublishable = 0;
+let skippedMissingSource = 0;
+for (let index = 0; index < rows.length; index += 1) {
+  const r = rows[index];
+  if (!r.source || r.publishable === undefined) continue;
+  const reason = questionEligibilityReason(r);
+  if (reason) {
+    quarantine[reason] = (quarantine[reason] || 0) + 1;
+    continue;
+  }
+  const { id, identityQuality: quality } = occurrenceIds[index];
+  identityQuality[quality] = (identityQuality[quality] || 0) + 1;
+  if (r.correct_answer) keyed += 1;
+  else skippedNoKey += 1;
   const yearNote = /^Past Paper (\d{4})$/.exec(r.chapter);
-  // The set label stays what the file said, even when the chapter was placed from the wording: a
-  // placement is our reading, not the paper's name for the question.
   const setLabel = r.setLabel ?? r.chapter;
   const source =
     (yearNote
@@ -119,6 +120,7 @@ const body = entries
   .map(
     ({ id, r, source }) => `  {
     key: ${q(id)},
+    source_occurrence_id: ${q(id)},
     subject: ${q(r.subject)},
     chapter: ${q(r.chapter)},
     question_text: ${q(r.question_text)},
@@ -138,9 +140,9 @@ const header = `// FOUNDER BANK — questions from the founder's own PDFs, inges
 // data/MCQS_INBOX/parsed/questions.json; hand edits are overwritten. The seams live in lib/topicals.ts,
 // which merges this bank with lib/topicals-bank.ts.
 //
-// HONESTY: every row carries a key that was printed in its source paper — a question whose paper
-// printed no key was left out rather than guessed. \`source\` names the founder's own set; "Past
-// Paper <year>" is that set's file name, not a verified official sitting.
+// HONESTY: printed keys are retained; keyless rows are practice-only and never scored. Incomplete
+// source rows remain in the parsed input and are counted in the ingestion quarantine report.
+// \`source\` names the founder's own set; "Past Paper <year>" is its file name, not a verified sitting.
 
 import type { TopicalsQuestion } from './topicals-bank';
 
@@ -157,7 +159,10 @@ for (const { r } of entries) {
   bySet[k] = (bySet[k] || 0) + 1;
 }
 console.log('written', path.relative(ROOT, OUT));
-console.log('rows', entries.length, '| keyed', keyed.length, '| practice-only (no printed key)', skippedNoKey.length);
+console.log('rows', entries.length, '| keyed', keyed, '| practice-only (no printed key)', skippedNoKey);
+console.log('not marked publishable (source rows preserved):', skippedNotPublishable, '| missing source metadata:', skippedMissingSource);
+console.log('quarantined (source rows preserved):', JSON.stringify(quarantine));
+console.log('occurrence identity quality:', JSON.stringify(identityQuality));
 if (placedRows) {
   const m = placer.measure();
   console.log(

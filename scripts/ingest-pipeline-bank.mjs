@@ -20,6 +20,7 @@
 import fs from 'fs';
 import path from 'path';
 import { chapterPlacer } from './lib/chapter-placer.mjs';
+import { createOccurrenceIds, questionEligibilityReason } from './lib/question-occurrence.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const IN = path.join(ROOT, 'data/MCQS_FINAL/by_status/ready.json');
@@ -33,21 +34,7 @@ if (!fs.existsSync(IN)) {
 
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const q = (s) => `'${String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
-function hash8(s) {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 0x01000193) >>> 0;
-  }
-  return h.toString(16).padStart(8, '0');
-}
 
-// Already published: never add the same question twice.
-const onSite = new Set();
-for (const f of ['lib/topicals-bank.ts', 'lib/founder-bank.ts']) {
-  const src = fs.readFileSync(path.join(ROOT, f), 'utf8');
-  for (const m of src.matchAll(/question_text:\s*'((?:[^'\\]|\\.)*)'/g)) onSite.add(norm(m[1].replace(/\\'/g, "'")));
-}
 
 // A brand still visible in a question would defeat the de-branding, so such a row is dropped: editing
 // a stem to hide a name is rewriting someone's question, and we do not do that. The bare `academy` /
@@ -80,14 +67,13 @@ function reject(r) {
   const opts = [r.option_a, r.option_b, r.option_c, r.option_d].map((o) => String(o || '').trim());
   if (stem.length <= 14) return 'stem-too-short';
   if (opts.some((o) => !o)) return 'missing-option';
-  if (new Set(opts.map(norm)).size !== 4) return 'duplicate-options';
   if (opts.some((o) => /^[A-D][).:\-]\s+/i.test(o))) return 'option-has-marker';
   // A long unbroken letter run is a dropped-space extraction, not a real word.
   if (/[a-z]{28,}/i.test(stem.replace(/\s+/g, ' '))) return 'glued-words';
   if (WATERMARK.test(stem) || opts.some((o) => WATERMARK.test(o))) return 'watermark-or-url';
   if (BRAND.test([stem, ...opts].join(' '))) return 'brand-name';
   if (JUNK.test([stem, ...opts].join(' '))) return 'scan-furniture';
-  if (r.duplicate_of) return 'duplicate';
+  // `duplicate_of` is review metadata, not permission to discard a source occurrence.
   // A stem that points at a figure the site does not serve is unanswerable as text, so it stays out
   // until images are supported. The `figure` tier is not read here at all; this catches the phrasings
   // that survive in the other tiers ("illustrated in the diagram below").
@@ -152,7 +138,7 @@ const PLACED_NOTE = ' · chapter placed from the question text';
 const rows = [];
 let placedRows = 0;
 const skipped = {
-  subject: 0, duplicate: 0, badKey: 0, gate: 0, practiceGate: 0, practice: 0,
+  subject: 0, badKey: 0, gate: 0, practiceGate: 0,
 };
 const gateReasons = {};
 
@@ -160,6 +146,12 @@ function admit(r, { idPrefix, source, keyed }) {
   if (!subjects.has(r.subject)) { skipped.subject += 1; return; }
   if (keyed && !['A', 'B', 'C', 'D'].includes(r.correct_answer)) { skipped.badKey += 1; return; }
   if (!keyed && ['A', 'B', 'C', 'D'].includes(r.correct_answer)) { skipped.badKey += 1; return; }
+  const structuralReason = questionEligibilityReason(r);
+  if (structuralReason) {
+    gateReasons[structuralReason] = (gateReasons[structuralReason] || 0) + 1;
+    if (keyed) skipped.gate += 1; else skipped.practiceGate += 1;
+    return;
+  }
   if (r.visibility !== 'public') {
     const why = reject(r);
     if (why) {
@@ -167,22 +159,7 @@ function admit(r, { idPrefix, source, keyed }) {
       if (keyed) skipped.gate += 1; else skipped.practiceGate += 1;
       return;
     }
-  } else if (keyed) {
-    if (!r.option_a || !r.option_b || !r.option_c || !r.option_d) { skipped.badKey += 1; return; }
-  } else if (
-    !(
-      r.option_a && r.option_b && r.option_c && r.option_d &&
-      String(r.question_text || '').length > 14 &&
-      new Set([r.option_a, r.option_b, r.option_c, r.option_d].map((x) => norm(x))).size === 4
-    )
-  ) {
-    skipped.practiceGate += 1;
-    return;
   }
-
-  const k = norm(r.question_text);
-  if (onSite.has(k) || seen.has(k)) { skipped.duplicate += 1; if (!keyed) skipped.practice += 1; return; }
-  seen.add(k);
 
   const label = chapterOf(r);
   // A row moved out of a hidden bucket lands on a public chapter page, so it has to clear the same
@@ -190,8 +167,11 @@ function admit(r, { idPrefix, source, keyed }) {
   const placed = label === 'Mixed Bank' && !reject(r) ? placer.place(r) : null;
   if (placed) placedRows += 1;
 
+  const occurrenceId = occurrenceIdByRow.get(r);
+  if (!occurrenceId) throw new Error('missing source occurrence identity for admitted row');
   rows.push({
-    id: `${idPrefix}-${hash8(r.subject + '|' + r.question_text)}`,
+    id: `${idPrefix}-${occurrenceId.replace(/^found-/, '')}`,
+    source_occurrence_id: occurrenceId,
     subject: r.subject,
     chapter: placed ? placed.chapter : label,
     question_text: r.question_text,
@@ -204,9 +184,20 @@ function admit(r, { idPrefix, source, keyed }) {
   });
 }
 
-const seen = new Set();
 
-// Public, import-ready rows: exactly as before, so their ids and labels do not churn.
+// Register every source occurrence before admission. IDs are identity, never a deduplication key.
+const occurrenceIdByRow = new WeakMap();
+function registerOccurrences(sourceRows, origin) {
+  const enriched = sourceRows.map((row) => ({ ...row, source: row.source || origin }));
+  const ids = createOccurrenceIds(enriched);
+  sourceRows.forEach((row, index) => occurrenceIdByRow.set(row, ids[index].id));
+}
+registerOccurrences(publicReady, 'pipeline:public-ready');
+registerOccurrences(privateReady, 'pipeline:private-ready');
+registerOccurrences(publicNeedKey, 'pipeline:public-needs-key');
+registerOccurrences(privateNeedKey, 'pipeline:private-needs-key');
+
+// Public, import-ready rows: preserve each source occurrence.
 for (const r of publicReady) {
   admit(r, {
     keyed: true,
@@ -230,11 +221,13 @@ for (const r of privateReady) {
 const OFFICIAL = path.join(ROOT, 'data/MCQS_INBOX/parsed/hec_official.json');
 let officialAdmitted = 0;
 if (fs.existsSync(OFFICIAL)) {
-  for (const r of JSON.parse(fs.readFileSync(OFFICIAL, 'utf8'))) {
+  const officialRows = JSON.parse(fs.readFileSync(OFFICIAL, 'utf8')).map((r) => ({ ...r, visibility: 'public' }));
+  registerOccurrences(officialRows, 'pipeline:official-source');
+  for (const r of officialRows) {
     if (!r.question_text || !['A', 'B', 'C', 'D'].includes(r.correct_answer)) continue;
     const before = rows.length;
     admit(
-      { ...r, visibility: 'public' },
+      r,
       {
         keyed: true,
         idPrefix: r.answer_status === 'official_key' ? 'usat' : 'wick',
@@ -269,12 +262,14 @@ for (const r of privateNeedKey) {
 // private-use ruling they are admitted when they pass the same gate, de-branded like the rest.
 const EXTRA = path.join(ROOT, 'data/MCQS_INBOX/parsed/questions_e.json');
 if (fs.existsSync(EXTRA)) {
-  for (const r of JSON.parse(fs.readFileSync(EXTRA, 'utf8'))) {
+  const extraRows = JSON.parse(fs.readFileSync(EXTRA, 'utf8')).map((r) => ({ ...r, visibility: 'private' }));
+  registerOccurrences(extraRows, 'pipeline:founder-extra');
+  for (const r of extraRows) {
     if (!r.question_text) continue;
     const keyed = ['A', 'B', 'C', 'D'].includes(r.correct_answer);
     // These rows carry no `visibility`, so they must be treated as private: the gate runs on all of
     // them, and their id prefix says where they came from.
-    const asPrivate = { ...r, visibility: 'private' };
+    const asPrivate = r;
     admit(asPrivate, {
       keyed,
       idPrefix: keyed ? 'ext' : 'extprac',
@@ -331,6 +326,7 @@ if (process.argv.includes('--report')) {
 const CHUNK_SIZE = 500;
 const rowText = (r) => `  {
     key: ${q(r.id)},
+    source_occurrence_id: ${q(r.source_occurrence_id)},
     subject: ${q(r.subject)},
     chapter: ${q(r.chapter)},
     question_text: ${q(r.question_text)},
@@ -357,8 +353,8 @@ fs.writeFileSync(
 // data/MCQS_FINAL/by_status/ready.json and needs_key.json; hand edits are overwritten. Merged into the
 // pages by lib/topicals.ts.
 //
-// HONESTY: only rows with a stem, four distinct options and (where keyed) a key printed in the source
-// are here. A question whose paper printed no key is served practice-only and scores nothing. Rows
+// HONESTY: only structurally eligible rows with a valid printed key or no key are here. Each
+// source occurrence keeps its own identity; matching stems are not silently deduplicated. A question whose paper printed no key is served practice-only and scores nothing. Rows
 // that still name an academy or coaching brand are excluded rather than reworded, and every private
 // row carries the generic source label so no brand name reaches a page. A row from a mixed
 // compilation that printed no chapter keeps the bucket unless its own wording supports one chapter
