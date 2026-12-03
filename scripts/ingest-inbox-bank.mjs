@@ -40,15 +40,6 @@ if (fs.existsSync(IN_E)) {
   for (const r of JSON.parse(fs.readFileSync(IN_E, 'utf8'))) if (r.publishable) rows.push(r);
 }
 
-// Stable id: the same stem always gets the same key, so re-running does not churn the diff.
-function hash8(s) {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 0x01000193) >>> 0;
-  }
-  return h.toString(16).padStart(8, '0');
-}
 const q = (s) => `'${String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 // Set labels come from file names, so they are tidied: duplicate segments collapsed, stray codes
