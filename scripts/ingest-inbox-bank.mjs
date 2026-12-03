@@ -69,7 +69,8 @@ const placer = chapterPlacer();
 const PLACED_NOTE = ' · chapter placed from the question text';
 let placedRows = 0;
 for (const r of rows) {
-  if (!r.source || r.publishable === undefined) continue;
+  if (r.publishable !== true) { skippedNotPublishable += 1; continue; }
+  if (!r.source) { skippedMissingSource += 1; continue; }
   const label = tidyLabel(r.chapter);
   // A file name that says nothing about the set ("Biologgy", "DOC · 20260917 · WA0021") is filed as
   // a mixed bank rather than shown to a student as if it were a named paper.
@@ -88,6 +89,8 @@ const quarantine = {};
 const identityQuality = {};
 let keyed = 0;
 let skippedNoKey = 0;
+let skippedNotPublishable = 0;
+let skippedMissingSource = 0;
 for (let index = 0; index < rows.length; index += 1) {
   const r = rows[index];
   if (!r.source || r.publishable === undefined) continue;
@@ -157,6 +160,7 @@ for (const { r } of entries) {
 }
 console.log('written', path.relative(ROOT, OUT));
 console.log('rows', entries.length, '| keyed', keyed, '| practice-only (no printed key)', skippedNoKey);
+console.log('not marked publishable (source rows preserved):', skippedNotPublishable, '| missing source metadata:', skippedMissingSource);
 console.log('quarantined (source rows preserved):', JSON.stringify(quarantine));
 console.log('occurrence identity quality:', JSON.stringify(identityQuality));
 if (placedRows) {
