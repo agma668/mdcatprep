@@ -1,4 +1,5 @@
 import { ExamHubSelector } from '@/components/exams/ExamHubSelector';
+import PacePlanner from '@/components/exams/PacePlanner';
 import { PORTAL_BANK_COUNTS } from '@/lib/stats';
 import Link from 'next/link';
 
@@ -54,6 +55,13 @@ export default function ExamsHubPage() {
               'pma-long-course': PORTAL_BANK_COUNTS.pma,
             }}
           />
+        </section>
+
+        {/* Practice and past papers existed, but nothing told a student how fast
+            the paper moves. PrepMDCAT publishes a fixed time budget per paper;
+            this is the honest version that takes the paper's own numbers. */}
+        <section className="pb-14">
+          <PacePlanner />
         </section>
       </div>
 
