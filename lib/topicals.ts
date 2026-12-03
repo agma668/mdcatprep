@@ -54,7 +54,7 @@ export const TOPICALS_EXCLUDED_COUNT: number = ALL_ROWS.filter((q) =>
 export function isPubliclyEligibleQuestion(q: TopicalsQuestion): boolean {
   const stem = q.question_text.trim();
   const options = [q.option_a, q.option_b, q.option_c, q.option_d].map((value) =>
-    value.replace(/\\s+/g, " ").trim()
+    value.replace(/\s+/g, " ").trim()
   );
   return (
     stem.length > 0 &&
