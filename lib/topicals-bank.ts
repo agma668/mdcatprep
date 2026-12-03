@@ -13,6 +13,8 @@
 
 export type TopicalsQuestion = {
   key: string;
+  /** Stable source-occurrence identity; distinct from a content fingerprint. */
+  source_occurrence_id?: string;
   subject: string;
   chapter: string;
   question_text: string;
