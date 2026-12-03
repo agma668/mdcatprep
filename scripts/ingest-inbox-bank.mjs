@@ -5,9 +5,9 @@
 // Output: lib/founder-bank.ts, merged with the existing bank in lib/topicals.ts.
 //
 // HONESTY RULES
-//   * Only a key printed in the source PDF is written. A question whose paper printed no key is
-//     left out of the site bank rather than given a guessed answer; those rows stay in the inbox
-//     file and are counted in the report.
+//   * Rows with complete stems/options are served; a row without a printed key is practice-only
+//     and never scored. Incomplete or malformed rows remain in the parsed source file and are
+//     counted by quarantine reason; no answer is guessed.
 //   * Every row says where it came from. Nothing claims an official sitting: the "Past Paper <year>"
 //     label is the founder's own file name for the set, which is exactly how the existing bank
 //     already treats those sets.
@@ -114,9 +114,6 @@ for (let index = 0; index < rows.length; index += 1) {
         : /mdcat|hec|nums|past|paper|test|mock|bumhs|usat|entry/i.test(setLabel)
           ? `Founder bank — ${setLabel}`
           : 'Founder bank — subject worksheet') + (r.placed ? PLACED_NOTE : '');
-  entries.push({ id, r, source });
-}
-ank — subject worksheet') + (r.placed ? PLACED_NOTE : '');
   entries.push({ id, r, source });
 }
 
