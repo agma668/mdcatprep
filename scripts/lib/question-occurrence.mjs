@@ -27,6 +27,7 @@ function first(row, keys) {
 /** Identify source occurrences, never deduplicate by question wording. */
 export function createOccurrenceIds(rows) {
   const fallbackOccurrences = new Map();
+  const locatorOccurrences = new Map();
   return rows.map((row) => {
     const explicit = first(row, ["source_occurrence_id", "occurrence_id"]);
     const document = first(row, [
@@ -59,6 +60,9 @@ export function createOccurrenceIds(rows) {
       identity = group + "|occurrence:" + ordinal;
       identityQuality = "content-fallback";
     }
-    return { id: "found-" + digest(identity), identityQuality };
+    const occurrence = (locatorOccurrences.get(identity) ?? 0) + 1;
+    locatorOccurrences.set(identity, occurrence);
+    const uniqueIdentity = occurrence === 1 ? identity : identity + "|repeated-locator-occurrence:" + occurrence;
+    return { id: "found-" + digest(uniqueIdentity), identityQuality };
   });
 }
