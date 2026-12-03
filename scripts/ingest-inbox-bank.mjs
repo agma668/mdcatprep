@@ -100,7 +100,7 @@ for (let index = 0; index < rows.length; index += 1) {
   identityQuality[quality] = (identityQuality[quality] || 0) + 1;
   if (r.correct_answer) keyed += 1;
   else skippedNoKey += 1;
-  const yearNote = /^Past Paper (\\d{4})$/.exec(r.chapter);
+  const yearNote = /^Past Paper (\d{4})$/.exec(r.chapter);
   const setLabel = r.setLabel ?? r.chapter;
   const source =
     (yearNote
