@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "batch_id": "PHYS-UNFILED-2026-12-04-B004",
+  "classification_layer": "additive candidate metadata; not final taxonomy approval or production import",
+  "source": {
+    "path": "content/mdcat/mcqs/physics/_unfiled/questions.json",
+    "git_blob_sha": "2914fe8de6ea15b565818c865b88379a30816616",
+    "record_count": 934,
+    "selected_range": {
+      "start_index": 900,
+      "end_index_exclusive": 934
+    }
+  },
+  "taxonomy": {
+    "path": "data/question-bank/mdcat-chapter-crosswalk.json",
+    "git_blob_sha": "22f6b6b916d87623ed2aa062e9acecbfb507ea17",
+    "status": "proposed_review_required",
+    "runtime_taxonomy_path": "lib/mdcat-topics.ts",
+    "runtime_taxonomy_git_blob_sha": "f14251e73b07a98bed7d0ef7931e53e529b8088a"
+  },
+  "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+  "created_at": "2026-12-04",
+  "method": "Conservative occurrence-level candidate mapping from preserved question_text against current runtime taxonomy. Non-Physics, mixed-signal and unsupported records are HOLD. No answers, options or missing text inferred.",
+  "counts": {
+    "total": 34,
+    "status": {
+      "REVIEW": 26,
+      "HOLD": 8
+    },
+    "candidate_chapters": {
+      "Electricity and Magnetism": 5,
+      "Work and Energy": 2,
+      "Heat and Thermodynamics": 3,
+      "Kinematics": 3,
+      "Rotational and Circular Motion": 6,
+      "Fluid Dynamics": 1,
+      "Alternating Current": 1,
+      "Force and Motion": 3,
+      "Dawn of Modern Physics": 1,
+      "Light and Optics": 1
+    }
+  },
+  "validation": {
+    "selected": 34,
+    "unique_occurrence_ids": 34,
+    "unique_source_keys": 34,
+    "record_fingerprints_present": true,
+    "fingerprint_algorithm": "FNV-1a 64-bit over UTF-8 JSON.stringify(source record) in source key order",
+    "source_git_blob_sha": "2914fe8de6ea15b565818c865b88379a30816616",
+    "source_content_retrieved": true,
+    "original_text_options_answers_explanations_unchanged": true,
+    "original_occurrences_preserved": true,
+    "previous_batch_overlap": 0,
+    "previous_batch_ranges": [
+      {
+        "start_index": 0,
+        "end_index_exclusive": 300
+      },
+      {
+        "start_index": 300,
+        "end_index_exclusive": 600
+      },
+      {
+        "start_index": 600,
+        "end_index_exclusive": 900
+      }
+    ]
+  },
+  "records": [
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0900]#found-f19cdf40",
+      "source_array_index": 900,
+      "source_record_key": "found-f19cdf40",
+      "source_record_fingerprint_fnv1a64": "2ffa7affde602156",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "In the mathematical relationship φ = hν, the symbol φ represents: A. Magnetic flux"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "Stem/options combine the photoelectric work-function symbol with unrelated magnetic-flux text; intended concept cannot be isolated safely.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0901]#found-f1ed3a0b",
+      "source_array_index": 901,
+      "source_record_key": "found-f1ed3a0b",
+      "source_record_fingerprint_fnv1a64": "37380b2e3f9e90db",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Electricity and Magnetism",
+      "topic_candidate": "Electricity and Magnetism",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A wire of uniform area of cross-section A, length L, and resistance R is cut into two parts. The resistivity of each part"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "Resistivity is an electrical material property; the question stem is incomplete and needs source review.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0902]#found-f2312b07",
+      "source_array_index": 902,
+      "source_record_key": "found-f2312b07",
+      "source_record_fingerprint_fnv1a64": "ba3cc539ff554716",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Electricity and Magnetism",
+      "topic_candidate": "Magnetism",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "When a charged particle enters the magnetic field parallel to it, it will A. deflect towards north Rotational Motion of Rigid Body (Rotating Disc)"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem directly concerns magnetic force on a charged particle moving parallel to a magnetic field.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0903]#found-f25dfe36",
+      "source_array_index": 903,
+      "source_record_key": "found-f25dfe36",
+      "source_record_fingerprint_fnv1a64": "3c5946b81f02ff1d",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Nail polish remover mainly consists of: Click here to join our channelClick here to join our channel"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem asks about nail-polish-remover composition and is Chemistry, not Physics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0904]#found-f26c6391",
+      "source_array_index": 904,
+      "source_record_key": "found-f26c6391",
+      "source_record_fingerprint_fnv1a64": "ac4baefbdb50d646",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Work and Energy",
+      "topic_candidate": "Work and Energy",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Work done in raising a box depends on: person raising the box"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks what determines work in raising a box; option text is truncated and needs review.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0905]#found-f3144057",
+      "source_array_index": 905,
+      "source_record_key": "found-f3144057",
+      "source_record_fingerprint_fnv1a64": "98b4c57dec1c4f94",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Electricity and Magnetism",
+      "topic_candidate": "Electricity and Magnetism",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Two charges are placed at a certain distance. If the magnitude of each charge is doubled, the force will become"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem concerns Coulomb force between electric charges; the combined runtime chapter is the available canonical destination.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0906]#found-f3f85f2e",
+      "source_array_index": 906,
+      "source_record_key": "found-f3f85f2e",
+      "source_record_fingerprint_fnv1a64": "40d0762a62075e50",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Heat and Thermodynamics",
+      "topic_candidate": "Heat and Thermodynamics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "The sum of all forms of molecular energies in a thermodynamic system is known as"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks for the sum of molecular energies in a thermodynamic system (internal energy).",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0907]#found-f45518ec",
+      "source_array_index": 907,
+      "source_record_key": "found-f45518ec",
+      "source_record_fingerprint_fnv1a64": "871b744fe93f6d2c",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Kinematics",
+      "topic_candidate": "Kinematics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A person moves 600 m north and then 300 m south. The displacement-to-distance ratio is"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem compares displacement with distance, a linear-motion quantity.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0908]#found-f455fdb6",
+      "source_array_index": 908,
+      "source_record_key": "found-f455fdb6",
+      "source_record_fingerprint_fnv1a64": "ec5173fe65b442ea",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Rotational and Circular Motion",
+      "topic_candidate": "Rotational and Circular Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "The true statement about angular displacement is: is treated as a vector for small rotations"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem explicitly asks about angular displacement.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0909]#found-f468d38e",
+      "source_array_index": 909,
+      "source_record_key": "found-f468d38e",
+      "source_record_fingerprint_fnv1a64": "c7ac244d516f4a3f",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Rotational and Circular Motion",
+      "topic_candidate": "Rotational and Circular Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A car is moving in a circular path at a constant speed. What provides the necessary centripetal force to keep the car moving in this path? A. The car’s inertia resisting any change in direction"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks what supplies centripetal force in a car following a circular path.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0910]#found-f48f31b3",
+      "source_array_index": 910,
+      "source_record_key": "found-f48f31b3",
+      "source_record_fingerprint_fnv1a64": "56f3e38132acfec9",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Whichof the following half-cell reactions showsoxidation"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem asks about oxidation half-cell reactions and is Chemistry, not Physics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0911]#found-f578abbd",
+      "source_array_index": 911,
+      "source_record_key": "found-f578abbd",
+      "source_record_fingerprint_fnv1a64": "f55740b8a31b02e8",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Which of the following is involved in the phagocytosis of bacteria? Click here to join our channelClick here to join our channel Click here to join our channelClick here to join our channel Click here to join our channelClick here to join o"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem concerns phagocytosis of bacteria and is Biology, not Physics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0912]#found-f77a9355",
+      "source_array_index": 912,
+      "source_record_key": "found-f77a9355",
+      "source_record_fingerprint_fnv1a64": "c7b222bbf50fd5d5",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Electricity and Magnetism",
+      "topic_candidate": "Magnetism",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "An electron moves parallel to a uniform magnetic field. What is the magnitude of the force experienced by the electron?"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks for magnetic force on an electron moving parallel to a uniform magnetic field.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0913]#found-f78cc314",
+      "source_array_index": 913,
+      "source_record_key": "found-f78cc314",
+      "source_record_fingerprint_fnv1a64": "b51cc813d5d83d3e",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Rotational and Circular Motion",
+      "topic_candidate": "Rotational and Circular Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "According to the right-hand rule, the direction of angular displacement is along the: A. Curl of fingers"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem explicitly asks for the direction of angular displacement.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0914]#found-f79f894c",
+      "source_array_index": 914,
+      "source_record_key": "found-f79f894c",
+      "source_record_fingerprint_fnv1a64": "b8b91f393c422a9d",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Kinematics",
+      "topic_candidate": "Kinematics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A stone is dropped from a cliff. The graph (position or velocity versus time) which best represents the motion when it falls is: A. A curved graph with increasing slope (Position vs. Time)"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks for a position/velocity-time graph for a falling stone.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0915]#found-f7fb4eae",
+      "source_array_index": 915,
+      "source_record_key": "found-f7fb4eae",
+      "source_record_fingerprint_fnv1a64": "36f2744f27df393d",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Rotational and Circular Motion",
+      "topic_candidate": "Rotational and Circular Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A body of mass m moving in a circle of radius r is executing uniform circular motion. If the mass of the body is doubled, then the centripetal force acting upon the body is: A. Reduced to half"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks how centripetal force changes with mass in uniform circular motion.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0916]#found-f96a431e",
+      "source_array_index": 916,
+      "source_record_key": "found-f96a431e",
+      "source_record_fingerprint_fnv1a64": "62001e8e07913534",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Rotational and Circular Motion",
+      "topic_candidate": "Rotational and Circular Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "The velocity of a car travelling on a straight road is 36 km/h at an instant of time. Now travelling with a uniform acceleration for 10 s, the velocity becomes exactly double. If the wheel radius of the car is 25 cm, then which of the follo"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem combines uniform acceleration with wheel revolutions; the rotational-motion outcome is clearest, but the mixed calculation needs review.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0917]#found-f9d47209",
+      "source_array_index": 917,
+      "source_record_key": "found-f9d47209",
+      "source_record_fingerprint_fnv1a64": "b9d20384ecb361bf",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Work and Energy",
+      "topic_candidate": "Work and Energy",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "In the British Engineering system, the unit of power is horsepower. Numerically, 1000 hp is equal to"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks for the unit conversion of power, a named Work and Energy topic.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0918]#found-fa21cfa6",
+      "source_array_index": 918,
+      "source_record_key": "found-fa21cfa6",
+      "source_record_fingerprint_fnv1a64": "0d563071327c90a3",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Which of the following statements is incorrect? Click here to join our channelClick here to join our channel"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem/options combine fluid properties with unrelated phase-change concepts and do not support one defensible Physics topic.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0919]#found-fa774a3c",
+      "source_array_index": 919,
+      "source_record_key": "found-fa774a3c",
+      "source_record_fingerprint_fnv1a64": "c88b5e37f11c10cf",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Allele of holandric gene is located at ? Autosome"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem concerns a holandric gene and is Biology, not Physics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0920]#found-fa964c21",
+      "source_array_index": 920,
+      "source_record_key": "found-fa964c21",
+      "source_record_fingerprint_fnv1a64": "f3b44e2073aebe4f",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Fluid Dynamics",
+      "topic_candidate": "Fluid Dynamics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "An incompressible fluid flows through a pipe that becomes narrower in one section. The fluid speed increases in that region to maintain: energy"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem describes flow through a narrowing pipe and conservation of mass flow rate (continuity).",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0921]#found-faa97d6f",
+      "source_array_index": 921,
+      "source_record_key": "found-faa97d6f",
+      "source_record_fingerprint_fnv1a64": "21f1f1e7f338d70c",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Alternating Current",
+      "topic_candidate": "Alternating Current",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Which one of the following is correct for a transformer? A. Transformer converts DC into AC Transformer converts electrical energy into mechanical energy"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks about a transformer and mutual induction; the options contain unrelated fragments, so review is required.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0922]#found-fb15061a",
+      "source_array_index": 922,
+      "source_record_key": "found-fb15061a",
+      "source_record_fingerprint_fnv1a64": "3bd8f24816e96b5b",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Heat and Thermodynamics",
+      "topic_candidate": "Heat and Thermodynamics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "First law of thermodynamics concerns with the conservation of: Momentum D. Energy"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem explicitly asks about the first law of thermodynamics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0923]#found-fd76f9f9",
+      "source_array_index": 923,
+      "source_record_key": "found-fd76f9f9",
+      "source_record_fingerprint_fnv1a64": "c953abba65c5793d",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Rotational and Circular Motion",
+      "topic_candidate": "Rotational and Circular Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Every particle of a rotating disc moves with: angular velocity Rolling Motion (Disc/Hoop/Sphere)"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem concerns angular velocity of points on a rotating disc.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0924]#found-fdf32508",
+      "source_array_index": 924,
+      "source_record_key": "found-fdf32508",
+      "source_record_fingerprint_fnv1a64": "7325dc216b3d675a",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Force and Motion",
+      "topic_candidate": "Force and Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Rockets accelerate in space using which principle: A. Principle of thermodynamics B. Principle of conservation of energy"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks about rocket acceleration through conservation of momentum.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0925]#found-fe3b9aa2",
+      "source_array_index": 925,
+      "source_record_key": "found-fe3b9aa2",
+      "source_record_fingerprint_fnv1a64": "6051bdc06b98bc17",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Dawn of Modern Physics",
+      "topic_candidate": "Dawn of Modern Physics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "One kilogram of mass is effectively converted into energy. The amount of energy will be"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks for energy equivalent of mass using mass-energy equivalence.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0926]#found-fe8f510d",
+      "source_array_index": 926,
+      "source_record_key": "found-fe8f510d",
+      "source_record_fingerprint_fnv1a64": "2a991beebb8fbfb3",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Heat and Thermodynamics",
+      "topic_candidate": "Heat and Thermodynamics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Thermodynamics is that branch of Physics in which we study: A. Relations between heat and mechanical energy"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem directly defines thermodynamics in terms of heat and mechanical energy.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0927]#found-ff410b0f",
+      "source_array_index": 927,
+      "source_record_key": "found-ff410b0f",
+      "source_record_fingerprint_fnv1a64": "efc82611f748ec43",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Electricity and Magnetism",
+      "topic_candidate": "Electricity and Magnetism",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A capacitor of capacitance C has a charge Q and stored energy W. If the charge is increased to 2Q, the stored energy will be"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks about energy stored in a charged capacitor.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0928]#found-ff55e6ef",
+      "source_array_index": 928,
+      "source_record_key": "found-ff55e6ef",
+      "source_record_fingerprint_fnv1a64": "3ebe0ea1b4fc495b",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Kinematics",
+      "topic_candidate": "Kinematics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "A car is speeding up along the negative y-axis. The acceleration is along: A. Positive x- axis"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks for acceleration direction while a car speeds up along a specified axis.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0929]#found-ff64b416",
+      "source_array_index": 929,
+      "source_record_key": "found-ff64b416",
+      "source_record_fingerprint_fnv1a64": "db8643598f73b096",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "An organic compound with the structural formula CH2=CH-CH=CH-CH3, its correct IUPAC name is"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem asks for organic-compound nomenclature and is Chemistry, not Physics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0930]#found-ff723178",
+      "source_array_index": 930,
+      "source_record_key": "found-ff723178",
+      "source_record_fingerprint_fnv1a64": "3d70d229f9f4609e",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": null,
+      "topic_candidate": null,
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Gel electrophoresis is used to separate DNA fragments based on size. What is the significance of gel electrophoresis?"
+      },
+      "confidence": "low",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "HOLD",
+      "reason": "The stem concerns gel electrophoresis of DNA and is Biology, not Physics.",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0931]#usat-3734a124",
+      "source_array_index": 931,
+      "source_record_key": "usat-3734a124",
+      "source_record_fingerprint_fnv1a64": "97a89feb284f2932",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Force and Motion",
+      "topic_candidate": "Force and Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Which one of the following is also known as L aw of inertia?"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem explicitly identifies Newton's first law (law of inertia).",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0932]#usat-d4897f94",
+      "source_array_index": 932,
+      "source_record_key": "usat-d4897f94",
+      "source_record_fingerprint_fnv1a64": "bf0e8ea4f4b5fbab",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Light and Optics",
+      "topic_candidate": "Light and Optics",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Which one of th e following phenomena’s is found prominent when the wavelength of light is large as compared with the size of the obstacle ?"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem asks which optical phenomenon is prominent for wavelengths large relative to obstacle size (diffraction).",
+      "original_occurrence_preserved": true
+    },
+    {
+      "occurrence_id": "content/mdcat/mcqs/physics/_unfiled/questions.json#questions[0933]#usat-d7923b65",
+      "source_array_index": 933,
+      "source_record_key": "usat-d7923b65",
+      "source_record_fingerprint_fnv1a64": "e847bff536d078c3",
+      "subject_candidate": "Physics",
+      "canonical_chapter_candidate": "Force and Motion",
+      "topic_candidate": "Force and Motion",
+      "evidence": {
+        "field": "question_text",
+        "excerpt": "Which of the following Law best describe s “action and reaction are equal in magnitude but opposite in direction” ?"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025 (provisional; PMDC-2027 pending)",
+      "status": "REVIEW",
+      "reason": "The stem explicitly identifies Newton's third law of motion.",
+      "original_occurrence_preserved": true
+    }
+  ]
+}
