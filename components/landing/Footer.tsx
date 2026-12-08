@@ -19,6 +19,8 @@ const FOOTER_LINKS = {
     { label: "Free Flashcards", href: "/flashcards" },
     { label: "Daily Quiz", href: "/daily-quiz" },
     { label: "Diagnostic Test", href: "/diagnostic" },
+    { label: "Merit Calculator", href: "/merit-calculator" },
+    { label: "MDCAT Syllabus", href: "/syllabus/mdcat" },
     { label: "Free MDCAT Notes", href: "/notes" },
     { label: "Topical MCQs", href: "/topicals" },
     { label: "Resources & Notes", href: "/resources" },
