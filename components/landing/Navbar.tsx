@@ -13,6 +13,11 @@ const NAV_LINKS = [
   // was a dead link everywhere else (it needs the page those sections live on).
   { label: "How It Works", href: "/#how-it-works" },
   { label: "Past Papers", href: "/#past-papers" },
+  // Every competitor puts its aggregate calculator in the top nav (PrepMDCAT
+  // "Merit Calculator", BeambePrep's /calculator/ hub). Ours was public but
+  // reachable only from /exams and the exam portal, so students who came for
+  // exactly that tool never found it.
+  { label: "Merit Calculator", href: "/merit-calculator" },
   { label: "Free Flashcards", href: "/flashcards" },
   { label: "Daily Quiz", href: "/daily-quiz" },
   { label: "FAQ", href: "/faq" },
@@ -101,7 +106,7 @@ export function Navbar() {
               'smooth'}) after preventDefault, which fought Lenis's own anchor
               animation on desktop and left the URL without the hash, so a
               section could not be linked to or reached with the back button. */}
-          <ul role="list" className="hidden items-center gap-0.5 md:flex">
+          <ul role="list" className="hidden items-center gap-0.5 lg:flex">
             {NAV_LINKS.map(({ label, href }) => (
               <li key={href}>
                 <a href={href} className="nav-link px-3 py-2 text-sm font-medium">
@@ -130,7 +135,7 @@ export function Navbar() {
             aria-controls="mobile-menu"
             onClick={() => setMenuOpen((v) => !v)}
             className={[
-              "tap-44 flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-[var(--radius-md)] md:hidden",
+              "tap-44 flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-[var(--radius-md)] lg:hidden",
               "transition-colors hover:bg-[var(--srf-2)]",
               "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--signal-300)]",
             ].join(" ")}
@@ -163,7 +168,7 @@ export function Navbar() {
           id="mobile-menu"
           role="dialog"
           aria-label="Mobile navigation"
-          className="menu-in border-t border-[var(--line-2)] bg-[var(--field-0)] shadow-[var(--shadow-xl)] md:hidden"
+          className="menu-in border-t border-[var(--line-2)] bg-[var(--field-0)] shadow-[var(--shadow-xl)] lg:hidden"
         >
           <ul role="list" className="container-page nav-safe flex flex-col gap-1 py-4">
             {NAV_LINKS.map(({ label, href }) => (
