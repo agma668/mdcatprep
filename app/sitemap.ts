@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getSiteUrl } from '@/lib/site'
 import { SEO_PAGES, topicalDrillPaths } from '@/lib/seo-pages'
+import { explainedQuestionPaths } from '@/lib/question-pages'
 import { CONTENT_REVIEWED_ON } from '@/lib/dated-claims'
 
 /**
@@ -34,5 +35,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...staticPages, ...drills]
+  // Question permalinks that carry the source's own explanation. A key-only
+  // page exists for whoever holds the link but is noindexed, so it is not
+  // submitted here: the sitemap only lists pages we would stand behind.
+  const questions: MetadataRoute.Sitemap = explainedQuestionPaths().map((path) => ({
+    url: `${url}${path}`,
+    lastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.5,
+  }))
+
+  return [...staticPages, ...drills, ...questions]
 }

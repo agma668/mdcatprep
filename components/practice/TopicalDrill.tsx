@@ -186,6 +186,18 @@ export function TopicalDrill({
                 {q.explanation}
               </p>
             )}
+            {/* Every scored question has its own page, so a student can keep or
+                share one instead of losing it when the run ends. */}
+            {hasKey && (
+              <p className="mt-2 text-xs">
+                <Link
+                  href={`/q/${encodeURIComponent(q.key)}`}
+                  className="text-[var(--signal-300)] hover:underline"
+                >
+                  Open this question as its own page
+                </Link>
+              </p>
+            )}
           </div>
         )}
       </div>
