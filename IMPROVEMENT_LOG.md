@@ -1,5 +1,15 @@
 # Improvement Log — Apex Pakistan / MED Prep
 
+## 2026-12-11 (turn 8 checkpoint) — Batch 4 adds 60 originals + 60 autopsies; exact first-party mapping opens the final four MDCAT-own units
+
+**1. Batch `t5-batch4-depth` — 60 original MCQs + 60 per-option autopsies.** Mounted additively across **B-01 Acellular Life, B-06 Enzymes, B-11 Circulation, C-01 Fundamental Concepts of Chemistry and C-18 Carboxylic Acids** (12 per unit; **3A/3B/3C/3D** and **2 easy / 8 medium / 2 hard** each). All 60 keys/stems received a manual read-through; canonical `auditMcqBatch` against MDCAT + BFAP + NUMS-2025 returned **0 errors**, and a stricter within-batch near-duplicate screen returned **0 review pairs**. `MDCAT_QUESTIONS` is now **1,256**; complete MDCAT+BFAP originals **1,673/1,673**; unique explained first-party **1,785**; playable **MDCAT 1,429 (1,254 own + 175 shared) · NUMS 1,098 · HEC Pre-Medical 1,447**. MDCAT-own unit coverage rises **52 → 57/61**, with only `B-13,P-02,P-09,P-16` shared-only.
+
+**2. Nomenclature adjudication without source mutation.** Shared `usat-hec3-543` remains byte-immutable; an additive autopsy clarifies that venous valves have semilunar/pocket-shaped cusps, **not** the aortic/pulmonary semilunar valves at ventricular outlets. Autopsies are **370** total. This resolves the terminology risk without silently re-keying or rewriting an existing row.
+
+**3. Honest B-13/P-02 mapping + queued Batch 5.** The canonical registry now has **111 labels**. New first-party-only exact labels **`Human Respiratory System` → B-13** and **`Force, Momentum and Collisions` → P-02** each own a clean single-leaf taxonomy chapter. Broad **`Respiration` (`review:[B-13,B-02]`)** and **`Force and Motion` (`review:[P-02,P-01]`)** remain unchanged, as do legacy `Dynamics`/`Kinematics`; no old row was promoted to inflate coverage. Queue `2026-12-11.t5-batch4` has **18 tasks = 12 shipped (+367 MCQs,+66 cards), 4 ready, 2 blocked**, including `q-mcat-batch5-own-unit-depth-mcq` for the final **48 originals + 48 autopsies** (`B-13,P-02,P-09,P-16`).
+
+**4. Canonical artifacts and gates.** Reconciler **34,227 proposals / 156 SHAs**; sorter **24,195 items / 28 SHAs**; readiness **1,673/1,673**, **61/61** units with ≥1 original, **8/8** keyed public topicals, **12,191** rights-held unchanged. Registry, reconciler, sorter, queue, readiness and freshness checks pass; `tsc --noEmit` and touched-file ESLint are clean; `npm test` **233/233**. Timestamp-only `content/_index.json` churn was reverted. Combined Batch-4/5 production build + browser smoke remains queued after Batch 5. Zero visibility grants, Supabase/Drive writes, migrations, pushes or deploys.
+
 ## 2026-12-11 (turn 7) — Batch 3 adds 60 original MCQs & 60 autopsies; all 112 held clearance candidates receive SHA-pinned academic review
 
 **Why.** Continue growing defensible playable supply without treating a `founder` source label as republication clearance. Batch 3 deepens five more exact-`map/high` units with original writing, while a second read-only stage manually reviews every otherwise-clean held candidate for actual chapter fit, stem/option condition and key defensibility.

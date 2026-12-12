@@ -273,7 +273,7 @@ export function buildExamReadinessReport(): ExamReadinessReport {
   const rows: ReadinessRow[] = [
     {
       id: "mdcat-original",
-      area: "MDCAT original bank (incl. 40 bank-2, 40 P-01/P-12, 147 Batch-1, 60 Batch-2 & 60 Batch-3 items)",
+      area: "MDCAT original bank (incl. 40 bank-2, 40 P-01/P-12, 147 Batch-1, 60 each Batch-2/3/4 items)",
       total: MDCAT_QUESTIONS.length,
       totalLabel: `${MDCAT_QUESTIONS.length} originals`,
       complete: `${mdcatComplete}/${MDCAT_QUESTIONS.length} have 4 options + A–D key · ${mdcatExplained} with explanation`,
@@ -454,7 +454,7 @@ export function buildExamReadinessReport(): ExamReadinessReport {
       topicalPaperSetKeyed: TOPICALS_SUBJECTS.reduce((n, sub) => n + sub.sets.reduce((m, c) => m + c.keyedCount, 0), 0),
     },
     launchBlockers: [
-      `${gaps.filter((g) => g.own === 0 && !/^[EL]-/.test(g.unitId)).length} science units still rely only on shared BFAP originals for exact-unit MDCAT runs; Batch 1 closed all 0-playable-original PMDC units (61/61 ≥1) and all 0-item NUMS Paper-I TOS rows (48/48 ≥1), while Batches 2–3 added 120 MDCAT-own depth items across 10 formerly shared-only units. Remaining units continue in data/question-bank/content-queue.json.`,
+      `${gaps.filter((g) => g.own === 0 && !/^[EL]-/.test(g.unitId)).length} science units still rely only on shared BFAP originals for exact-unit MDCAT runs; Batch 1 closed all 0-playable-original PMDC units (61/61 ≥1) and all 0-item NUMS Paper-I TOS rows (48/48 ≥1), while Batches 2–4 added 180 MDCAT-own depth items across 15 formerly shared-only units. Remaining units continue in data/question-bank/content-queue.json.`,
       "Human adjudication of calibrated TF-IDF proposals + 35 true same-set key conflicts stays read-only; no banned academy/competitor bank or unclear-rights topical row is ever admitted.",
       "Verbatim PMDC PDF transcription for the 9 English/LR scope-pending headings (LR items placed by NUMS-2026 TOS §6 National-MDCAT theme titles, never called verbatim PMDC headings); NUMS Paper-II psych content spec unreconciled.",
       `First-party-only Supabase ingestion (${(mdcatComplete + bfapComplete).toLocaleString("en-US")} complete keyed bank originals; ${autopsies} autopsies): dry-run + staging/RLS verification first, then PAUSE for explicit founder go before any production write.`,

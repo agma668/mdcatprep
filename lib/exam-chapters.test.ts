@@ -130,10 +130,10 @@ test("re-lettered / parenthetical-reordered twins collapse while bank rows stay 
   assert.equal(MDCAT_QUESTIONS.find((q) => q.key === "bank2-bio-007-fertilisation-site")?.correct_answer, "C");
 });
 
-test("accounting conserves every MDCAT (1,196 after Batch 3) and BFAP (417) input row with zero unplaced", () => {
+test("accounting conserves every MDCAT (1,256 after Batch 4) and BFAP (417) input row with zero unplaced", () => {
   const d = getExamChapterData();
   const mdcatTotal = MDCAT_QUESTIONS.length;
-  assert.equal(mdcatTotal, 1196); // 929 base + 147 Batch-1 + 60 Batch-2 + 60 Batch-3 own-depth
+  assert.equal(mdcatTotal, 1256); // 929 base + 147 Batch-1 + 60 each Batch-2/3/4 own-depth
   assert.equal(USAT_ELITE_BANK.length, 417);
   assert.equal(d.accounting.inputRows, mdcatTotal + 417);
   assert.equal(d.accounting.mdcatAccounted, mdcatTotal);

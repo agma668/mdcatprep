@@ -22,6 +22,7 @@ import { PHYSICS_GAP_AUTOPSIES } from "./physics-gap-autopsies.ts"
 import { BATCH1_GAP_AUTOPSIES } from "./batch1-gap-autopsies.ts"
 import { BATCH2_OWN_DEPTH_AUTOPSIES } from "./batch2-own-depth-autopsies.ts"
 import { BATCH3_OWN_DEPTH_AUTOPSIES } from "./batch3-own-depth-autopsies.ts"
+import { BATCH4_OWN_DEPTH_AUTOPSIES } from "./batch4-own-depth-autopsies.ts"
 
 export type DistractorAutopsy = {
   trapPerOption: Record<string, { why: string; counter: string }>
@@ -63,6 +64,16 @@ export const DISTRACTOR_AUTOPSIES: Record<string, DistractorAutopsy> = {
     },
     rule: 'Plant-only structures: chloroplast, cell wall, and large central vacuole — everything else listed is universal.',
   },
+  // Shared BFAP nomenclature adjudication — additive only; the immutable bank row
+  // is untouched. Venous valves are semilunar in cusp shape, not great-artery valves.
+  'usat-hec3-543': {
+    trapPerOption: {
+      A: { why: "Atrioventricular is a genuine valve category, so its technical name can sound like the intended anatomical term.", counter: "AV valves lie between atria and ventricles inside the heart; medium-sized limb veins use pocket cusps." },
+      B: { why: "The bicuspid valve is famous and its two cusps may resemble the paired cusps drawn in a vein.", counter: "Bicuspid specifically names the left AV (mitral) valve; a venous valve is not the mitral valve." },
+      D: { why: "Tricuspid is another familiar valve name and can be guessed whenever a question mentions cusps or backflow.", counter: "Tricuspid names the right AV valve; venous pocket valves are structurally and anatomically distinct." },
+    },
+    rule: "Venous valves are endothelial pocket (semilunar) cusps; ‘semilunar’ describes their shape here, not the aortic or pulmonary semilunar valves at the ventricular outlets.",
+  },
   // P-01 Vectors & Equilibrium (20) + P-12 Alternating Current (20)
   ...PHYSICS_GAP_AUTOPSIES,
   // Batch t5-batch1-gaps: 84 Chemistry + 60 Physics + 3 National-MDCAT LR
@@ -71,4 +82,6 @@ export const DISTRACTOR_AUTOPSIES: Record<string, DistractorAutopsy> = {
   ...BATCH2_OWN_DEPTH_AUTOPSIES,
   // Batch t5-batch3-depth: 60 own-depth science items (B-14/C-12/C-13/C-15/C-16)
   ...BATCH3_OWN_DEPTH_AUTOPSIES,
+  // Batch t5-batch4-depth: 60 own-depth science items (B-01/B-06/B-11/C-01/C-18)
+  ...BATCH4_OWN_DEPTH_AUTOPSIES,
 }

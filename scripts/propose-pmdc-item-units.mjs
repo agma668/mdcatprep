@@ -104,6 +104,7 @@ const TRACKED_INPUT_FILES = [
   "lib/lr-gap-questions.ts",
   "lib/mdcat-own-depth-questions.ts",
   "lib/mdcat-own-depth-b3-questions.ts",
+  "lib/mdcat-own-depth-b4-questions.ts",
   "lib/pmdc-curriculum.ts",
   "lib/public-topicals-core.ts",
   "lib/mdcat-topics.ts",

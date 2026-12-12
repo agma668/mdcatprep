@@ -15,6 +15,7 @@ import { CHEMISTRY_GAP_QUESTIONS } from "../lib/chemistry-gap-questions.ts";
 import { LR_GAP_QUESTIONS } from "../lib/lr-gap-questions.ts";
 import { MDCAT_OWN_DEPTH_QUESTIONS } from "../lib/mdcat-own-depth-questions.ts";
 import { MDCAT_OWN_DEPTH_B3_QUESTIONS } from "../lib/mdcat-own-depth-b3-questions.ts";
+import { MDCAT_OWN_DEPTH_B4_QUESTIONS } from "../lib/mdcat-own-depth-b4-questions.ts";
 import { MDCAT_QUESTIONS } from "../lib/mdcat.ts";
 import { FLASHCARD_DECKS } from "../lib/flashcards/flashcards-data.ts";
 import { lookupPmdcLabel } from "../lib/pmdc-curriculum.ts";
@@ -86,11 +87,11 @@ test("real content queue passes every gate and canonical report is fresh (test n
   try {
     const { report, errors, queue } = await runContentQueueAudit();
     assert.deepEqual(errors, []);
-    assert.equal(report.totals.tasks, 17);
-    assert.equal(report.totals.shipped, 11);
+    assert.equal(report.totals.tasks, 18);
+    assert.equal(report.totals.shipped, 12);
     assert.equal(report.totals.ready_to_author, 4);
     assert.equal(report.totals.blocked_external, 2);
-    assert.equal(report.totals.shippedMcqs, 307); // 40 T3 + 147 Batch-1 + 60 Batch-2 + 60 Batch-3
+    assert.equal(report.totals.shippedMcqs, 367); // 40 T3 + 147 Batch-1 + 60 each Batch-2/3/4
     assert.equal(report.totals.shippedFlashcards, 66);
     assert.equal(report.totals.flashcardDecksTotal, 16);
     assert.equal(report.totals.flashcardCardsTotal, 409);
@@ -210,6 +211,21 @@ test("real Batch-3 own-depth batch conserves 60 rows across 5 exact-map units wi
       { keyPrefix: "chem-c16-", unitId: "C-16", subject: "Chemistry", topic: "Alcohols and Phenols", count: 12 },
     ],
   }, MDCAT_OWN_DEPTH_B3_QUESTIONS, [...MDCAT_QUESTIONS]);
+  assert.deepEqual(rep.errors, []);
+  for (const s of rep.slices) assert.deepEqual(s.keyDistribution, { A: 3, B: 3, C: 3, D: 3 });
+});
+
+test("real Batch-4 own-depth batch conserves 60 rows across 5 exact-map units with 3/3/3/3 keys and zero errors", () => {
+  const rep = auditMcqBatch({
+    id: "t5-batch4-depth", targetCount: 60,
+    slices: [
+      { keyPrefix: "bio-b01-", unitId: "B-01", subject: "Biology", topic: "Acellular Life", count: 12 },
+      { keyPrefix: "bio-b06-", unitId: "B-06", subject: "Biology", topic: "Enzymes", count: 12 },
+      { keyPrefix: "bio-b11-", unitId: "B-11", subject: "Biology", topic: "Circulation", count: 12 },
+      { keyPrefix: "chem-c01-", unitId: "C-01", subject: "Chemistry", topic: "Fundamental Concepts of Chemistry", count: 12 },
+      { keyPrefix: "chem-c18-", unitId: "C-18", subject: "Chemistry", topic: "Carboxylic Acids", count: 12 },
+    ],
+  }, MDCAT_OWN_DEPTH_B4_QUESTIONS, [...MDCAT_QUESTIONS]);
   assert.deepEqual(rep.errors, []);
   for (const s of rep.slices) assert.deepEqual(s.keyDistribution, { A: 3, B: 3, C: 3, D: 3 });
 });

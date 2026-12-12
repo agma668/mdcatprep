@@ -15,6 +15,12 @@
 
 Do not interpret code presence as proof of production functionality. This is a source/configuration/data audit, not a completed browser-based QA sign-off.
 
+## 2026-12-11 (T8 checkpoint) delta note — Batch 4 + final-unit mapping; launch/DB boundary unchanged
+- **Playable first-party growth:** Batch 4 added **60 MDCAT-own originals +60 autopsies** across `B-01,B-06,B-11,C-01,C-18`. Current totals: `MDCAT_QUESTIONS` **1,256**, complete keyed MDCAT+BFAP originals **1,673/1,673**, unique explained first-party **1,785**, playable **MDCAT 1,429 · NUMS 1,098 · HEC Pre-Medical 1,447**, **370** autopsies, **57/61** MDCAT-own PMDC units and **61/61** with ≥1 original. One immutable shared venous-valve row received an additive terminology autopsy; no existing stem/key/option was rewritten.
+- **Final coverage runway:** exact first-party-only `B-13` and `P-02` taxonomy leaves are now available without changing broad legacy dispositions; Batch 5 is queued for those plus `P-09,P-16`. Public topical clearance remains **8**; rights-held **12,191** and excluded **4,448** are unchanged.
+- **Verification & gate:** TypeScript/touched ESLint clean, **233/233** tests and all registry/reconciler/sorter/queue/readiness/freshness checks green locally. Combined Batch-4/5 offline build + Chromium smoke remains pending. This is not a deployment sign-off: canonical ingestion stays dry-run → isolated staging + RLS/cross-exam negative tests → **explicit founder go** before any production write; push/deploy/domain approvals remain separate.
+
+
 ## 2026-12-11 (T6–T7) delta note — original supply & held-candidate triage; baseline DB state still unchanged
 
 - **Playable first-party growth:** Batches 2–3 added **120 original MDCAT-own MCQs +120 per-option autopsies** across 10 formerly shared-only exact-map units. Current live totals are `MDCAT_QUESTIONS` **1,196**, complete keyed MDCAT+BFAP originals **1,613/1,613**, unique explained first-party **1,725**, deduped playable **MDCAT 1,369 · NUMS Paper-I 1,038 shared · HEC Pre-Medical 1,387**, **309** autopsies, **52/61** MDCAT-own PMDC units and **61/61** units with ≥1 original. Public topical clearance remains **8**; rights-held **12,191** and excluded **4,448** are unchanged.

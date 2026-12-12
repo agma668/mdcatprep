@@ -189,14 +189,16 @@ test("read-only PMDC item sorter matches canonical audits, conserves counts, and
     }
     // Batch-3 exact-map units now carry 12 own originals each; rights-held supply
     // retains precedence for B-14, while C-12/13/15/16 move to first-party-only.
-    for (const id of ["C-12", "C-13", "C-15", "C-16"]) {
+    for (const id of ["C-12", "C-13", "C-15", "C-16", "C-18"]) {
       const u = summary.unitMatrix.find((x) => x.unitId === id);
       assert.equal(u.gapClass, "first_party_signed_in_only", `${id} Batch-3 gap class`);
       assert.ok(u.nonRuntimeSupply.firstPartyMappedLeaf >= 12, `${id} Batch-3 originals missing`);
     }
-    const b14 = summary.unitMatrix.find((x) => x.unitId === "B-14");
-    assert.equal(b14.gapClass, "rights_held_option_supply");
-    assert.ok(b14.nonRuntimeSupply.firstPartyMappedLeaf >= 12, "B-14 Batch-3 originals missing");
+    for (const id of ["B-14", "B-01", "B-06", "B-11", "C-01"]) {
+      const u = summary.unitMatrix.find((x) => x.unitId === id);
+      assert.equal(u.gapClass, "rights_held_option_supply", `${id} rights-held precedence`);
+      assert.ok(u.nonRuntimeSupply.firstPartyMappedLeaf >= 12, `${id} own-depth originals missing`);
+    }
     // Optionless residue is still never reported as four-option fill supply after Batch 3.
     const c12 = summary.unitMatrix.find((x) => x.unitId === "C-12");
     assert.ok(c12.nonRuntimeSupply.kbOptionlessStillIncomplete > 0);

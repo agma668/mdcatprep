@@ -393,6 +393,32 @@ test("taxonomy chapters, crosswalk targets and single-leaf topic inference agree
   assert.equal(taxonomyChapterForTopic("Chemistry", "Fundamental Principles of Organic Chemistry"), c13Chapter.name);
   assert.equal(taxonomyChapterPlacement("Chemistry", c13Chapter).unit?.id, "C-13");
 
+  // First-party disambiguation labels unlock exact B-13/P-02 authoring without
+  // promoting legacy mixed Respiration or P-01/P-02 Force-and-Motion buckets.
+  for (const [subject, label, unitId] of [
+    ["Biology", "Human Respiratory System", "B-13"],
+    ["Physics", "Force, Momentum and Collisions", "P-02"],
+  ] as const) {
+    const mapping = lookupPmdcLabel(subject, label);
+    assert.equal(mapping?.disposition, "map");
+    assert.equal(mapping?.confidence, "high");
+    assert.deepEqual(mapping?.candidate_unit_ids, [unitId]);
+    const chapter = resolveTaxonomyChapter(subject, label)!;
+    assert.equal(chapter.name, label);
+    const placed = taxonomyChapterPlacement(subject, chapter);
+    assert.equal(placed.status, "pmdc-2025");
+    assert.equal(placed.unit?.id, unitId);
+    assert.deepEqual(placed.issues, []);
+    assert.equal(singleLeafTopicForMapping(subject, mapping), label);
+  }
+  const legacyRespiration = lookupPmdcLabel("Biology", "Respiration");
+  assert.equal(legacyRespiration?.disposition, "review");
+  assert.deepEqual(legacyRespiration?.candidate_unit_ids, ["B-13", "B-02"]);
+  assert.equal(resolveTaxonomyChapter("Biology", "Respiration")?.name, "Respiration");
+  assert.equal(singleLeafTopicForMapping("Biology", legacyRespiration), null);
+  assert.equal(taxonomyChapterPlacement("Biology", resolveTaxonomyChapter("Biology", "Respiration")!).status, "combined");
+  assert.equal(taxonomyChapterPlacement("Physics", resolveTaxonomyChapter("Physics", "Force and Motion")!).status, "combined");
+
   // C-01 mole/stoichiometry no longer inherits the legacy States of Matter leaf.
   for (const label of ["Basic Concept", "Basic Concepts", "Fundamental Concepts", "Fundamental Concepts of Chemistry"]) {
     assert.equal(singleLeafTopicForMapping("Chemistry", lookupPmdcLabel("Chemistry", label)), "Fundamental Concepts of Chemistry");

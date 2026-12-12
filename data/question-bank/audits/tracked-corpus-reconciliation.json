@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T11:23:39.193Z",
-  "duration_ms": 6016,
+  "generated_at": "2026-12-12T17:50:12.976Z",
+  "duration_ms": 6088,
   "mode": "read_only_dry_run_no_bank_or_db_writes",
   "curriculumVersion": "PMDC-2025",
   "canonicalRegistry": "data/question-bank/pmdc-2025-units.json",
@@ -19,7 +19,7 @@
     "liveSupabaseEdwebQuestions": 0,
     "googleDriveNote": "Document from Haziq.pdf (17bJ1yDuzbkJ-oG6afpjVFHS5ZkTbqs9g) is image-only (needs OCR); coaching/KIPS/STEPS/Mentr folders remain rights-restricted; no MCQS_FINAL export or PMDC curriculum PDF found in Drive search."
   },
-  "inputsVerifiedUnchanged": 155,
+  "inputsVerifiedUnchanged": 156,
   "runtime": {
     "total": 16647,
     "byBank": {
@@ -92,10 +92,10 @@
       "unkeyed": 8756
     },
     "MDCAT_QUESTIONS": {
-      "A": 245,
-      "B": 479,
-      "C": 297,
-      "D": 175,
+      "A": 260,
+      "B": 494,
+      "C": 312,
+      "D": 190,
       "unkeyed": 0
     }
   },
@@ -112,9 +112,9 @@
   },
   "contentIndexPresent": true,
   "handwritten": {
-    "total": 1196,
+    "total": 1256,
     "byDisposition": {
-      "map": 736,
+      "map": 796,
       "legacy": 133,
       "review": 327
     },
@@ -5885,9 +5885,9 @@
     "policy": "Candidate-vs-runtime conflicts are review items, not proof that the runtime key is wrong: structured MCQUniverse files carry an all-D slot artefact and KB rows store answer text. Compare option text, option order and independent official keys before any change; never auto-merge or reshuffle."
   },
   "proposals": {
-    "total": 34167,
+    "total": 34227,
     "byDisposition": {
-      "map": 17318,
+      "map": 17378,
       "review": 4715,
       "paper_set_provenance": 2663,
       "unplaced_bucket": 4182,
@@ -5902,7 +5902,7 @@
       "EXCLUDED_UNPLACED": 4448,
       "PUBLIC_SET_UNSCORED": 232,
       "PUBLIC_LEGACY_GROUPING": 643,
-      "SIGNED_IN_PRACTICE": 1196,
+      "SIGNED_IN_PRACTICE": 1256,
       "HOLD_FOR_REVIEW": 7182,
       "CANDIDATE_COMPLETION_HELD": 1323,
       "HOLD_FOR_QUALITY": 2143,
@@ -5914,7 +5914,7 @@
       "HOLD_DIAGRAM": 207
     },
     "bySourcePrefix": {
-      "runtime_banks": 17843,
+      "runtime_banks": 17903,
       "knowledge-base/questions/mdcat_question_bank.json": 3594,
       "structured_mcquniverse_md": 2698,
       "knowledge-base/questions/Additional_Past_Papers.md": 43,
@@ -5974,14 +5974,14 @@
       "runtimeLabelledReviewPrimaryRows": 0,
       "runtimeRightsHeldExactChapterRows": 50,
       "runtimeRightsHeldReviewPrimaryRows": 0,
-      "runtimeKeyedRows": 50,
+      "runtimeKeyedRows": 62,
       "runtimePublicKeyedRows": 0,
       "kbCompleteMcq": 50,
       "kbOptionlessShortAnswer": 7,
       "kbCompletedByStructured": 4,
       "structuredTotal": 58,
       "structuredOnlyNotInKb": 35,
-      "handWrittenRows": 0
+      "handWrittenRows": 12
     },
     {
       "unitId": "B-02",
@@ -6079,14 +6079,14 @@
       "runtimeLabelledReviewPrimaryRows": 0,
       "runtimeRightsHeldExactChapterRows": 70,
       "runtimeRightsHeldReviewPrimaryRows": 0,
-      "runtimeKeyedRows": 70,
+      "runtimeKeyedRows": 82,
       "runtimePublicKeyedRows": 0,
       "kbCompleteMcq": 70,
       "kbOptionlessShortAnswer": 2,
       "kbCompletedByStructured": 1,
       "structuredTotal": 72,
       "structuredOnlyNotInKb": 1,
-      "handWrittenRows": 0
+      "handWrittenRows": 12
     },
     {
       "unitId": "B-07",
@@ -6184,14 +6184,14 @@
       "runtimeLabelledReviewPrimaryRows": 0,
       "runtimeRightsHeldExactChapterRows": 80,
       "runtimeRightsHeldReviewPrimaryRows": 0,
-      "runtimeKeyedRows": 80,
+      "runtimeKeyedRows": 92,
       "runtimePublicKeyedRows": 0,
       "kbCompleteMcq": 80,
       "kbOptionlessShortAnswer": 66,
       "kbCompletedByStructured": 64,
       "structuredTotal": 150,
       "structuredOnlyNotInKb": 6,
-      "handWrittenRows": 0
+      "handWrittenRows": 12
     },
     {
       "unitId": "B-12",
@@ -6310,14 +6310,14 @@
       "runtimeLabelledReviewPrimaryRows": 0,
       "runtimeRightsHeldExactChapterRows": 292,
       "runtimeRightsHeldReviewPrimaryRows": 0,
-      "runtimeKeyedRows": 65,
+      "runtimeKeyedRows": 77,
       "runtimePublicKeyedRows": 0,
       "kbCompleteMcq": 0,
       "kbOptionlessShortAnswer": 8,
       "kbCompletedByStructured": 6,
       "structuredTotal": 78,
       "structuredOnlyNotInKb": 72,
-      "handWrittenRows": 0
+      "handWrittenRows": 12
     },
     {
       "unitId": "C-02",
@@ -6667,14 +6667,14 @@
       "runtimeLabelledReviewPrimaryRows": 0,
       "runtimeRightsHeldExactChapterRows": 0,
       "runtimeRightsHeldReviewPrimaryRows": 0,
-      "runtimeKeyedRows": 0,
+      "runtimeKeyedRows": 12,
       "runtimePublicKeyedRows": 0,
       "kbCompleteMcq": 0,
       "kbOptionlessShortAnswer": 75,
       "kbCompletedByStructured": 0,
       "structuredTotal": 0,
       "structuredOnlyNotInKb": 0,
-      "handWrittenRows": 0
+      "handWrittenRows": 12
     },
     {
       "unitId": "C-19",

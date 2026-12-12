@@ -123,8 +123,21 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         topics: [{ name: 'Immunity', subtopics: ['Lymphatic system', 'Specific defence mechanisms'] }],
       },
       {
+        // Broad legacy label stays combined/review because it also attracts cellular
+        // respiration (B-02). Batch-5 uses the dedicated exact-unit tile below.
         name: 'Respiration',
         topics: [{ name: 'Respiration', subtopics: ['Human respiratory system', 'Gas exchange'] }],
+      },
+      {
+        name: 'Human Respiratory System',
+        topics: [
+          {
+            name: 'Human Respiratory System',
+            subtopics: ['Ventilation mechanics', 'Alveolar gas exchange', 'Gas transport', 'Control of breathing'],
+          },
+        ],
+        pmdcUnitId: 'B-13',
+        unitStatus: 'pmdc-2025',
       },
       {
         name: 'Digestion',
@@ -393,8 +406,21 @@ export const MDCAT_TAXONOMY: Record<string, SubjectTaxonomy> = {
         topics: [{ name: 'Vectors and Equilibrium', subtopics: ['Vector addition', 'Rectangular components', 'Scalar product', 'Vector product', 'Equilibrium'] }],
       },
       {
+        // Keep the broad P-01/P-02 label in review. Exact P-02 originals use the
+        // dedicated dynamics-only tile rather than promoting legacy kinematics rows.
         name: 'Force and Motion',
         topics: [{ name: 'Force and Motion', subtopics: ['Newton laws of motion', 'Linear momentum', 'Collisions', 'Projectile motion'] }],
+      },
+      {
+        name: 'Force, Momentum and Collisions',
+        topics: [
+          {
+            name: 'Force, Momentum and Collisions',
+            subtopics: ['Newton’s laws & free-body diagrams', 'Impulse and momentum', 'Explosive forces', 'Elastic and inelastic collisions'],
+          },
+        ],
+        pmdcUnitId: 'P-02',
+        unitStatus: 'pmdc-2025',
       },
       {
         name: 'Rotational and Circular Motion',

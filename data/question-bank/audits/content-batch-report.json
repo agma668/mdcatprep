@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "queueVersion": "2026-12-11.t5-batch3",
-  "queueSha256": "2dfc0588520b2fa1704b56c66d671032cc8679a2827b3d2892024d4823f7d8ec",
+  "queueVersion": "2026-12-11.t5-batch4",
+  "queueSha256": "63c9c635e2d539b1c73636d84cdecbd07c8f43980058ab185f9fee3369f03ec1",
   "totals": {
-    "tasks": 17,
-    "shipped": 11,
+    "tasks": 18,
+    "shipped": 12,
     "ready_to_author": 4,
     "blocked_external": 2,
-    "shippedMcqs": 307,
+    "shippedMcqs": 367,
     "shippedFlashcards": 66,
     "flashcardDecksTotal": 16,
     "flashcardCardsTotal": 409
@@ -499,6 +499,94 @@
           }
         }
       ]
+    },
+    {
+      "taskId": "q-mcat-batch4-own-unit-depth-mcq",
+      "batchId": "t5-batch4-depth",
+      "kind": "mcq_batch",
+      "count": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b01-",
+          "unitId": "B-01",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "bio-b06-",
+          "unitId": "B-06",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "bio-b11-",
+          "unitId": "B-11",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "hard": 2,
+            "medium": 8,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "chem-c01-",
+          "unitId": "C-01",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "chem-c18-",
+          "unitId": "C-18",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        }
+      ]
     }
   ],
   "nextActions": [
@@ -512,19 +600,18 @@
       "prerequisite": "Skip existing phy-el-07/08/16/17/18/19 and chem-atom-20 facts or go strictly deeper; cite only HW/runtime rows whose key is corroborated."
     },
     {
-      "id": "q-mcat-batch4-own-unit-depth-mcq",
+      "id": "q-mcat-batch5-own-unit-depth-mcq",
       "track": "mdcat",
       "kind": "mcq_batch",
-      "title": "Batch-4 MDCAT-own depth for the next five shared-only exact-map units (B-01 Acellular Life, B-06 Enzymes, B-11 Circulation, C-01 Fundamental Concepts, C-18 Carboxylic Acids) — 60 originals + per-option autopsies",
-      "target": "lib/mdcat-own-depth-b4-questions.ts",
+      "title": "Batch-5 final MDCAT-own unit coverage (B-13 Human Respiratory System, P-02 Force/Momentum/Collisions, P-09 Current Electricity, P-16 Nuclear Physics) — 48 originals + per-option autopsies",
+      "target": "lib/mdcat-own-depth-b5-questions.ts",
       "crosswalkPreview": [
-        "Biology/Acellular Life -> map:B-01 (high)",
-        "Biology/Enzymes -> map:B-06 (high)",
-        "Biology/Circulation -> map:B-11 (high)",
-        "Chemistry/Fundamental Concepts of Chemistry -> map:C-01 (high)",
-        "Chemistry/Carboxylic Acids -> map:C-18 (high)"
+        "Biology/Human Respiratory System -> map:B-13 (high)",
+        "Physics/Force, Momentum and Collisions -> map:P-02 (high)",
+        "Physics/Current Electricity -> map:P-09 (high)",
+        "Physics/Nuclear Physics -> map:P-16 (high)"
       ],
-      "prerequisite": "After Batch 3: 52/61 units MDCAT-own, 0 zero-original, 9 science units still shared-only. After these five exact-map units, finish P-09 Current Electricity & P-16 Nuclear Physics, then resolve single-leaf mapping for B-13 Respiration (review/medium) and P-02 Force & Motion (broad review/high). Keep 3A/3B/3C/3D per 12-item slice, add per-option autopsies, register files in reconciler watchedInputs + sorter TRACKED_INPUT_FILES."
+      "prerequisite": "After Batch 4: 57/61 units MDCAT-own. B-13 and P-02 use only the new first-party disambiguation labels; legacy Respiration and Force and Motion stay review/combined. Keep 3A/3B/3C/3D per slice, add autopsies and watched inputs. Completes 61/61 MDCAT-own unit coverage."
     },
     {
       "id": "q-nums-recall-verified-cards",
@@ -561,12 +648,13 @@
   ],
   "inputHashes": {
     "data/flashcards/deck-provenance.json": "975794fbc9a9c247e26242698e0e20fe5b7bc9636296ece45896695916ab93f3",
-    "data/question-bank/content-queue.json": "2dfc0588520b2fa1704b56c66d671032cc8679a2827b3d2892024d4823f7d8ec",
+    "data/question-bank/content-queue.json": "63c9c635e2d539b1c73636d84cdecbd07c8f43980058ab185f9fee3369f03ec1",
     "lib/chemistry-gap-questions.ts": "16a9a25bae46fd385e00f3ca4a6ae6266f4af2e6619bf400554e623858a8b514",
     "lib/flashcards/flashcards-data.ts": "47e704b8f2a20bf72c75814012fcfd3745a6a31abd17280456bee5eb9401ec37",
     "lib/flashcards/flashcards-gap-decks.ts": "c273b048265970128fd2d55346ca07d3499a74a7a6a1da2d10f41e0c447847e9",
     "lib/lr-gap-questions.ts": "7a7e9e3390c34cb664d60f210de86cd510e55818f0bc43f9b07d78af20ec9410",
     "lib/mdcat-own-depth-b3-questions.ts": "31c5a41906d9b663580f4e35419edbf085444d99a34d7b52533833ed2d591994",
+    "lib/mdcat-own-depth-b4-questions.ts": "29eb09e54f730b46d1314523869b0b8772ae666fdf99d4a62a39cbdd020f7571",
     "lib/mdcat-own-depth-questions.ts": "d758e3d1c37c1980d92b8667dbba4c0569cfd0c4c1efa620b8f7877065d06a79",
     "lib/physics-gap-questions.ts": "f5620e971a35028defe448a1a189cc18d1c0afcbcfda87e5391bd22decd84c50"
   }

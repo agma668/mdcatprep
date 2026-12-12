@@ -159,6 +159,7 @@ const L = [
   ['Biology', 'Hemostasis', 'review', 'B-11', ['B-11'], 'medium', null, 'Clotting/coagulation sits within blood & circulation (PMDC u11), not a separate 2025 unit; verify item context before filing.'],
   ['Biology', 'Immunity', 'map', 'B-12', ['B-12'], 'high', 'Immunity', 'Exact PMDC-2025 Biology u12 match; present in KB/structured MD and deep notes, currently 0 public Topicals chapter rows.'],
   ['Biology', 'Respiration', 'review', 'B-13', ['B-13', 'B-02'], 'medium', 'Respiration', 'PMDC u13 covers the human respiratory system; gas-exchange/ventilation items map here, while aerobic/anaerobic cellular respiration belongs to B-02 Bioenergetics.'],
+  ['Biology', 'Human Respiratory System', 'map', 'B-13', ['B-13'], 'high', 'Human Respiratory System', 'First-party-only disambiguation label restricted to PMDC u13 human ventilation, respiratory anatomy and gas exchange. Cellular respiration stays B-02; the legacy broad Respiration label remains review/medium and no existing row is promoted.'],
   ['Biology', 'Digestion', 'map', 'B-14', ['B-14'], 'high', 'Digestion', 'Exact PMDC-2025 Biology u14 match.'],
   ['Biology', 'Homeostasis', 'map', 'B-15', ['B-15'], 'high', 'Homeostasis', 'Exact PMDC-2025 Biology u15 match (kidney/osmoregulation, thermoregulation, excretion).'],
   ['Biology', 'Biotechnology', 'map', 'B-16', ['B-16'], 'high', 'Biotechnology', 'Exact PMDC-2025 Biology u16 match.'],
@@ -205,6 +206,7 @@ const L = [
   // Physics — official units
   ['Physics', 'Vectors and Equilibrium', 'map', 'P-01', ['P-01'], 'high', 'Vectors and Equilibrium', 'Exact PMDC-2025 Physics u1 match; in taxonomy/notes, no public Topicals chapter yet.'],
   ['Physics', 'Force and Motion', 'review', 'P-02', ['P-02', 'P-01'], 'high', 'Force and Motion', 'PMDC u2; basic kinematics graphs/uniform acceleration also appear in P-01 in PMDC-2025, so pure kinematics items keep a P-01 secondary candidate.'],
+  ['Physics', 'Force, Momentum and Collisions', 'map', 'P-02', ['P-02'], 'high', 'Force, Momentum and Collisions', 'First-party-only exact-unit authoring label for PMDC u2 Newton’s laws, linear momentum, impulse, explosive forces and collisions. It deliberately excludes pure P-01 kinematics; legacy Force and Motion stays review/high with its P-01 secondary candidate.'],
   ['Physics', 'Work and Energy', 'map', 'P-03', ['P-03'], 'high', 'Work and Energy', 'Exact PMDC-2025 Physics u3 match; Work And Energy (top-*) and Work and Energy (pipe-*) share one slug and are titled consistently.'],
   ['Physics', 'Rotational and Circular Motion', 'map', 'P-04', ['P-04'], 'high', 'Rotational and Circular Motion', 'Exact PMDC-2025 Physics u4 match (title-case And variant folded).'],
   ['Physics', 'Fluid Dynamics', 'map', 'P-05', ['P-05'], 'high', 'Fluid Dynamics', 'Exact PMDC-2025 Physics u5 match; static pressure/elasticity items in legacy sets need item context.'],

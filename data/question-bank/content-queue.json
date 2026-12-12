@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "queueVersion": "2026-12-11.t5-batch3",
+  "queueVersion": "2026-12-11.t5-batch4",
   "purpose": "Deterministic in-repo content execution queue (NOT a background daemon). `npm run content:next` lists the next actionable batch in MDCAT -> NUMS -> HEC order; after authoring into the declared first-party file/deck and recording provenance, flip status to `shipped` with a batchId and pass `npm run content:verify`, then regenerate content/ via scripts/build-content-library.mjs and refresh read-only audits.",
   "hardRules": [
     "Never rewrite, re-key, reorder or delete existing bank rows; new MCQs go in separate first-party addition arrays with new stable keys.",
@@ -401,9 +401,12 @@
       "id": "q-mcat-batch4-own-unit-depth-mcq",
       "track": "mdcat",
       "kind": "mcq_batch",
-      "status": "ready_to_author",
+      "status": "shipped",
+      "batchId": "t5-batch4-depth",
       "title": "Batch-4 MDCAT-own depth for the next five shared-only exact-map units (B-01 Acellular Life, B-06 Enzymes, B-11 Circulation, C-01 Fundamental Concepts, C-18 Carboxylic Acids) — 60 originals + per-option autopsies",
-      "plannedFile": "lib/mdcat-own-depth-b4-questions.ts",
+      "file": "lib/mdcat-own-depth-b4-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B4_QUESTIONS",
+      "targetCount": 60,
       "slices": [
         {
           "keyPrefix": "bio-b01-",
@@ -440,8 +443,46 @@
           "topic": "Carboxylic Acids",
           "count": 12
         }
+      ]
+    },
+    {
+      "id": "q-mcat-batch5-own-unit-depth-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "ready_to_author",
+      "title": "Batch-5 final MDCAT-own unit coverage (B-13 Human Respiratory System, P-02 Force/Momentum/Collisions, P-09 Current Electricity, P-16 Nuclear Physics) — 48 originals + per-option autopsies",
+      "plannedFile": "lib/mdcat-own-depth-b5-questions.ts",
+      "slices": [
+        {
+          "keyPrefix": "bio-b13-",
+          "unitId": "B-13",
+          "subject": "Biology",
+          "topic": "Human Respiratory System",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p02-",
+          "unitId": "P-02",
+          "subject": "Physics",
+          "topic": "Force, Momentum and Collisions",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p09-",
+          "unitId": "P-09",
+          "subject": "Physics",
+          "topic": "Current Electricity",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p16-",
+          "unitId": "P-16",
+          "subject": "Physics",
+          "topic": "Nuclear Physics",
+          "count": 12
+        }
       ],
-      "prerequisite": "After Batch 3: 52/61 units MDCAT-own, 0 zero-original, 9 science units still shared-only. After these five exact-map units, finish P-09 Current Electricity & P-16 Nuclear Physics, then resolve single-leaf mapping for B-13 Respiration (review/medium) and P-02 Force & Motion (broad review/high). Keep 3A/3B/3C/3D per 12-item slice, add per-option autopsies, register files in reconciler watchedInputs + sorter TRACKED_INPUT_FILES."
+      "prerequisite": "After Batch 4: 57/61 units MDCAT-own. B-13 and P-02 use only the new first-party disambiguation labels; legacy Respiration and Force and Motion stay review/combined. Keep 3A/3B/3C/3D per slice, add autopsies and watched inputs. Completes 61/61 MDCAT-own unit coverage."
     }
   ]
 }

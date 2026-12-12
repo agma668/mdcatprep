@@ -1009,6 +1009,7 @@ export function runReconciliation({ write = true, outDir = DEFAULT_OUT_DIR } = {
     path.join(ROOT, "lib/lr-gap-questions.ts"),
     path.join(ROOT, "lib/mdcat-own-depth-questions.ts"),
     path.join(ROOT, "lib/mdcat-own-depth-b3-questions.ts"),
+    path.join(ROOT, "lib/mdcat-own-depth-b4-questions.ts"),
     path.join(ROOT, "lib/mdcat-topics.ts"),
     path.join(ROOT, "lib/public-topicals-core.ts"),
     path.join(ROOT, "data/question-bank/public-topicals-manifest.json"),

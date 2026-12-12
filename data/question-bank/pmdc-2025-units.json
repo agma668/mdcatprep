@@ -901,6 +901,18 @@
     },
     {
       "subject": "Biology",
+      "label": "Human Respiratory System",
+      "disposition": "map",
+      "unit_id": "B-13",
+      "candidate_unit_ids": [
+        "B-13"
+      ],
+      "confidence": "high",
+      "runtime_title": "Human Respiratory System",
+      "evidence": "First-party-only disambiguation label restricted to PMDC u13 human ventilation, respiratory anatomy and gas exchange. Cellular respiration stays B-02; the legacy broad Respiration label remains review/medium and no existing row is promoted."
+    },
+    {
+      "subject": "Biology",
       "label": "Digestion",
       "disposition": "map",
       "unit_id": "B-14",
@@ -1390,6 +1402,18 @@
       "confidence": "high",
       "runtime_title": "Force and Motion",
       "evidence": "PMDC u2; basic kinematics graphs/uniform acceleration also appear in P-01 in PMDC-2025, so pure kinematics items keep a P-01 secondary candidate."
+    },
+    {
+      "subject": "Physics",
+      "label": "Force, Momentum and Collisions",
+      "disposition": "map",
+      "unit_id": "P-02",
+      "candidate_unit_ids": [
+        "P-02"
+      ],
+      "confidence": "high",
+      "runtime_title": "Force, Momentum and Collisions",
+      "evidence": "First-party-only exact-unit authoring label for PMDC u2 Newton’s laws, linear momentum, impulse, explosive forces and collisions. It deliberately excludes pure P-01 kinematics; legacy Force and Motion stays review/high with its P-01 secondary candidate."
     },
     {
       "subject": "Physics",
