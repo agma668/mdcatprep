@@ -405,7 +405,7 @@ test("full read-only reconciliation conserves every input, makes KB buckets disj
   const { summary, proposals } = runReconciliation({ write: false });
   const kb = summary.kbReconciliation;
 
-  assert.equal(summary.inputsVerifiedUnchanged, 156); // 143 base + 11 first-party bank files + manifest & core gate
+  assert.equal(summary.inputsVerifiedUnchanged, 157); // 143 base + 12 first-party bank files + manifest & core gate
   assert.deepEqual(summary.runtime.byPublicGate, {
     approved_public: 8,
     held_unclear_rights: 12191,
@@ -541,7 +541,7 @@ test("CLI --check exits cleanly and writes zero files into data/question-bank/au
   const report = JSON.parse(stdout);
   assert.equal(report.mode, "check_no_writes");
   assert.equal(report.outDir, null);
-  assert.equal(report.inputsVerifiedUnchanged, 156);
+  assert.equal(report.inputsVerifiedUnchanged, 157);
   assert.deepEqual(report.unclassifiedParsers, []);
   const after = snapshotDir(AUDIT_DIR);
   // Identical filename set + SHA-256 per file proves --check created, deleted and modified nothing.

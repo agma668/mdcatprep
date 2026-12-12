@@ -53,6 +53,7 @@ test("PMDC-2025 registry holds 61 units with verified subject weights and no inv
   assert.equal(PMDC_UNITS.length, 61);
   assert.equal(new Set(PMDC_UNITS.map((u) => u.id)).size, 61);
   assert.equal(PMDC_PAPER.total_mcqs, 180);
+  assert.equal(PMDC_PAPER.duration_minutes, 210); // 3 h 30 min, not the separate UHS-2025 sitting clock
   assert.equal(PMDC_PAPER.per_unit_weightage_published, false);
 
   const expected: Record<string, { units: number; mcqs: number; pct: number }> = {

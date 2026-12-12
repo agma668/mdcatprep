@@ -187,7 +187,7 @@ export default function PMAPracticePage() {
         )}
 
         {/* Main Workspace */}
-        <main className="mx-auto max-w-4xl px-4 py-10 pb-28 sm:pb-10">
+        <main className="mx-auto max-w-4xl px-4 py-10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-8">
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold tracking-tight">
@@ -221,6 +221,8 @@ export default function PMAPracticePage() {
             </div>
           </div>
 
+          <div className="mx-auto w-full max-w-2xl">
+          <StudyTools exam="pma" contained />
           {/* Question Card */}
           {total === 0 ? (
             <div className="bg-[var(--srf-1)] border border-[var(--line-2)] rounded-2xl p-12 text-center">
@@ -229,14 +231,14 @@ export default function PMAPracticePage() {
           ) : (
             <div className="bg-[var(--srf-1)] border border-[var(--line-2)] rounded-2xl p-6 md:p-8 shadow-sm space-y-6">
               {/* Question Header */}
-              <div className="flex items-center justify-between text-xs text-[var(--steel-400)] border-b border-[var(--line-2)] pb-4">
-                <div className="flex items-center gap-2">
+              <div className="flex flex-col gap-2 text-xs text-[var(--steel-400)] border-b border-[var(--line-2)] pb-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex min-w-0 flex-wrap items-center gap-2">
                   <span className="px-2.5 py-1 rounded bg-[var(--srf-3)] text-[var(--steel-300)] font-bold">
                     {currentQ.category}
                   </span>
                   <span>&bull; Topic: {currentQ.topic}</span>
                 </div>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 whitespace-nowrap">
                   <span className={`px-2 py-0.5 rounded font-medium uppercase text-[10px] ${
                     currentQ.difficulty === 'hard' ? 'bg-rose-500/10 text-rose-400' :
                     currentQ.difficulty === 'medium' ? 'bg-[var(--signal-500)]/10 text-[var(--signal-300)]' : 'bg-emerald-500/10 text-emerald-400'
@@ -354,10 +356,9 @@ export default function PMAPracticePage() {
               </div>
             </div>
           )}
+          </div>
         </main>
       </div>
-
-      <StudyTools exam="pma" />
 
       {/* Footer */}
       <footer className="border-t border-[var(--line-2)] py-8 text-center text-xs text-[var(--steel-400)]">

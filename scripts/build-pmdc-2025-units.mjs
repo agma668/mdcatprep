@@ -292,7 +292,7 @@ const out = {
     'https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf',
     'https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2026%20Date%20Announcement.pdf',
   ],
-  paper: { total_mcqs: 180, duration_minutes: 180, negative_marking: false, per_unit_weightage_published: false },
+  paper: { total_mcqs: 180, duration_minutes: 210, negative_marking: false, per_unit_weightage_published: false },
   subjects,
   units,
   labels,

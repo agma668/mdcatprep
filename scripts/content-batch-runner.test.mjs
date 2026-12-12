@@ -16,6 +16,7 @@ import { LR_GAP_QUESTIONS } from "../lib/lr-gap-questions.ts";
 import { MDCAT_OWN_DEPTH_QUESTIONS } from "../lib/mdcat-own-depth-questions.ts";
 import { MDCAT_OWN_DEPTH_B3_QUESTIONS } from "../lib/mdcat-own-depth-b3-questions.ts";
 import { MDCAT_OWN_DEPTH_B4_QUESTIONS } from "../lib/mdcat-own-depth-b4-questions.ts";
+import { MDCAT_OWN_DEPTH_B5_QUESTIONS } from "../lib/mdcat-own-depth-b5-questions.ts";
 import { MDCAT_QUESTIONS } from "../lib/mdcat.ts";
 import { FLASHCARD_DECKS } from "../lib/flashcards/flashcards-data.ts";
 import { lookupPmdcLabel } from "../lib/pmdc-curriculum.ts";
@@ -88,10 +89,10 @@ test("real content queue passes every gate and canonical report is fresh (test n
     const { report, errors, queue } = await runContentQueueAudit();
     assert.deepEqual(errors, []);
     assert.equal(report.totals.tasks, 18);
-    assert.equal(report.totals.shipped, 12);
-    assert.equal(report.totals.ready_to_author, 4);
+    assert.equal(report.totals.shipped, 13);
+    assert.equal(report.totals.ready_to_author, 3);
     assert.equal(report.totals.blocked_external, 2);
-    assert.equal(report.totals.shippedMcqs, 367); // 40 T3 + 147 Batch-1 + 60 each Batch-2/3/4
+    assert.equal(report.totals.shippedMcqs, 415); // 40 T3 + 147 Batch-1 + 180 Batch-2/3/4 + 48 Batch-5
     assert.equal(report.totals.shippedFlashcards, 66);
     assert.equal(report.totals.flashcardDecksTotal, 16);
     assert.equal(report.totals.flashcardCardsTotal, 409);
@@ -226,6 +227,20 @@ test("real Batch-4 own-depth batch conserves 60 rows across 5 exact-map units wi
       { keyPrefix: "chem-c18-", unitId: "C-18", subject: "Chemistry", topic: "Carboxylic Acids", count: 12 },
     ],
   }, MDCAT_OWN_DEPTH_B4_QUESTIONS, [...MDCAT_QUESTIONS]);
+  assert.deepEqual(rep.errors, []);
+  for (const s of rep.slices) assert.deepEqual(s.keyDistribution, { A: 3, B: 3, C: 3, D: 3 });
+});
+
+test("real Batch-5 own-depth batch closes all 4 remaining units with 3/3/3/3 keys and zero errors", () => {
+  const rep = auditMcqBatch({
+    id: "t5-batch5-depth", targetCount: 48,
+    slices: [
+      { keyPrefix: "bio-b13-", unitId: "B-13", subject: "Biology", topic: "Human Respiratory System", count: 12 },
+      { keyPrefix: "phy-p02-", unitId: "P-02", subject: "Physics", topic: "Force, Momentum and Collisions", count: 12 },
+      { keyPrefix: "phy-p09-", unitId: "P-09", subject: "Physics", topic: "Current Electricity", count: 12 },
+      { keyPrefix: "phy-p16-", unitId: "P-16", subject: "Physics", topic: "Nuclear Physics", count: 12 },
+    ],
+  }, MDCAT_OWN_DEPTH_B5_QUESTIONS, [...MDCAT_QUESTIONS]);
   assert.deepEqual(rep.errors, []);
   for (const s of rep.slices) assert.deepEqual(s.keyDistribution, { A: 3, B: 3, C: 3, D: 3 });
 });

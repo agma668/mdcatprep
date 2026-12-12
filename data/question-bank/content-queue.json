@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "queueVersion": "2026-12-11.t5-batch4",
+  "queueVersion": "2026-12-11.t5-batch5",
   "purpose": "Deterministic in-repo content execution queue (NOT a background daemon). `npm run content:next` lists the next actionable batch in MDCAT -> NUMS -> HEC order; after authoring into the declared first-party file/deck and recording provenance, flip status to `shipped` with a batchId and pass `npm run content:verify`, then regenerate content/ via scripts/build-content-library.mjs and refresh read-only audits.",
   "hardRules": [
     "Never rewrite, re-key, reorder or delete existing bank rows; new MCQs go in separate first-party addition arrays with new stable keys.",
@@ -449,9 +449,12 @@
       "id": "q-mcat-batch5-own-unit-depth-mcq",
       "track": "mdcat",
       "kind": "mcq_batch",
-      "status": "ready_to_author",
+      "status": "shipped",
+      "batchId": "t5-batch5-depth",
       "title": "Batch-5 final MDCAT-own unit coverage (B-13 Human Respiratory System, P-02 Force/Momentum/Collisions, P-09 Current Electricity, P-16 Nuclear Physics) — 48 originals + per-option autopsies",
-      "plannedFile": "lib/mdcat-own-depth-b5-questions.ts",
+      "file": "lib/mdcat-own-depth-b5-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B5_QUESTIONS",
+      "targetCount": 48,
       "slices": [
         {
           "keyPrefix": "bio-b13-",
@@ -481,8 +484,7 @@
           "topic": "Nuclear Physics",
           "count": 12
         }
-      ],
-      "prerequisite": "After Batch 4: 57/61 units MDCAT-own. B-13 and P-02 use only the new first-party disambiguation labels; legacy Respiration and Force and Motion stay review/combined. Keep 3A/3B/3C/3D per slice, add autopsies and watched inputs. Completes 61/61 MDCAT-own unit coverage."
+      ]
     }
   ]
 }

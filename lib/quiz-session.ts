@@ -30,6 +30,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { OptionStatus } from "@/components/ui/QuizOptions";
+import { hasVisibleKeyboardTrap } from "@/lib/keyboard-trap";
 import {
   OPTION_LETTERS,
   availableOptionLetters,
@@ -276,6 +277,11 @@ export function useQuizSession({
   const onKey = (e: KeyboardEvent) => {
     const t = e.target as HTMLElement | null;
     if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+    // An open tool/report/modal owns the keyboard. In particular, 1–4 must not
+    // answer behind the calculator and Escape must close the dialog rather than
+    // also exiting the quiz. DOM removal is async, so this holds for the whole
+    // key event regardless of listener registration order.
+    if (hasVisibleKeyboardTrap()) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
 
     if (e.key === "Escape") {

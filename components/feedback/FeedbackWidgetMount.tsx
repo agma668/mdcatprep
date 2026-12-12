@@ -20,13 +20,18 @@ const HIDDEN_ON = new Set(["/pending"]);
 export default function FeedbackWidgetMount() {
   const pathname = usePathname();
   if (HIDDEN_ON.has(pathname ?? "")) return null;
-  // Desktop-only below `md` where a phone-sized overlay would collide with
-  // primary controls: the landing hero CTA pair, and the chapter-run player
-  // (which already docks StudyTools at bottom-center above Next/Finish).
-  const hideOnMobile =
-    pathname === "/" ||
-    (pathname ?? "").startsWith("/practice/session") ||
-    (pathname ?? "").startsWith("/practice/sample") ||
-    (pathname ?? "").startsWith("/offline-practice");
-  return <FeedbackWidget hideOnMobile={hideOnMobile} />;
+  // Below `lg` the labelled FAB collides with the landing CTA pair and the
+  // right edge of active question cards. Keep feedback on surrounding pages,
+  // but give every public practice player an unobstructed reading canvas.
+  const path = pathname ?? "";
+  const hideBelowDesktop =
+    path === "/" ||
+    [
+      "/practice/session",
+      "/practice/sample",
+      "/offline-practice",
+      "/usat/practice",
+      "/pma/practice",
+    ].some((prefix) => path.startsWith(prefix));
+  return <FeedbackWidget hideBelowDesktop={hideBelowDesktop} />;
 }

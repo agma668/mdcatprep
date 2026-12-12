@@ -130,16 +130,20 @@ test("re-lettered / parenthetical-reordered twins collapse while bank rows stay 
   assert.equal(MDCAT_QUESTIONS.find((q) => q.key === "bank2-bio-007-fertilisation-site")?.correct_answer, "C");
 });
 
-test("accounting conserves every MDCAT (1,256 after Batch 4) and BFAP (417) input row with zero unplaced", () => {
+test("accounting conserves every MDCAT (1,304 after Batch 5) and BFAP (417) input row with zero unplaced", () => {
   const d = getExamChapterData();
   const mdcatTotal = MDCAT_QUESTIONS.length;
-  assert.equal(mdcatTotal, 1256); // 929 base + 147 Batch-1 + 60 each Batch-2/3/4 own-depth
+  assert.equal(mdcatTotal, 1304); // 929 base + 147 Batch-1 + 180 Batch-2/3/4 + 48 Batch-5
   assert.equal(USAT_ELITE_BANK.length, 417);
   assert.equal(d.accounting.inputRows, mdcatTotal + 417);
   assert.equal(d.accounting.mdcatAccounted, mdcatTotal);
   assert.equal(d.accounting.bfapAccounted, 417);
   assert.deepEqual(d.accounting.unplacedRows, []);
   assert.equal(d.accounting.unplayableRows, 0);
+  const officialRuns = Object.entries(d.runs).filter(([id]) => /^mdcat:(?:B|C|P|E|LR)-\d{2}$/.test(id));
+  assert.equal(officialRuns.length, 61);
+  assert.ok(officialRuns.every(([, run]) => run.ownKeys.length > 0), "all 61 PMDC units must have MDCAT-own originals");
+  assert.equal(officialRuns.filter(([id]) => /^mdcat:[BCP]-/.test(id)).length, 52);
 
   const placedSum = Object.values(d.accounting.placedByBankAndTarget).reduce((a, b) => a + b, 0);
   assert.equal(placedSum, mdcatTotal + 417);

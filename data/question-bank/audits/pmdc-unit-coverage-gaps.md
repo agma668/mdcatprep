@@ -4,7 +4,7 @@
 
 ## What this pass does — and does not do
 
-- Sorts **24,195** structured/stem-bearing items: 16,647 bundled runtime rows (public chapters, paper sets and withheld buckets), 3,594 KB JSON records, 2,698 structured Markdown records, and 1,256 first-party hand-written items.
+- Sorts **24,243** structured/stem-bearing items: 16,647 bundled runtime rows (public chapters, paper sets and withheld buckets), 3,594 KB JSON records, 2,698 structured Markdown records, and 1,304 first-party hand-written items.
 - Leaves **10,032** additional reconciler proposals (page dumps, Haziq, ARK, CSV/TSV) in their existing parse/rights queues in `tracked-source-accounting.json`; none are promoted here.
 - Reports carry IDs, content hashes, scores and matched vocabulary terms only — never copied question or option text.
 - Placement is orthogonal to publishability: rights (`HOLD_FOR_RIGHTS` / `OWNER_COMPILATION_VERIFY_ITEMS`), key status (unkeyed, all-D scrape artefact, key conflict) and structural completeness remain separate gates. Optionless short-answer stems are never converted into four-option MCQs.
@@ -14,11 +14,11 @@
 | Tier | Meaning | Items |
 | --- | --- | ---: |
 | `chapter_label` | Explicit source chapter heading with deterministic `map` disposition | 13,192 |
-| `abstain_low_signal` | Below calibrated score/margin threshold or unseen vocabulary — not force-placed | 4,485 |
-| `text_tfidf_proposal` | Calibrated TF-IDF unit-centroid proposal (review only; candidate-scoped when heading supplies candidates) | 4,168 |
-| `leaf_label` | First-party hand-written leaf with deterministic `map` disposition | 796 |
+| `abstain_low_signal` | Below calibrated score/margin threshold or unseen vocabulary — not force-placed | 5,495 |
+| `text_tfidf_proposal` | Calibrated TF-IDF unit-centroid proposal (review only; candidate-scoped when heading supplies candidates) | 3,261 |
+| `leaf_label` | First-party hand-written leaf with deterministic `map` disposition | 844 |
 | `scope_pending_pdf` | English / Logical Reasoning — verbatim PDF unit headings not yet transcribed | 720 |
-| `abstain_unreliable_unit` | Top unit failed its own holdout reliability gate (>=3 predictions, <60% precision) — suppressed | 502 |
+| `abstain_unreliable_unit` | Top unit failed its own holdout reliability gate (>=3 predictions, <60% precision) — suppressed | 399 |
 | `legacy_out_of_scope` | Pre-2025 FSc heading with no PMDC-2025 unit and no candidate units (e.g. Ecology, elasticity) | 283 |
 | `excluded_non_question` | Site/promo boilerplate detected by guard — never used as donor or training stem | 47 |
 | `cross_source_option_verified` | Unanimous single-unit donors + conservative unordered option-set match | 1 |
@@ -29,12 +29,12 @@
 | Runtime bucket | Rows | `abstain_low_signal` | `abstain_unreliable_unit` | `chapter_label` | `cross_source_option_verified` | `cross_source_stem_unanimous` | `excluded_non_question` | `leaf_label` | `legacy_out_of_scope` | `scope_pending_pdf` | `text_tfidf_proposal` |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | public_exact_chapter | 7,613 | 0 | 0 | 7,613 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| public_review | 1,280 | 383 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 864 |
-| public_set | 2,663 | 1,173 | 218 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1,271 |
-| withheld | 4,448 | 2,183 | 226 | 0 | 0 | 1 | 30 | 0 | 0 | 499 | 1,509 |
-| public_legacy | 643 | 355 | 12 | 0 | 0 | 0 | 0 | 0 | 242 | 0 | 34 |
-| non_runtime | 6,292 | 305 | 4 | 5,579 | 0 | 0 | 17 | 0 | 0 | 0 | 387 |
-| first_party | 1,256 | 86 | 9 | 0 | 0 | 0 | 0 | 796 | 41 | 221 | 103 |
+| public_review | 1,280 | 803 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 459 |
+| public_set | 2,663 | 1,249 | 196 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1,217 |
+| withheld | 4,448 | 2,352 | 180 | 0 | 0 | 1 | 30 | 0 | 0 | 499 | 1,386 |
+| public_legacy | 643 | 374 | 0 | 0 | 0 | 0 | 0 | 0 | 242 | 0 | 27 |
+| non_runtime | 6,292 | 583 | 0 | 5,579 | 0 | 0 | 17 | 0 | 0 | 0 | 113 |
+| first_party | 1,304 | 134 | 5 | 0 | 0 | 0 | 0 | 844 | 41 | 221 | 59 |
 
 ## Leakage-guarded holdout calibration (Tier 3)
 
@@ -42,17 +42,17 @@ Gold training uses one representative stem per unique `subject|stemKey` from una
 
 | Subject | Gold train / holdout | Aux train-only | Components (train / holdout) | Units w/o profile | Chosen (score, margin) | Kept cov. | Kept acc. | Suppressed (unreliable) | Target met |
 | --- | ---: | ---: | ---: | --- | --- | ---: | ---: | --- | --- |
-| Biology | 3248 / 799 | 121 (B-13) | 3198 / 790 | — | (0.06, 0.02) | 53.4% | 85.2% | 104 (B-01 10/18, B-16 6/20, B-06 14/28, B-14 8/20, B-07 7/18) | yes |
+| Biology | 3258 / 801 | — | 3208 / 792 | — | (0.05, 0.03) | 51.1% | 87.0% | 85 (B-01 9/16, B-16 4/12, B-07 7/16, B-14 6/14, B-06 14/27) | yes |
 | Chemistry | 2122 / 522 | — | 2102 / 518 | — | (0.05, 0.05) | 50.2% | 85.9% | 47 (C-04 4/12, C-07 12/24, C-12 6/11) | yes |
-| Physics | 1508 / 372 | 346 (P-02) | 1505 / 370 | — | (0.05, 0.03) | 57.8% | 85.1% | 30 (P-01 0/3, P-11 8/16, P-04 5/11) | yes |
+| Physics | 1538 / 378 | — | 1534 / 377 | — | (0.12, 0.05) | 46.8% | 85.9% | 13 (P-11 7/13) | yes |
 
-- **Biology top holdout confusions at chosen threshold:** B-03 → B-04 (8); B-03 → B-02 (5); B-08 → B-04 (4); B-04 → B-02 (3); B-05 → B-11 (3); B-07 → B-10 (3).
+- **Biology top holdout confusions at chosen threshold:** B-03 → B-04 (8); B-08 → B-04 (4); B-15 → B-11 (4); B-03 → B-02 (3); B-05 → B-11 (3); B-01 → B-03 (2).
 - **Chemistry top holdout confusions at chosen threshold:** C-01 → C-06 (2); C-02 → C-11 (2); C-06 → C-08 (2); C-10 → C-08 (2); C-10 → C-11 (2); C-11 → C-10 (2).
-- **Physics top holdout confusions at chosen threshold:** P-11 → P-10 (6); P-03 → P-07 (2); P-03 → P-15 (2); P-07 → P-03 (2); P-08 → P-07 (2); P-11 → P-12 (2).
+- **Physics top holdout confusions at chosen threshold:** P-03 → P-04 (7); P-11 → P-10 (5); P-04 → P-03 (2); P-11 → P-12 (2); P-03 → P-07 (1); P-03 → P-09 (1).
 
 ## Tier-1 cross-source audit & label disagreements
 
-Of 13,988 Tier-1 science rows, 7,720 have an external (KB / structured / first-party) chapter-labelled stem and 5,369 have a cross-source-group donor: **2,982** agree with an independent conservative option-set match and 2,381 agree on stem across groups. **6** Tier-1 rows point to a different unanimous external unit, **16** sit on stems whose external donors conflict across units, **49** share an option set but disagree on key text across groups, and **62** otherwise-uncorroborated Tier-1 rows carry a diagnostic-only strong text-profile anomaly (`text_profile_disagrees_with_chapter`, never an auto-move).
+Of 14,036 Tier-1 science rows, 7,768 have an external (KB / structured / first-party) chapter-labelled stem and 5,369 have a cross-source-group donor: **2,982** agree with an independent conservative option-set match and 2,381 agree on stem across groups. **6** Tier-1 rows point to a different unanimous external unit, **16** sit on stems whose external donors conflict across units, **49** share an option set but disagree on key text across groups, and **57** otherwise-uncorroborated Tier-1 rows carry a diagnostic-only strong text-profile anomaly (`text_profile_disagrees_with_chapter`, never an auto-move).
 
 | Item ID | Bucket | Current label → unit | Unanimous donor unit | Option-set match | Text-placed | Donors |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Columns: **Public exact** = manifest-cleared rows served on a dedicated PMDC uni
 | B-10 | Inheritance | — | 793 | — | — | 0 / 0 | 22 (16 D*) | 1 | 20 | `rights_held_option_supply` |
 | B-11 | Circulation | — | 80 | — | — | 0 / 0 | 134 (70 D*) | 2 | 12 | `rights_held_option_supply` |
 | B-12 | Immunity | — | — | — | — | 0 / 0 | 198 (99 D*) | 1 | 12 | `rights_held_option_supply` |
-| B-13 | Respiration | — | — | — | — | 0 / 0 | 12 (6 D*) | 1 | — | `rights_held_option_supply` |
+| B-13 | Respiration | — | — | — | — | 0 / 0 | 12 (6 D*) | 1 | 12 | `rights_held_option_supply` |
 | B-14 | Digestion | — | 86 | — | — | 0 / 0 | 12 (6 D*) | 1 | 12 | `rights_held_option_supply` |
 | B-15 | Homeostasis | — | 294 | — | — | 0 / 0 | 0 | — | 17 | `first_party_signed_in_only` |
 | B-16 | Biotechnology | — | 59 | — | — | 0 / 0 | 4 (3 D*) | 1 | 12 | `rights_held_option_supply` |
@@ -118,21 +118,21 @@ Columns: **Public exact** = manifest-cleared rows served on a dedicated PMDC uni
 | C-19 | Macromolecules | — | — | — | — | 0 / 0 | 0 | 71 | 12 | `first_party_signed_in_only` |
 | C-20 | Industrial Chemistry | — | — | — | — | 0 / 0 | 0 | 75 | 12 | `first_party_signed_in_only` |
 | P-01 | Vectors and Equilibrium | — | — | — | — | 0 / 0 | 0 | — | 20 | `first_party_signed_in_only` |
-| P-02 | Force and Motion | — | — | 1 | 1 | 0 / 0 | 12 (9 D*) | — | — | `broad_grouping_plus_rights_held_unit_supply` |
+| P-02 | Force and Motion | — | — | 1 | — | 0 / 0 | 12 (9 D*) | — | 12 | `broad_grouping_plus_rights_held_unit_supply` |
 | P-03 | Work and Energy | — | 241 | — | — | 0 / 0 | 24 (14 D*) | — | 26 | `rights_held_option_supply` |
 | P-04 | Rotational and Circular Motion | — | 93 | — | — | 0 / 0 | 1 (0 D*) | 5 | 12 | `rights_held_option_supply` |
 | P-05 | Fluid Dynamics | — | 85 | — | — | 0 / 0 | 0 | — | 26 | `first_party_signed_in_only` |
 | P-06 | Waves | — | 249 | — | — | 0 / 0 | 11 (10 D*) | — | 48 | `rights_held_option_supply` |
 | P-07 | Thermodynamics | 1 (1) | 155 | — | — | 0 / 0 | 204 (102 D*) | — | 16 | `exact_public_drill` |
 | P-08 | Electrostatics | — | — | — | — | 0 / 0 | 208 (105 D*) | — | 16 | `rights_held_option_supply` |
-| P-09 | Current Electricity | — | 88 | — | — | 0 / 0 | 16 (9 D*) | — | — | `rights_held_option_supply` |
+| P-09 | Current Electricity | — | 88 | — | — | 0 / 0 | 16 (9 D*) | — | 12 | `rights_held_option_supply` |
 | P-10 | Electromagnetism | — | — | 1 | — | 0 / 0 | 213 (108 D*) | — | 22 | `broad_grouping_plus_rights_held_unit_supply` |
 | P-11 | Electromagnetic Induction | — | 115 | — | — | 0 / 0 | 0 | — | 12 | `first_party_signed_in_only` |
 | P-12 | Alternating Current | — | — | — | — | 0 / 0 | 0 | — | 20 | `first_party_signed_in_only` |
 | P-13 | Electronics | — | — | — | — | 0 / 0 | 0 | 59 | 20 | `first_party_signed_in_only` |
 | P-14 | Dawn of Modern Physics | — | — | — | — | 0 / 0 | 0 | 107 | 12 | `first_party_signed_in_only` |
 | P-15 | Atomic Spectra | — | — | — | — | 0 / 0 | 0 | 59 | 12 | `first_party_signed_in_only` |
-| P-16 | Nuclear Physics | — | — | — | — | 0 / 0 | 225 (116 D*) | — | — | `rights_held_option_supply` |
+| P-16 | Nuclear Physics | — | — | — | — | 0 / 0 | 225 (116 D*) | — | 12 | `rights_held_option_supply` |
 | E-01 | Reading skills | — | — | — | — | 0 / 0 | 0 | — | — | `scope_only_pending_pdf` |
 | E-02 | Grammar and lexis | — | — | — | — | 0 / 0 | 0 | — | — | `scope_only_pending_pdf` |
 | E-03 | Writing skills | — | — | — | — | 0 / 0 | 0 | — | — | `scope_only_pending_pdf` |

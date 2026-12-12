@@ -18,7 +18,7 @@
   ],
   "paper": {
     "total_mcqs": 180,
-    "duration_minutes": 180,
+    "duration_minutes": 210,
     "negative_marking": false,
     "per_unit_weightage_published": false
   },

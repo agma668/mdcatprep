@@ -461,7 +461,6 @@ function PracticeSessionBody({
 
   return (
     <div className="dark-surface">
-      <StudyTools exam={exam} tone="dark" />
       <div className="mx-auto w-full max-w-2xl px-4 py-6 sm:py-10">
       {chapterRun && (
         <div data-testid="chapter-run-bar" className="mb-4 rounded-[var(--radius-md)] border border-white/10 bg-white/[0.03] px-3.5 py-3">
@@ -510,8 +509,13 @@ function PracticeSessionBody({
           </a>
         </div>
       )}
-      {/* Slim session header: exit · subject · position · running score */}
-      <div className="mb-4 flex items-center justify-between gap-3">
+      {/* In-flow on phones/tablets so tools never cover options or trap reasons;
+          becomes a clear right rail on wide screens. */}
+      <StudyTools exam={exam} tone="dark" contained />
+      {/* Slim session header. On phones, Exit/score own row one and the
+          subject/position own row two, so revealing a score never squeezes
+          the subject pill mid-run. */}
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2 sm:flex-nowrap sm:gap-3">
         <button
           onClick={() => router.push(homeHref)}
           className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-white/70 transition-colors hover:border-white/25 hover:text-white"
@@ -519,7 +523,7 @@ function PracticeSessionBody({
           <LogOut className="h-3.5 w-3.5" />
           Exit
         </button>
-        <div className="flex min-w-0 items-center gap-2">
+        <div className="order-3 flex w-full min-w-0 items-center justify-between gap-2 sm:order-none sm:w-auto sm:justify-start">
           {subjectLabel ? (
             <span className="inline-flex items-center gap-2 rounded-full border border-[var(--color-primary)]/25 bg-[var(--color-primary)]/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--color-primary-light)]">
               <span
@@ -574,7 +578,7 @@ function PracticeSessionBody({
       />
 
       <div className="glass-tile-glow rounded-[var(--radius-lg)] border border-white/10 p-6">
-        <div className="mb-3 flex items-start justify-between gap-3">
+        <div className="mb-3 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
           <div className="flex flex-wrap items-center gap-2">
             <span className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-white/50">
               {q.subject}
@@ -595,13 +599,14 @@ function PracticeSessionBody({
           </div>
           {/* Persist per question: flag it, turn it into a card, report a bad key.
               All three sit beside every question, answered or not. */}
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5 self-end sm:self-auto">
             {q.id && <BookmarkFlag questionId={q.id} />}
             <QuestionActions
               question={q}
               signedIn={signedIn}
               signupHref={signupHref}
               page="/practice/session"
+              reportAlign="right"
             />
           </div>
         </div>

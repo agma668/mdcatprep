@@ -199,6 +199,10 @@ test("read-only PMDC item sorter matches canonical audits, conserves counts, and
       assert.equal(u.gapClass, "rights_held_option_supply", `${id} rights-held precedence`);
       assert.ok(u.nonRuntimeSupply.firstPartyMappedLeaf >= 12, `${id} own-depth originals missing`);
     }
+    for (const id of ["B-13", "P-02", "P-09", "P-16"]) {
+      const u = summary.unitMatrix.find((x) => x.unitId === id);
+      assert.ok(u.nonRuntimeSupply.firstPartyMappedLeaf >= 12, `${id} Batch-5 originals missing`);
+    }
     // Optionless residue is still never reported as four-option fill supply after Batch 3.
     const c12 = summary.unitMatrix.find((x) => x.unitId === "C-12");
     assert.ok(c12.nonRuntimeSupply.kbOptionlessStillIncomplete > 0);

@@ -9,6 +9,7 @@ import { LR_GAP_QUESTIONS } from "./lr-gap-questions.ts";
 import { MDCAT_OWN_DEPTH_QUESTIONS } from "./mdcat-own-depth-questions.ts";
 import { MDCAT_OWN_DEPTH_B3_QUESTIONS } from "./mdcat-own-depth-b3-questions.ts";
 import { MDCAT_OWN_DEPTH_B4_QUESTIONS } from "./mdcat-own-depth-b4-questions.ts";
+import { MDCAT_OWN_DEPTH_B5_QUESTIONS } from "./mdcat-own-depth-b5-questions.ts";
 
 const ALL_ORIGINALS = new Map(
   [...MDCAT_QUESTIONS, ...USAT_ELITE_BANK].map((q) => [q.key, q]),
@@ -16,7 +17,7 @@ const ALL_ORIGINALS = new Map(
 
 test("every autopsy targets a real bundled row and covers exactly its three wrong options", () => {
   const entries = Object.entries(DISTRACTOR_AUTOPSIES);
-  assert.equal(entries.length, 370); // 2 Cell + 1 shared nomenclature note + 40 T3 + 147 Batch-1 + 60 each Batch-2/3/4 own-depth
+  assert.equal(entries.length, 418); // 2 Cell + 1 shared note + 40 T3 + 147 Batch-1 + 180 Batch-2/3/4 + 48 Batch-5
   for (const [key, autopsy] of entries) {
     const q = ALL_ORIGINALS.get(key);
     assert.ok(q, `autopsy key ${key} must exist in a bundled bank`);
@@ -39,14 +40,15 @@ test("every autopsy targets a real bundled row and covers exactly its three wron
   assert.match(autopsyFor("usat-hec3-543")?.rule ?? "", /not the aortic or pulmonary semilunar valves/);
 });
 
-test("all T3/Batch-1 gap items plus Batch-2/3/4 own-depth items have complete distractor autopsies", () => {
+test("all T3/Batch-1 gap items plus Batch-2/3/4/5 own-depth items have complete distractor autopsies", () => {
   assert.equal(MDCAT_OWN_DEPTH_QUESTIONS.length, 60);
   assert.equal(MDCAT_OWN_DEPTH_B3_QUESTIONS.length, 60);
   assert.equal(MDCAT_OWN_DEPTH_B4_QUESTIONS.length, 60);
+  assert.equal(MDCAT_OWN_DEPTH_B5_QUESTIONS.length, 48);
   assert.equal(PHYSICS_GAP_QUESTIONS.length, 100);
   assert.equal(CHEMISTRY_GAP_QUESTIONS.length, 84);
   assert.equal(LR_GAP_QUESTIONS.length, 3);
-  for (const q of [...PHYSICS_GAP_QUESTIONS, ...CHEMISTRY_GAP_QUESTIONS, ...LR_GAP_QUESTIONS, ...MDCAT_OWN_DEPTH_QUESTIONS, ...MDCAT_OWN_DEPTH_B3_QUESTIONS, ...MDCAT_OWN_DEPTH_B4_QUESTIONS]) {
+  for (const q of [...PHYSICS_GAP_QUESTIONS, ...CHEMISTRY_GAP_QUESTIONS, ...LR_GAP_QUESTIONS, ...MDCAT_OWN_DEPTH_QUESTIONS, ...MDCAT_OWN_DEPTH_B3_QUESTIONS, ...MDCAT_OWN_DEPTH_B4_QUESTIONS, ...MDCAT_OWN_DEPTH_B5_QUESTIONS]) {
     const a = autopsyFor(q.key);
     assert.ok(a, `missing autopsy for ${q.key}`);
     assert.equal(Object.keys(a.trapPerOption).length, 3);

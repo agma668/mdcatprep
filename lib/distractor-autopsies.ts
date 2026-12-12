@@ -23,6 +23,7 @@ import { BATCH1_GAP_AUTOPSIES } from "./batch1-gap-autopsies.ts"
 import { BATCH2_OWN_DEPTH_AUTOPSIES } from "./batch2-own-depth-autopsies.ts"
 import { BATCH3_OWN_DEPTH_AUTOPSIES } from "./batch3-own-depth-autopsies.ts"
 import { BATCH4_OWN_DEPTH_AUTOPSIES } from "./batch4-own-depth-autopsies.ts"
+import { BATCH5_OWN_DEPTH_AUTOPSIES } from "./batch5-own-depth-autopsies.ts"
 
 export type DistractorAutopsy = {
   trapPerOption: Record<string, { why: string; counter: string }>
@@ -84,4 +85,6 @@ export const DISTRACTOR_AUTOPSIES: Record<string, DistractorAutopsy> = {
   ...BATCH3_OWN_DEPTH_AUTOPSIES,
   // Batch t5-batch4-depth: 60 own-depth science items (B-01/B-06/B-11/C-01/C-18)
   ...BATCH4_OWN_DEPTH_AUTOPSIES,
+  // Batch t5-batch5-depth: final 48 own-unit items (B-13/P-02/P-09/P-16)
+  ...BATCH5_OWN_DEPTH_AUTOPSIES,
 }
