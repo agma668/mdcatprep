@@ -1,0 +1,759 @@
+{
+  "schema_version": 1,
+  "curriculum_version": "NUMS-MDCAT-2026",
+  "source": {
+    "title": "NUMS MDCAT-2026 Syllabus (Table of Specifications)",
+    "official_url": "https://numspak.edu.pk/upload/media/2026-NUMS-Updated-MDCAT-TOS-2026_1779075557.pdf",
+    "local_evidence_file": "data/papers/nums/2026-syllabus.pdf (gitignored founder-held official PDF)",
+    "local_evidence_sha256": "70f6611913a5c7b9bcc283d838bef91d140f12f2d7a967a539085f5a2cc65d82",
+    "transcribed_on": "2026-12-10",
+    "scope": "Content-area and benchmark headings only, with PDF page citations. No sample items or learning-objective prose are republished."
+  },
+  "paper": {
+    "paper_1": {
+      "mcqs": 150,
+      "minutes": 165,
+      "negative_marking": false,
+      "subjects": {
+        "Biology": 55,
+        "Chemistry": 40,
+        "Physics": 40,
+        "English": 15
+      }
+    },
+    "paper_2_psychological": {
+      "mcqs": 50,
+      "minutes": 15,
+      "status": "listed_in_2026_tos_blank_content_page",
+      "note": "TOS weightage table prints Paper-II as 5% while totalling 200 MCQs; Section 5 content page is blank (-- in TOC). Practice keeps psych unadvertised."
+    },
+    "logical_reasoning": "National MDCAT only (TOS Section 6 / TOC item 8); NOT a NUMS Paper-I section."
+  },
+  "areas": [
+    {
+      "id": "NB-01",
+      "subject": "Biology",
+      "order": 1,
+      "title": "Biodiversity (acellular life / variety of life)",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-01"
+      ],
+      "relation": "partial_objectives",
+      "note": "NUMS lists viruses here; FSc fungi/protist/plant kingdom diversity is not enumerated in the 2026 objectives."
+    },
+    {
+      "id": "NB-02",
+      "subject": "Biology",
+      "order": 2,
+      "title": "Bioenergetics",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-02"
+      ],
+      "relation": "exact_unit",
+      "note": "Photosynthesis plus glycolysis, aerobic/anaerobic respiration, ETC and oxidative phosphorylation."
+    },
+    {
+      "id": "NB-03",
+      "subject": "Biology",
+      "order": 3,
+      "title": "Biological Molecules",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-03"
+      ],
+      "relation": "exact_unit",
+      "note": "Water, carbohydrates, proteins, lipids, RNA and conjugated molecules."
+    },
+    {
+      "id": "NB-04",
+      "subject": "Biology",
+      "order": 4,
+      "title": "Cell Structure and Function",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-04"
+      ],
+      "relation": "exact_unit",
+      "note": "Cell wall, organelles, membranes and prokaryote vs eukaryote comparison."
+    },
+    {
+      "id": "NB-05",
+      "subject": "Biology",
+      "order": 5,
+      "title": "Coordination and Control (nervous & chemical)",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-05"
+      ],
+      "relation": "exact_unit",
+      "note": "Neurons, nerve impulse, synapses, reflexes, CNS parts, hormones and feedback."
+    },
+    {
+      "id": "NB-06",
+      "subject": "Biology",
+      "order": 6,
+      "title": "Diversity among Animals",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [],
+      "fsc_groupings": [
+        "Acellular Life"
+      ],
+      "relation": "fsc_only_no_pmdc_unit",
+      "note": "Animal phyla characteristics; no standalone PMDC-2025 unit. Only broader FSc diversity items qualify.",
+      "fsc_chapter_ids": [
+        "fsc-bio-diversity"
+      ]
+    },
+    {
+      "id": "NB-07",
+      "subject": "Biology",
+      "order": 7,
+      "title": "Enzymes",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-06"
+      ],
+      "relation": "exact_unit",
+      "note": "Characteristics, mechanism, rate factors and inhibition."
+    },
+    {
+      "id": "NB-08",
+      "subject": "Biology",
+      "order": 8,
+      "title": "Evolution",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-07"
+      ],
+      "relation": "exact_unit",
+      "note": "Lamarck, Darwin/Neo-Darwinism and evidences."
+    },
+    {
+      "id": "NB-09",
+      "subject": "Biology",
+      "order": 9,
+      "title": "Life Processes in Animals & Plants (nutrition, gaseous exchange, transport)",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-11",
+        "B-12",
+        "B-13",
+        "B-14"
+      ],
+      "partial_unit_ids": [
+        "B-15"
+      ],
+      "relation": "umbrella_area",
+      "note": "Spans circulation, immunity, gaseous exchange, digestion and plant water/osmotic relations. Renal excretion/nephron objectives are not listed.",
+      "fsc_chapter_ids": [
+        "fsc-bio-plant-water"
+      ]
+    },
+    {
+      "id": "NB-10",
+      "subject": "Biology",
+      "order": 10,
+      "title": "Prokaryotes (Kingdom Monera)",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [],
+      "fsc_groupings": [],
+      "relation": "fsc_only_no_pmdc_unit",
+      "note": "Bacterial structure, shapes and control; PMDC folds prokaryote comparison into B-04 rather than a separate unit.",
+      "fsc_chapter_ids": [
+        "fsc-bio-monera"
+      ]
+    },
+    {
+      "id": "NB-11",
+      "subject": "Biology",
+      "order": 11,
+      "title": "Reproduction",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-08"
+      ],
+      "relation": "exact_unit",
+      "note": "Human reproduction, menstrual cycle and STIs."
+    },
+    {
+      "id": "NB-12",
+      "subject": "Biology",
+      "order": 12,
+      "title": "Support and Movement",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-09"
+      ],
+      "relation": "exact_unit",
+      "note": "Cartilage, bone, muscle types, contraction, joints and arthritis."
+    },
+    {
+      "id": "NB-13",
+      "subject": "Biology",
+      "order": 13,
+      "title": "Variation and Genetics / Inheritance",
+      "pdf_page": 5,
+      "pmdc_unit_ids": [
+        "B-10"
+      ],
+      "relation": "exact_unit",
+      "note": "Mendelian laws, linkage, sex-linkage and haemophilia."
+    },
+    {
+      "id": "NC-01",
+      "subject": "Chemistry",
+      "order": 1,
+      "title": "Fundamental Concepts of Chemistry",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-01"
+      ],
+      "relation": "exact_unit",
+      "note": "TOS: Introduction to fundamental concepts of chemistry."
+    },
+    {
+      "id": "NC-02",
+      "subject": "Chemistry",
+      "order": 2,
+      "title": "Atomic Structure",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-02"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-02."
+    },
+    {
+      "id": "NC-03",
+      "subject": "Chemistry",
+      "order": 3,
+      "title": "Gases",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-03"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-03."
+    },
+    {
+      "id": "NC-04",
+      "subject": "Chemistry",
+      "order": 4,
+      "title": "Liquids",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-04"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-04.",
+      "fsc_chapter_ids": [
+        "fsc-chem-solutions"
+      ]
+    },
+    {
+      "id": "NC-05",
+      "subject": "Chemistry",
+      "order": 5,
+      "title": "Solids",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-05"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-05."
+    },
+    {
+      "id": "NC-06",
+      "subject": "Chemistry",
+      "order": 6,
+      "title": "Chemical Equilibrium",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-06"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-06 (acid/base equilibria sit here)."
+    },
+    {
+      "id": "NC-07",
+      "subject": "Chemistry",
+      "order": 7,
+      "title": "Reaction Kinetics",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-07"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-07."
+    },
+    {
+      "id": "NC-08",
+      "subject": "Chemistry",
+      "order": 8,
+      "title": "Thermochemistry and Energetics of Chemical Reactions",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-08"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-08."
+    },
+    {
+      "id": "NC-09",
+      "subject": "Chemistry",
+      "order": 9,
+      "title": "Electrochemistry",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-09"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-09."
+    },
+    {
+      "id": "NC-10",
+      "subject": "Chemistry",
+      "order": 10,
+      "title": "Chemical Bonding",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-10"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-10."
+    },
+    {
+      "id": "NC-11",
+      "subject": "Chemistry",
+      "order": 11,
+      "title": "s- and p-Block Elements",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-11"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-11."
+    },
+    {
+      "id": "NC-12",
+      "subject": "Chemistry",
+      "order": 12,
+      "title": "Transition Elements",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-12"
+      ],
+      "relation": "exact_unit",
+      "note": "Explicitly NUMS Chemistry #12.",
+      "fsc_chapter_ids": [
+        "fsc-chem-inorganic"
+      ]
+    },
+    {
+      "id": "NC-13",
+      "subject": "Chemistry",
+      "order": 13,
+      "title": "Fundamental Principles of Organic Chemistry",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-13"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-13."
+    },
+    {
+      "id": "NC-14",
+      "subject": "Chemistry",
+      "order": 14,
+      "title": "Chemistry of Hydrocarbons",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-14"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-14."
+    },
+    {
+      "id": "NC-15",
+      "subject": "Chemistry",
+      "order": 15,
+      "title": "Alkyl Halides",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-15"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-15."
+    },
+    {
+      "id": "NC-16",
+      "subject": "Chemistry",
+      "order": 16,
+      "title": "Alcohols and Phenols",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-16"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-16."
+    },
+    {
+      "id": "NC-17",
+      "subject": "Chemistry",
+      "order": 17,
+      "title": "Aldehydes and Ketones",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-17"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-17."
+    },
+    {
+      "id": "NC-18",
+      "subject": "Chemistry",
+      "order": 18,
+      "title": "Carboxylic Acids",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-18"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-18."
+    },
+    {
+      "id": "NC-19",
+      "subject": "Chemistry",
+      "order": 19,
+      "title": "Macromolecules",
+      "pdf_page": 11,
+      "pmdc_unit_ids": [
+        "C-19"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC C-19; C-20 Industrial Chemistry is not in NUMS's 19 areas."
+    },
+    {
+      "id": "NP-01",
+      "subject": "Physics",
+      "order": 1,
+      "title": "Force and Motion",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-02"
+      ],
+      "fsc_groupings": [
+        "Kinematics",
+        "Dynamics"
+      ],
+      "relation": "umbrella_area",
+      "note": "Vectors (P-01) are a mathematical prerequisite here, not a separate NUMS content area.",
+      "fsc_chapter_ids": [
+        "fsc-phy-measurements"
+      ]
+    },
+    {
+      "id": "NP-02",
+      "subject": "Physics",
+      "order": 2,
+      "title": "Work and Energy",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-03"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-03."
+    },
+    {
+      "id": "NP-03",
+      "subject": "Physics",
+      "order": 3,
+      "title": "Rotational and Circular Motion",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-04"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-04."
+    },
+    {
+      "id": "NP-04",
+      "subject": "Physics",
+      "order": 4,
+      "title": "Waves",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-06"
+      ],
+      "fsc_groupings": [
+        "Light and Optics"
+      ],
+      "relation": "umbrella_area",
+      "note": "Oscillations, mechanical waves and optics FSc groupings."
+    },
+    {
+      "id": "NP-05",
+      "subject": "Physics",
+      "order": 5,
+      "title": "Thermodynamics",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-07"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-07."
+    },
+    {
+      "id": "NP-06",
+      "subject": "Physics",
+      "order": 6,
+      "title": "Electrostatics",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-08"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-08."
+    },
+    {
+      "id": "NP-07",
+      "subject": "Physics",
+      "order": 7,
+      "title": "Current Electricity",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-09"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-09; AC (P-12) is not a separate NUMS area."
+    },
+    {
+      "id": "NP-08",
+      "subject": "Physics",
+      "order": 8,
+      "title": "Electromagnetism",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-10"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-10."
+    },
+    {
+      "id": "NP-09",
+      "subject": "Physics",
+      "order": 9,
+      "title": "Electromagnetic Induction",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-11"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-11."
+    },
+    {
+      "id": "NP-10",
+      "subject": "Physics",
+      "order": 10,
+      "title": "Electronics",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-13"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-13."
+    },
+    {
+      "id": "NP-11",
+      "subject": "Physics",
+      "order": 11,
+      "title": "Dawn of Modern Physics",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-14"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-14."
+    },
+    {
+      "id": "NP-12",
+      "subject": "Physics",
+      "order": 12,
+      "title": "Atomic Spectra",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-15"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-15."
+    },
+    {
+      "id": "NP-13",
+      "subject": "Physics",
+      "order": 13,
+      "title": "Nuclear Physics",
+      "pdf_page": 21,
+      "pmdc_unit_ids": [
+        "P-16"
+      ],
+      "relation": "exact_unit",
+      "note": "Matches PMDC P-16."
+    },
+    {
+      "id": "NE-01",
+      "subject": "English",
+      "order": 1,
+      "title": "Vocabulary in Context",
+      "pdf_page": 29,
+      "pmdc_unit_ids": [
+        "E-02"
+      ],
+      "relation": "partial_objectives",
+      "note": "Context clues, word relationships, synonyms, antonyms and homophones."
+    },
+    {
+      "id": "NE-02",
+      "subject": "English",
+      "order": 2,
+      "title": "Tenses and Sentence Structure",
+      "pdf_page": 29,
+      "pmdc_unit_ids": [
+        "E-02"
+      ],
+      "relation": "partial_objectives",
+      "note": "Tenses, four sentence types, conditionals, clauses and fragments."
+    },
+    {
+      "id": "NE-03",
+      "subject": "English",
+      "order": 3,
+      "title": "Correct vs Incorrect Grammar & Writing Conventions",
+      "pdf_page": 30,
+      "pmdc_unit_ids": [
+        "E-02"
+      ],
+      "relation": "partial_objectives",
+      "note": "Identifying grammatically correct and conventionally appropriate sentences."
+    },
+    {
+      "id": "NE-04",
+      "subject": "English",
+      "order": 4,
+      "title": "Subject–Verb Agreement, Articles & Prepositions",
+      "pdf_page": 30,
+      "pmdc_unit_ids": [
+        "E-02"
+      ],
+      "relation": "partial_objectives",
+      "note": "Use and error identification for agreement, articles and prepositions."
+    },
+    {
+      "id": "NE-05",
+      "subject": "English",
+      "order": 5,
+      "title": "Error Identification",
+      "pdf_page": 30,
+      "pmdc_unit_ids": [
+        "E-02"
+      ],
+      "relation": "partial_objectives",
+      "note": "Word-choice and usage errors in written sentences."
+    },
+    {
+      "id": "NE-06",
+      "subject": "English",
+      "order": 6,
+      "title": "Short-Passage Comprehension",
+      "pdf_page": 30,
+      "pmdc_unit_ids": [
+        "E-01"
+      ],
+      "relation": "exact_unit",
+      "note": "Comprehend brief passages and select the best-supported answer."
+    }
+  ],
+  "excluded_pmdc_units": [
+    {
+      "unit_id": "B-16",
+      "reason": "Biotechnology is not a content area or enumerated objective in NUMS's 2026 Biology list."
+    },
+    {
+      "unit_id": "C-20",
+      "reason": "Industrial Chemistry is not among NUMS's 19 Chemistry areas (list ends at Macromolecules)."
+    },
+    {
+      "unit_id": "P-01",
+      "reason": "Vectors and Equilibrium is a prerequisite to Force and Motion, not a standalone NUMS-2026 area."
+    },
+    {
+      "unit_id": "P-05",
+      "reason": "Fluid Dynamics is not among NUMS's 13 Physics areas."
+    },
+    {
+      "unit_id": "P-12",
+      "reason": "Alternating Current is not among NUMS's 13 Physics areas."
+    },
+    {
+      "unit_id": "E-03",
+      "reason": "No extended-writing task in NUMS Paper-I; writing conventions are assessed only through MCQ error identification (E-02)."
+    },
+    {
+      "unit_id": "LR-01",
+      "reason": "Logical Reasoning is National MDCAT only (TOS Section 6), not NUMS Paper-I."
+    },
+    {
+      "unit_id": "LR-02",
+      "reason": "Logical Reasoning is National MDCAT only."
+    },
+    {
+      "unit_id": "LR-03",
+      "reason": "Logical Reasoning is National MDCAT only."
+    },
+    {
+      "unit_id": "LR-04",
+      "reason": "Logical Reasoning is National MDCAT only."
+    },
+    {
+      "unit_id": "LR-05",
+      "reason": "Logical Reasoning is National MDCAT only."
+    },
+    {
+      "unit_id": "LR-06",
+      "reason": "Logical Reasoning is National MDCAT only."
+    }
+  ],
+  "national_mdcat_lr_themes": [
+    {
+      "unit_id": "LR-01",
+      "title": "Critical Thinking",
+      "pdf_page": 31
+    },
+    {
+      "unit_id": "LR-02",
+      "title": "Letter and Symbol Series",
+      "pdf_page": 31
+    },
+    {
+      "unit_id": "LR-03",
+      "title": "Logical Deduction",
+      "pdf_page": 31
+    },
+    {
+      "unit_id": "LR-04",
+      "title": "Logical Problems",
+      "pdf_page": 32
+    },
+    {
+      "unit_id": "LR-05",
+      "title": "Course of Action",
+      "pdf_page": 32
+    },
+    {
+      "unit_id": "LR-06",
+      "title": "Cause and Effect",
+      "pdf_page": 33
+    }
+  ]
+}

@@ -30,11 +30,11 @@ export const USAT_DRILL_CHAPTERS: Record<string, UsatChapter[]> = {
     },
     {
       name: "Averages, Ages & Speed",
-      test: (t) => /average|age|speed|clock/i.test(t),
+      test: (t) => /average|age|speed|clock|motion problem/i.test(t),
     },
     {
       name: "Numbers, Ratios & Fractions",
-      test: (t) => /ratio|fraction|bodmas|inverse|hcf|lcm|modular|number series|ordering/i.test(t),
+      test: (t) => /ratio|fraction|bodmas|inverse|hcf|lcm|modular|number series|ordering|word problem/i.test(t),
     },
     {
       name: "Pipes, Cisterns & Work",
@@ -50,7 +50,7 @@ export const USAT_DRILL_CHAPTERS: Record<string, UsatChapter[]> = {
     },
     {
       name: "Probability, Statistics & Counting",
-      test: (t) => /probability|permutation|combination|counting|statistic|median|mean|dice/i.test(t),
+      test: (t) => /probability|permutation|combination|counting|statistic|median|mean|dice|standard deviation|variance/i.test(t),
     },
   ],
   Verbal: [
@@ -68,7 +68,7 @@ export const USAT_DRILL_CHAPTERS: Record<string, UsatChapter[]> = {
     },
     {
       name: "Grammar & Usage",
-      test: (t) => /concord|subject-verb|conditional|voice|preposition|phrasal|verb form|time clause|used to/i.test(t),
+      test: (t) => /concord|subject-verb|conditional|voice|preposition|phrasal|verb form|time clause|used to|grammatical/i.test(t),
     },
     {
       name: "Parts of Speech",

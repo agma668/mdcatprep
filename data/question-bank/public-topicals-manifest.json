@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "policy": "default_deny",
+  "approvedOrigins": [
+    "hec-usat"
+  ],
+  "approvedIds": [],
+  "approvedSourceLabels": [],
+  "requireCompleteOptions": true,
+  "requireNoEncodingDamage": true,
+  "notes": "Founder decision (2026-12-11, hold_unclear_rights): lead with first-party originals and verified official released papers. Only the official HEC USAT sample-paper origin is affirmatively cleared in the imported topical seam today; MCQUniverse, curated/PYQ-labelled extractions, de-branded keyed/unkeyed collections, question-bank provenance rows, founder compilations and HEC worked compilations remain quarantined until row- or source-level republication rights are documented here. Unclassified mixed/filename buckets and OCR-damaged/incomplete rows are never served."
+}

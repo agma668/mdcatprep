@@ -1,0 +1,1225 @@
+{
+  "schemaVersion": 1,
+  "reviewId": "held-founder-text-placed-2026-12-11",
+  "reviewedOn": "2026-12-11",
+  "reviewer": "Read-only MED Prep academic audit; founder provenance sign-off still pending",
+  "scope": {
+    "clearanceAudit": "data/question-bank/audits/held-rights-clearance.json",
+    "clearanceClass": "candidate_needs_chapter_label_corroboration",
+    "sourceLabel": "Founder bank — mixed past-paper compilation · chapter placed from the question text",
+    "candidateCount": 112
+  },
+  "policy": {
+    "grantsVisibility": false,
+    "manifestChanges": 0,
+    "supabaseWrites": 0,
+    "silentRekeys": 0,
+    "rules": [
+      "A corroborated unit plus reviewed key/options is NOT public clearance: per-source written founder authorship attestation (and correction of the mixed-past-paper-compilation tag if false) remains mandatory.",
+      "Every row additionally needs a worked explanation, per-option distractor autopsy and explicit manifest approvedIds/approvedSourceLabels entry before any public route can expose it.",
+      "Suspected wrong or ambiguous keys are queued for human adjudication and are NEVER silently re-keyed. Severe extraction rows must be reconstructed from verified originals or discarded."
+    ]
+  },
+  "decisions": [
+    {
+      "id": "found-01498317",
+      "sha": "904a2c4b9ec26159",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Membrane transport fits B-04, but the keyed text describes carrier/vesicle or passive flow rather than the named process; adjudicate key and strip glued text."
+    },
+    {
+      "id": "found-0273e4bb",
+      "sha": "3cec416e3e3d5c0e",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-06",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "telegraphic_or_incomplete_stem"
+      ],
+      "note": "Enzyme inhibition belongs to B-06, not B-03; the two-word stem is not a playable question and needs full reconstruction."
+    },
+    {
+      "id": "found-05339606",
+      "sha": "90021082dd930b8f",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-09 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-0a68f39c",
+      "sha": "4f6d7d39e3685310",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-03 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-0a8ba7cf",
+      "sha": "27fe29d4445e13d3",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Radius is a forearm bone; femur, tibia and humerus are mutually exclusive distractors. Unit B-09 fits."
+    },
+    {
+      "id": "found-0ba011fa",
+      "sha": "6636038852260278",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "stem_split_into_keyed_option",
+        "cross_question_contamination"
+      ],
+      "note": "The inheritance topic fits B-10, but question text/answer text is split or contaminated; reconstruct only from a verified original or discard."
+    },
+    {
+      "id": "found-0e53aaf9",
+      "sha": "cae8ff08b5e51917",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Leading-strand continuous and lagging-strand Okazaki-fragment synthesis is correctly keyed; nucleic-acid replication fits B-03."
+    },
+    {
+      "id": "found-162586cd",
+      "sha": "2aa93dd5358b56ab",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Plant walls are mainly cellulose, not phospholipid; B-04 fits but the key is factually wrong and must not be silently flipped."
+    },
+    {
+      "id": "found-16346fc5",
+      "sha": "d2c9effff2e08ae6",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "overbroad_statement"
+      ],
+      "note": "Spinal nerves carry mixed somatic and autonomic fibres; calling them simply part of the somatic system is overbroad. Recheck every option."
+    },
+    {
+      "id": "found-17ae24ed",
+      "sha": "39dff03b7d6d2067",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "The concept belongs to B-07 Evolution, not B-10; strip trailing glued text before any remapping."
+    },
+    {
+      "id": "found-1926940e",
+      "sha": "62e1de9ca6205c21",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "A random or induced change in genomic base sequence is a valid mutation definition and belongs to B-10."
+    },
+    {
+      "id": "found-1a0f9923",
+      "sha": "e74bb4e1db44d853",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "internally_contradictory_stem"
+      ],
+      "note": "The X-linked scenario asks about a son and then a daughter, making the probability internally contradictory; rewrite before any key decision."
+    },
+    {
+      "id": "found-1e84c66f",
+      "sha": "64f45504679aa46e",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-02 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-2187707a",
+      "sha": "85b48017c1d94123",
+      "chapterVerdict": "ambiguous",
+      "suggestedUnitId": null,
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "glued_stem_or_option_fragment",
+        "ambiguous_unit_scope"
+      ],
+      "note": "General plasmid structure can fit B-04, while vector applications fit B-16; complete the stem before assigning a unit."
+    },
+    {
+      "id": "found-25ad62da",
+      "sha": "9e0d6ab8f13c91c0",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-04 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-268fe7e5",
+      "sha": "4caefcd60f921876",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Lysosomes digest material and do not translate mRNA; B-04 fits but key/stem need repair and adjudication."
+    },
+    {
+      "id": "found-27929b56",
+      "sha": "0314530c841a9986",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Photorespiration lowers photosynthetic efficiency; RuBisCO oxygenation/photorespiration belongs to B-02."
+    },
+    {
+      "id": "found-2b5da9e8",
+      "sha": "22027c81459096c3",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-16",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "RFLP applications belong to B-16 Biotechnology rather than B-03; remove trailing glued text."
+    },
+    {
+      "id": "found-2ca3449c",
+      "sha": "e6067a604ead661d",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "nonstandard_wording",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "The keyed definition is genetic drift (B-07), mistranslated as genetic derivative; rewrite the stem and remove glued text."
+    },
+    {
+      "id": "found-2e410b7f",
+      "sha": "4dec373055e7fbdc",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "page_footer_or_cross_section_contamination"
+      ],
+      "note": "Hardy-Weinberg equilibrium belongs to B-07 population evolution; remove the page footer and confirm all conditions/options."
+    },
+    {
+      "id": "found-331e0c18",
+      "sha": "1ba5981fce44133b",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "overbroad_statement",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "The dominance statement overgeneralizes all monohybrid offspring rather than specifying F1; B-10 fits but stem/key need adjudication."
+    },
+    {
+      "id": "found-3352ddb0",
+      "sha": "bcac2d2f5bcbd724",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-02 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-37669860",
+      "sha": "f51790f68acda8b8",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-16",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "page_footer_or_cross_section_contamination"
+      ],
+      "note": "DNA gel electrophoresis belongs to B-16 Biotechnology; remove the embedded page footer."
+    },
+    {
+      "id": "found-38f2bfc5",
+      "sha": "fa413a087e45b825",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-09 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-3a81bee7",
+      "sha": "3170896c39deb03d",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Membrane transport fits B-04, but the keyed text describes carrier/vesicle or passive flow rather than the named process; adjudicate key and strip glued text."
+    },
+    {
+      "id": "found-3b4a5cff",
+      "sha": "ced0ee75584f0fec",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Classical haemophilia is X-linked recessive; Mendelian/sex-linked inheritance belongs to B-10."
+    },
+    {
+      "id": "found-403f91e4",
+      "sha": "249c6dabf7ebc43e",
+      "chapterVerdict": "ambiguous",
+      "suggestedUnitId": null,
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "cross_question_contamination"
+      ],
+      "note": "Two different questions are fused into the stem and keyed option; neither a unit nor a valid key can be trusted."
+    },
+    {
+      "id": "found-40d4dc01",
+      "sha": "90552027aecc4910",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Nuclear envelope reforms in telophase, not metaphase; B-04 fits but the key requires adjudication."
+    },
+    {
+      "id": "found-457e2644",
+      "sha": "7de4f7123738e82f",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "ambiguous_keyed_answer"
+      ],
+      "note": "The chain transfers electrons but also pumps protons; both keyed A and proton option D are arguably defensible without a narrower stem."
+    },
+    {
+      "id": "found-49638c58",
+      "sha": "7f3e54698c062ae7",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-15",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "ADH regulation of renal activity belongs to B-15 Homeostasis; remove repeated glued fragments."
+    },
+    {
+      "id": "found-4ab374f4",
+      "sha": "cd09efb6254ec28d",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "The concept belongs to B-07 Evolution, not B-10; strip trailing glued text before any remapping."
+    },
+    {
+      "id": "found-4e92461c",
+      "sha": "30e8f67147cc2f9f",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "stem_split_into_keyed_option",
+        "truncated_keyed_option"
+      ],
+      "note": "The molecular-biology topic fits B-03, but the stem/options are glued and the keyed option is truncated; do not guess missing wording."
+    },
+    {
+      "id": "found-4ebf0b0e",
+      "sha": "817357584850ed98",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-11",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "The mitral valve lies between left atrium and left ventricle; heart valves belong to B-11 Circulation, not B-15."
+    },
+    {
+      "id": "found-4f730a6c",
+      "sha": "c12e45a1648672b4",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-03 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-50a5cef8",
+      "sha": "abb3c27f5615f2ac",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-01",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Retroviruses and reverse transcriptase belong to B-01 Acellular Life, not B-03."
+    },
+    {
+      "id": "found-546d388e",
+      "sha": "c302cba04c9c0bf8",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-11",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "nonstandard_wording"
+      ],
+      "note": "The tricuspid valve belongs to B-11 Circulation; rewrite the awkward question/answer phrasing."
+    },
+    {
+      "id": "found-5692839a",
+      "sha": "f021a9660132f6cb",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Sister chromatids separate in anaphase; daughter cells separate at cytokinesis. B-04 fits but key is wrong."
+    },
+    {
+      "id": "found-5a13617e",
+      "sha": "5ef933a06cb2d364",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-10 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-5bfd4f95",
+      "sha": "f0a09367421c5fa0",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Erythropoietin is produced mainly by the kidneys; endocrine coordination belongs to B-05."
+    },
+    {
+      "id": "found-5d06de91",
+      "sha": "92b8248bd2eebd9a",
+      "chapterVerdict": "ambiguous",
+      "suggestedUnitId": null,
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "nonstandard_wording",
+        "ambiguous_keyed_answer",
+        "ambiguous_unit_scope"
+      ],
+      "note": "Chromatin can be taught under B-03/B-04 and another option also mentions non-histone proteins/RNA; rewrite stem/options before unit/key sign-off."
+    },
+    {
+      "id": "found-5d61719a",
+      "sha": "71d13fb17a49782d",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Amino acids are protein monomers; the other monomer classes are distinct. Unit B-03 fits."
+    },
+    {
+      "id": "found-5d7b2cdc",
+      "sha": "dbc2bfc0bfc9aad6",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "The Golgi vesicular modification/sorting/transport role is the only defensible option; organelle function fits B-04."
+    },
+    {
+      "id": "found-5ec21857",
+      "sha": "8a291eda293534e1",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Allele fixation by genetic drift is population evolution (B-07), not Mendelian Inheritance B-10."
+    },
+    {
+      "id": "found-6128fa07",
+      "sha": "f39015ac59eb976f",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-03 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-61e9a3bb",
+      "sha": "ef7782ec643aca27",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Membrane transport fits B-04, but the keyed text describes carrier/vesicle or passive flow rather than the named process; adjudicate key and strip glued text."
+    },
+    {
+      "id": "found-63d826ad",
+      "sha": "082895d95da81631",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-06",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "A molecule binding an enzyme and reducing activity is a valid general inhibitor definition; route to B-06 Enzymes."
+    },
+    {
+      "id": "found-66ccc1ff",
+      "sha": "b6b7f3c34e189105",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-11",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Systemic circulation belongs to B-11; remove the glued pulmonary-circulation fragment."
+    },
+    {
+      "id": "found-672d72e8",
+      "sha": "87b920615457f9b9",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "tRNA carries amino acids to the ribosome; translation machinery/nucleic acids fits B-03."
+    },
+    {
+      "id": "found-675e67b7",
+      "sha": "79b81ac3bf7f6b4f",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "stem_split_into_keyed_option",
+        "truncated_keyed_option"
+      ],
+      "note": "The molecular-biology topic fits B-03, but the stem/options are glued and the keyed option is truncated; do not guess missing wording."
+    },
+    {
+      "id": "found-6c4a2489",
+      "sha": "6ae50b07b76c4dd6",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "page_footer_or_cross_section_contamination"
+      ],
+      "note": "Peptide bonding fits B-03; remove the embedded practice-paper page/Physics footer before reuse."
+    },
+    {
+      "id": "found-6dda00fc",
+      "sha": "06e0681c2ec3fb8a",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-11",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Semilunar valves sit between ventricles and great arteries; route from B-05 to B-11 Circulation."
+    },
+    {
+      "id": "found-7286a88c",
+      "sha": "fafd3884fd7cc108",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-05 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-73802d02",
+      "sha": "d4506c5e2f0daaf5",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": null,
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "overbroad_statement",
+        "ambiguous_unit_scope"
+      ],
+      "note": "Not B-05: a nucleus-free blood cell belongs with B-11 (or general B-04), and “mature mammalian” qualification is missing. Choose unit only after full context review."
+    },
+    {
+      "id": "found-750db96b",
+      "sha": "e5fa2091e56e7745",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": null,
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment",
+        "outside_pmdc_2025_unit_scope"
+      ],
+      "note": "Ecosystem ecology has no exact standalone PMDC-2025 Biology unit in the 16-unit registry; do not force it into B-10. Remove glued text and keep out unless official scope is established."
+    },
+    {
+      "id": "found-79ee26cd",
+      "sha": "7aff49f060f8bebe",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-04 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-7dc456ea",
+      "sha": "84bc47333039a918",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Pacinian corpuscles are mechanoreceptors, not photoreceptors; B-05 sensory coordination fits but key is wrong."
+    },
+    {
+      "id": "found-7f8c399e",
+      "sha": "6c42d396bbdb856a",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Golgi apparatus, not lysosome, sorts/secretes newly synthesized ER proteins; B-04 fits but key is wrong."
+    },
+    {
+      "id": "found-7fe7a1a0",
+      "sha": "d4aa26ff72467891",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-09 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-7ff5a7ff",
+      "sha": "1214f2c4671d0cde",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-01",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Viral envelope/pericapsid belongs to B-01 Acellular Life; remove trailing glued text."
+    },
+    {
+      "id": "found-8413cfaa",
+      "sha": "50176930a3fc8f07",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "ambiguous_keyed_answer",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "DNA polymerase synthesizes 5′→3′ on both templates (continuously/discontinuously), so the keyed NOT-correct statement is not clearly false as written."
+    },
+    {
+      "id": "found-8a2bd125",
+      "sha": "8c21f7c53e0012dd",
+      "chapterVerdict": "ambiguous",
+      "suggestedUnitId": null,
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "cross_question_contamination"
+      ],
+      "note": "Two different questions are fused into the stem and keyed option; neither a unit nor a valid key can be trusted."
+    },
+    {
+      "id": "found-8c108745",
+      "sha": "571ab0b39c54e63a",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "ambiguous_keyed_answer"
+      ],
+      "note": "“A arm” is ambiguous between anticodon and aminoacyl/acceptor arm; replace terminology and re-adjudicate all tRNA options."
+    },
+    {
+      "id": "found-900e1322",
+      "sha": "3e065374e8920954",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-15",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "The nephron as functional unit of the kidney belongs to B-15 Homeostasis, not B-05."
+    },
+    {
+      "id": "found-90f0f307",
+      "sha": "99c4d59861d52d1c",
+      "chapterVerdict": "ambiguous",
+      "suggestedUnitId": null,
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "missing_list_context"
+      ],
+      "note": "The referenced list of cellular items is missing, so neither size ordering nor exact unit can be validated."
+    },
+    {
+      "id": "found-91852118",
+      "sha": "c15999262d21b5c2",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-05 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-922818df",
+      "sha": "845ab595c41c2ec2",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "nonstandard_wording"
+      ],
+      "note": "Mammalian succinyl-CoA synthetase uses GDP + Pi and fits B-02; rewrite the awkward stem grammar before use."
+    },
+    {
+      "id": "found-954ca524",
+      "sha": "d31f56689b74c453",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "cross_question_contamination",
+        "stem_split_into_keyed_option"
+      ],
+      "note": "Species concepts belong to B-07, but a second genetics question is fused into the stem/option; discard or reconstruct from verified source."
+    },
+    {
+      "id": "found-99a7f070",
+      "sha": "53d7cd1f5f1aff9e",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "The false statement is that thick filaments contain actin (they are myosin); sarcomere structure fits B-09."
+    },
+    {
+      "id": "found-9b8b49c4",
+      "sha": "96a63f28042f4452",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "malformed_reject_or_rewrite",
+      "issues": [
+        "stem_split_into_keyed_option",
+        "cross_question_contamination"
+      ],
+      "note": "The inheritance topic fits B-10, but question text/answer text is split or contaminated; reconstruct only from a verified original or discard."
+    },
+    {
+      "id": "found-a18f432a",
+      "sha": "bacdcf90b9e747f9",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Histones are basic DNA-packaging proteins and form octamers, not heptamers; molecular chromatin chemistry fits B-03."
+    },
+    {
+      "id": "found-a3beb7c7",
+      "sha": "84a75e28b00e9872",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-06",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "overbroad_statement"
+      ],
+      "note": "Only competitive inhibitors necessarily bind the active site; route to B-06 and qualify inhibitor type before accepting key."
+    },
+    {
+      "id": "found-a3ff3059",
+      "sha": "cac67fb6c346e14b",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "The telencephalon comprises the two cerebral hemispheres; the other functions belong to other CNS regions. Unit B-05 fits."
+    },
+    {
+      "id": "found-a5508f4c",
+      "sha": "522567d8e1010636",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "A tRNA anticodon is a base triplet complementary to an mRNA codon; translation fits B-03."
+    },
+    {
+      "id": "found-a7ca61f6",
+      "sha": "2a6d05c807b712f8",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-02 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-aaf34316",
+      "sha": "0da4598696cf63f6",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-10 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-acbdfa6a",
+      "sha": "3128f3f97b0d87cd",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-09 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-acc00464",
+      "sha": "a119baf1714a4496",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-09 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-adef403c",
+      "sha": "e54d33f9401b5515",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-10 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-afacc726",
+      "sha": "d4926fd52475c2a1",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "ambiguous_keyed_answer",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Natural selection belongs to B-07, but “develops longer beaks to access food” sounds Lamarckian rather than differential reproductive success."
+    },
+    {
+      "id": "found-b2ce0af4",
+      "sha": "55d1b6d53e50e76d",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-03 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-b88e1c3c",
+      "sha": "472ffb194248c0a7",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-06",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "page_footer_or_cross_section_contamination"
+      ],
+      "note": "Competitive active-site inhibition belongs to B-06; remove the embedded page footer."
+    },
+    {
+      "id": "found-b98556fc",
+      "sha": "b124a285192dcd86",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-03 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-bf747b53",
+      "sha": "ef0cfd1fe02dbe52",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Femur is the thigh bone; tibia, ulna and metacarpal are unambiguous alternatives. Unit B-09 fits."
+    },
+    {
+      "id": "found-c2f08aa1",
+      "sha": "6f436ed3ea043b5d",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-11",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Atrial walls are thinner than ventricular walls; cardiac structure belongs to B-11 Circulation."
+    },
+    {
+      "id": "found-c5edc538",
+      "sha": "d8489699e0793c44",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "A polysome is multiple ribosomes translating one mRNA; molecular protein synthesis fits B-03."
+    },
+    {
+      "id": "found-c620158d",
+      "sha": "44fecf1ad6d320b7",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-14",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Bile emulsifies fat for enzymatic digestion; route from B-03 to B-14 Digestion."
+    },
+    {
+      "id": "found-c7924b49",
+      "sha": "8da675a6d1a136d9",
+      "chapterVerdict": "ambiguous",
+      "suggestedUnitId": null,
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "ambiguous_keyed_answer",
+        "glued_stem_or_option_fragment",
+        "ambiguous_unit_scope"
+      ],
+      "note": "Membrane-protein detergent chemistry could sit in B-03/B-04, and the keyed wording falsely contrasts membrane proteins with hydrophobic proteins; rewrite."
+    },
+    {
+      "id": "found-cb7a0f22",
+      "sha": "1771d69ffe876b75",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "The concept belongs to B-07 Evolution, not B-10; strip trailing glued text before any remapping."
+    },
+    {
+      "id": "found-ccf8b092",
+      "sha": "b894272c7539266d",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-03 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-d15e29c7",
+      "sha": "ff41870b31b02dc6",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-04 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-d40b8135",
+      "sha": "6be27054bc407890",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-07",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "The concept belongs to B-07 Evolution, not B-10; strip trailing glued text before any remapping."
+    },
+    {
+      "id": "found-d7374b21",
+      "sha": "0ff194fad460696f",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Triglycerides contain glycerol plus THREE fatty acids and no phosphate; B-03 fits but keyed composition is wrong."
+    },
+    {
+      "id": "found-d9ff363a",
+      "sha": "1f6888291a7f8f18",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "C-10",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "page_footer_or_cross_section_contamination",
+        "wrong_subject"
+      ],
+      "note": "Sigma-bond overlap is Chemistry C-10 Chemical Bonding, not Biology B-03; remove the page footer and correct subject/unit.",
+      "suggestedSubject": "Chemistry"
+    },
+    {
+      "id": "found-da6c6e7a",
+      "sha": "4aec7b533bec0fb0",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-08",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Gametes/ovoviviparous reproduction belong to B-08 Reproduction rather than B-10; remove trailing glued text."
+    },
+    {
+      "id": "found-db6bbc86",
+      "sha": "ff47bdf5f277ea66",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "none_of_above_with_taxonomic_exception"
+      ],
+      "note": "B-04 fits, but linear DNA occurs in some bacteria (e.g. Borrelia), making the none-of-the-above key non-universal; rewrite/adjudicate."
+    },
+    {
+      "id": "found-ddc31938",
+      "sha": "4f319a94bf98eb78",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Membrane transport fits B-04, but the keyed text describes carrier/vesicle or passive flow rather than the named process; adjudicate key and strip glued text."
+    },
+    {
+      "id": "found-ddd1987f",
+      "sha": "f922b94f726ac954",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "A stable heritable DNA-sequence change is a sound mutation definition; route from B-04 to B-10 Inheritance."
+    },
+    {
+      "id": "found-e0b44952",
+      "sha": "938deed1c3e2f5ae",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Okazaki fragments are DNA-polymerase products joined by DNA ligase; replication fits B-03."
+    },
+    {
+      "id": "found-e2853470",
+      "sha": "17094b72d0ca6762",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-15",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-15 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-e2e9ea7a",
+      "sha": "13f10aed761e28e7",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-10",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "IA and IB are codominant and both dominate i; ABO allelic interaction fits B-10."
+    },
+    {
+      "id": "found-e6450842",
+      "sha": "2b8d9dd80ea6f805",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-02 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    },
+    {
+      "id": "found-e8112042",
+      "sha": "c54d1b7bef0e1f0e",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "DNA base sequence carries information and fits B-03; remove the stray trailing word in the stem."
+    },
+    {
+      "id": "found-e9946443",
+      "sha": "a3dc032314c64c33",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-08",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Gametes/ovoviviparous reproduction belong to B-08 Reproduction rather than B-10; remove trailing glued text."
+    },
+    {
+      "id": "found-f26d47b1",
+      "sha": "488edc8ccbd385ae",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Telophase IS a mitotic phase; B-04 fits but keyed exclusion is factually wrong."
+    },
+    {
+      "id": "found-f3e4d45a",
+      "sha": "668d691e32b0bb60",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-06",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key",
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Enzymes belong to B-06; lowering activation energy ACCELERATES rather than slows reaction, so the keyed statement is self-contradictory."
+    },
+    {
+      "id": "found-f405b0ad",
+      "sha": "294defa659aeeba9",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "page_footer_or_cross_section_contamination"
+      ],
+      "note": "Spinal reflex integration fits B-05; remove the embedded practice-paper footer before reuse."
+    },
+    {
+      "id": "found-f4519bfb",
+      "sha": "dba2255dcdad2451",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "C-10",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Tetrahedral CH4 geometry is Chemistry C-10 Chemical Bonding, not Biology B-03.",
+      "suggestedSubject": "Chemistry"
+    },
+    {
+      "id": "found-f514a115",
+      "sha": "8c4c02ab4f37040b",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-03",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "mRNA carries genetic information from DNA to the translation machinery; RNA classes fit B-03."
+    },
+    {
+      "id": "found-f76dfda8",
+      "sha": "5bc1980180d14cf6",
+      "chapterVerdict": "mismatch",
+      "suggestedUnitId": "B-09",
+      "contentVerdict": "key_options_reviewed",
+      "issues": [],
+      "note": "Slow, fatigue-resistant red muscle fibres belong to B-09 Support and Movement, not B-02."
+    },
+    {
+      "id": "found-fb558c3f",
+      "sha": "9a2b7994e63678f6",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-04",
+      "contentVerdict": "key_adjudication_required",
+      "issues": [
+        "suspected_incorrect_key"
+      ],
+      "note": "Chromatin condenses in prophase rather than cytokinesis; B-04 fits but key is wrong."
+    },
+    {
+      "id": "found-fc05ec81",
+      "sha": "c8bf63f1e75cd547",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-05",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "nonstandard_wording"
+      ],
+      "note": "Neurons also occur outside brain/spinal cord and fit B-05; replace the nonstandard term pyrenophore with nucleolus and recheck options."
+    },
+    {
+      "id": "found-fed6c3a3",
+      "sha": "db8f5514791334e1",
+      "chapterVerdict": "corroborated",
+      "suggestedUnitId": "B-02",
+      "contentVerdict": "repair_required",
+      "issues": [
+        "glued_stem_or_option_fragment"
+      ],
+      "note": "Stem concept supports B-02 and the keyed concept is defensible, but trailing glued text must be removed and all options rechecked."
+    }
+  ]
+}

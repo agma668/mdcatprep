@@ -1,0 +1,101 @@
+{
+  "test": "hec-usat-m",
+  "kind": "flashcards",
+  "deck": "hec-pre-med-chem",
+  "title": "HEC Pre-Medical: Chemistry Rapid Recall",
+  "subject": "Chemistry",
+  "description": "Original recall cards for the Balochistan & ex-FATA Pre-Medical scholarship chemistry section (11 of 100 MCQs), distilled from clean HEC notes and keyed first-party bank concepts.",
+  "count": 18,
+  "cards": [
+    {
+      "id": "hec-chem-01",
+      "front": "Moles, mass and particle count — and why is 100 g CaCO₃ exactly 1 mol?",
+      "back": "n = m/M and N = n × 6.02 × 10²³. M(CaCO₃) = 40 + 12 + 3(16) = 100 g/mol, so 100 g = 1 mol = 6.02 × 10²³ formula units."
+    },
+    {
+      "id": "hec-chem-02",
+      "front": "Balanced combustion of propane (C₃H₈) — how many moles O₂ per mole fuel?",
+      "back": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O: 5 mol O₂ per mol propane. Alkane CₙH₂ₙ₊₂ needs (3n + 1)/2 mol O₂."
+    },
+    {
+      "id": "hec-chem-03",
+      "front": "Neutron count from mass number A and atomic number Z (e.g. Fe-56, Z = 26)?",
+      "back": "Neutrons = A − Z. For iron-56: 56 − 26 = 30 neutrons (26 protons)."
+    },
+    {
+      "id": "hec-chem-04",
+      "front": "Maximum electrons in shell n, and what does the Aufbau principle say?",
+      "back": "2n² electrons in shell n (n = 3 → 18; subshell caps s = 2, p = 6, d = 10 still apply). Aufbau: fill lower-energy orbitals first."
+    },
+    {
+      "id": "hec-chem-05",
+      "front": "Atomic radius trend down a group vs across a period?",
+      "back": "Down a group: increases (new electron shells + shielding). Across a period left → right: decreases (rising effective nuclear charge at the same shell)."
+    },
+    {
+      "id": "hec-chem-06",
+      "front": "First ionisation energy trend, and which element has the highest?",
+      "back": "Decreases down a group (larger radius, more shielding) and generally rises across a period; helium has the highest first ionisation energy."
+    },
+    {
+      "id": "hec-chem-07",
+      "front": "Match Boyle’s, Charles’s and Graham’s laws to variable and relation?",
+      "back": "Boyle (T constant): P ∝ 1/V. Charles (P constant): V ∝ T(K). Graham (same T, P): diffusion/effusion rate ∝ 1/√molar mass."
+    },
+    {
+      "id": "hec-chem-08",
+      "front": "VSEPR shapes and angles of CH₄, NH₃, H₂O and BF₃?",
+      "back": "CH₄: tetrahedral 109.5° (4 bonding pairs); NH₃: trigonal pyramidal ~107° (1 lone pair); H₂O: bent ~104.5° (2 lone pairs); BF₃: trigonal planar 120° (3 bonding pairs)."
+    },
+    {
+      "id": "hec-chem-09",
+      "front": "Quick hybridisation count (σ-bond directions + lone pairs) with C₂H₆, C₂H₄, C₂H₂ examples?",
+      "back": "4 domains → sp³ (CH₄, C₂H₆); 3 → sp² (C₂H₄, BF₃); 2 → sp (C₂H₂, CO₂). Unhybridised p orbitals form π bonds."
+    },
+    {
+      "id": "hec-chem-10",
+      "front": "How does a non-volatile solute change vapour pressure, and why do electrolytes lower it more per mole?",
+      "back": "Lowers vapour pressure below that of pure solvent (pure water has the highest). Colligative effects track solute PARTICLE count, so dissociating electrolytes give more particles per formula unit."
+    },
+    {
+      "id": "hec-chem-11",
+      "front": "Methyl orange vs litmus colours in acid and base?",
+      "back": "Methyl orange: red in acid → yellow in base (orange near endpoint). Litmus: red in acid → blue in base."
+    },
+    {
+      "id": "hec-chem-12",
+      "front": "Match separation job to technique: ink dyes, pure solid from solution, insoluble solid?",
+      "back": "Ink dyes → chromatography (differential adsorption/partition); pure dissolved solid → crystallisation (solubility difference); insoluble solid → filtration; volatile solid → sublimation."
+    },
+    {
+      "id": "hec-chem-13",
+      "front": "Sign of ΔH for exothermic vs endothermic reactions, and what is enthalpy of solution?",
+      "back": "Exothermic: ΔH < 0 (heat released); endothermic: ΔH > 0 (heat absorbed). Enthalpy of solution: heat change when 1 mol solute dissolves so further dilution causes no detectable heat change."
+    },
+    {
+      "id": "hec-chem-14",
+      "front": "Heating an exothermic equilibrium shifts it which way — and what does K ≫ 1 mean?",
+      "back": "Shifts toward the reverse (endothermic) side; temperature is what changes K. K ≫ 1 means products strongly predominate at equilibrium (reaction goes nearly to completion)."
+    },
+    {
+      "id": "hec-chem-15",
+      "front": "Galvanic (voltaic) cell: anode vs cathode processes and electron-flow direction?",
+      "back": "Oxidation at the anode, reduction at the cathode (AN OX / RED CAT); electrons travel through the external wire from anode to cathode."
+    },
+    {
+      "id": "hec-chem-16",
+      "front": "What makes Al(OH)₃ amphoteric?",
+      "back": "It reacts with BOTH acids (as a base → Al³⁺ salt + water) and strong bases (as an acid → aluminate [Al(OH)₄]⁻ in water). Zn(OH)₂ behaves similarly."
+    },
+    {
+      "id": "hec-chem-17",
+      "front": "Which alkyl halide reacts fastest by SN1 — e.g. why (CH₃)₃C–I — and what order?",
+      "back": "Tertiary > secondary > primary for SN1 because rate-determining ionisation forms a carbocation stabilised by alkyl groups (3° most stable); iodide is also a good leaving group."
+    },
+    {
+      "id": "hec-chem-18",
+      "front": "Ester linkage and how an ester forms?",
+      "back": "–COO– (–C(=O)–O–), formed when a carboxylic acid condenses with an alcohol (conc. H₂SO₄ catalyst) eliminating water."
+    }
+  ]
+}

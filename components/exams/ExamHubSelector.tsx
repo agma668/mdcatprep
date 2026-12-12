@@ -12,9 +12,9 @@ const GROUPS: {
   title: string;
   description: string;
 }[] = [
-  { category: "medical", title: "Medical admissions", description: "Medical college entry-test preparation." },
+  { category: "medical", title: "Medical admissions", description: "PMDC MDCAT, NUMS and HEC's Pre-Medical scholarship test for Balochistan & ex-FATA." },
   { category: "engineering", title: "Engineering admissions", description: "University-specific engineering admission tests." },
-  { category: "scholarship", title: "Scholarship & aptitude tests", description: "Distinct scholarship and HEC aptitude pathways." },
+  { category: "scholarship", title: "HEC aptitude tests", description: "Mainstream HEC USAT — a separate paper from the Pre-Medical Balochistan & ex-FATA scholarship test listed under Medical." },
   { category: "defence", title: "Defence selection", description: "Initial-test practice and selection preparation." },
 ];
 
@@ -134,7 +134,7 @@ export function ExamHubSelector({ counts = {} }: { counts?: Record<string, numbe
           Choose your preparation space
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-          Each space shows exactly what is inside it today — how many questions it holds, which tools work, and what is still being built. One Apex account covers all of them.
+          Each space shows exactly what is inside it today — how many questions it holds, which tools work, and what is still being built. One MED Prep account covers all of them.
         </p>
       </header>
 
@@ -160,7 +160,7 @@ export function ExamHubSelector({ counts = {} }: { counts?: Record<string, numbe
       </div>
 
       <p className="mx-auto mt-10 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
-        Availability describes the tools currently released on Apex; it is not a claim of official exam endorsement or a guarantee that every exam topic is covered.
+        Availability describes the tools currently released on MED Prep; it is not a claim of official exam endorsement or a guarantee that every exam topic is covered.
       </p>
     </div>
   );

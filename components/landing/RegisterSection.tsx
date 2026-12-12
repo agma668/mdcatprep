@@ -62,15 +62,15 @@ export function RegisterSection({ mcqs, subjects }: { mcqs: number; subjects: nu
               </h2>
 
               <p className="mx-auto mb-8 max-w-lg text-lg leading-relaxed text-[var(--steel-300)] lg:mx-0">
-                Create a free account and get instant access to {fmtInt(mcqs)} MCQs, study notes,
+                Create a free account and get instant access to {fmtInt(mcqs)} explained original MCQs across our test banks, study notes,
                 progress tracking, and the WhatsApp community. No credit card required.
               </p>
 
               <div className="mx-auto grid max-w-md grid-cols-2 gap-3 lg:mx-0">
                 {[
-                  { icon: BookOpenCheck, label: `${fmtInt(mcqs)} MCQs`, sub: 'Exam-style practice' },
+                  { icon: BookOpenCheck, label: `${fmtInt(mcqs)} Original MCQs`, sub: 'Keyed & explained' },
                   { icon: BarChart3, label: 'Track Progress', sub: 'Real-time analytics' },
-                  { icon: GraduationCap, label: `${subjects} Subjects`, sub: 'Full syllabus coverage' },
+                  { icon: GraduationCap, label: `${subjects} Subjects`, sub: 'Across first-party banks' },
                   { icon: Trophy, label: 'Leaderboard', sub: 'Compete with peers' },
                 ].map(({ icon: Icon, label, sub }) => (
                   <div

@@ -53,11 +53,11 @@ export function SocialProofBar({ analytics }: { analytics: PublicAnalyticsStats 
               : "Practice habit, built daily",
           icon: Users,
         },
-        { value: "100%", label: "Free for every student", icon: BadgeCheck },
+        { value: "Free", label: "During beta · no card required", icon: BadgeCheck },
       ]
     : [
-        { value: formatStat(BANK_TOTAL), label: "Questions in the bank", icon: BookOpenCheck },
-        { value: "100%", label: "Free for every student", icon: BadgeCheck },
+        { value: formatStat(BANK_TOTAL), label: "First-party MDCAT bank items", icon: BookOpenCheck },
+        { value: "Free", label: "During beta · no card required", icon: BadgeCheck },
       ];
 
   // The fallback carries two stats, not four: a fixed 4-column grid would

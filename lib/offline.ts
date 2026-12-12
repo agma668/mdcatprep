@@ -50,7 +50,10 @@ export function subscribeQueueChange(cb: () => void): () => void {
 }
 
 export type OfflineQuestion = {
+  /** DB UUID for canonical rows, or `bundled:<key>` for first-party bundled rows. */
   id: string;
+  /** Stable first-party key when the row is not a DB UUID. */
+  key?: string;
   subject: string;
   topic: string | null;
   question_text: string;

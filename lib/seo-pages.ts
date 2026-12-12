@@ -62,10 +62,13 @@ export const SEO_PAGES: SeoPage[] = [
   // Public tools and reference pages — the information-intent cluster the site
   // had no page for at all before 2026-11-28.
   { path: "/merit-calculator", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/syllabus", priority: 0.85, changeFrequency: "monthly" },
   { path: "/syllabus/mdcat", priority: 0.9, changeFrequency: "monthly" },
   { path: "/syllabus/nums", priority: 0.9, changeFrequency: "monthly" },
 
   // Practice surfaces — the honest numbers live on the pages themselves
+  { path: "/practice", priority: 0.9, changeFrequency: "weekly" },
+  { path: "/syllabus/readiness", priority: 0.7, changeFrequency: "weekly" },
   { path: "/flashcards", priority: 0.8, changeFrequency: "weekly" },
   // There is no /topicals/<subject> route — the hub lists subjects and the drill pages live at
   // /topicals/<subject>/<chapter>. Three subject URLs were submitted here and returned 404 with a
@@ -114,15 +117,15 @@ export function seoPageUrls(siteUrl: string): string[] {
  * The chapter-drill paths under /topicals/[subject]/[chapter], derived from
  * the same TOPICALS_SUBJECTS seam the drill route's generateStaticParams
  * uses — sitemap, IndexNow pings and the prerendered pages stay in lockstep
- * by construction (28 drills as of the v2 ingest; grows with the bank).
+ * by construction (currently 43 chapter drills + 13 paper/mixed sets = 56;
+ * derived from TOPICALS_SUBJECTS, never a hardcoded count).
  */
 export function topicalDrillPaths(): string[] {
   const paths: string[] = [];
   for (const s of TOPICALS_SUBJECTS) {
     for (const c of s.chapters) paths.push(`/topicals/${s.slug}/${c.slug}`);
-    // Whole-paper sets are prerendered content pages too (past-paper and mixed-bank URLs). They were
-    // left out here, so 19 real pages — some with hundreds of questions — were never submitted while
-    // the three subject URLs above, which do not exist, were.
+    // Whole-paper sets are prerendered content pages too (past-paper and mixed-bank URLs) and must
+    // be submitted alongside chapter drills; /topicals/<subject> has no route and stays out.
     for (const c of s.sets) paths.push(`/topicals/${s.slug}/${c.slug}`);
   }
   return paths;

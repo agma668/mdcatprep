@@ -20,7 +20,13 @@ const HIDDEN_ON = new Set(["/pending"]);
 export default function FeedbackWidgetMount() {
   const pathname = usePathname();
   if (HIDDEN_ON.has(pathname ?? "")) return null;
-  // The landing page's CTA pair sits exactly where the floating button lands on
-  // a phone, so the button is desktop-only there.
-  return <FeedbackWidget hideOnMobile={pathname === "/"} />;
+  // Desktop-only below `md` where a phone-sized overlay would collide with
+  // primary controls: the landing hero CTA pair, and the chapter-run player
+  // (which already docks StudyTools at bottom-center above Next/Finish).
+  const hideOnMobile =
+    pathname === "/" ||
+    (pathname ?? "").startsWith("/practice/session") ||
+    (pathname ?? "").startsWith("/practice/sample") ||
+    (pathname ?? "").startsWith("/offline-practice");
+  return <FeedbackWidget hideOnMobile={hideOnMobile} />;
 }

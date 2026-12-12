@@ -4,7 +4,7 @@ import {
   NotebookPen,
   StickyNote,
   Swords,
-  Users,
+  Timer,
   type LucideIcon,
 } from "lucide-react";
 import { Card } from "@/components/ui/Card";
@@ -56,11 +56,11 @@ const FEATURES: {
     tone: "signal",
   },
   {
-    icon: Users,
-    title: "Live WhatsApp Classes",
+    icon: Timer,
+    title: "Official-Blueprint Mocks",
     description:
-      "Join free live group classes with teachers. Get guidance, ask questions, and stay motivated with a community of fellow students.",
-    badge: "Free",
+      "Sit PMDC 180-MCQ, NUMS Paper-I 150-MCQ and BFAP 100-MCQ mocks on each board's clock and section split, built from original exam-style items.",
+    badge: "Mocks",
     wide: true,
     tone: "brass",
   },

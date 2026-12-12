@@ -18,6 +18,11 @@
 //
 // Content authored by FOUNDER (orchestrator / academic content owner).
 
+import { PHYSICS_GAP_AUTOPSIES } from "./physics-gap-autopsies.ts"
+import { BATCH1_GAP_AUTOPSIES } from "./batch1-gap-autopsies.ts"
+import { BATCH2_OWN_DEPTH_AUTOPSIES } from "./batch2-own-depth-autopsies.ts"
+import { BATCH3_OWN_DEPTH_AUTOPSIES } from "./batch3-own-depth-autopsies.ts"
+
 export type DistractorAutopsy = {
   trapPerOption: Record<string, { why: string; counter: string }>
   rule: string
@@ -58,4 +63,12 @@ export const DISTRACTOR_AUTOPSIES: Record<string, DistractorAutopsy> = {
     },
     rule: 'Plant-only structures: chloroplast, cell wall, and large central vacuole — everything else listed is universal.',
   },
+  // P-01 Vectors & Equilibrium (20) + P-12 Alternating Current (20)
+  ...PHYSICS_GAP_AUTOPSIES,
+  // Batch t5-batch1-gaps: 84 Chemistry + 60 Physics + 3 National-MDCAT LR
+  ...BATCH1_GAP_AUTOPSIES,
+  // Batch t5-batch2-depth: 60 own-depth science items (B-12/P-15/B-07/P-14/B-16)
+  ...BATCH2_OWN_DEPTH_AUTOPSIES,
+  // Batch t5-batch3-depth: 60 own-depth science items (B-14/C-12/C-13/C-15/C-16)
+  ...BATCH3_OWN_DEPTH_AUTOPSIES,
 }

@@ -23,7 +23,10 @@ import {
   type NoteBlock,
   type NoteSection,
   type NoteTopic,
-} from './mcat-notes';
+} from './mcat-notes.ts';
+import { MCAT_BIOLOGY_NOTES_SECTIONS } from './mcat-biology-notes.ts';
+import { MCAT_CHEMISTRY_NOTES_SECTIONS } from './mcat-chemistry-notes.ts';
+import { MCAT_PHYSICS_NOTES_SECTIONS } from './mcat-physics-notes.ts';
 
 export type { NoteBlock, NoteSection, NoteTopic };
 export { MCAT_NOTES_PREAMBLE, MCAT_NOTES_SECTIONS, MCAT_DEEP_SECTIONS };
@@ -34,7 +37,7 @@ export type PublicNotesSubject = {
   slug: string;
   /** Display name on cards and in headings. */
   name: string;
-  /** PMDC MDCAT weight (marks per 200), as stated on /faq. */
+  /** PMDC MDCAT-2025/2026 subject weight (180-MCQ paper; kept in sync with /syllabus/mdcat). */
   weight: string;
   emoji: string;
   /** One-line description for cards + metadata. */
@@ -49,37 +52,39 @@ export const PUBLIC_NOTES_SUBJECTS: PublicNotesSubject[] = [
   {
     slug: 'biology',
     name: 'Biology',
-    weight: '80 marks',
+    weight: '81 MCQs (45%)',
     emoji: '🧬',
     blurb:
-      'Acellular life, the cell, biological molecules, kingdoms, physiology, evolution and ecology — every PMDC unit, explained in easy language.',
+      'Acellular life, the cell, biological molecules, physiology, inheritance, immunity and biotechnology — all 16 PMDC Biology units, explained in easy language.',
     concept: MCAT_NOTES_SECTIONS[0],
-    deep: MCAT_DEEP_SECTIONS.filter((s) => s.title.toLowerCase().startsWith('biology')),
+    // Deep section titles start with "u1 — …", not "Biology": filtering
+    // MCAT_DEEP_SECTIONS by subject name silently dropped all 52 units here.
+    deep: MCAT_BIOLOGY_NOTES_SECTIONS,
   },
   {
     slug: 'chemistry',
     name: 'Chemistry',
-    weight: '56 marks',
+    weight: '45 MCQs (25%)',
     emoji: '⚗️',
     blurb:
-      'From moles and stoichiometry through atomic structure, bonding, equilibrium and energetics to organic chemistry — the full PMDC chemistry span.',
+      'From moles and stoichiometry through atomic structure, bonding, equilibrium and thermochemistry to organic chemistry — all 20 PMDC Chemistry units.',
     concept: MCAT_NOTES_SECTIONS[1],
-    deep: MCAT_DEEP_SECTIONS.filter((s) => s.title.toLowerCase().startsWith('chemistry')),
+    deep: MCAT_CHEMISTRY_NOTES_SECTIONS,
   },
   {
     slug: 'physics',
     name: 'Physics',
-    weight: '56 marks',
+    weight: '36 MCQs (20%)',
     emoji: '⚛️',
     blurb:
-      'Vectors to modern physics: measurement, motion, forces, energy, waves, electricity, magnetism and the quantum ideas — every PMDC unit.',
+      'Vectors and motion through work, rotation, fluids, waves, electrostatics, current, magnetism, electronics and modern physics — all 16 PMDC Physics units.',
     concept: MCAT_NOTES_SECTIONS[2],
-    deep: MCAT_DEEP_SECTIONS.filter((s) => s.title.toLowerCase().startsWith('physics')),
+    deep: MCAT_PHYSICS_NOTES_SECTIONS,
   },
   {
     slug: 'english',
     name: 'English',
-    weight: '20 marks',
+    weight: '9 MCQs (5%)',
     emoji: '📖',
     blurb:
       'Grammar essentials, articles and prepositions, vocabulary and sentence patterns — the recurring MDCAT English topics, in plain language.',

@@ -1218,7 +1218,7 @@ export const ENGLISH_QUESTIONS: ResourceQuestion[] = [
     option_a: 'Occurrence',
     option_b: 'Occurence',
     option_c: 'Occourence',
-    option_d: 'Occurence',
+    option_d: 'Ocurrence',
     correct_answer: 'A',
     explanation: 'Occurrence keeps the double r and adds -ence: the correct spelling is occurrence.',
     difficulty: 'medium',

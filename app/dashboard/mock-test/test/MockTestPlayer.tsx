@@ -28,6 +28,10 @@ export function MockTestPlayer({
   figureSpec,
   recordAttempts = true,
   title = 'Mock Test',
+  rulesNote,
+  exitHref = '/dashboard/mock-test',
+  exitLabel = 'Back to mock tests',
+  againLabel = 'Try Another Test',
 }: {
   // QuizQuestion (not BankQuestion): the HEC USAT-M paper is assembled from
   // the bundled USAT bank, whose questions carry a `key` instead of a DB id.
@@ -38,6 +42,12 @@ export function MockTestPlayer({
   recordAttempts?: boolean
   /** Header label. A past paper is not a mock; it should say its own name. */
   title?: string
+  /** Scoring rule + provenance shown in-run and on the result card. */
+  rulesNote?: string
+  /** Where confirmed exit / post-result navigation goes (public sample uses /practice). */
+  exitHref?: string
+  exitLabel?: string
+  againLabel?: string
   figureSpec?: (q: QuizQuestion) => {
     stem: PmaFigureSpec
     options: Record<OptionLetter, PmaFigureSpec>
@@ -55,6 +65,7 @@ export function MockTestPlayer({
     questions,
     mode: 'exam',
     onFinish: (answers) => {
+      if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' })
       if (!recordAttempts) return
       // Record every answered question exactly once, at submit (the hook's
       // finishedRef makes a double-submit a no-op). Each answer goes through
@@ -130,13 +141,13 @@ export function MockTestPlayer({
   // skipped (no rows) — then leaves. finish() is idempotent (finishedRef), so
   // this can never double-record against the timer or the Submit button.
   const confirmEnd = useCallback(() => {
-    const href = pendingHrefRef.current ?? '/dashboard/mock-test'
+    const href = pendingHrefRef.current ?? exitHref
     pendingHrefRef.current = null
     endConfirmOpenRef.current = false
     setShowEndConfirm(false)
     finish()
     router.push(href)
-  }, [finish, router])
+  }, [exitHref, finish, router])
 
   // Esc + stray same-tab internal navs (sidebar links, header links) used to
   // exit instantly and silently discard the run. Both now open the end-test
@@ -223,10 +234,10 @@ export function MockTestPlayer({
             format again — nothing has been recorded against your attempt.
           </p>
           <TrackedLink
-            to="/dashboard/mock-test"
+            to={exitHref}
             className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 rounded-[var(--radius-md)] font-semibold text-sm bg-[var(--color-accent)] text-[var(--color-text-inverse)] hover:bg-[var(--color-accent-light)] transition-colors"
            label="mock-player">
-            Back to mock tests
+            {exitLabel}
           </TrackedLink>
         </div>
       </div>
@@ -295,6 +306,9 @@ export function MockTestPlayer({
           <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--color-text-muted)]">
             {title} • {durationMinutes} minutes
           </p>
+          {rulesNote && (
+            <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-[var(--color-text-muted)]">{rulesNote}</p>
+          )}
 
           <dl className="mt-6 grid grid-cols-2 gap-2 text-left sm:grid-cols-4">
             {[
@@ -355,8 +369,8 @@ export function MockTestPlayer({
           )}
 
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <TrackedLink to="/dashboard/mock-test" label="mock-player">
-              <Button variant="outline">Try Another Test</Button>
+            <TrackedLink to={exitHref} label="mock-player">
+              <Button variant="outline">{againLabel}</Button>
             </TrackedLink>
             <Button variant="primary" onClick={() => setShowReview(!showReview)}>
               {showReview ? 'Hide Review' : 'Review Answers'}
@@ -426,6 +440,7 @@ export function MockTestPlayer({
           <h1 className="text-lg font-bold tracking-tight text-white">{title}</h1>
           <p className="text-xs tabular-nums text-[var(--color-text-muted)]">
             Question {index + 1} <span className="text-white/40">of {questions.length}</span>
+            {rulesNote?.includes('no negative marking') ? ' · no negative marking' : ''}
           </p>
         </div>
         <div className={`flex shrink-0 items-center gap-2 rounded-[var(--radius-md)] px-4 py-2 text-sm font-bold tabular-nums ${

@@ -29,7 +29,7 @@ import { ArrowRight, FileText, ShieldCheck } from "lucide-react";
  */
 
 const siteUrl = getSiteUrl();
-const CHECKED_ON = "2026-11-28";
+const CHECKED_ON = "2026-12-10";
 
 const TOS_URL =
   "https://numspak.edu.pk/upload/media/2026-NUMS-Updated-MDCAT-TOS-2026_1779075557.pdf";
@@ -118,7 +118,7 @@ export default function NumsSyllabusPage() {
           <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[
               { k: "Questions", v: "200" },
-              { k: "Time", v: "180 min" },
+              { k: "Time (I + II)", v: "165 + 15m" },
               { k: "Negative marking", v: "None" },
               { k: "Pass marks", v: "55% / 50%" },
             ].map((item) => (
@@ -269,6 +269,14 @@ export default function NumsSyllabusPage() {
                   only&rdquo;, and it is absent from the NUMS weightage table. Do not study it for
                   NUMS on the strength of that section.
                 </li>
+                <li>
+                  <strong className="text-foreground">51 listed content areas → 48 practice rows.</strong>{" "}
+                  The three English benchmarks NE-03 to NE-05 are taught as one grammar/conventions
+                  row under NE-02 rather than split into artificial chapters. National-MDCAT-only
+                  units (P-01 prerequisite vectors, P-05, P-12, B-16, C-20, E-03 and LR-01–06) are
+                  held back from NUMS Paper-I drills and flagged when a shared flashcard deck only
+                  partly fits.
+                </li>
               </ul>
             </div>
           </section>
@@ -344,15 +352,28 @@ export default function NumsSyllabusPage() {
             </p>
           </section>
 
-          <section className="mt-8 grid gap-4 sm:grid-cols-3">
+          <section className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Link
-              href="/topicals"
+              href="/practice?exam=nums"
               className="rounded-2xl border border-border bg-card p-5 transition-colors hover:border-accent/50"
             >
               <div className="text-xs font-bold uppercase tracking-wider text-accent">Practice</div>
-              <div className="mt-1 font-bold">Chapter-wise drills</div>
+              <div className="mt-1 font-bold">NUMS chapter browser</div>
               <p className="mt-1 text-xs text-muted-foreground">
-                Biology, Chemistry and Physics questions with explanations on.
+                TOS-mapped own + shared MCQs; public topical sets stay labelled separately. 6 of 48
+                rows still have 0 items — see{" "}
+                <span className="underline underline-offset-2">readiness</span>.
+              </p>
+            </Link>
+            <Link
+              href="/syllabus/readiness#nums"
+              className="rounded-2xl border border-border bg-card p-5 transition-colors hover:border-accent/50"
+            >
+              <div className="text-xs font-bold uppercase tracking-wider text-accent">Coverage</div>
+              <div className="mt-1 font-bold">NUMS gap &amp; exclusion audit</div>
+              <p className="mt-1 text-xs text-muted-foreground">
+                Exact empty rows (NC-07, NC-17, NC-19, NP-03, NP-06, NP-09) and every excluded PMDC
+                unit.
               </p>
             </Link>
             <Link
@@ -372,7 +393,7 @@ export default function NumsSyllabusPage() {
               <div className="text-xs font-bold uppercase tracking-wider text-accent">Paper-II</div>
               <div className="mt-1 font-bold">Psychological practice</div>
               <p className="mt-1 text-xs text-muted-foreground">
-                A short simulator paced like the 15-minute section. Needs a free account to open.
+                3 situational-judgement orientation items only — not a 50-item simulation while NUMS leaves the official content page blank. Needs a free account.
               </p>
             </Link>
           </section>

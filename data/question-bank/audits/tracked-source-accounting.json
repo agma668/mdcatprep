@@ -1,0 +1,1783 @@
+{
+  "generated_at": "2026-12-11T11:23:39.193Z",
+  "policy": "Metadata-only file accounting. No source file or runtime bank is modified.",
+  "files": [
+    {
+      "path": "knowledge-base/questions/Additional_Past_Papers.md",
+      "bytes": 8578,
+      "sha256": "0b26709ad3a31317d856e7c5af76e6297b5295c8861cf95eb1d5b4e211425962",
+      "kind": "mixed_compilation_markdown",
+      "parser": "haziq_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Apr-2026 Haziq/Antigravity compilation mixing official samples, recreated 2012–2024 papers and 'Academy resources'; requires item-level provenance & rights check (academy brands are off-limits).",
+      "occurrences": 43,
+      "subjects": {
+        "Biology": 32,
+        "Physics": 11
+      },
+      "stemOverlapRuntime": 1,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 40,
+      "flags": [],
+      "qMarkerCount": 43,
+      "completeKeyedBlocks": 41,
+      "recallNoteBlocks": 0,
+      "uncategorizedBlocks": 43,
+      "corroboratedSubjectBlocks": 0,
+      "freeTextAnswerBlocks": 1,
+      "optionCountHistogram": {
+        "0": 2,
+        "4": 41
+      },
+      "declaredSubjectCounts": {
+        "Biology": 32,
+        "Physics": 11
+      },
+      "dividerDisagreementBlocks": 0
+    },
+    {
+      "path": "knowledge-base/questions/aldehydes_and_ketones_mcqs.txt",
+      "bytes": 28733,
+      "sha256": "a948d94c47d9d0584b1662c219a6a5878befaca988dc3e728eeed1ec66099ca0",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 75,
+      "subjects": {
+        "Chemistry": 75
+      },
+      "stemOverlapRuntime": 70,
+      "stemOverlapKbOrStructured": 70,
+      "unrepresentedStemCandidates": 5,
+      "flags": [
+        "subject_corroborated_from_unique_kb_chapter:aldehydes and ketones"
+      ],
+      "h1": "Most Important Aldehydes And Ketones MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Aldehydes And Ketones",
+      "boldedAnswerLines": 135
+    },
+    {
+      "path": "knowledge-base/questions/alkyl_halides_mcqs.txt",
+      "bytes": 25023,
+      "sha256": "dd2c97dd2141dd3fb023deae94a69c9fb09b5ffc0dc998021c87b6f3579f418d",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 66,
+      "subjects": {
+        "Chemistry": 66
+      },
+      "stemOverlapRuntime": 60,
+      "stemOverlapKbOrStructured": 60,
+      "unrepresentedStemCandidates": 6,
+      "flags": [],
+      "h1": "Most Important Alkyl Halides MCQs with Answers | Chemistry",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Alkyl Halides",
+      "boldedAnswerLines": 113
+    },
+    {
+      "path": "knowledge-base/questions/basic_concept_mcqs.txt",
+      "bytes": 11811,
+      "sha256": "7aa4c80676a5ac7c72d5a45d93483126034cdb9ee5bd7b783784ef0e035a50eb",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 41,
+      "subjects": {
+        "Chemistry": 41
+      },
+      "stemOverlapRuntime": 38,
+      "stemOverlapKbOrStructured": 38,
+      "unrepresentedStemCandidates": 3,
+      "flags": [],
+      "h1": "Most Important Basic Concept MCQs with Answers | Chemistry MCQs",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Basic Concept",
+      "boldedAnswerLines": 4
+    },
+    {
+      "path": "knowledge-base/questions/Biology/acellular_life_mcqs.txt",
+      "bytes": 14190,
+      "sha256": "f1070de324791ced67d7196daca6a1966da93faba7abaa872f9cd602f35a0e97",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 58,
+      "subjects": {
+        "Biology": 58
+      },
+      "stemOverlapRuntime": 57,
+      "stemOverlapKbOrStructured": 57,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Acellular Life MCQs with Answers | Biology",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Acellular Life",
+      "boldedAnswerLines": 50
+    },
+    {
+      "path": "knowledge-base/questions/Biology/bioenergetics_mcqs.txt",
+      "bytes": 18504,
+      "sha256": "094d24bb4c771c2588f54305e533b55b930c3bff9b4025f4feddf815f17b81ec",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 81,
+      "subjects": {
+        "Biology": 81
+      },
+      "stemOverlapRuntime": 80,
+      "stemOverlapKbOrStructured": 80,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Bioenergetics MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Bioenergetics",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Biology/biological_molecules_mcqs.txt",
+      "bytes": 24184,
+      "sha256": "d17d3be9322763a0495fec161a561b5ab15b8eee73c88a6605d26db923cbc7c8",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 94,
+      "subjects": {
+        "Biology": 94
+      },
+      "stemOverlapRuntime": 93,
+      "stemOverlapKbOrStructured": 93,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Biological Molecules MCQs with Answers",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Biological Molecules",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Biology/biology_mcquniverse_acellular_life_58.md",
+      "bytes": 14273,
+      "sha256": "de3873a7624056e199203a10ed4e07a2a6b6b611859267fb9ef4a622751584dd",
+      "kind": "structured_mcquniverse_markdown",
+      "parser": "structured_mcquniverse",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Structured MCQUniverse extraction; carries an all-D answer-slot artefact (do not ingest unshuffled) and unverified republication permission.",
+      "occurrences": 58,
+      "subjects": {
+        "Biology": 58
+      },
+      "stemOverlapRuntime": 19,
+      "stemOverlapKbOrStructured": 23,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Biology/biology_mcquniverse.md",
+      "bytes": 501053,
+      "sha256": "638d5a2a91ce5f3a71c25e326e1e2e80908c62ae0a2b89ce9b4272fdd00fdb80",
+      "kind": "structured_mcquniverse_markdown",
+      "parser": "structured_mcquniverse",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Structured MCQUniverse extraction; carries an all-D answer-slot artefact (do not ingest unshuffled) and unverified republication permission.",
+      "occurrences": 1383,
+      "subjects": {
+        "Biology": 1383
+      },
+      "stemOverlapRuntime": 591,
+      "stemOverlapKbOrStructured": 1364,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Biology/biotechnology_mcqs.txt",
+      "bytes": 26449,
+      "sha256": "6d1abdf43ceabf398ac1e9aa45c6809cc6746d9c5d3a6cef103c4ea3cd95153b",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 62,
+      "subjects": {
+        "Biology": 62
+      },
+      "stemOverlapRuntime": 61,
+      "stemOverlapKbOrStructured": 61,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Biotechnology MCQs with Answers | Biology",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Acellular Life",
+      "boldedAnswerLines": 117
+    },
+    {
+      "path": "knowledge-base/questions/Biology/cell_structure_and_function_mcqs.txt",
+      "bytes": 22387,
+      "sha256": "5cf09d60e9bc6f34e56681d2ba6eccf2ddeb9f604169e4714c7e1796baa3f183",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 99,
+      "subjects": {
+        "Biology": 99
+      },
+      "stemOverlapRuntime": 98,
+      "stemOverlapKbOrStructured": 98,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Cell Structure and Function MCQs with Answers",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Cell Structure and Function",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Biology/coordination_and_control_mcqs.txt",
+      "bytes": 38523,
+      "sha256": "adc184e538d671d53b9f8b134d119ee5138bfb5a700ff9c4c9e6d36653f8222b",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 143,
+      "subjects": {
+        "Biology": 143
+      },
+      "stemOverlapRuntime": 142,
+      "stemOverlapKbOrStructured": 142,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Coordination and Control MCQs with Answers",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Coordination and Control",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Biology/digestion_mcqs.txt",
+      "bytes": 29051,
+      "sha256": "4c56dceb00e6e69332ed8993c6d19f821a8ee54b2e3aa7ad08294d8997d3c4b1",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 92,
+      "subjects": {
+        "Biology": 92
+      },
+      "stemOverlapRuntime": 91,
+      "stemOverlapKbOrStructured": 91,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Digestion MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Digestion",
+      "boldedAnswerLines": 166
+    },
+    {
+      "path": "knowledge-base/questions/Biology/DONE_bio_Dawar_MCQS.txt",
+      "bytes": 88596,
+      "sha256": "fb274fe525128aba58b7cad70bc6cc44f5145efd750da8eec519da834d606b78",
+      "kind": "numbered_pyq_page_dump",
+      "parser": "numbered_page_dump",
+      "rights": "HOLD_FOR_REVIEW",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Ingest input of scripts/ingest-topicals-v2.mjs; year labels follow filenames, yearless Dawar rows landed in Mixed Bank.",
+      "occurrences": 511,
+      "subjects": {
+        "Biology": 511
+      },
+      "stemOverlapRuntime": 494,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 14,
+      "flags": [],
+      "completeFourOptionBlocks": 508,
+      "keyedBlocks": 0,
+      "optionCountHistogram": {
+        "0": 3,
+        "4": 453,
+        "5": 55
+      }
+    },
+    {
+      "path": "knowledge-base/questions/Biology/DONE_Biology_2022_PYQs.txt",
+      "bytes": 34051,
+      "sha256": "2382b12aa4c9d4238aef00b9857e52879d737e5cbf9e570e9948cd1f9c1d6965",
+      "kind": "numbered_pyq_page_dump",
+      "parser": "numbered_page_dump",
+      "rights": "HOLD_FOR_REVIEW",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Ingest input of scripts/ingest-topicals-v2.mjs; year labels follow filenames, yearless Dawar rows landed in Mixed Bank.",
+      "occurrences": 231,
+      "subjects": {
+        "Biology": 231
+      },
+      "stemOverlapRuntime": 221,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 9,
+      "flags": [],
+      "completeFourOptionBlocks": 230,
+      "keyedBlocks": 0,
+      "optionCountHistogram": {
+        "0": 1,
+        "4": 162,
+        "5": 68
+      }
+    },
+    {
+      "path": "knowledge-base/questions/Biology/DONE_Biology_PYQs_2023.txt",
+      "bytes": 89621,
+      "sha256": "37abab12b29ac09da9ec019970b010298094a176f496db98761a464d61f7651d",
+      "kind": "numbered_pyq_page_dump",
+      "parser": "numbered_page_dump",
+      "rights": "HOLD_FOR_REVIEW",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Ingest input of scripts/ingest-topicals-v2.mjs; year labels follow filenames, yearless Dawar rows landed in Mixed Bank.",
+      "occurrences": 569,
+      "subjects": {
+        "Biology": 569
+      },
+      "stemOverlapRuntime": 568,
+      "stemOverlapKbOrStructured": 1,
+      "unrepresentedStemCandidates": 0,
+      "flags": [],
+      "completeFourOptionBlocks": 568,
+      "keyedBlocks": 0,
+      "optionCountHistogram": {
+        "0": 1,
+        "4": 562,
+        "5": 6
+      }
+    },
+    {
+      "path": "knowledge-base/questions/Biology/enzymes_mcqs.txt",
+      "bytes": 34925,
+      "sha256": "d0979be74fd733691a985921dbee89e362e3e6eed46a7727e3333b21743296f4",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 73,
+      "subjects": {
+        "Biology": 73
+      },
+      "stemOverlapRuntime": 72,
+      "stemOverlapKbOrStructured": 72,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Enzymes MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Enzymes",
+      "boldedAnswerLines": 139
+    },
+    {
+      "path": "knowledge-base/questions/Biology/evolution_mcqs.txt",
+      "bytes": 23202,
+      "sha256": "09e18babf70f37d7a17e43f7647104ddc1233539d5ab6c4179df27ef1f659c0d",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 58,
+      "subjects": {
+        "Biology": 58
+      },
+      "stemOverlapRuntime": 57,
+      "stemOverlapKbOrStructured": 57,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Evolution MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Evolution",
+      "boldedAnswerLines": 111
+    },
+    {
+      "path": "knowledge-base/questions/Biology/Master_MCQ_Bank_Part1_Bio_Chem.md",
+      "bytes": 31053,
+      "sha256": "855b313a053fa7af38138623e9ebde230ea6f5ab5467a894b965e9499ef61b35",
+      "kind": "mixed_compilation_markdown",
+      "parser": "haziq_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Apr-2026 Haziq/Antigravity compilation mixing official samples, recreated 2012–2024 papers and 'Academy resources'; requires item-level provenance & rights check (academy brands are off-limits).",
+      "occurrences": 107,
+      "subjects": {
+        "Biology": 56,
+        "Chemistry": 51
+      },
+      "stemOverlapRuntime": 8,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 93,
+      "flags": [],
+      "qMarkerCount": 107,
+      "completeKeyedBlocks": 0,
+      "recallNoteBlocks": 0,
+      "uncategorizedBlocks": 0,
+      "corroboratedSubjectBlocks": 0,
+      "freeTextAnswerBlocks": 0,
+      "optionCountHistogram": {
+        "0": 3,
+        "3": 3,
+        "4": 101
+      },
+      "declaredSubjectCounts": {
+        "Biology": 56,
+        "Chemistry": 51
+      },
+      "dividerDisagreementBlocks": 0
+    },
+    {
+      "path": "knowledge-base/questions/Biology/plants_mcqs.txt",
+      "bytes": 25890,
+      "sha256": "83412046ac8d6132fec38f0f27a10458f6bc7c2c62c0fbcb4e74f345457842df",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 81,
+      "subjects": {
+        "Biology": 81
+      },
+      "stemOverlapRuntime": 80,
+      "stemOverlapKbOrStructured": 80,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Plants MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Plants",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Biology/respiration_mcqs.txt",
+      "bytes": 43327,
+      "sha256": "cd45c9129c0c4b758f872d0a8793601c68fab8ddbc8dfc0b168dad771685bc51",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 119,
+      "subjects": {
+        "Biology": 119
+      },
+      "stemOverlapRuntime": 118,
+      "stemOverlapKbOrStructured": 118,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Respiration MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Respiration",
+      "boldedAnswerLines": 215
+    },
+    {
+      "path": "knowledge-base/questions/body_fluids_and_circulation_mcqs.txt",
+      "bytes": 29733,
+      "sha256": "3d7fbb346ff8110b244abf9d24bf3bd921045b0c88beff23c5ebe26734ff100b",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 91,
+      "subjects": {
+        "Biology": 91
+      },
+      "stemOverlapRuntime": 90,
+      "stemOverlapKbOrStructured": 90,
+      "unrepresentedStemCandidates": 1,
+      "flags": [
+        "subject_corroborated_from_unique_kb_chapter:body fluids and circulation"
+      ],
+      "h1": "Most Important Body Fluids And Circulation MCQs with Answers",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Body Fluids And Circulation",
+      "boldedAnswerLines": 164
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/alcohols_and_phenols_mcqs.txt",
+      "bytes": 28426,
+      "sha256": "203c277bd0d4706949edf6bb2563401940ffa2297f7fc7c3ce6427e25d0f299d",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 81,
+      "subjects": {
+        "Chemistry": 81
+      },
+      "stemOverlapRuntime": 76,
+      "stemOverlapKbOrStructured": 76,
+      "unrepresentedStemCandidates": 5,
+      "flags": [],
+      "h1": "Most Important Alcohols And Phenols MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "**Alcohols And Phenols",
+      "boldedAnswerLines": 143
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/atomic_spectra_mcqs.txt",
+      "bytes": 18736,
+      "sha256": "21b4a3708f2137ef2eff74a4b14486d878c44824c13c9e6ed1b30066d8d179bb",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 60,
+      "subjects": {
+        "Physics": 60
+      },
+      "stemOverlapRuntime": 59,
+      "stemOverlapKbOrStructured": 59,
+      "unrepresentedStemCandidates": 1,
+      "flags": [
+        "folder_subject_Chemistry_but_h1_subject_Physics"
+      ],
+      "h1": "Atomic Spectra MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Atomic Spectra",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/atomic_structure_mcqs.txt",
+      "bytes": 11125,
+      "sha256": "fd128e182a70db37d6211b862a636bea4f2cfa8e91abfd30619dcbed357274da",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 25,
+      "subjects": {
+        "Chemistry": 25
+      },
+      "stemOverlapRuntime": 24,
+      "stemOverlapKbOrStructured": 24,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Atomic Structure MCQs with Answers | Chemistry MCQs",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Atomic Structure",
+      "boldedAnswerLines": 24
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/carboxylic_acid_mcqs.txt",
+      "bytes": 16781,
+      "sha256": "85a9f8154b5fafca1dd3e924f690839ce31f825b66ee149fa2c2a0c0fc03dbc6",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 76,
+      "subjects": {
+        "Chemistry": 76
+      },
+      "stemOverlapRuntime": 75,
+      "stemOverlapKbOrStructured": 75,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Carboxylic Acid MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Carboxylic Acid",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/chemical_bonding_mcqs.txt",
+      "bytes": 19534,
+      "sha256": "a8d68efc399313df86c04292e3fbb2d2073223c999bec970e7219f37bd0a2ce7",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 74,
+      "subjects": {
+        "Chemistry": 74
+      },
+      "stemOverlapRuntime": 68,
+      "stemOverlapKbOrStructured": 68,
+      "unrepresentedStemCandidates": 6,
+      "flags": [],
+      "h1": "Most Important Chemical Bonding MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Chemical Bonding",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/chemical_equilibrium_mcqs.txt",
+      "bytes": 16914,
+      "sha256": "433cf8b038e86f07d967fbc18cf55bc6c1b5a9016a3971d92c70010e98e4aac3",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 71,
+      "subjects": {
+        "Chemistry": 71
+      },
+      "stemOverlapRuntime": 67,
+      "stemOverlapKbOrStructured": 67,
+      "unrepresentedStemCandidates": 4,
+      "flags": [],
+      "h1": "Most Important Chemical Equilibrium MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Chemical Equilibrium",
+      "boldedAnswerLines": 46
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/Chemistry_2023_PYQs.txt",
+      "bytes": 58467,
+      "sha256": "672974b506663f409ac421100c1a2690332e7c934f767a82dc76df9850d77359",
+      "kind": "numbered_pyq_page_dump",
+      "parser": "numbered_page_dump",
+      "rights": "HOLD_FOR_REVIEW",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Ingest input of scripts/ingest-topicals-v2.mjs; year labels follow filenames, yearless Dawar rows landed in Mixed Bank.",
+      "occurrences": 358,
+      "subjects": {
+        "Chemistry": 358
+      },
+      "stemOverlapRuntime": 357,
+      "stemOverlapKbOrStructured": 1,
+      "unrepresentedStemCandidates": 0,
+      "flags": [],
+      "completeFourOptionBlocks": 357,
+      "keyedBlocks": 0,
+      "optionCountHistogram": {
+        "0": 1,
+        "4": 357
+      }
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/chemistry_mcquniverse.md",
+      "bytes": 128652,
+      "sha256": "56eeac968dfa6b00da1111c9fcfc8ce5f01262fd4737556c49a272e720009657",
+      "kind": "structured_mcquniverse_markdown",
+      "parser": "structured_mcquniverse",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Structured MCQUniverse extraction; carries an all-D answer-slot artefact (do not ingest unshuffled) and unverified republication permission.",
+      "occurrences": 437,
+      "subjects": {
+        "Chemistry": 437
+      },
+      "stemOverlapRuntime": 85,
+      "stemOverlapKbOrStructured": 184,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/DONE_Chemistry_2025_PYQs.txt",
+      "bytes": 45358,
+      "sha256": "fa45d6485fc7a357e55446808c1afaee3081b25fec309dd32b4acb37ad81194e",
+      "kind": "numbered_pyq_page_dump",
+      "parser": "numbered_page_dump",
+      "rights": "HOLD_FOR_REVIEW",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Ingest input of scripts/ingest-topicals-v2.mjs; year labels follow filenames, yearless Dawar rows landed in Mixed Bank.",
+      "occurrences": 296,
+      "subjects": {
+        "Chemistry": 296
+      },
+      "stemOverlapRuntime": 295,
+      "stemOverlapKbOrStructured": 1,
+      "unrepresentedStemCandidates": 0,
+      "flags": [],
+      "completeFourOptionBlocks": 295,
+      "keyedBlocks": 0,
+      "optionCountHistogram": {
+        "0": 1,
+        "4": 295
+      }
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/DONE_Chemistry_PYQs_2024.txt",
+      "bytes": 51997,
+      "sha256": "7be13e59d72f4a019973609fdada6eb8df3002eac0541a9605a1a84915b2d84a",
+      "kind": "numbered_pyq_page_dump",
+      "parser": "numbered_page_dump",
+      "rights": "HOLD_FOR_REVIEW",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Ingest input of scripts/ingest-topicals-v2.mjs; year labels follow filenames, yearless Dawar rows landed in Mixed Bank.",
+      "occurrences": 335,
+      "subjects": {
+        "Chemistry": 335
+      },
+      "stemOverlapRuntime": 334,
+      "stemOverlapKbOrStructured": 1,
+      "unrepresentedStemCandidates": 0,
+      "flags": [],
+      "completeFourOptionBlocks": 334,
+      "keyedBlocks": 0,
+      "optionCountHistogram": {
+        "0": 1,
+        "4": 333,
+        "5": 1
+      }
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/electrochemistry_mcqs.txt",
+      "bytes": 16526,
+      "sha256": "57cd16e4a1c2a1bd9dd5bd8d18bc9e473a5a4a65a91c74bb281b91a1d122def0",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 61,
+      "subjects": {
+        "Chemistry": 61
+      },
+      "stemOverlapRuntime": 60,
+      "stemOverlapKbOrStructured": 60,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Electrochemistry MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Electrochemistry",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/fundamental_principles_of_organic_chemistry_mcqs.txt",
+      "bytes": 22479,
+      "sha256": "672f10054de7edda69de4a44fc882608f227fc622d080dc9cbe4791768837e48",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 75,
+      "subjects": {
+        "Chemistry": 75
+      },
+      "stemOverlapRuntime": 74,
+      "stemOverlapKbOrStructured": 74,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Fundamental Principles Of Organic Chemistry MCQs",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Fundamental Principles Of Organic Chemistry",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/industrial_chemistry_mcqs.txt",
+      "bytes": 19146,
+      "sha256": "1328c08bf356af3814ed0ea6d3fba7c4990d2cb8db82b755f10e77f6df00b8db",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 78,
+      "subjects": {
+        "Chemistry": 78
+      },
+      "stemOverlapRuntime": 75,
+      "stemOverlapKbOrStructured": 75,
+      "unrepresentedStemCandidates": 3,
+      "flags": [],
+      "h1": "Most Important Industrial Chemistry MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Industrial Chemistry",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/reaction_kinetics_mcqs.txt",
+      "bytes": 8502,
+      "sha256": "2dcfd60602126a5d71df3ad6ff47d3d877c5fc9aae6d4b26a53f1f4d7a3a06e7",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 62,
+      "subjects": {
+        "Chemistry": 62
+      },
+      "stemOverlapRuntime": 58,
+      "stemOverlapKbOrStructured": 58,
+      "unrepresentedStemCandidates": 4,
+      "flags": [],
+      "h1": "Most Important Reaction Kinetics MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Reaction Kinetics",
+      "boldedAnswerLines": 1
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/s_and_p_block_elements_mcqs.txt",
+      "bytes": 22797,
+      "sha256": "1febbe5eadbf44787cbf1100bfe6a476667530d84faa333dd457bfaa4a922235",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 73,
+      "subjects": {
+        "Chemistry": 73
+      },
+      "stemOverlapRuntime": 72,
+      "stemOverlapKbOrStructured": 72,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important S And P Block Elements MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "S And P Block Elements",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Chemistry/thermochemistry_mcqs.txt",
+      "bytes": 8325,
+      "sha256": "d856252602d08fe01858232deeb3cc44d6002a86d386e94355eb46e1835d6ca5",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 67,
+      "subjects": {
+        "Chemistry": 67
+      },
+      "stemOverlapRuntime": 55,
+      "stemOverlapKbOrStructured": 55,
+      "unrepresentedStemCandidates": 12,
+      "flags": [],
+      "h1": "Most Important Thermochemistry MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Thermochemistry",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/electrostatics_mcqs.txt",
+      "bytes": 29297,
+      "sha256": "0a0ebbceb299de624e0176960a9093f48bca8c69878618483291d01237dd9126",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 104,
+      "subjects": {
+        "Physics": 104
+      },
+      "stemOverlapRuntime": 103,
+      "stemOverlapKbOrStructured": 103,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Over 100 Electrostatics MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Electrostatics",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/extracted_mcqs.json",
+      "bytes": 209107,
+      "sha256": "a2442cc643223e41d677846579e142300bbde3ac6e3bbffdf6e0d6abd82cc452",
+      "kind": "intermediate_index_json",
+      "parser": "extracted_index_json",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Optionless numbered index rows (num/text/answer/subject) with truncated stems; not ingest-ready.",
+      "occurrences": 855,
+      "subjects": {
+        "Biology": 335,
+        "Chemistry": 320,
+        "Physics": 174,
+        "Mixed": 26
+      },
+      "stemOverlapRuntime": 0,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/gases_mcqs.txt",
+      "bytes": 8359,
+      "sha256": "2ee94ba7354461221d8809066abaf0bbdde3e539ab5d4df518341d5b2dff37bf",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 41,
+      "subjects": {
+        "Chemistry": 41
+      },
+      "stemOverlapRuntime": 2,
+      "stemOverlapKbOrStructured": 2,
+      "unrepresentedStemCandidates": 39,
+      "flags": [],
+      "h1": "Most Important Gases MCQs with Answers | Chemistry MCQs",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Gases",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/hemostasis_mcqs.txt",
+      "bytes": 17401,
+      "sha256": "16cf894128a7d5a2d871d5ee16606808cf1499694f67f686cd4c52b99c892b0b",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 59,
+      "subjects": {
+        "Biology": 59
+      },
+      "stemOverlapRuntime": 58,
+      "stemOverlapKbOrStructured": 58,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Hemostasis MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Hemostasis",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/hydrocarbons_mcqs.txt",
+      "bytes": 33140,
+      "sha256": "6e23870573ed2061e41d0b0307e91e6ac25f36703cf98694f362a1660c0aa23f",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 74,
+      "subjects": {
+        "Chemistry": 74
+      },
+      "stemOverlapRuntime": 73,
+      "stemOverlapKbOrStructured": 73,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Hydrocarbons MCQs with Answers | Chemistry",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Hydrocarbons",
+      "boldedAnswerLines": 127
+    },
+    {
+      "path": "knowledge-base/questions/immunity_mcqs.txt",
+      "bytes": 23133,
+      "sha256": "549b4e57ca16b91ad0786b25a679831dd229614b27e8b8dc2845f5b207a5e8ef",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 100,
+      "subjects": {
+        "Biology": 100
+      },
+      "stemOverlapRuntime": 99,
+      "stemOverlapKbOrStructured": 99,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Immunity MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Immunity",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/inheritance_mcqs.txt",
+      "bytes": 33148,
+      "sha256": "d9553d9a36f6237fd0f70664054cfd0404ad1c6ae278833972bdc0ef3854e7a0",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 98,
+      "subjects": {
+        "Biology": 98
+      },
+      "stemOverlapRuntime": 97,
+      "stemOverlapKbOrStructured": 97,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Most Important Inheritance MCQs with Answers | Biology MCQs",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Inheritance",
+      "boldedAnswerLines": 161
+    },
+    {
+      "path": "knowledge-base/questions/liquids_mcqs.txt",
+      "bytes": 18240,
+      "sha256": "1a6729478ad914e509b5314d671b8639be577036003ba0e76cdd0f2d0b44dabf",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 39,
+      "subjects": {
+        "Chemistry": 39
+      },
+      "stemOverlapRuntime": 38,
+      "stemOverlapKbOrStructured": 37,
+      "unrepresentedStemCandidates": 2,
+      "flags": [],
+      "h1": "Most Important Liquids MCQs with Answers | Chemistry MCQs",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Liquids",
+      "boldedAnswerLines": 48
+    },
+    {
+      "path": "knowledge-base/questions/macromolecules_mcqs.txt",
+      "bytes": 18585,
+      "sha256": "d9a0d0b9d38e7aceb2de6b0c706b247f160f4e0b4bfe91f8140dbcd3111839c4",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 72,
+      "subjects": {
+        "Chemistry": 72
+      },
+      "stemOverlapRuntime": 71,
+      "stemOverlapKbOrStructured": 71,
+      "unrepresentedStemCandidates": 1,
+      "flags": [
+        "subject_corroborated_from_unique_kb_chapter:macromolecules"
+      ],
+      "h1": "Most Important Macromolecules MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Macromolecules",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Master_MCQ_Bank_COMPLETE.md",
+      "bytes": 58391,
+      "sha256": "288a4f58ad28edf5db094d39ea35b8a9c705fcaca61d19c6f331a75efd08b18c",
+      "kind": "mixed_compilation_markdown",
+      "parser": "haziq_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Apr-2026 Haziq/Antigravity compilation mixing official samples, recreated 2012–2024 papers and 'Academy resources'; requires item-level provenance & rights check (academy brands are off-limits).",
+      "occurrences": 213,
+      "subjects": {
+        "Biology": 58,
+        "Chemistry": 59,
+        "Physics": 56,
+        "Mathematics": 40
+      },
+      "stemOverlapRuntime": 20,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 189,
+      "flags": [],
+      "qMarkerCount": 213,
+      "completeKeyedBlocks": 0,
+      "recallNoteBlocks": 0,
+      "uncategorizedBlocks": 0,
+      "corroboratedSubjectBlocks": 0,
+      "freeTextAnswerBlocks": 0,
+      "optionCountHistogram": {
+        "0": 4,
+        "4": 209
+      },
+      "declaredSubjectCounts": {
+        "Biology": 58,
+        "Chemistry": 59,
+        "Physics": 56,
+        "Mathematics": 40
+      },
+      "dividerDisagreementBlocks": 0
+    },
+    {
+      "path": "knowledge-base/questions/MDCAT_Practice_Questions.csv",
+      "bytes": 1184032,
+      "sha256": "44ae461b130aaa8d1ecf6f70dafb157da60f1264ecb756286ffee2678b4b6709",
+      "kind": "knowledge_base_export",
+      "parser": "kb_csv",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Export of the 3,594-row MCQUniverse KB; checked for parity against mdcat_question_bank.json.",
+      "occurrences": 3594,
+      "subjects": {
+        "Biology": 1439,
+        "Chemistry": 939,
+        "Physics": 1216
+      },
+      "stemOverlapRuntime": 3594,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+      "bytes": 904775,
+      "sha256": "2d9d84b2e7a648eb06479138889df2eba4264ce8cdf7290e68a9ea1493a8644a",
+      "kind": "knowledge_base_export",
+      "parser": "kb_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Export of the 3,594-row MCQUniverse KB; checked for parity against mdcat_question_bank.json.",
+      "occurrences": 3594,
+      "subjects": {
+        "Biology": 1439,
+        "Chemistry": 939,
+        "Physics": 1216
+      },
+      "stemOverlapRuntime": 1557,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": [],
+      "kbSameStemAtIndex": 238,
+      "practiceInventoryAvailable": true,
+      "practiceInventoryTotals": {
+        "map": {
+          "map": 3087,
+          "review": 426,
+          "hold": 81
+        },
+        "topicClassified": 3087
+      }
+    },
+    {
+      "path": "knowledge-base/questions/mdcat_question_bank_raw.json",
+      "bytes": 48641,
+      "sha256": "295cfa66510e5f80a02f03287e1d563dfa70cd238ca313fe5852a76b20f8907d",
+      "kind": "intermediate_scrape_json",
+      "parser": "raw_scrape_json",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Intermediate MCQUniverse scrape with subject:'?' and partial (often 2-option) lists; superseded where completed by mdcat_question_bank.json / structured MD.",
+      "occurrences": 134,
+      "subjects": {
+        "Biology": 68,
+        "Chemistry": 53,
+        "Physics": 13
+      },
+      "stemOverlapRuntime": 111,
+      "stemOverlapKbOrStructured": 111,
+      "unrepresentedStemCandidates": 23,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/mdcat_question_bank.json",
+      "bytes": 1637894,
+      "sha256": "05d05d9e187c570c863dd8dc9f0ea00172e0d8f1d4eb4f99debb4626f771e2a4",
+      "kind": "knowledge_base_json",
+      "parser": "kb_json",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "3,594-row KB combining complete MCQs and optionless short_answer rows.",
+      "occurrences": 3594,
+      "subjects": {
+        "Biology": 1439,
+        "Chemistry": 939,
+        "Physics": 1216
+      },
+      "stemOverlapRuntime": 1557,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": [
+        "reconciled_above_against_structured_and_runtime"
+      ]
+    },
+    {
+      "path": "knowledge-base/questions/MDCAT_UnitWise_PastPapers_2011_2016_ARK.txt",
+      "bytes": 319890,
+      "sha256": "5235bd23344b9e5060ab74979123ec3be4d25a8b490295c7f3c2c2e7e5df6906",
+      "kind": "third_party_unitwise_compilation",
+      "parser": "ark_unitwise_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "UHS 2008–2016 unit-wise compilation catalogued by Ali Raza / ARK with 'Copyrights Protected MCAT Preparations 2017 – ARK'. Year/board are provenance, not chapters.",
+      "occurrences": 1406,
+      "subjects": {
+        "Physics": 262,
+        "Chemistry": 348,
+        "English": 268,
+        "Biology": 528
+      },
+      "stemOverlapRuntime": 310,
+      "stemOverlapKbOrStructured": 2,
+      "unrepresentedStemCandidates": 1003,
+      "flags": [],
+      "qMarkerCount": 1406,
+      "answerTableStats": {
+        "answerTableCount": 56,
+        "answerKeyEntries": 1410,
+        "cancelledKeyEntries": 5,
+        "joinedKeys": 1319,
+        "joinedCancelled": 5,
+        "ambiguousJoinSkipped": 0
+      },
+      "completeFourOptionBlocks": 1311,
+      "keyedBlocks": 1319,
+      "optionCountHistogram": {
+        "0": 35,
+        "1": 40,
+        "2": 7,
+        "3": 13,
+        "4": 1311
+      },
+      "flattenedNotationRiskBlocks": 50
+    },
+    {
+      "path": "knowledge-base/questions/new_mcqs_for_sheet.tsv",
+      "bytes": 3700,
+      "sha256": "37725d86ef484535132957444de2842b853d9d3adb135d143145b5a41105da11",
+      "kind": "five_option_sheet",
+      "parser": "quoted_sheet",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Five-option A–E LaTeX rows with explanations (includes mathematics); no subject/chapter/provenance column. Never drop option E or force into 4-option MDCAT schema.",
+      "occurrences": 9,
+      "subjects": {
+        "Mathematics": 3,
+        "Unknown": 6
+      },
+      "stemOverlapRuntime": 0,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 9,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Out_Of_PTB_Syllabus_MCQs.md",
+      "bytes": 7578,
+      "sha256": "12d6f5f9545b61b5ce31256ab545f1aaa20241a0dd1be4a25e7b30622460c210",
+      "kind": "mixed_compilation_markdown",
+      "parser": "haziq_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Apr-2026 Haziq/Antigravity compilation mixing official samples, recreated 2012–2024 papers and 'Academy resources'; requires item-level provenance & rights check (academy brands are off-limits).",
+      "occurrences": 13,
+      "subjects": {
+        "Biology": 13
+      },
+      "stemOverlapRuntime": 0,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 11,
+      "flags": [],
+      "qMarkerCount": 13,
+      "completeKeyedBlocks": 6,
+      "recallNoteBlocks": 0,
+      "uncategorizedBlocks": 0,
+      "corroboratedSubjectBlocks": 0,
+      "freeTextAnswerBlocks": 0,
+      "optionCountHistogram": {
+        "3": 2,
+        "4": 11
+      },
+      "declaredSubjectCounts": {
+        "Biology": 13
+      },
+      "dividerDisagreementBlocks": 0
+    },
+    {
+      "path": "knowledge-base/questions/Past_Papers_COMPLETE_Chapterwise.md",
+      "bytes": 326178,
+      "sha256": "93fbe7598b4030aee3ae4c1010441682c8d64f70194fd6033441b6e27f26ac31",
+      "kind": "mixed_compilation_markdown",
+      "parser": "haziq_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Apr-2026 Haziq/Antigravity compilation mixing official samples, recreated 2012–2024 papers and 'Academy resources'; requires item-level provenance & rights check (academy brands are off-limits).",
+      "occurrences": 1210,
+      "subjects": {
+        "Biology": 170,
+        "Chemistry": 140,
+        "Physics": 256,
+        "Mathematics": 614,
+        "Logical Reasoning": 4,
+        "Unknown": 26
+      },
+      "stemOverlapRuntime": 96,
+      "stemOverlapKbOrStructured": 1,
+      "unrepresentedStemCandidates": 800,
+      "flags": [],
+      "qMarkerCount": 1210,
+      "completeKeyedBlocks": 210,
+      "recallNoteBlocks": 6,
+      "uncategorizedBlocks": 981,
+      "corroboratedSubjectBlocks": 64,
+      "freeTextAnswerBlocks": 37,
+      "optionCountHistogram": {
+        "0": 79,
+        "1": 22,
+        "2": 22,
+        "3": 159,
+        "4": 922,
+        "5": 6
+      },
+      "declaredSubjectCounts": {
+        "Biology": 138,
+        "Chemistry": 129,
+        "Physics": 236,
+        "Mathematics": 667,
+        "Logical Reasoning": 4,
+        "none": 36
+      },
+      "dividerDisagreementBlocks": 54
+    },
+    {
+      "path": "knowledge-base/questions/Past_Papers_Framework.md",
+      "bytes": 11594,
+      "sha256": "2db60db1c09be22d5a5c584ef15dcc661ecab1be5c326601b11905d9de73914c",
+      "kind": "documentation_or_report",
+      "parser": "document",
+      "rights": "NOT_A_QUESTION_SOURCE",
+      "visibility": "REFERENCE_ONLY",
+      "note": "",
+      "occurrences": 0,
+      "subjects": {},
+      "stemOverlapRuntime": 0,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Physics/current_electricity_mcqs.txt",
+      "bytes": 33844,
+      "sha256": "e9975a0b9812872e718b2f38db5e595a2a6805cd82d544751c8a49cf4d1a04bc",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 95,
+      "subjects": {
+        "Physics": 95
+      },
+      "stemOverlapRuntime": 94,
+      "stemOverlapKbOrStructured": 94,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Current Electricity MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Current Electricity",
+      "boldedAnswerLines": 156
+    },
+    {
+      "path": "knowledge-base/questions/Physics/dawn_of_modern_physics_mcqs.txt",
+      "bytes": 31812,
+      "sha256": "48cc3b0b249b6845546662afbaa1e8eb25b806b91ae501e3977a69c8c7adad15",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 108,
+      "subjects": {
+        "Physics": 108
+      },
+      "stemOverlapRuntime": 107,
+      "stemOverlapKbOrStructured": 107,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Dawn Of Modern Physics MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Dawn Of Modern Physics",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Physics/electromagnetic_induction_mcqs.txt",
+      "bytes": 47276,
+      "sha256": "d27bbaff96cdc977941656fe81a49891fdba11619a29033c84c5c66d7ce08c12",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 115,
+      "subjects": {
+        "Physics": 115
+      },
+      "stemOverlapRuntime": 114,
+      "stemOverlapKbOrStructured": 114,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Electromagnetic Induction MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Electromagnetic Induction",
+      "boldedAnswerLines": 182
+    },
+    {
+      "path": "knowledge-base/questions/Physics/electromagnetism_mcqs.txt",
+      "bytes": 27770,
+      "sha256": "252510d9ba40622d20c9d99733d0d67defe3700799f8b5ddac83d278d6d8d1e9",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 106,
+      "subjects": {
+        "Physics": 106
+      },
+      "stemOverlapRuntime": 105,
+      "stemOverlapKbOrStructured": 105,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Electromagnetism MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Electromagnetism",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Physics/electronics_mcqs.txt",
+      "bytes": 13159,
+      "sha256": "e0fd0b5cc1aa106110b0d48246dd01dd40a06c5af71283a264f942204a959883",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 60,
+      "subjects": {
+        "Physics": 60
+      },
+      "stemOverlapRuntime": 59,
+      "stemOverlapKbOrStructured": 59,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Electronics MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Electronics",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Physics/force_and_motion_mcqs.txt",
+      "bytes": 32618,
+      "sha256": "e2052584f4b23b2058fadadbed1066133e09c2e4d7e5151055e6e814d6e3a2b9",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 93,
+      "subjects": {
+        "Physics": 93
+      },
+      "stemOverlapRuntime": 92,
+      "stemOverlapKbOrStructured": 92,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Force And Motion MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Force And Motion",
+      "boldedAnswerLines": 144
+    },
+    {
+      "path": "knowledge-base/questions/Physics/Master_MCQ_Bank_Part2_Physics_Reasoning.md",
+      "bytes": 42430,
+      "sha256": "7b2bc41e6587364df612676ee00033ce4397076e7b9400454474c38b113d6772",
+      "kind": "mixed_compilation_markdown",
+      "parser": "haziq_markdown",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Apr-2026 Haziq/Antigravity compilation mixing official samples, recreated 2012–2024 papers and 'Academy resources'; requires item-level provenance & rights check (academy brands are off-limits).",
+      "occurrences": 148,
+      "subjects": {
+        "Physics": 85,
+        "Mathematics": 34,
+        "Biology": 15,
+        "Chemistry": 14
+      },
+      "stemOverlapRuntime": 8,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 139,
+      "flags": [],
+      "qMarkerCount": 148,
+      "completeKeyedBlocks": 0,
+      "recallNoteBlocks": 0,
+      "uncategorizedBlocks": 0,
+      "corroboratedSubjectBlocks": 0,
+      "freeTextAnswerBlocks": 0,
+      "optionCountHistogram": {
+        "0": 1,
+        "4": 147
+      },
+      "declaredSubjectCounts": {
+        "Physics": 85,
+        "Mathematics": 34,
+        "Biology": 15,
+        "Chemistry": 14
+      },
+      "dividerDisagreementBlocks": 0
+    },
+    {
+      "path": "knowledge-base/questions/Physics/nuclear_physics_mcqs.txt",
+      "bytes": 30672,
+      "sha256": "96c3b7488bfe3abe388205e244b01bb76da6b2b5ee4878d16422a8efd90a059a",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 110,
+      "subjects": {
+        "Physics": 110
+      },
+      "stemOverlapRuntime": 109,
+      "stemOverlapKbOrStructured": 109,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Important Nuclear Physics MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Nuclear Physics",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Physics/physics_mcquniverse.md",
+      "bytes": 294255,
+      "sha256": "8c163b960667d0f8399ef91b703ee6424dd3f276b5d1dcd493aa90085cc34665",
+      "kind": "structured_mcquniverse_markdown",
+      "parser": "structured_mcquniverse",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_REVIEW",
+      "note": "Structured MCQUniverse extraction; carries an all-D answer-slot artefact (do not ingest unshuffled) and unverified republication permission.",
+      "occurrences": 820,
+      "subjects": {
+        "Physics": 820
+      },
+      "stemOverlapRuntime": 356,
+      "stemOverlapKbOrStructured": 782,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Physics/rotational_and_circular_motion_mcqs.txt",
+      "bytes": 32152,
+      "sha256": "a47a4493bdd986eeb48664f8ef0fb32e0c50e27d3de79f3504b25185916bcaf8",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 99,
+      "subjects": {
+        "Physics": 99
+      },
+      "stemOverlapRuntime": 95,
+      "stemOverlapKbOrStructured": 95,
+      "unrepresentedStemCandidates": 4,
+      "flags": [],
+      "h1": "Rotational And Circular Motion MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Rotational And Circular Motion",
+      "boldedAnswerLines": 170
+    },
+    {
+      "path": "knowledge-base/questions/Physics/thermodynamics_mcqs.txt",
+      "bytes": 23535,
+      "sha256": "a0ca17dcbce2cab8df5e3fb01f51f57f76f5242db110651b7d22c283a8f4f6ae",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 103,
+      "subjects": {
+        "Physics": 103
+      },
+      "stemOverlapRuntime": 102,
+      "stemOverlapKbOrStructured": 102,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Thermodynamics MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Thermodynamics",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/Physics/waves_mcqs.txt",
+      "bytes": 38281,
+      "sha256": "351c434dd647f21c51b698808640da2b54890c8a4c7e80c44ae198911218647c",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 94,
+      "subjects": {
+        "Physics": 94
+      },
+      "stemOverlapRuntime": 93,
+      "stemOverlapKbOrStructured": 93,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Waves MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Waves",
+      "boldedAnswerLines": 169
+    },
+    {
+      "path": "knowledge-base/questions/private-corpus/README.md",
+      "bytes": 3124,
+      "sha256": "9c8aa21381ad4918f285a7bba4c136e2bca519af1019889ec691583583ea96e6",
+      "kind": "documentation_or_report",
+      "parser": "document",
+      "rights": "NOT_A_QUESTION_SOURCE",
+      "visibility": "REFERENCE_ONLY",
+      "note": "",
+      "occurrences": 0,
+      "subjects": {},
+      "stemOverlapRuntime": 0,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/Repeated_Questions_Report.md",
+      "bytes": 164812,
+      "sha256": "be1352d59045c89176f884f444141339354206560a01aad87f613504a029fc35",
+      "kind": "documentation_or_report",
+      "parser": "document",
+      "rights": "NOT_A_QUESTION_SOURCE",
+      "visibility": "REFERENCE_ONLY",
+      "note": "",
+      "occurrences": 0,
+      "subjects": {},
+      "stemOverlapRuntime": 0,
+      "stemOverlapKbOrStructured": 0,
+      "unrepresentedStemCandidates": 0,
+      "flags": []
+    },
+    {
+      "path": "knowledge-base/questions/reproduction_mcqs.txt",
+      "bytes": 18605,
+      "sha256": "2c10470e12100a4da09e4e1d807419860f2d3650e274d6ec72161d228900c59e",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 48,
+      "subjects": {
+        "Biology": 48
+      },
+      "stemOverlapRuntime": 47,
+      "stemOverlapKbOrStructured": 47,
+      "unrepresentedStemCandidates": 1,
+      "flags": [
+        "subject_corroborated_from_unique_kb_chapter:reproduction"
+      ],
+      "h1": "Most Important Reproduction MCQs with Answers",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Reproduction",
+      "boldedAnswerLines": 89
+    },
+    {
+      "path": "knowledge-base/questions/solids_mcqs.txt",
+      "bytes": 5657,
+      "sha256": "e4919658bd1c6ca6670901e952ea0b26f6b845be80ac708798b87a4b9aab56bc",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 17,
+      "subjects": {
+        "Chemistry": 17
+      },
+      "stemOverlapRuntime": 7,
+      "stemOverlapKbOrStructured": 5,
+      "unrepresentedStemCandidates": 12,
+      "flags": [],
+      "h1": "Most Important Solids MCQs with Answers | Chemistry MCQs",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Solids",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/support_and_movement_mcqs.txt",
+      "bytes": 19041,
+      "sha256": "aff15ec56293d318ad30b925b81ae316afa3432eef0aa5971c6bbabb69b5c8f4",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 98,
+      "subjects": {
+        "Biology": 98
+      },
+      "stemOverlapRuntime": 97,
+      "stemOverlapKbOrStructured": 97,
+      "unrepresentedStemCandidates": 1,
+      "flags": [
+        "subject_corroborated_from_unique_kb_chapter:support and movement"
+      ],
+      "h1": "Most Important Support and Movement MCQs with Answers",
+      "detectedSubject": "Biology",
+      "detectedChapter": "Support and Movement",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/transition_elements_mcqs.txt",
+      "bytes": 20060,
+      "sha256": "8e917202349657f8847a6589b2f402f69d2b83148e3fe0a89f0d0cc10f872e5d",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 65,
+      "subjects": {
+        "Chemistry": 65
+      },
+      "stemOverlapRuntime": 64,
+      "stemOverlapKbOrStructured": 64,
+      "unrepresentedStemCandidates": 1,
+      "flags": [
+        "subject_corroborated_from_unique_kb_chapter:transition elements"
+      ],
+      "h1": "Most Important Transition Elements MCQs with Answers",
+      "detectedSubject": "Chemistry",
+      "detectedChapter": "Transition Elements",
+      "boldedAnswerLines": 0
+    },
+    {
+      "path": "knowledge-base/questions/work_and_energy_mcqs.txt",
+      "bytes": 35409,
+      "sha256": "fa59e58ca3019eae26b914a0b91384dc99e212939fa042f7ed07fd806d73ea63",
+      "kind": "mcquniverse_page_dump",
+      "parser": "mcquniverse_page_dump",
+      "rights": "HOLD_FOR_RIGHTS",
+      "visibility": "HOLD_FOR_QUALITY",
+      "note": "Raw MCQUniverse webpage export (stem/explanation pairs; some bolded answers, no A–D slots). Subject read from H1, not folder name.",
+      "occurrences": 99,
+      "subjects": {
+        "Physics": 99
+      },
+      "stemOverlapRuntime": 98,
+      "stemOverlapKbOrStructured": 98,
+      "unrepresentedStemCandidates": 1,
+      "flags": [],
+      "h1": "Work And Energy MCQs | Physics MCQs",
+      "detectedSubject": "Physics",
+      "detectedChapter": "Work And Energy",
+      "boldedAnswerLines": 171
+    }
+  ]
+}

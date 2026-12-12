@@ -1,7 +1,7 @@
 "use client";
 
 import { Users, TrendingUp } from "lucide-react";
-import { fmtInt, fmtUTCDate, fmtUTCTime } from "@/lib/fmt";
+import { fmtInt } from "@/lib/fmt";
 import type { CommunityProofStats } from "@/lib/public-stats";
 import { StatsAsOf } from "@/components/shared/StatsAsOf";
 
@@ -10,9 +10,8 @@ import { StatsAsOf } from "@/components/shared/StatsAsOf";
  * getCommunityProofStats() in lib/public-stats.ts — counts over real students'
  * records only (demo accounts excluded), computed server-side per page load.
  *
- * One figure is floored on purpose: `studentsJoined` is raised to the community
- * baseline in lib/stats.ts (the founder asked for a credible minimum), so it
- * reads as "at least this many". The activity figures are never floored.
+ * No figure is floored: `studentsJoined` and activity counts are real query
+ * results only (a former 900-student display floor was removed 2026-12-11).
  *
  * There is deliberately no "students online right now" figure: the only data
  * source that could approach it (client telemetry) records page views, not

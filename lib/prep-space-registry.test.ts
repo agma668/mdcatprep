@@ -22,19 +22,38 @@ test("every Prep Space has explicit readiness and compatibility metadata", () =>
   }
 });
 
-test("standard HEC USAT is distinct from the scholarship test", () => {
+test("standard HEC USAT is a guide card while the Pre-Medical BFAP scholarship drill sits under Medical", () => {
   const usat = getPrepSpaceBySlug("hec-usat");
   const scholarship = getPrepSpaceBySlug("hec-bfap-scholarship");
 
   assert.ok(usat && scholarship);
   assert.notEqual(usat.id, scholarship.id);
-  // /usat/practice serves a live 417-question bank, so the catalogue must say
-  // beta: "Coming soon" next to a working link was the page's worst lie.
-  assert.equal(usat.readiness, "beta");
-  // The literal tuple type narrows to never here, so widen it for the check.
-  assert.ok((usat.capabilities as readonly string[]).includes("mcq_practice"));
-  assert.equal(usat.legacyRoute, "/usat/practice");
+  // The live /usat/practice bank is the 100-MCQ Balochistan & ex-FATA Pre-Medical
+  // scholarship bank. Standard USAT-M (75 MCQs + essays) must never borrow that
+  // drill or its count: it offers the structure guide until its own bank exists.
+  assert.equal(scholarship.id, "hec-bfap-scholarship-pre-medical");
+  assert.equal(scholarship.category, "medical");
   assert.equal(scholarship.readiness, "beta");
+  assert.equal(scholarship.legacyRoute, "/usat/practice");
+  assert.equal(prepSpaceEntry(scholarship), "practice");
+  assert.ok((scholarship.capabilities as readonly string[]).includes("mcq_practice"));
+  assert.ok((scholarship.capabilities as readonly string[]).includes("flashcards"));
+
+  assert.equal(usat.category, "scholarship");
+  assert.equal(usat.readiness, "coming_soon");
+  assert.deepEqual(usat.capabilities, []);
+  assert.equal(usat.legacyRoute, "/notes/usat-m");
+  assert.notEqual(usat.legacyRoute, scholarship.legacyRoute);
+  assert.equal(prepSpaceEntry(usat), "guide");
+
+  assert.deepEqual(
+    getPrepSpacesByCategory("medical").map((s) => s.id),
+    ["pmdc-mdcat", "nums-mdcat", "hec-bfap-scholarship-pre-medical"],
+  );
+  assert.deepEqual(
+    getPrepSpacesByCategory("scholarship").map((s) => s.id),
+    ["hec-usat"],
+  );
 });
 
 test("GIKI and LUMS have distinct identities from NUST NET", () => {

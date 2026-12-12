@@ -2,9 +2,9 @@
 
 import { TrackedLink } from '@/components/TrackedLink';
 import { useState, useEffect } from 'react'
-import Link from 'next/link'
 import { Download, Trash2, Loader2, ArrowRight } from 'lucide-react'
 import { cacheQuestions, getCachedCount, clearCachedQuestions, type OfflineQuestion } from '@/lib/offline'
+import { offlineStorageId } from '@/lib/offline-pack-core'
 
 export function OfflineToggle() {
   const [cachedCount, setCachedCount] = useState<number | null>(null)
@@ -19,11 +19,12 @@ export function OfflineToggle() {
     setLoading(true)
     setStatus(null)
     try {
-      const res = await fetch('/api/questions?status=published&limit=200')
+      const res = await fetch('/api/offline-pack?limit=200')
       if (!res.ok) throw new Error('Failed to fetch questions')
       const data = await res.json()
-      const questions: OfflineQuestion[] = (data.questions ?? data ?? []).map((q: Record<string, unknown>) => ({
-        id: q.id as string,
+      const questions: OfflineQuestion[] = (data.questions ?? []).map((q: Record<string, unknown>) => ({
+        id: offlineStorageId({ id: (q.id as string) ?? null, key: (q.key as string) ?? null }),
+        key: (q.key as string) || undefined,
         subject: q.subject as string,
         topic: (q.topic as string) || null,
         question_text: q.question_text as string,
@@ -35,7 +36,7 @@ export function OfflineToggle() {
         explanation: (q.explanation as string) || null,
       }))
       if (questions.length === 0) {
-        setStatus('No questions available to cache.')
+        setStatus('The offline pack is empty right now — online chapter practice still works.')
         setLoading(false)
         return
       }
@@ -56,7 +57,7 @@ export function OfflineToggle() {
     setLoading(true)
     await clearCachedQuestions()
     setCachedCount(0)
-    setStatus('Offline bank cleared.')
+    setStatus('Offline pack cleared.')
     setLoading(false)
   }
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, MotionConfig } from "framer-motion";
-import { fmtInt, fmtUTCDate, fmtUTCTime } from "@/lib/fmt";
+import { fmtInt } from "@/lib/fmt";
 import { CheckCircle, CalendarRange, Target, TrendingUp, Users } from "lucide-react";
 import { StatsAsOf } from "@/components/shared/StatsAsOf";
 
@@ -16,7 +16,7 @@ export interface AnalyticsStats {
   questionsAnswered: number;
   answeredLast30Days: number;
   /** Community size, already floored at the baseline server-side. */
-  students: number;
+  students: number | null;
   /** ISO timestamp of when these counts were computed. */
   asOf: string;
 }
@@ -64,16 +64,20 @@ export function AnalyticsPreview({ analytics }: { analytics: AnalyticsStats }) {
       icon: CalendarRange,
       live: true,
     },
-    {
-      label: "Students",
-      value: fmtInt(analytics.students),
-      sub: "learning on MED Prep",
-      icon: Users,
-      // Not `live`: the beacon treatment marks a rolling window, and this is a
-      // standing headcount — labelling it live would imply a freshness it has
-      // no way to have.
-      live: false,
-    },
+    ...(analytics.students !== null
+      ? [
+          {
+            label: "Students",
+            value: fmtInt(analytics.students),
+            sub: "approved accounts (real, unfloored)",
+            icon: Users,
+            // Not `live`: the beacon treatment marks a rolling window, and this is a
+            // standing headcount — labelling it live would imply a freshness it has
+            // no way to have.
+            live: false,
+          },
+        ]
+      : []),
   ];
 
   return (

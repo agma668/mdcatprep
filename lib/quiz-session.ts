@@ -60,6 +60,17 @@ export interface QuizSessionOptions {
   enterRevealsFirst?: boolean;
   /** Practice semantics: Esc keeps working on the results screen. */
   escOnResults?: boolean;
+  /** Opt-in pre-validated restore (durable chapter runs). When omitted, the
+   *  legacy sessionStorage lookup via resumeKey runs exactly as before. */
+  initialState?: { idx: number; answers: Record<number, OptionLetter> } | null;
+  /** Opt-in observer for durable chapter persistence (not used by mock/daily/mcq/diagnostic). */
+  onStateChange?: (state: { idx: number; answers: Record<number, OptionLetter>; finished: boolean }) => void;
+  /** Opt-in reset hook fired inside restart() alongside sessionStorage removal. */
+  onRestart?: () => void;
+}
+
+function scoreFromAnswers(questions: readonly QuizQuestion[], answers: Record<number, OptionLetter>): number {
+  return questions.reduce((n, q, i) => n + (answers[i] === q.correct_answer ? 1 : 0), 0);
 }
 
 function saveSession(key: string, idx: number, answers: Record<number, string>) {
@@ -105,19 +116,24 @@ export function useQuizSession({
   escHref = null,
   enterRevealsFirst = false,
   escOnResults = false,
+  initialState,
+  onStateChange,
+  onRestart,
 }: QuizSessionOptions) {
   const router = useRouter();
   const total = questions.length;
 
   const restored = useMemo(
-    () => (resumeKey ? loadSession(resumeKey, total) : null),
+    () => (initialState !== undefined ? initialState : resumeKey ? loadSession(resumeKey, total) : null),
+    // initialState is supplied once by the chapter-run gate before mounting play.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [resumeKey, total]
   );
 
   const [index, setIndex] = useState(restored?.idx ?? 0);
   const [answers, setAnswers] = useState<Record<number, OptionLetter>>(restored?.answers ?? {});
   const [selected, setSelected] = useState<OptionLetter | null>(null);
-  const [score, setScore] = useState(0);
+  const [score, setScore] = useState(() => scoreFromAnswers(questions, restored?.answers ?? {}));
   const [finished, setFinished] = useState(false);
 
   const lastNavAtRef = useRef(0);
@@ -127,19 +143,23 @@ export function useQuizSession({
   const answersRef = useRef(answers);
   const onRevealRef = useRef(onReveal);
   const onFinishRef = useRef(onFinish);
+  const onStateChangeRef = useRef(onStateChange);
+  const onRestartRef = useRef(onRestart);
   useEffect(() => {
     answersRef.current = answers;
     onRevealRef.current = onReveal;
     onFinishRef.current = onFinish;
+    onStateChangeRef.current = onStateChange;
+    onRestartRef.current = onRestart;
   });
 
   const current = questions[index];
 
   // Persist the run when a resume key is configured (practice sessions).
   useEffect(() => {
-    if (!resumeKey) return;
-    saveSession(resumeKey, index, answers);
-  }, [resumeKey, index, answers]);
+    if (resumeKey) saveSession(resumeKey, index, answers);
+    onStateChangeRef.current?.({ idx: index, answers, finished });
+  }, [resumeKey, index, answers, finished]);
 
   /** Lock an answer in: fires onReveal exactly once per question. */
   const commit = useCallback(
@@ -214,6 +234,7 @@ export function useQuizSession({
   }, [finished, index, navLocked]);
 
   const restart = useCallback(() => {
+    onRestartRef.current?.();
     if (resumeKey) {
       try {
         sessionStorage.removeItem(resumeKey);

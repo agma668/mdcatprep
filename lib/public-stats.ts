@@ -1,7 +1,8 @@
 import { createServiceClient } from "@/lib/supabase/service";
 import { DEMO_EMAIL_SUFFIX } from "@/lib/demo";
-import { COLLEGE_COUNT, communitySize } from "@/lib/stats";
-import { TOPICALS_SUBJECTS, TOPICALS_TOTAL } from "@/lib/topicals";
+import { COLLEGE_COUNT } from "@/lib/stats";
+import { communitySize } from "@/lib/community-stats-core";
+import { getFirstPartyPublicCounts } from "@/lib/public-content-counts";
 import {
   finalizeLeaderboard,
   type LeaderboardEntry,
@@ -33,10 +34,14 @@ import {
 
 export interface PublicHeroStats {
   colleges: number;
+  /** Named subjects across the explained first-party banks. */
   subjects: number;
+  /** Unique complete, keyed, explained first-party original MCQs (never third-party topicals). */
   mcqs: number;
-  /** Community size, floored at the baseline in lib/stats.ts. */
-  students: number;
+  /** Deduped playable MDCAT union (own + shared twins collapsed), matching /practice?exam=mdcat. */
+  mdcatPlayable: number;
+  /** Real approved students (demos excluded), or null when unread — never floored. */
+  students: number | null;
   /** ISO timestamp of when these counts were computed (server render time). */
   asOf: string;
 }
@@ -50,8 +55,8 @@ export interface PublicAnalyticsStats {
   answeredLast30Days: number;
   /** Distinct real students with at least one attempt in the last 7 days. */
   activeStudentsThisWeek: number;
-  /** Community size, floored at the baseline in lib/stats.ts. */
-  students: number;
+  /** Real approved students (demos excluded), or null when unread — never floored. */
+  students: number | null;
   /** ISO timestamp of when these counts were computed. */
   asOf: string;
 }
@@ -115,15 +120,15 @@ async function fetchDemoAccounts(service: ServiceClient): Promise<DemoAccounts |
  * of these numbers is exactly how the hero and the bank drifted apart.
  */
 function contentHero(): PublicHeroStats {
+  const firstParty = getFirstPartyPublicCounts();
   return {
     colleges: COLLEGE_COUNT,
-    // The hero advertises what a student can actually practise, so it counts the served topical
-    // bank (every chapter and set page) — not `BANK_TOTAL`, which is only the legacy MDCAT portal
-    // array. That mismatch was public: the hero said 889 "Practice MCQs" and a few clicks later
-    // /topicals said 16,556, on the same site, in the same session. Subjects likewise come from the
-    // six subjects the topical pages render, not the five the old portal bank covered.
-    subjects: TOPICALS_SUBJECTS.length,
-    mcqs: TOPICALS_TOTAL,
+    // 2026-12-11 rights hold: hero/signup figures count ONLY unique complete, keyed,
+    // explained first-party originals (MDCAT + HEC Pre-Med + NET + PMA), never the
+    // quarantined third-party topical bank and never a sum of overlapping track unions.
+    subjects: firstParty.subjects,
+    mcqs: firstParty.explainedOriginalMcqs,
+    mdcatPlayable: firstParty.mdcatPlayable,
     students: communitySize(null),
     asOf: new Date().toISOString(),
   };
@@ -177,7 +182,7 @@ export async function getCommunityProofStats(): Promise<CommunityProofStats | nu
     ]);
     if (approved === null || weekAnswers === null) return null;
     return {
-      studentsJoined: communitySize(Math.max(0, approved - demos.ids.length)),
+      studentsJoined: Math.max(0, approved - demos.ids.length),
       answeredThisWeek: weekAnswers,
       activeStudentsThisWeek: new Set(
         (weekRows ?? []).map((r: { student_id: string | null }) => r.student_id)
@@ -341,8 +346,7 @@ export async function getPublicStats(): Promise<PublicStats> {
         ),
       ]);
 
-    const realStudents =
-      approvedCount !== null ? Math.max(0, approvedCount - demoIds.length) : demoIds.length;
+    const realStudents = approvedCount !== null ? Math.max(0, approvedCount - demoIds.length) : null;
     const hero: PublicHeroStats = { ...contentHero(), students: communitySize(realStudents) };
     const board =
       realRows.length > 0
@@ -354,7 +358,7 @@ export async function getPublicStats(): Promise<PublicStats> {
               accuracy: r.accuracy ?? 0,
               questions: r.questions,
             })),
-            realStudents,
+            realStudents ?? 0,
             realTotal ?? 0,
             5
           )

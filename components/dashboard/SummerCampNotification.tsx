@@ -5,6 +5,9 @@ import { X, MessageCircle } from "lucide-react";
 import { getWhatsAppLink } from "@/lib/site";
 
 const DISMISS_KEY = "acma-cch-summer-camp-2026";
+// Out-of-season campaign modal: never block dashboard / mock-test entry unless an
+// active campaign is explicitly enabled at deploy time.
+const CAMPAIGN_ACTIVE = process.env.NEXT_PUBLIC_SUMMER_CAMP_ACTIVE === "true";
 
 export function SummerCampNotification() {
   const [show, setShow] = useState(false);
@@ -13,9 +16,19 @@ export function SummerCampNotification() {
     // Decide after first paint (async) so the server-rendered hidden state
     // hydrates cleanly — the dialog only appears once the browser knows this
     // device hasn't dismissed it.
-    if (typeof window === "undefined" || localStorage.getItem(DISMISS_KEY)) return;
+    if (!CAMPAIGN_ACTIVE || typeof window === "undefined" || localStorage.getItem(DISMISS_KEY)) return;
     const id = requestAnimationFrame(() => setShow(true));
-    return () => cancelAnimationFrame(id);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        localStorage.setItem(DISMISS_KEY, "1");
+        setShow(false);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      cancelAnimationFrame(id);
+      window.removeEventListener("keydown", onKey);
+    };
   }, []);
 
   if (!show) return null;
@@ -54,13 +67,13 @@ export function SummerCampNotification() {
         </div>
 
         <div className="px-6 py-6">
-          <h3 className="text-lg font-extrabold text-gray-900 mb-2">
+          <h3 className="text-lg font-extrabold text-[var(--steel-100)] mb-2">
             CCH Summer Camp 2026 🏕️
           </h3>
-          <p className="text-sm text-gray-600 leading-relaxed mb-2">
+          <p className="text-sm text-[var(--steel-300)] leading-relaxed mb-2">
             Did you attend the <strong>CCH Summer Camp 2026</strong>?
           </p>
-          <p className="text-sm text-gray-600 leading-relaxed mb-6">
+          <p className="text-sm text-[var(--steel-300)] leading-relaxed mb-6">
             If yes, please send a message to <strong>MED Prep</strong> on WhatsApp so we can guide you further and connect you with the right resources.
           </p>
 
@@ -76,7 +89,7 @@ export function SummerCampNotification() {
 
           <button
             onClick={dismiss}
-            className="w-full mt-3 py-2.5 text-sm font-semibold text-gray-500 hover:text-gray-700 transition-colors cursor-pointer"
+            className="w-full mt-3 py-2.5 text-sm font-semibold text-[var(--steel-400)] hover:text-[var(--steel-200)] transition-colors cursor-pointer"
           >
             I&apos;ll do it later
           </button>

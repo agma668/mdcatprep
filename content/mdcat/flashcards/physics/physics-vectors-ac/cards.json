@@ -1,0 +1,134 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "physics-vectors-ac",
+  "title": "Vectors, Equilibrium & AC (P-01 · P-12)",
+  "subject": "Physics",
+  "description": "PMDC-2025 units P-01 and P-12: vector products, resultants, torque and equilibrium, then RMS values, reactance, resonance and AC power — no-calculator recall.",
+  "count": 24,
+  "cards": [
+    {
+      "id": "phy-vac-01",
+      "front": "Rectangular components of a vector F at angle θ above +x?",
+      "back": "Fx = F cos θ (adjacent to θ) and Fy = F sin θ. For 50 N at 37°: Fx = 40 N, Fy = 30 N.",
+      "hint": "3–4–5 triangle: cos 37° = 0.8, sin 37° = 0.6."
+    },
+    {
+      "id": "phy-vac-02",
+      "front": "Formula for A · B, and what does its sign say about the angle θ?",
+      "back": "A · B = AB cos θ. Positive → θ < 90°; zero (non-zero vectors) → θ = 90°; negative → 90° < θ ≤ 180°."
+    },
+    {
+      "id": "phy-vac-03",
+      "front": "Magnitude and direction of A × B — and when is it zero?",
+      "back": "|A × B| = AB sin θ, along n̂ by the right-hand rule. Zero for parallel (0°) or anti-parallel (180°) vectors; maximum AB at 90°."
+    },
+    {
+      "id": "phy-vac-04",
+      "front": "Right-handed unit-vector cross products: i × j, j × k, k × i — and what flips on reversal?",
+      "back": "i × j = k, j × k = i, k × i = j; i × i = j × j = k × k = 0. Reversing order negates: j × i = −k (anti-commutative).",
+      "hint": "Cyclic i → j → k → i is positive."
+    },
+    {
+      "id": "phy-vac-05",
+      "front": "Resultant magnitude of forces A and B at angle θ — and the equal-force shortcut?",
+      "back": "R = √(A² + B² + 2AB cos θ). For equal forces F: R = 2F cos(θ/2) along the bisector (so θ = 120° gives R = F)."
+    },
+    {
+      "id": "phy-vac-06",
+      "front": "Range of possible resultant magnitudes for two forces A and B?",
+      "back": "|A − B| ≤ R ≤ A + B (minimum anti-parallel, maximum parallel). Example: 7 N and 4 N can give 3 N to 11 N, never 2 N."
+    },
+    {
+      "id": "phy-vac-07",
+      "front": "How is an equilibrant related to the resultant of the other concurrent forces?",
+      "back": "Equal in magnitude and opposite in direction to their resultant, along the same line — so the full set sums to zero (vectors close head-to-tail)."
+    },
+    {
+      "id": "phy-vac-08",
+      "front": "How do you build the unit vector Â along A = Aₓi + A_yj?",
+      "back": "Divide by |A| = √(Aₓ² + A_y²): Â = A/|A|. For 3i + 4j, |A| = 5, so Â = 0.6i + 0.8j."
+    },
+    {
+      "id": "phy-vac-09",
+      "front": "Displacement vector between initial r₁ = (x₁, y₁) and final r₂ = (x₂, y₂)?",
+      "back": "Δr = r₂ − r₁ = (x₂ − x₁)i + (y₂ − y₁)j — subtract coordinates, do not add them."
+    },
+    {
+      "id": "phy-vac-10",
+      "front": "Torque formula and meaning of moment arm?",
+      "back": "τ = rF sin θ = F × (moment arm), where moment arm is the perpendicular distance from the pivot to the force’s line of action. Maximum at 90°."
+    },
+    {
+      "id": "phy-vac-11",
+      "front": "Both conditions for complete mechanical equilibrium of a rigid body?",
+      "back": "First: ΣF = 0 (no linear acceleration — translational). Second: Στ = 0 about any axis (no angular acceleration — rotational). ΣF = 0 alone still allows a couple."
+    },
+    {
+      "id": "phy-vac-12",
+      "front": "Net force and net torque of a couple (equal opposite forces F separated by d)?",
+      "back": "ΣF = 0, but torque = Fd ≠ 0 about ANY point in the plane — produces pure rotation without translation of the centre of mass."
+    },
+    {
+      "id": "phy-vac-13",
+      "front": "Sinusoidal AC: convert between peak (V₀, I₀) and RMS values?",
+      "back": "V_rms = V₀/√2 and I_rms = I₀/√2 (V₀ = √2 V_rms). Mains V₀ ≈ 311 V ↔ V_rms ≈ 220 V; I_rms = 5 A ↔ I₀ ≈ 7.1 A."
+    },
+    {
+      "id": "phy-vac-14",
+      "front": "Physical definition of RMS current, and why is the plain cycle average not used?",
+      "back": "I_rms is the steady DC current giving the same average heating (I²R) in the same resistor. The signed mean of a symmetric sine wave over a full cycle is zero."
+    },
+    {
+      "id": "phy-vac-15",
+      "front": "Relation between AC frequency f and period T (and T for 50 Hz mains)?",
+      "back": "T = 1/f (and ω = 2πf). At f = 50 Hz, T = 1/50 = 0.020 s = 20 ms."
+    },
+    {
+      "id": "phy-vac-16",
+      "front": "Phase of current vs voltage across pure R, pure L and pure C?",
+      "back": "Pure R: in phase (φ = 0). Pure L: current LAGS voltage by 90° (ELI). Pure C: current LEADS voltage by 90° (ICE)."
+    },
+    {
+      "id": "phy-vac-17",
+      "front": "Inductive reactance formula and its frequency scaling?",
+      "back": "X_L = ωL = 2πfL (ohms) — directly proportional to f and L. Doubling f doubles X_L; L = 1/π H at 50 Hz gives X_L = 100 Ω."
+    },
+    {
+      "id": "phy-vac-18",
+      "front": "Capacitive reactance formula — why does a capacitor block steady DC yet pass high-frequency AC?",
+      "back": "X_C = 1/(ωC) = 1/(2πfC) (ohms) — inversely proportional to f and C. Steady DC (f → 0) gives X_C → ∞; high f gives X_C → 0. Doubling f halves X_C."
+    },
+    {
+      "id": "phy-vac-19",
+      "front": "Series RLC impedance formula, and how does the sign of X_L − X_C set the phase?",
+      "back": "Z = √(R² + (X_L − X_C)²). X_L > X_C → net inductive (current lags); X_C > X_L → net capacitive (current leads). R = 30 Ω with X_L − X_C = 40 Ω gives Z = 50 Ω."
+    },
+    {
+      "id": "phy-vac-20",
+      "front": "Series RLC resonance: condition, f₀, impedance, current and power factor?",
+      "back": "X_L = X_C at f₀ = 1/(2π√(LC)). Impedance is minimum (Z = R), current is maximum (V_rms/R) and in phase (cos φ = 1). Quadrupling L halves f₀."
+    },
+    {
+      "id": "phy-vac-21",
+      "front": "Average AC power formula and power factor for pure R vs ideal pure L or C?",
+      "back": "P_avg = V_rms I_rms cos φ = I_rms²R. Pure R: cos φ = 1 (P = V_rms I_rms = V_rms²/R). Ideal pure L or C: φ = 90°, cos φ = 0 → zero average power."
+    },
+    {
+      "id": "phy-vac-22",
+      "front": "Why does an inductive choke limit AC current with less heating than a series resistor?",
+      "back": "X_L opposes current by storing and returning magnetic energy (ideal average power = 0), instead of dissipating I_rms²R as heat; only winding resistance heats."
+    },
+    {
+      "id": "phy-vac-23",
+      "front": "Peak-to-peak voltage V_pp in terms of V₀ and V_rms for a sinusoid?",
+      "back": "V_pp = 2V₀ = 2√2 V_rms (about 622 V for 220 V RMS mains).",
+      "hint": "From negative peak to positive peak."
+    },
+    {
+      "id": "phy-vac-24",
+      "front": "Ideal transformer: voltage, turns and current ratios?",
+      "back": "V_s/V_p = N_s/N_p = I_p/I_s (with P_out ≈ P_in = V_p I_p). Step-up raises voltage and lowers current in the same ratio — and needs changing AC flux."
+    }
+  ]
+}

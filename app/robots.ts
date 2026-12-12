@@ -11,6 +11,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: [
           '/admin',
           '/dashboard',
+          '/practice/session',
           '/api/',
           '/login',
           '/signup',

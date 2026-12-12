@@ -33,6 +33,7 @@ import {
   newId,
   releasePendingAttempts,
   removePendingAttempts,
+  countPendingAttempts,
 } from "@/lib/offline";
 
 const LAST_SYNCED_KEY = "apex:offline:lastSynced";
@@ -190,18 +191,23 @@ export function drainPendingAttempts(): Promise<DrainResult> {
 
 async function runDrain(): Promise<DrainResult> {
   const result: DrainResult = { checked: false, attempted: 0, synced: 0, held: 0, dropped: 0 };
-  const supabase = await createClient();
+  try {
+    // Guests and tabs with an empty outbox never need a Supabase client at all —
+    // this also keeps public pages free of unhandled rejections if auth env is down.
+    if ((await countPendingAttempts()) === 0) return result;
+    const supabase = await createClient();
 
-  // Gate on a real, server-validated session (getUser also refreshes an
-  // expired token when online). Signed out → nothing drains; the entries wait.
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return result;
-  result.checked = true;
+    // Gate on a real, server-validated session (getUser also refreshes an
+    // expired token when online). Signed out → nothing drains; the entries wait.
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    if (!user) return result;
+    result.checked = true;
 
-  const queued = await claimPendingAttempts();
-  result.attempted = queued.length;
+    const queued = await claimPendingAttempts();
+    result.attempted = queued.length;
+    if (queued.length === 0) return result;
 
   for (const entry of queued) {
     try {
@@ -245,4 +251,8 @@ async function runDrain(): Promise<DrainResult> {
   }
   if (result.synced > 0) stampLastSynced();
   return result;
+  } catch {
+    // Offline harness is best-effort: queued rows stay in IndexedDB for the next trigger.
+    return { ...result, checked: false };
+  }
 }

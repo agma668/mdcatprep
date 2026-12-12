@@ -7,13 +7,21 @@ import { Navbar } from '@/components/landing/Navbar';
 import { SITE_NAME } from '@/lib/site';
 import { StudyTools } from '@/components/practice/StudyTools';
 
+/** Seconds per MCQ on the 100-MCQ / 100-minute BFAP Pre-Medical paper, and an optional speed sprint. */
+const PACE_MODES = [
+  { seconds: 60, label: '60s · exam pace', description: 'Matches 100 minutes for 100 MCQs.' },
+  { seconds: 20, label: '20s · speed sprint', description: 'Optional recall drill — faster than the real paper.' },
+] as const;
+type PaceSeconds = (typeof PACE_MODES)[number]['seconds'];
+
 export default function USATPracticePage() {
   const [selectedSubject, setSelectedSubject] = useState<string>('All');
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, 'A' | 'B' | 'C' | 'D'>>({});
-  const [examStarted, setExamStarted] = useState(false);
-  const [timeRemaining, setTimeRemaining] = useState(20);
+  const [paceSeconds, setPaceSeconds] = useState<PaceSeconds | null>(null);
+  const [timeRemaining, setTimeRemaining] = useState<number>(60);
   const [questionSkipped, setQuestionSkipped] = useState(false);
+  const examStarted = paceSeconds !== null;
 
   const filteredQuestions = selectedSubject === 'All'
     ? USAT_ELITE_BANK
@@ -55,16 +63,30 @@ export default function USATPracticePage() {
     if (currentIdx < totalQuestions - 1) {
       setCurrentIdx(prev => prev + 1);
       setQuestionSkipped(false);
-      setTimeRemaining(20);
+      if (paceSeconds !== null) setTimeRemaining(paceSeconds);
     }
-  }, [currentIdx, totalQuestions]);
+  }, [currentIdx, totalQuestions, paceSeconds]);
 
   const prevQuestion = () => {
     if (currentIdx > 0) {
       setCurrentIdx(prev => prev - 1);
       setQuestionSkipped(false);
-      setTimeRemaining(20);
+      if (paceSeconds !== null) setTimeRemaining(paceSeconds);
     }
+  };
+
+  const choosePace = (next: PaceSeconds | null) => {
+    setPaceSeconds(next);
+    setTimeRemaining(next ?? 60);
+    setQuestionSkipped(false);
+  };
+
+  const chooseSubject = (subject: string) => {
+    setSelectedSubject(subject);
+    setCurrentIdx(0);
+    setSelectedAnswers({});
+    setQuestionSkipped(false);
+    setTimeRemaining(paceSeconds ?? 60);
   };
 
   // Auto-advance when timer runs out (no answer selected)
@@ -84,14 +106,14 @@ export default function USATPracticePage() {
         <div className="pt-16 md:pt-18 border-b border-[var(--line-2)] bg-[var(--srf-1)] backdrop-blur">
           <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex min-w-0 items-center gap-2 text-xs">
-              <Link href="/portal/usat" className="shrink-0 text-[var(--steel-400)] transition-colors hover:text-[var(--steel-100)]">
-                ← USAT-M Portal
+              <Link href="/start/usat" className="shrink-0 text-[var(--steel-400)] transition-colors hover:text-[var(--steel-100)]">
+                ← HEC Pre-Medical start
               </Link>
               <span className="text-[var(--line-2)]" aria-hidden="true">/</span>
-              <span className="truncate font-extrabold text-[var(--steel-100)]">USAT-M Practice</span>
+              <span className="truncate font-extrabold text-[var(--steel-100)]">BFAP Pre-Medical Practice</span>
             </div>
             <span className="shrink-0 self-start rounded-full bg-[var(--tint-signal)] px-3 py-1 text-xs font-bold text-[var(--signal-300)] sm:self-auto">
-              USAT-M bank
+              {USAT_ELITE_BANK.length}-question Pre-Medical bank
             </span>
             <Link
               href="/signup?exam=usat"
@@ -102,50 +124,87 @@ export default function USATPracticePage() {
           </div>
         </div>
 
-        {/* Timer & Progress Bar */}
-        {!examStarted && (
-          <div className="mb-6 text-center">
-            <button
-              onClick={() => setExamStarted(true)}
-              className="px-6 py-3 rounded-xl bg-[var(--signal-500)] text-[var(--field-1)] font-semibold text-sm hover:bg-[var(--signal-400)] transition-colors"
-            >
-              Start Timed Practice
-            </button>
-          </div>
-        )}
-
-        {/* Timer Display */}
-        {showClock && (
-          <div className="mb-6 text-center">
-            <div className={`text-3xl font-bold ${timeRemaining <= 5 ? 'text-rose-400' : 'text-[var(--signal-300)]'}`}>{timeRemaining}</div>
-            <div className="mt-2 text-sm text-[var(--steel-300)]">Seconds per question — auto-skips if unanswered</div>
-          </div>
-        )}
-
         {/* Main Workspace */}
-        <main className="mx-auto max-w-4xl px-4 py-10 pb-28 sm:pb-10">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-8">
+        <main className="mx-auto max-w-4xl px-4 py-8 sm:py-10 pb-28 sm:pb-10">
+          <div className="flex flex-col gap-5 mb-6">
             <div>
-              <h1 className="text-2xl md:text-3xl font-extrabold tracking-tight">HEC USAT-M Interactive Drill</h1>
-              <p className="text-sm text-[var(--steel-400)] mt-1">Rigorous questions with trap distractors and step-by-step pedagogical rationales.</p>
+              <h1 className="text-2xl md:text-3xl font-extrabold tracking-tight">
+                HEC Balochistan &amp; Ex-FATA Scholarship — Pre-Medical Drill
+              </h1>
+              <p className="text-sm text-[var(--steel-300)] mt-2 max-w-3xl leading-relaxed">
+                Original questions with trap distractors and worked rationales, weighted toward HEC&apos;s Batch-IV Pre-Medical paper:{' '}
+                <strong className="text-[var(--steel-100)]">100 MCQs · 100 minutes · 50% pass</strong>{' '}
+                (Verbal 26 · Quantitative 32 · Physics 11 · Chemistry 11 · Biology 20). This is{' '}
+                <strong className="text-[var(--steel-100)]">not</strong> mainstream HEC USAT-M (75 MCQs + two essays) —{' '}
+                <Link href="/notes/usat-m" className="font-semibold text-[var(--signal-300)] underline underline-offset-4">
+                  compare both in the notes
+                </Link>
+                .
+              </p>
             </div>
 
-            {/* Subject Tabs */}
-            <div className="flex flex-wrap gap-1.5 bg-[var(--srf-3)] p-1.5 rounded-xl border border-[var(--line-2)]">
-              {subjects.map(sub => (
-                <button
-                  key={sub}
-                  onClick={() => { setSelectedSubject(sub); setCurrentIdx(0); setExamStarted(false); setSelectedAnswers({}); setQuestionSkipped(false); setTimeRemaining(20); }}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
-                    selectedSubject === sub
-                      ? 'bg-[var(--signal-500)] text-[var(--field-1)] shadow'
-                      : 'text-[var(--steel-400)] hover:text-[var(--steel-100)]'
-                  }`}
-                >
-                  {sub}
-                </button>
-              ))}
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              {/* Subject Tabs */}
+              <div role="group" aria-label="Filter by section" className="flex flex-wrap gap-1 bg-[var(--srf-3)] p-1 rounded-xl border border-[var(--line-2)]">
+                {subjects.map(sub => (
+                  <button
+                    key={sub}
+                    type="button"
+                    aria-pressed={selectedSubject === sub}
+                    onClick={() => chooseSubject(sub)}
+                    className={`min-h-11 px-3 rounded-lg text-xs font-semibold transition-all ${
+                      selectedSubject === sub
+                        ? 'bg-[var(--signal-600)] text-white shadow'
+                        : 'text-[var(--steel-300)] hover:text-[var(--steel-100)]'
+                    }`}
+                  >
+                    {sub}
+                  </button>
+                ))}
+              </div>
+
+              {/* Pace selector: untimed always navigates; timed modes auto-skip only when running. */}
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--steel-400)]">Pace</span>
+                <div role="group" aria-label="Practice pace" className="inline-flex flex-wrap rounded-xl border border-[var(--line-2)] bg-[var(--srf-3)] p-1">
+                  <button
+                    type="button"
+                    aria-pressed={paceSeconds === null}
+                    onClick={() => choosePace(null)}
+                    className={`min-h-11 px-3 rounded-lg text-xs font-semibold transition-colors ${
+                      paceSeconds === null ? 'bg-[var(--signal-600)] text-white' : 'text-[var(--steel-300)] hover:text-[var(--steel-100)]'
+                    }`}
+                  >
+                    Untimed
+                  </button>
+                  {PACE_MODES.map((mode) => (
+                    <button
+                      key={mode.seconds}
+                      type="button"
+                      aria-pressed={paceSeconds === mode.seconds}
+                      title={mode.description}
+                      onClick={() => choosePace(mode.seconds)}
+                      className={`min-h-11 px-3 rounded-lg text-xs font-semibold tabular-nums transition-colors ${
+                        paceSeconds === mode.seconds ? 'bg-[var(--signal-600)] text-white' : 'text-[var(--steel-300)] hover:text-[var(--steel-100)]'
+                      }`}
+                    >
+                      {mode.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
             </div>
+
+            {examStarted && (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--line-2)] bg-[var(--srf-1)] px-4 py-2.5">
+                <p className="text-xs text-[var(--steel-300)]">
+                  {PACE_MODES.find((m) => m.seconds === paceSeconds)?.description} Auto-advances if left unanswered.
+                </p>
+                <div className={`text-xl font-extrabold tabular-nums ${showClock && timeRemaining <= 5 ? 'text-rose-500 dark:text-rose-400' : 'text-[var(--signal-300)]'}`}>
+                  {showClock ? `${timeRemaining}s` : 'Answered'}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Question Card */}
@@ -216,42 +275,44 @@ export default function USATPracticePage() {
               {userChoice && (
                 <div className={`p-5 rounded-xl border mt-6 space-y-2 animate-fadeIn ${
                   isCorrect
-                    ? 'bg-emerald-500/5 border-emerald-500/30 text-emerald-200'
-                    : 'bg-rose-500/5 border-rose-500/30 text-rose-200'
+                    ? 'bg-emerald-500/10 border-emerald-500/30'
+                    : 'bg-rose-500/10 border-rose-500/30'
                 }`}>
                   <div className="flex items-center gap-2 font-bold text-sm">
                     {isCorrect ? (
-                      <span className="text-emerald-400">✓ Correct! Excellent grasp of the concept.</span>
+                      <span className="text-emerald-700 dark:text-emerald-300">✓ Correct! Excellent grasp of the concept.</span>
                     ) : (
-                      <span className="text-rose-400">✕ Incorrect. The correct answer is ({currentQ.correct_answer}).</span>
+                      <span className="text-rose-700 dark:text-rose-300">✕ Incorrect. The correct answer is ({currentQ.correct_answer}).</span>
                     )}
                   </div>
-                  <p className="text-xs md:text-sm text-[var(--steel-400)] leading-relaxed pt-1">
+                  <p className="text-xs md:text-sm text-[var(--steel-200)] leading-relaxed pt-1">
                     <strong className="text-[var(--steel-100)]">Pedagogical Rationale:</strong> {currentQ.explanation}
                   </p>
                 </div>
               )}
 
-              {/* Navigation Footer */}
-              <div className="flex items-center justify-between pt-6 border-t border-[var(--line-2)]">
+              {/* Navigation Footer — untimed runs always navigate; starting a clock is optional. */}
+              <div className="flex items-center justify-between gap-3 pt-6 border-t border-[var(--line-2)]">
                 <button
-                  disabled={currentIdx === 0 || !examStarted}
+                  type="button"
+                  disabled={currentIdx === 0}
                   onClick={() => prevQuestion()}
-                  className="px-4 py-2 rounded-xl bg-[var(--srf-3)] text-[var(--steel-300)] text-xs font-semibold disabled:opacity-40 hover:bg-[var(--srf-2)] transition-colors"
+                  className="min-h-11 px-4 py-2 rounded-xl bg-[var(--srf-3)] text-[var(--steel-200)] text-xs font-semibold disabled:opacity-40 hover:bg-[var(--srf-2)] transition-colors"
                 >
                   ← Previous
                 </button>
 
-                <div className="text-xs text-[var(--steel-400)]">
+                <div className="text-xs tabular-nums text-[var(--steel-400)]">
                   {showClock ? `${timeRemaining}s remaining` : `Question ${currentIdx + 1} of ${filteredQuestions.length}`}
                 </div>
 
                 <button
-                  disabled={currentIdx >= filteredQuestions.length - 1 || !examStarted}
+                  type="button"
+                  disabled={currentIdx >= filteredQuestions.length - 1}
                   onClick={() => nextQuestion()}
-                  className="px-4 py-2 rounded-xl bg-[var(--signal-500)] text-[var(--field-1)] font-semibold text-sm disabled:opacity-40 hover:opacity-90 transition-opacity"
+                  className="min-h-11 px-4 py-2 rounded-xl bg-[var(--signal-600)] text-white font-semibold text-sm disabled:opacity-40 hover:opacity-90 transition-opacity"
                 >
-                  {currentIdx >= filteredQuestions.length - 1 ? 'Review →' : 'Next Question →'}
+                  Next Question →
                 </button>
               </div>
             </div>
@@ -262,7 +323,7 @@ export default function USATPracticePage() {
 
         {/* Footer */}
         <footer className="border-t border-[var(--line-2)] py-8 text-center text-xs text-[var(--steel-400)]">
-          <p>© {new Date().getFullYear()} {SITE_NAME} — HEC USAT-M practice.</p>
+          <p>© {new Date().getFullYear()} {SITE_NAME} — HEC Balochistan &amp; ex-FATA Pre-Medical scholarship practice (legacy /usat URL — BFAP Pre-Medical, not standard USAT-M).</p>
         </footer>
       </div>
     </div>

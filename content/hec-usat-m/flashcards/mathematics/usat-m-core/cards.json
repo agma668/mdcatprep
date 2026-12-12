@@ -2,9 +2,9 @@
   "test": "hec-usat-m",
   "kind": "flashcards",
   "deck": "usat-m-core",
-  "title": "USAT-M Core: Formulas & Rapid Facts",
+  "title": "HEC Pre-Medical: Quantitative Formulas & Paper Facts",
   "subject": "Mathematics",
-  "description": "High-yield formulas and rapid facts for the HEC USAT-M (and Balochistan/ex-FATA scholarship variant) — built from corpus pattern analysis, all original content.",
+  "description": "Original quantitative shortcuts and paper facts for HEC’s 100-MCQ Balochistan & ex-FATA Pre-Medical scholarship test (legacy USAT-M deck id); core arithmetic also helps mainstream USAT.",
   "count": 27,
   "cards": [
     {
@@ -165,9 +165,9 @@
     },
     {
       "id": "usat-m-27",
-      "front": "Exam order strategy for the 100-MCQ Balochistan/FATA HEC test?",
-      "back": "Science (42) first — easiest; then English (26); leave Maths (32) for last as it is the most time-consuming.",
-      "hint": "Easy → moderate → hard."
+      "front": "BFAP Pre-Medical scholarship paper split (Batch-IV)?",
+      "back": "100 MCQs in 100 minutes, 50% pass, no essay part: Verbal 26 · Quantitative 32 · Physics 11 · Chemistry 11 · Biology 20 (~60 s/MCQ overall). Mainstream USAT-M is 75 MCQs + 2 essays.",
+      "hint": "100 questions · 100 minutes."
     }
   ]
 }

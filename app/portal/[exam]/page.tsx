@@ -50,9 +50,9 @@ const PORTAL_SEO: Record<string, { title: string; description: string }> = {
       'PMA initial-test practice: verbal and non-verbal intelligence plus academic questions, with the scope of each section stated plainly.',
   },
   usat: {
-    title: 'HEC USAT Practice — Quantitative, Verbal & Science MCQs',
+    title: 'HEC Balochistan & Ex-FATA Pre-Medical Scholarship Practice',
     description:
-      'HEC USAT preparation for pre-medical and pre-engineering candidates: quantitative, verbal and subject-science practice with explanations.',
+      'Original quantitative, verbal and FSc science practice for HEC’s 100-MCQ Balochistan & ex-FATA Pre-Medical scholarship test, plus the structure guide for mainstream six-stream HEC USAT.',
   },
 };
 
@@ -188,7 +188,7 @@ export default async function ExamPortalPage({ params }: PageProps) {
                       </p>
                     </div>
                     <div className="mt-4 pt-3 border-t border-border/40 flex items-center justify-between text-xs font-semibold text-accent">
-                      <span>Launch Practice →</span>
+                      <span>{sub.href?.startsWith('/notes') || sub.id.includes('guide') || sub.id === 'lums-sbasse' ? 'Read the guide →' : 'Launch Practice →'}</span>
                     </div>
                   </Link>
                 ))}
@@ -220,9 +220,11 @@ export default async function ExamPortalPage({ params }: PageProps) {
               <h3 className="font-bold text-foreground text-lg">Prep Space resources</h3>
               <ul className="space-y-3 text-sm">
                 {config.features.notes && (
-                  <li className="flex items-center justify-between py-2 border-b border-border/50">
-                    <span className="text-foreground font-medium">Master Concept Notes</span>
-                    <Link href="/notes" className="text-xs text-accent font-semibold hover:underline">Access →</Link>
+                  <li className="flex items-center justify-between gap-3 py-2 border-b border-border/50">
+                    <span className="text-foreground font-medium">
+                      {config.bank === 'usat' ? 'HEC Pre-Medical & USAT-M notes' : 'Master Concept Notes'}
+                    </span>
+                    <Link href={config.bank === 'usat' ? '/notes/usat-m' : '/notes'} className="shrink-0 text-xs text-accent font-semibold hover:underline">Access →</Link>
                   </li>
                 )}
                 {hasPastPapers && (

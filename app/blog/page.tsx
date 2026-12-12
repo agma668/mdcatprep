@@ -54,7 +54,7 @@ const ARTICLES = [
     slug: "mdcat-guide",
     title: "MDCAT 2026 Complete Guide — Pattern, Syllabus & Study Plan",
     description:
-      "Everything about MDCAT 2026: the PMDC pattern (180 MCQs in 3 hours, no negative marking), the syllabus units that matter, and a week-by-week study plan.",
+      "Everything about MDCAT 2026: the MDCAT-2026 PMDC pattern (180 MCQs in 3h 30m, no negative marking), the syllabus units that matter, and a week-by-week study plan.",
     tag: "MDCAT",
   },
   {

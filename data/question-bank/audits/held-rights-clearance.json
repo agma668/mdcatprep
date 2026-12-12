@@ -1,0 +1,1318 @@
+{
+  "schemaVersion": 1,
+  "asOfDate": "2026-12-11",
+  "mode": "write",
+  "policy": {
+    "manifest": "data/question-bank/public-topicals-manifest.json",
+    "grantsVisibility": false,
+    "nearDuplicateThreshold": 0.8,
+    "numericNeutralMinContentTokens": 6,
+    "rules": [
+      "Eligible candidates are NOT auto-published: each source label still needs a signed founder authorship attestation (correcting any wrong source tag) plus human key & exact-unit sign-off before adding approvedIds/approvedSourceLabels to the manifest.",
+      "Rows matching third-party-tagged text (exact stem/option-set, number-neutral stem equality, or Jaccard >= 0.80) stay held; editing values, numbers or wording is derivative copying and never clears them.",
+      "Third-party-tagged buckets require a documented publisher licence or evidence-backed correction of a mis-applied source label; unkeyed/OCR/unmapped rows also require content repair."
+    ]
+  },
+  "totals": {
+    "heldRowsReviewed": 12191,
+    "founderRows": 1090,
+    "founderEligibleCandidates": 0,
+    "founderNeedsChapterLabelCorroboration": 112,
+    "founderMatchesThirdPartyText": 93,
+    "founderBlockedQualityKeyOrMapping": 885,
+    "founderExactUnitEligibleSum": 2586
+  },
+  "byOrigin": {
+    "mcq-universe": {
+      "rows": 1562,
+      "keyed": 1562,
+      "structurallyEligible": 1360,
+      "clearanceClass": "third_party_tagged_requires_licence_or_tag_correction"
+    },
+    "pyq-extraction": {
+      "rows": 1733,
+      "keyed": 1733,
+      "structurallyEligible": 0,
+      "clearanceClass": "third_party_tagged_requires_licence_or_tag_correction"
+    },
+    "founder": {
+      "rows": 1090,
+      "keyed": 827,
+      "structurallyEligible": 0,
+      "clearanceClass": {
+        "blocked_quality_key_or_mapping": 885,
+        "matches_third_party_text": 93,
+        "candidate_needs_chapter_label_corroboration": 112
+      }
+    },
+    "question-bank-keyed": {
+      "rows": 742,
+      "keyed": 742,
+      "structurallyEligible": 619,
+      "clearanceClass": "third_party_tagged_requires_licence_or_tag_correction"
+    },
+    "keyed-collection": {
+      "rows": 1067,
+      "keyed": 1067,
+      "structurallyEligible": 607,
+      "clearanceClass": "third_party_tagged_requires_licence_or_tag_correction"
+    },
+    "practice-unkeyed": {
+      "rows": 5997,
+      "keyed": 0,
+      "structurallyEligible": 0,
+      "clearanceClass": "third_party_tagged_requires_licence_or_tag_correction"
+    }
+  },
+  "founder": {
+    "blockerCounts": {
+      "paper_set_provenance_not_unit_chapter": 854,
+      "missing_or_invalid_answer_key": 258,
+      "incomplete_four_options": 80,
+      "ocr_encoding_damage": 1,
+      "text_placed_label_needs_corroboration": 31,
+      "mapping_legacy_not_exact_unit": 3
+    },
+    "eligibleCandidates": [],
+    "corroborationCandidates": [
+      {
+        "id": "found-01498317",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "904a2c4b9ec26159"
+      },
+      {
+        "id": "found-0273e4bb",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "3cec416e3e3d5c0e"
+      },
+      {
+        "id": "found-05339606",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "90021082dd930b8f"
+      },
+      {
+        "id": "found-0a68f39c",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "4f6d7d39e3685310"
+      },
+      {
+        "id": "found-0a8ba7cf",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "27fe29d4445e13d3"
+      },
+      {
+        "id": "found-0ba011fa",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "6636038852260278"
+      },
+      {
+        "id": "found-0e53aaf9",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "cae8ff08b5e51917"
+      },
+      {
+        "id": "found-162586cd",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "2aa93dd5358b56ab"
+      },
+      {
+        "id": "found-16346fc5",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "d2c9effff2e08ae6"
+      },
+      {
+        "id": "found-17ae24ed",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "39dff03b7d6d2067"
+      },
+      {
+        "id": "found-1926940e",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "62e1de9ca6205c21"
+      },
+      {
+        "id": "found-1a0f9923",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "e74bb4e1db44d853"
+      },
+      {
+        "id": "found-1e84c66f",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "64f45504679aa46e"
+      },
+      {
+        "id": "found-2187707a",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "85b48017c1d94123"
+      },
+      {
+        "id": "found-25ad62da",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "9e0d6ab8f13c91c0"
+      },
+      {
+        "id": "found-268fe7e5",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "4caefcd60f921876"
+      },
+      {
+        "id": "found-27929b56",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "0314530c841a9986"
+      },
+      {
+        "id": "found-2b5da9e8",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "22027c81459096c3"
+      },
+      {
+        "id": "found-2ca3449c",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "e6067a604ead661d"
+      },
+      {
+        "id": "found-2e410b7f",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "4dec373055e7fbdc"
+      },
+      {
+        "id": "found-331e0c18",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "1ba5981fce44133b"
+      },
+      {
+        "id": "found-3352ddb0",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "bcac2d2f5bcbd724"
+      },
+      {
+        "id": "found-37669860",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "f51790f68acda8b8"
+      },
+      {
+        "id": "found-38f2bfc5",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "fa413a087e45b825"
+      },
+      {
+        "id": "found-3a81bee7",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "3170896c39deb03d"
+      },
+      {
+        "id": "found-3b4a5cff",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "ced0ee75584f0fec"
+      },
+      {
+        "id": "found-403f91e4",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "249c6dabf7ebc43e"
+      },
+      {
+        "id": "found-40d4dc01",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "90552027aecc4910"
+      },
+      {
+        "id": "found-457e2644",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "7de4f7123738e82f"
+      },
+      {
+        "id": "found-49638c58",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "7f3e54698c062ae7"
+      },
+      {
+        "id": "found-4ab374f4",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "cd09efb6254ec28d"
+      },
+      {
+        "id": "found-4e92461c",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "30e8f67147cc2f9f"
+      },
+      {
+        "id": "found-4ebf0b0e",
+        "subject": "Biology",
+        "unitId": "B-15",
+        "sha": "817357584850ed98"
+      },
+      {
+        "id": "found-4f730a6c",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "c12e45a1648672b4"
+      },
+      {
+        "id": "found-50a5cef8",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "abb3c27f5615f2ac"
+      },
+      {
+        "id": "found-546d388e",
+        "subject": "Biology",
+        "unitId": "B-15",
+        "sha": "c302cba04c9c0bf8"
+      },
+      {
+        "id": "found-5692839a",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "f021a9660132f6cb"
+      },
+      {
+        "id": "found-5a13617e",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "5ef933a06cb2d364"
+      },
+      {
+        "id": "found-5bfd4f95",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "f0a09367421c5fa0"
+      },
+      {
+        "id": "found-5d06de91",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "92b8248bd2eebd9a"
+      },
+      {
+        "id": "found-5d61719a",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "71d13fb17a49782d"
+      },
+      {
+        "id": "found-5d7b2cdc",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "dbc2bfc0bfc9aad6"
+      },
+      {
+        "id": "found-5ec21857",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "8a291eda293534e1"
+      },
+      {
+        "id": "found-6128fa07",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "f39015ac59eb976f"
+      },
+      {
+        "id": "found-61e9a3bb",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "ef7782ec643aca27"
+      },
+      {
+        "id": "found-63d826ad",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "082895d95da81631"
+      },
+      {
+        "id": "found-66ccc1ff",
+        "subject": "Biology",
+        "unitId": "B-15",
+        "sha": "b6b7f3c34e189105"
+      },
+      {
+        "id": "found-672d72e8",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "87b920615457f9b9"
+      },
+      {
+        "id": "found-675e67b7",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "79b81ac3bf7f6b4f"
+      },
+      {
+        "id": "found-6c4a2489",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "6ae50b07b76c4dd6"
+      },
+      {
+        "id": "found-6dda00fc",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "06e0681c2ec3fb8a"
+      },
+      {
+        "id": "found-7286a88c",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "fafd3884fd7cc108"
+      },
+      {
+        "id": "found-73802d02",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "d4506c5e2f0daaf5"
+      },
+      {
+        "id": "found-750db96b",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "e5fa2091e56e7745"
+      },
+      {
+        "id": "found-79ee26cd",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "7aff49f060f8bebe"
+      },
+      {
+        "id": "found-7dc456ea",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "84bc47333039a918"
+      },
+      {
+        "id": "found-7f8c399e",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "6c42d396bbdb856a"
+      },
+      {
+        "id": "found-7fe7a1a0",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "d4aa26ff72467891"
+      },
+      {
+        "id": "found-7ff5a7ff",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "1214f2c4671d0cde"
+      },
+      {
+        "id": "found-8413cfaa",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "50176930a3fc8f07"
+      },
+      {
+        "id": "found-8a2bd125",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "8c21f7c53e0012dd"
+      },
+      {
+        "id": "found-8c108745",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "571ab0b39c54e63a"
+      },
+      {
+        "id": "found-900e1322",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "3e065374e8920954"
+      },
+      {
+        "id": "found-90f0f307",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "99c4d59861d52d1c"
+      },
+      {
+        "id": "found-91852118",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "c15999262d21b5c2"
+      },
+      {
+        "id": "found-922818df",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "845ab595c41c2ec2"
+      },
+      {
+        "id": "found-954ca524",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "d31f56689b74c453"
+      },
+      {
+        "id": "found-99a7f070",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "53d7cd1f5f1aff9e"
+      },
+      {
+        "id": "found-9b8b49c4",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "96a63f28042f4452"
+      },
+      {
+        "id": "found-a18f432a",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "bacdcf90b9e747f9"
+      },
+      {
+        "id": "found-a3beb7c7",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "84a75e28b00e9872"
+      },
+      {
+        "id": "found-a3ff3059",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "cac67fb6c346e14b"
+      },
+      {
+        "id": "found-a5508f4c",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "522567d8e1010636"
+      },
+      {
+        "id": "found-a7ca61f6",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "2a6d05c807b712f8"
+      },
+      {
+        "id": "found-aaf34316",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "0da4598696cf63f6"
+      },
+      {
+        "id": "found-acbdfa6a",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "3128f3f97b0d87cd"
+      },
+      {
+        "id": "found-acc00464",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "a119baf1714a4496"
+      },
+      {
+        "id": "found-adef403c",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "e54d33f9401b5515"
+      },
+      {
+        "id": "found-afacc726",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "d4926fd52475c2a1"
+      },
+      {
+        "id": "found-b2ce0af4",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "55d1b6d53e50e76d"
+      },
+      {
+        "id": "found-b88e1c3c",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "472ffb194248c0a7"
+      },
+      {
+        "id": "found-b98556fc",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "b124a285192dcd86"
+      },
+      {
+        "id": "found-bf747b53",
+        "subject": "Biology",
+        "unitId": "B-09",
+        "sha": "ef0cfd1fe02dbe52"
+      },
+      {
+        "id": "found-c2f08aa1",
+        "subject": "Biology",
+        "unitId": "B-15",
+        "sha": "6f436ed3ea043b5d"
+      },
+      {
+        "id": "found-c5edc538",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "d8489699e0793c44"
+      },
+      {
+        "id": "found-c620158d",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "44fecf1ad6d320b7"
+      },
+      {
+        "id": "found-c7924b49",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "8da675a6d1a136d9"
+      },
+      {
+        "id": "found-cb7a0f22",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "1771d69ffe876b75"
+      },
+      {
+        "id": "found-ccf8b092",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "b894272c7539266d"
+      },
+      {
+        "id": "found-d15e29c7",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "ff41870b31b02dc6"
+      },
+      {
+        "id": "found-d40b8135",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "6be27054bc407890"
+      },
+      {
+        "id": "found-d7374b21",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "0ff194fad460696f"
+      },
+      {
+        "id": "found-d9ff363a",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "1f6888291a7f8f18"
+      },
+      {
+        "id": "found-da6c6e7a",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "4aec7b533bec0fb0"
+      },
+      {
+        "id": "found-db6bbc86",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "ff47bdf5f277ea66"
+      },
+      {
+        "id": "found-ddc31938",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "4f319a94bf98eb78"
+      },
+      {
+        "id": "found-ddd1987f",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "f922b94f726ac954"
+      },
+      {
+        "id": "found-e0b44952",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "938deed1c3e2f5ae"
+      },
+      {
+        "id": "found-e2853470",
+        "subject": "Biology",
+        "unitId": "B-15",
+        "sha": "17094b72d0ca6762"
+      },
+      {
+        "id": "found-e2e9ea7a",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "13f10aed761e28e7"
+      },
+      {
+        "id": "found-e6450842",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "2b8d9dd80ea6f805"
+      },
+      {
+        "id": "found-e8112042",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "c54d1b7bef0e1f0e"
+      },
+      {
+        "id": "found-e9946443",
+        "subject": "Biology",
+        "unitId": "B-10",
+        "sha": "a3dc032314c64c33"
+      },
+      {
+        "id": "found-f26d47b1",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "488edc8ccbd385ae"
+      },
+      {
+        "id": "found-f3e4d45a",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "668d691e32b0bb60"
+      },
+      {
+        "id": "found-f405b0ad",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "294defa659aeeba9"
+      },
+      {
+        "id": "found-f4519bfb",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "dba2255dcdad2451"
+      },
+      {
+        "id": "found-f514a115",
+        "subject": "Biology",
+        "unitId": "B-03",
+        "sha": "8c4c02ab4f37040b"
+      },
+      {
+        "id": "found-f76dfda8",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "5bc1980180d14cf6"
+      },
+      {
+        "id": "found-fb558c3f",
+        "subject": "Biology",
+        "unitId": "B-04",
+        "sha": "9a2b7994e63678f6"
+      },
+      {
+        "id": "found-fc05ec81",
+        "subject": "Biology",
+        "unitId": "B-05",
+        "sha": "c8bf63f1e75cd547"
+      },
+      {
+        "id": "found-fed6c3a3",
+        "subject": "Biology",
+        "unitId": "B-02",
+        "sha": "db8f5514791334e1"
+      }
+    ],
+    "thirdPartyMatchSampleCount": 93,
+    "thirdPartyMatchSamples": [
+      {
+        "founderId": "found-0bd97498",
+        "matchKind": "value_tweaked_stem",
+        "thirdPartyIds": [
+          "top-2975"
+        ],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-0efb0b03",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.818
+      },
+      {
+        "founderId": "found-0fb89d6d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-1000600a",
+        "matchKind": "exact_option_set",
+        "thirdPartyIds": [
+          "top-2186"
+        ],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-17652abf",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.818
+      },
+      {
+        "founderId": "found-19471eee",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-1a24da69",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-1d046c18",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-1d1fff9b",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-1f1052d7",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-1f480be6",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.818
+      },
+      {
+        "founderId": "found-21636c11",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.941
+      },
+      {
+        "founderId": "found-21a968e7",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-220d81a8",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.941
+      },
+      {
+        "founderId": "found-223a6ca1",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-2380a022",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-300c2766",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-36f9021d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-37d41e13",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-3b833d0c",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-3c80b065",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.9
+      },
+      {
+        "founderId": "found-436822a7",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-444f93af",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-450ab02e",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-48608932",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-4a897144",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-4caf2890",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.9
+      },
+      {
+        "founderId": "found-4cc604bb",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-4e3bd02d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-51c85719",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-52aef9e0",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.953
+      },
+      {
+        "founderId": "found-532dbefc",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-55780fac",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-590546c8",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-5aae5832",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-5e2d8c20",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-6005a650",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-60210ec4",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-60b541ec",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-67e567dc",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.8
+      },
+      {
+        "founderId": "found-6bf92320",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-6fdeef85",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-702d4bb0",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-708b59dc",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-733fee1d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-7900afe6",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-79cb6f36",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-7c2319dd",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.818
+      },
+      {
+        "founderId": "found-7f0da3c7",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-7fbffcc3",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-7ff992ad",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-805a9ac0",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.833
+      },
+      {
+        "founderId": "found-8325efee",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.895
+      },
+      {
+        "founderId": "found-85d8458a",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-8959b484",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.941
+      },
+      {
+        "founderId": "found-8f914f23",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.913
+      },
+      {
+        "founderId": "found-9acd9f77",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-a5c402a7",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.909
+      },
+      {
+        "founderId": "found-a622b2a5",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-a928057e",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-a967d98d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-aa616f2e",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-b14bc0cf",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-b550baa3",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.818
+      },
+      {
+        "founderId": "found-b6fedd50",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-b9d0ea11",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-ba4d14bb",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-bded1175",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-be44539a",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-be516933",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      },
+      {
+        "founderId": "found-bf246059",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.947
+      },
+      {
+        "founderId": "found-c005ee8e",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-cd29add3",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-d06da07b",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.8
+      },
+      {
+        "founderId": "found-d452e14d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-d69c98f7",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-d8f1dbf6",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.875
+      },
+      {
+        "founderId": "found-dd89b140",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-df2ff87b",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.8
+      },
+      {
+        "founderId": "found-e44c1c0e",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-e8b35cd5",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-e936fc58",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.938
+      },
+      {
+        "founderId": "found-ed405aad",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.9
+      },
+      {
+        "founderId": "found-efc2087f",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-f088648d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-f163b01d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-f388b746",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-f664de2d",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.889
+      },
+      {
+        "founderId": "found-f91e6c75",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.8
+      },
+      {
+        "founderId": "found-f9a36cfc",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-fbd234a5",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-fc75431e",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 1
+      },
+      {
+        "founderId": "found-fe1722ee",
+        "matchKind": "near_duplicate",
+        "thirdPartyIds": [],
+        "bestJaccard": 0.857
+      }
+    ]
+  },
+  "inputsVerifiedUnchanged": 8
+}

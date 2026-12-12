@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { getSiteUrl } from '@/lib/site'
 import { FLASHCARD_META } from '@/lib/flashcards/flashcards-data'
+import { resolveTrackChoice, type ExamTrackId } from '@/lib/exam-overlap'
 import { PublicFlashcardsClient } from './PublicFlashcardsClient'
 
 // The public flashcards page — the same decks, the same FSRS scheduler and the
@@ -12,12 +13,12 @@ import { PublicFlashcardsClient } from './PublicFlashcardsClient'
 const siteUrl = getSiteUrl()
 
 export const metadata: Metadata = {
-  // Same rule as /notes: this page is the category, not one exam. The decks
-  // themselves are medical science (including the USAT-M maths deck), and the
-  // description says so rather than implying engineering coverage.
+  // Same rule as /notes: this page is the category, not one exam. Shared decks
+  // cover the PMDC medical syllabus; HEC decks serve the Balochistan & ex-FATA
+  // Pre-Medical scholarship test, and engineering coverage is not implied.
   title: 'Free Entry-Test Flashcards — Biology, Chemistry, Physics & Maths',
   description:
-    'Free spaced-repetition flashcards for MDCAT, NUMS and HEC USAT-M: Biology, Chemistry, Physics, English and Mathematics decks built from the syllabus. No signup; Anki-style Again/Hard/Good/Easy scheduling.',
+    'Free spaced-repetition flashcards for MDCAT, NUMS and HEC Balochistan & ex-FATA Pre-Medical scholarship prep: Biology, Chemistry, Physics, English and Mathematics decks. No signup; Again/Hard/Good/Easy scheduling.',
   keywords: [
     'MDCAT flashcards free',
     'MDCAT online flashcards',
@@ -34,19 +35,31 @@ export const metadata: Metadata = {
     type: 'website',
     url: `${siteUrl}/flashcards`,
     title: 'Free Entry-Test Flashcards — Spaced Repetition, No Signup | MED Prep',
-    description: `Free spaced-repetition flashcards for MDCAT, NUMS and USAT-M: ${FLASHCARD_META.totalDecks} decks across Biology, Chemistry, Physics, English and Mathematics. Progress saved on your device.`,
+    description: `Free spaced-repetition flashcards for MDCAT, NUMS and HEC Pre-Medical scholarship prep: ${FLASHCARD_META.totalDecks} decks across Biology, Chemistry, Physics, English and Mathematics. Progress saved on your device.`,
     siteName: 'MED Prep',
     images: [{ url: `${siteUrl}/og.png`, width: 1200, height: 630, alt: 'Free entry-test flashcards — MED Prep' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Free Entry-Test Flashcards | MED Prep',
-    description: 'Spaced-repetition flashcards for MDCAT, NUMS and USAT-M. Free, no signup.',
+    description: 'Spaced-repetition flashcards for MDCAT, NUMS and HEC Pre-Medical scholarship prep. Free, no signup.',
     images: [`${siteUrl}/og.png`],
   },
   alternates: { canonical: '/flashcards' },
 }
 
-export default function PublicFlashcardsPage() {
-  return <PublicFlashcardsClient />
+function asTrack(v: string | undefined): ExamTrackId | undefined {
+  return v === 'mdcat' || v === 'nums' || v === 'bfap' ? v : undefined
+}
+
+export default async function PublicFlashcardsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ exam?: string; college?: string; subject?: string }>
+}) {
+  const params = await searchParams
+  const initialTrack =
+    asTrack(params.exam) ??
+    (params.exam || params.college ? resolveTrackChoice(params.exam ?? params.college).track : undefined)
+  return <PublicFlashcardsClient initialTrack={initialTrack} initialSubject={params.subject ?? null} />
 }

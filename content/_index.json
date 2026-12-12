@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:08:20.036Z",
+  "generated_at": "2026-12-10T20:09:09.099Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -26,11 +26,11 @@
     "medical_unfiled": 4448,
     "medical_past_paper_sets": 2663,
     "other_bank_questions": 682,
-    "flashcards": 343,
-    "flashcard_decks": 13,
+    "flashcards": 409,
+    "flashcard_decks": 16,
     "notes_units": 52,
-    "files": 165,
-    "bytes": 9190144
+    "files": 168,
+    "bytes": 9212412
   },
   "banks": [
     {
@@ -94,7 +94,7 @@
     },
     "nums": {
       "label": "NUMS",
-      "note": "National University of Medical Sciences",
+      "note": "National University of Medical Sciences — shares the FSc medical core here; dedicated current NUMS syllabus & Paper-II specification not yet reconciled",
       "bank": "medical",
       "owner": "mdcat"
     },
@@ -123,8 +123,8 @@
       "owner": "mdcat"
     },
     "hec-usat-m": {
-      "label": "HEC USAT-M",
-      "note": "HEC scholarship test — Balochistan / ex-FATA, own bank",
+      "label": "HEC Balochistan & Ex-FATA Scholarship (Pre-Medical)",
+      "note": "100-MCQ / 100-min Pre-Medical scholarship bank (canonical id `HEC USAT-M` kept for compatibility); distinct from mainstream six-stream USAT-M (75 MCQs + 2 essays)",
       "bank": "usat",
       "owner": "hec-usat-m"
     },
@@ -445,6 +445,7 @@
     "etea/README.md",
     "giki/README.md",
     "hec-usat-m/README.md",
+    "hec-usat-m/flashcards/chemistry/hec-pre-med-chem/cards.json",
     "hec-usat-m/flashcards/english/usat-m-vocab/cards.json",
     "hec-usat-m/flashcards/mathematics/usat-m-core/cards.json",
     "hec-usat-m/mcqs/biology/questions.json",
@@ -462,6 +463,7 @@
     "issb/README.md",
     "lums/README.md",
     "mdcat/README.md",
+    "mdcat/flashcards/biology/bio-bioenergetics-immunity/cards.json",
     "mdcat/flashcards/biology/bio-cell/cards.json",
     "mdcat/flashcards/biology/bio-genetics/cards.json",
     "mdcat/flashcards/biology/bio-molecules/cards.json",
@@ -472,6 +474,7 @@
     "mdcat/flashcards/english/eng-vocab/cards.json",
     "mdcat/flashcards/english/english-grammar-vocab/cards.json",
     "mdcat/flashcards/physics/physics-motion/cards.json",
+    "mdcat/flashcards/physics/physics-vectors-ac/cards.json",
     "mdcat/flashcards/physics/physics-waves-electricity/cards.json",
     "mdcat/mcqs/biology/_unfiled/questions.json",
     "mdcat/mcqs/biology/acellular-life/questions.json",

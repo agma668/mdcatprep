@@ -1,0 +1,131 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "bio-bioenergetics-immunity",
+  "title": "Bioenergetics, Viruses, Immunity & Biotech",
+  "subject": "Biology",
+  "description": "Uncovered PMDC-2025 biology units B-01, B-02, B-12, B-15 and B-16: photosynthesis and respiration stages, viral basics, immune responses, plant water relations, recombinant DNA, PCR and electrophoresis.",
+  "count": 24,
+  "cards": [
+    {
+      "id": "bio-bio-01",
+      "front": "Light-dependent reactions of photosynthesis: site and net products?",
+      "back": "Thylakoid (grana) membranes of chloroplasts → ATP + NADPH, releasing O₂ from photolysis of water (at Photosystem II)."
+    },
+    {
+      "id": "bio-bio-02",
+      "front": "Final electron acceptor of non-cyclic photophosphorylation?",
+      "back": "NADP⁺, reduced to NADPH (electrons flow H₂O → PSII → electron chain → PSI → NADP⁺)."
+    },
+    {
+      "id": "bio-bio-03",
+      "front": "Reaction-centre chlorophyll a peaks of Photosystem I vs II, and what cyclic flow makes?",
+      "back": "PSI = P700, PSII = P680. Cyclic photophosphorylation around PSI makes ATP only — no NADPH and no O₂."
+    },
+    {
+      "id": "bio-bio-04",
+      "front": "Calvin cycle: site, carboxylation reaction, and what it consumes?",
+      "back": "Stroma. Rubisco fixes CO₂ onto RuBP (5C) → two 3-PGA (3C), reduced to G3P using ATP and NADPH from the light reactions; RuBP is regenerated."
+    },
+    {
+      "id": "bio-bio-05",
+      "front": "Central metal in chlorophyll, and role of carotenoids?",
+      "back": "Magnesium (Mg²⁺) sits in the porphyrin head of chlorophyll; yellow-orange carotenoids (carotenes/xanthophylls) absorb extra wavelengths and protect against photo-oxidation."
+    },
+    {
+      "id": "bio-bio-06",
+      "front": "Chemiosmosis: how is a proton gradient turned into ATP?",
+      "back": "Electron transport pumps H⁺ across a membrane (thylakoid or inner mitochondrial); H⁺ flows back down its electrochemical gradient through ATP synthase, driving ADP + Pi → ATP."
+    },
+    {
+      "id": "bio-bio-07",
+      "front": "Glycolysis: location, end products per glucose, and does it need O₂ directly?",
+      "back": "Cytosol; glucose → 2 pyruvate with net 2 ATP (substrate-level) + 2 NADH + 2 H₂O. Does not directly require O₂."
+    },
+    {
+      "id": "bio-bio-08",
+      "front": "Krebs (citric acid) cycle: eukaryotic site and yield per acetyl-CoA?",
+      "back": "Mitochondrial matrix: acetyl-CoA (2C) → 2 CO₂ + 3 NADH + 1 FADH₂ + 1 ATP (or GTP); two turns per glucose."
+    },
+    {
+      "id": "bio-bio-09",
+      "front": "Final electron acceptor of aerobic respiration and where oxidative phosphorylation occurs?",
+      "back": "Molecular oxygen (O₂), reduced to water — on the inner mitochondrial membrane (cristae) in eukaryotes."
+    },
+    {
+      "id": "bio-bio-10",
+      "front": "Lactic-acid vs alcoholic fermentation: products and why regenerate NAD⁺?",
+      "back": "Muscle/some bacteria: pyruvate → lactate (no CO₂). Yeast: pyruvate → ethanol + CO₂. Both re-oxidise NADH to NAD⁺ so glycolysis can keep making its net 2 ATP; neither adds extra ATP itself."
+    },
+    {
+      "id": "bio-bio-11",
+      "front": "Basic structure of a virus and why is it an obligate intracellular parasite?",
+      "back": "Acellular genome of EITHER DNA or RNA inside a protein capsid (capsomeres), sometimes lipid-enveloped; lacks ribosomes and independent metabolism, so it replicates only inside host cells."
+    },
+    {
+      "id": "bio-bio-12",
+      "front": "What makes HIV a retrovirus, and which immune cells does it target?",
+      "back": "Enveloped single-stranded RNA virus carrying reverse transcriptase (RNA → DNA provirus); infects CD4⁺ helper T lymphocytes."
+    },
+    {
+      "id": "bio-bio-13",
+      "front": "Which cells secrete antibodies, and why is a secondary immune response faster?",
+      "back": "Plasma cells (differentiated B lymphocytes) secrete specific immunoglobulins; long-lived memory B and T cells from primary exposure respond faster and more strongly on re-exposure."
+    },
+    {
+      "id": "bio-bio-14",
+      "front": "Humoral vs cell-mediated adaptive immunity — main effectors?",
+      "back": "Humoral: B cells → plasma cells → antibodies against extracellular antigens/toxins. Cell-mediated: cytotoxic T (CD8) kill infected/abnormal cells; helper T (CD4) coordinate via cytokines."
+    },
+    {
+      "id": "bio-bio-15",
+      "front": "Active vs passive immunity — natural and artificial examples?",
+      "back": "Active (own memory): infection (natural) or vaccination (artificial) — slower onset, durable. Passive (ready-made antibody, no memory): placental IgG / colostral IgA (natural) or antiserum/antivenom (artificial) — immediate, short-lived."
+    },
+    {
+      "id": "bio-bio-16",
+      "front": "Antigen vs epitope, and how does antibody binding neutralise or mark a target?",
+      "back": "Antigen = molecule eliciting/binding an immune response; epitope = the specific determinant recognised by one paratope. Binding can neutralise toxins/viruses or opsonise microbes for phagocytosis."
+    },
+    {
+      "id": "bio-bio-17",
+      "front": "Roles of neutrophils, macrophages and inflammation in innate defence?",
+      "back": "Neutrophils arrive early to phagocytose microbes; macrophages phagocytose and present antigen; histamine-driven vasodilation and increased capillary permeability bring fluid and leukocytes (redness, heat, swelling)."
+    },
+    {
+      "id": "bio-bio-18",
+      "front": "Restriction endonuclease vs DNA ligase in recombinant DNA?",
+      "back": "Type II restriction endonucleases cut dsDNA at specific palindromic sites (sticky or blunt ends); DNA ligase seals sugar-phosphate backbones by forming phosphodiester bonds."
+    },
+    {
+      "id": "bio-bio-19",
+      "front": "What are plasmid vectors pBR322 and pSC101, and why carry resistance markers?",
+      "back": "Bacterial cloning plasmids: pBR322 carries ampicillin- and tetracycline-resistance genes; pSC101 carries tetracycline resistance. Selectable markers identify cells that took up plasmid (and insertional inactivation flags inserts)."
+    },
+    {
+      "id": "bio-bio-20",
+      "front": "Three temperatures/steps of one PCR cycle, and why Taq polymerase?",
+      "back": "Denaturation (~94–95 °C, separate strands) → primer annealing (~50–65 °C, primer-dependent) → extension (~72 °C). Thermostable Taq (from Thermus aquaticus) survives repeated melting."
+    },
+    {
+      "id": "bio-bio-21",
+      "front": "Agarose gel electrophoresis of DNA: which electrode does DNA move toward, and which fragments go farther?",
+      "back": "Toward the positive anode (phosphate backbone is negatively charged); smaller fragments weave through pores faster and travel farther than larger ones."
+    },
+    {
+      "id": "bio-bio-22",
+      "front": "Why is cDNA (made from mature mRNA by reverse transcriptase) used to express human proteins in bacteria?",
+      "back": "Mature mRNA has introns spliced out, so its cDNA copy is intron-free and can be translated correctly by bacteria when placed behind a suitable bacterial expression promoter."
+    },
+    {
+      "id": "bio-bio-23",
+      "front": "Guttation vs transpiration in plants?",
+      "back": "Guttation = liquid water droplets exuded via hydathodes (often at night/high root pressure, containing salts); transpiration = water VAPOUR loss, mainly through stomata."
+    },
+    {
+      "id": "bio-bio-24",
+      "front": "Ion driving stomatal opening, and how does it open the pore?",
+      "back": "K⁺ uptake into guard cells (with proton pumping and counter-ions/malate) lowers water potential → water enters by osmosis → unevenly thickened guard-cell walls bow apart to open the stoma."
+    }
+  ]
+}

@@ -171,7 +171,7 @@ export default function MDCATGuidePage() {
                   The Pattern: Where the Marks Live
                 </h2>
                 <p>
-                  The 2026 paper was 180 MCQs in 3 hours with no negative
+                  The 2026 paper was 180 MCQs in 3 hours 30 minutes (210 minutes, PMDC MDCAT-2026 notice) with no negative
                   marking. Before you plan a single study hour, check the
                   official split for the year you are sitting on{" "}
                   <a href="https://pmdc.pk/" target="_blank" rel="noopener noreferrer" className="text-[var(--color-accent-light)] underline hover:no-underline">
@@ -191,7 +191,7 @@ export default function MDCATGuidePage() {
                     ["Chemistry", "Heavy", "Core science; organic and physical carry the most."],
                     ["Physics", "Heavy", "Core science; numericals reward daily practice."],
                     ["English + Logical Reasoning", "Smaller", "Fewer marks each — but merit margins are thin."],
-                    ["Total", "180 MCQs", "3 hours · no negative marking."],
+                    ["Total", "180 MCQs", "3 hours 30 minutes (210 min, MDCAT-2026 notice) · no negative marking."],
                   ].map(([subject, weight, note], i) => (
                     <div
                       key={subject}

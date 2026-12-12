@@ -33,6 +33,7 @@ import {
 } from "@/lib/offline";
 import { drainPendingAttempts, getLastSyncedAt } from "@/lib/offline-sync";
 import { toQuizQuestion, type QuizQuestion } from "@/lib/questions";
+import { cachedRowIdentity } from "@/lib/offline-pack-core";
 import { PracticeSession } from "@/components/practice/PracticeSession";
 import { createClient } from "@/lib/supabase/client";
 
@@ -82,7 +83,7 @@ export function OfflinePractice() {
           return;
         }
         const sorted = [...rows].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-        setQuestions(sorted.map((q) => toQuizQuestion(q)));
+        setQuestions(sorted.map((q) => ({ ...toQuizQuestion(q), ...cachedRowIdentity(q) })));
         setPhase("ready");
       })
       .catch(() => {

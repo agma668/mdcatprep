@@ -7,16 +7,26 @@ import { CompassLogo } from "@/components/landing/CompassLogo";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import { useRouter } from "next/navigation";
 
+// Six single-line primary links fit 1440px without wrapping; everything else
+// stays one tap away in the mobile drawer and the footer (including merit,
+// syllabi, editorial/corrections and contact).
 const NAV_LINKS = [
-  { label: "All Tests", href: "/exams" },
-  // The navbar is shared by every page, so a bare "#how-it-works" only worked on the homepage and
-  // was a dead link everywhere else (it needs the page those sections live on).
-  { label: "How It Works", href: "/#how-it-works" },
-  { label: "Past Papers", href: "/#past-papers" },
-  { label: "Free Flashcards", href: "/flashcards" },
+  { label: "Tests", href: "/exams" },
+  { label: "Practice", href: "/practice" },
+  { label: "Past Papers", href: "/past-papers" },
+  { label: "Flashcards", href: "/flashcards" },
+  { label: "Merit Calculator", href: "/merit-calculator" },
+  { label: "Syllabi", href: "/syllabus" },
+] as const;
+
+const MOBILE_EXTRA_LINKS = [
+  { label: "PMDC 10-MCQ Sample", href: "/practice/sample" },
   { label: "Daily Quiz", href: "/daily-quiz" },
+  { label: "Bank Readiness", href: "/syllabus/readiness" },
+  { label: "How It Works", href: "/#how-it-works" },
   { label: "FAQ", href: "/faq" },
   { label: "Blog", href: "/blog" },
+  { label: "Editorial & Corrections", href: "/copyright#editorial" },
 ] as const;
 
 export function Navbar() {
@@ -81,7 +91,7 @@ export function Navbar() {
             to="/"
             label="navbar-logo"
             aria-label="MED Prep — Home"
-            className="group flex items-center gap-2.5 rounded-[var(--radius-md)]"
+            className="group flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-[var(--radius-md)]"
           >
             <span
               aria-hidden="true"
@@ -101,10 +111,10 @@ export function Navbar() {
               'smooth'}) after preventDefault, which fought Lenis's own anchor
               animation on desktop and left the URL without the hash, so a
               section could not be linked to or reached with the back button. */}
-          <ul role="list" className="hidden items-center gap-0.5 md:flex">
+          <ul role="list" className="hidden items-center gap-0 lg:flex">
             {NAV_LINKS.map(({ label, href }) => (
               <li key={href}>
-                <a href={href} className="nav-link px-3 py-2 text-sm font-medium">
+                <a href={href} className="nav-link whitespace-nowrap px-2.5 py-2 text-sm font-medium">
                   {label}
                 </a>
               </li>
@@ -112,7 +122,7 @@ export function Navbar() {
           </ul>
 
           {/* Desktop CTA */}
-          <div className="hidden items-center gap-2 md:flex">
+          <div className="hidden shrink-0 items-center gap-2 lg:flex">
             <ThemeSwitcher />
             <Button variant="ghost" size="sm" onClick={() => router.push("/login")}>
               Sign In
@@ -130,7 +140,7 @@ export function Navbar() {
             aria-controls="mobile-menu"
             onClick={() => setMenuOpen((v) => !v)}
             className={[
-              "tap-44 flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-[var(--radius-md)] md:hidden",
+              "tap-44 flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-[var(--radius-md)] lg:hidden",
               "transition-colors hover:bg-[var(--srf-2)]",
               "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--signal-300)]",
             ].join(" ")}
@@ -163,10 +173,10 @@ export function Navbar() {
           id="mobile-menu"
           role="dialog"
           aria-label="Mobile navigation"
-          className="menu-in border-t border-[var(--line-2)] bg-[var(--field-0)] shadow-[var(--shadow-xl)] md:hidden"
+          className="menu-in border-t border-[var(--line-2)] bg-[var(--field-0)] shadow-[var(--shadow-xl)] lg:hidden"
         >
           <ul role="list" className="container-page nav-safe flex flex-col gap-1 py-4">
-            {NAV_LINKS.map(({ label, href }) => (
+            {[...NAV_LINKS, ...MOBILE_EXTRA_LINKS].map(({ label, href }) => (
               <li key={href}>
                 <a
                   href={href}

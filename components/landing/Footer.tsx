@@ -4,30 +4,34 @@ import { CompassLogo } from "@/components/landing/CompassLogo";
 import { getWhatsAppLink } from "@/lib/site";
 
 const FOOTER_LINKS = {
-  // The footer renders on every page, so these anchors carry the homepage path. Bare "#features"
-  // resolved only on the homepage: on the other ~90 pages every one of them was a dead click.
-  // "Contact" pointed at "#cta", a section id that never existed even on the homepage — the closing
-  // section is "register".
   Platform: [
-    { label: "Features", href: "/#features" },
+    { label: "All Entry Tests", href: "/exams" },
     { label: "How It Works", href: "/#how-it-works" },
-    { label: "Past Papers", href: "/#past-papers" },
-    { label: "FAQ", href: "/#faq" },
-    { label: "Contact", href: "/#register" },
+    { label: "Past Papers", href: "/past-papers" },
+    { label: "Merit Calculator", href: "/merit-calculator" },
+    { label: "Help & FAQ", href: "/faq" },
+    { label: "Contact & Takedowns", href: "/copyright#contact" },
   ],
   Prepare: [
+    { label: "Chapter Practice (No Signup)", href: "/practice" },
+    { label: "PMDC 10-MCQ Sample", href: "/practice/sample" },
+    { label: "Timed Mock Tests", href: "/dashboard/mock-test" },
     { label: "Free Flashcards", href: "/flashcards" },
     { label: "Daily Quiz", href: "/daily-quiz" },
     { label: "Diagnostic Test", href: "/diagnostic" },
-    { label: "Free MDCAT Notes", href: "/notes" },
-    { label: "Topical MCQs", href: "/topicals" },
-    { label: "Resources & Notes", href: "/resources" },
-    { label: "MDCAT Guide", href: "/blog/mdcat-guide" },
+    { label: "Concept Notes", href: "/notes" },
+    { label: "Cleared Topical Sample", href: "/topicals" },
+    { label: "Offline Practice", href: "/offline-practice" },
   ],
-  Company: [
-    { label: "Blog", href: "/blog" },
-    { label: "Privacy Policy", href: "/privacy" },
+  "Syllabi & Policy": [
+    { label: "Syllabi & Exam Scope", href: "/syllabus" },
+    { label: "PMDC MDCAT Pattern", href: "/syllabus/mdcat" },
+    { label: "NUMS 2026 TOS", href: "/syllabus/nums" },
+    { label: "Live Bank Readiness", href: "/syllabus/readiness" },
+    { label: "Editorial & Corrections", href: "/copyright#editorial" },
     { label: "Copyright & Terms", href: "/copyright" },
+    { label: "Privacy & Deletion", href: "/privacy" },
+    { label: "Blog & MDCAT Guide", href: "/blog" },
   ],
 };
 
@@ -59,7 +63,7 @@ export function Footer() {
               </span>
             </TrackedLink>
             <p className="max-w-xs text-sm leading-relaxed text-[var(--steel-300)]">
-              A non-profit community initiative helping students across Pakistan prepare for MDCAT, NUMS, NUST, GIKI, LUMS, HEC and PMA tests — built with the mission of making quality education accessible to everyone.
+              A student-first community initiative (free during beta) helping students across Pakistan prepare for MDCAT, NUMS, NUST, GIKI, LUMS, HEC and PMA tests — built with the mission of making quality education accessible to everyone.
             </p>
             <p className="mt-4 text-sm text-[var(--steel-300)]">
               <span className="font-semibold text-[var(--steel-100)]">Questions?</span> Message us on{" "}

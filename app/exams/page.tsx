@@ -50,7 +50,9 @@ export default function ExamsHubPage() {
             counts={{
               'pmdc-mdcat': PORTAL_BANK_COUNTS.mdcat,
               'nust-net-engineering': PORTAL_BANK_COUNTS.nust,
-              'hec-usat': PORTAL_BANK_COUNTS.usat,
+              // The 417-row bank is the Pre-Medical BFAP scholarship bank; mainstream
+              // hec-usat is a guide card and must never display that count.
+              'hec-bfap-scholarship-pre-medical': PORTAL_BANK_COUNTS.usat,
               'pma-long-course': PORTAL_BANK_COUNTS.pma,
             }}
           />

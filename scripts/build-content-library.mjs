@@ -52,11 +52,11 @@ const TESTS = [
     slug: 'nums',
     id: 'NUMS',
     label: 'NUMS',
-    note: 'National University of Medical Sciences',
+    note: 'National University of Medical Sciences — shares the FSc medical core here; dedicated current NUMS syllabus & Paper-II specification not yet reconciled',
     bank: 'medical',
     own: [
-      'Psychological scenarios (lib/nums-psych-bank.ts)',
-      'NUMS 2025 practice set (lib/nums-2025-paper.ts) — `past-papers/2025/`',
+      'Psychological scenarios (lib/nums-psych-bank.ts) — bundled experimental items, not advertised as verified Paper-II until an official spec is reconciled',
+      'NUMS 2025 memory-based recall set (lib/nums-2025-paper.ts) — `past-papers/2025/`, not an official released paper',
     ],
   },
   {
@@ -90,8 +90,8 @@ const TESTS = [
   {
     slug: 'hec-usat-m',
     id: 'HEC USAT-M',
-    label: 'HEC USAT-M',
-    note: 'HEC scholarship test — Balochistan / ex-FATA, own bank',
+    label: 'HEC Balochistan & Ex-FATA Scholarship (Pre-Medical)',
+    note: '100-MCQ / 100-min Pre-Medical scholarship bank (canonical id `HEC USAT-M` kept for compatibility); distinct from mainstream six-stream USAT-M (75 MCQs + 2 essays)',
     bank: 'usat',
   },
   {
@@ -135,7 +135,7 @@ const MEDICAL_TESTS = TESTS.filter((t) => t.bank === 'medical').map((t) => t.id)
 const BANK_OWNER = { medical: 'mdcat', usat: 'hec-usat-m', nust: 'nust-net', pma: 'pma' };
 const BANK_SOURCE = {
   medical: 'lib/topicals-bank.ts + lib/founder-bank.ts + lib/pipeline-bank.ts',
-  usat: 'lib/usat-comprehensive-bank.ts + lib/hec-scholarship-papers.ts (2022 & 2023 past papers)',
+  usat: 'lib/usat-comprehensive-bank.ts + lib/hec-scholarship-papers.ts (2022 & 2023 unkeyed scan transcriptions)',
   nust: 'lib/nust-questions.ts',
   pma: 'lib/pma-questions.ts',
 };
@@ -509,7 +509,7 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **${n(medicalTotal)}** medical questions: ${n(medicalChaptered)} chaptered, ${n(medicalUnfiled)} unfiled, ${n(medicalPapers)} in past-paper sets
-- **${otherTotal}** questions in the other test banks (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship past papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length}, NUMS 2025 past papers ${NUMS_2025_PAPERS.length})
+- **${otherTotal}** questions in the other test banks (BFAP Pre-Medical ${USAT_ELITE_BANK.length}, unkeyed HEC scholarship scan transcriptions ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych scenarios ${NUMS_PSYCH_BANK.length}, NUMS 2025 memory-based set ${NUMS_2025_PAPERS.length})
 - **${cardsWritten}** flashcards in ${FLASHCARD_DECKS.length} decks
 - **${notesWritten}** notes units
 
@@ -566,10 +566,11 @@ If ${t.label} content is ever written it lands here as
       `${t.slug}/README.md`,
       `# ${t.label} — ${t.note}
 
-${t.label} sits the same paper as ${owner.label} in this platform. The content is
-filed once, in [\`content/${owner.slug}/\`](../${owner.slug}/), and every record there
-names \`${t.id}\` in its \`tests\` list — this folder holds no second copy, so the
-two cannot drift apart.
+${t.label} preparation in this platform draws on the shared FSc medical-core
+content owned by [\`content/${owner.slug}/\`](../${owner.slug}/) (the exams are not
+claimed to be identical papers; NUMS publishes its own syllabus). Records are
+filed once, and every shared record there names \`${t.id}\` in its \`tests\` list —
+this folder holds no second copy, so the two cannot drift apart.
 
 - Questions: [\`content/${owner.slug}/mcqs/\`](../${owner.slug}/mcqs/)
 - Past papers: [\`content/${owner.slug}/past-papers/\`](../${owner.slug}/past-papers/)
@@ -589,10 +590,12 @@ ${
           f.path.startsWith(`${t.slug}/${kind}/`) &&
           (f.path.endsWith('.json') || f.path.endsWith('.md'))
       ).length;
-    const rowsIn = (kind) =>
+    const sumJsonCount = (kind, filename) =>
       out
-        .filter((f) => f.path.startsWith(`${t.slug}/${kind}/`) && f.path.endsWith('questions.json'))
-        .reduce((sum, f) => sum + JSON.parse(f.body).count, 0);
+        .filter((f) => f.path.startsWith(`${t.slug}/${kind}/`) && f.path.endsWith(filename))
+        .reduce((sum, f) => sum + (JSON.parse(f.body).count ?? 0), 0);
+    const rowsIn = (kind) => sumJsonCount(kind, 'questions.json');
+    const cardsInFolder = sumJsonCount('flashcards', 'cards.json');
     put(
       `${t.slug}/README.md`,
       `# ${t.label} — ${t.note}
@@ -604,8 +607,8 @@ This folder owns the ${t.bank === 'medical' ? 'medical (PMDC-syllabus)' : t.labe
 | --- | --- | --- |
 | \`mcqs/\` | ${kindFiles('mcqs')} | ${t.bank === 'medical' ? n(medicalChaptered) : n(rowsIn('mcqs'))} questions, one chapter per folder |
 | \`past-papers/\` | ${kindFiles('past-papers')} | ${t.bank === 'medical' ? n(medicalPapers) : n(rowsIn('past-papers'))} questions in whole-paper sets |
-| \`notes/\` | ${kindFiles('notes')} | ${t.bank === 'medical' ? notesWritten : 0} notes units |
-| \`flashcards/\` | ${kindFiles('flashcards')} | ${t.bank === 'medical' ? cardsWritten : 0} cards |
+| \`notes/\` | ${kindFiles('notes')} | ${kindFiles('notes')} notes units |
+| \`flashcards/\` | ${kindFiles('flashcards')} | ${n(cardsInFolder)} cards |
 
 ${
   t.bank === 'medical'
@@ -792,7 +795,7 @@ console.log('content/ written and reconciled');
 console.log(`  files                ${index.totals.files}  (including _index.json)`);
 console.log(`  medical questions    ${n(medicalTotal)}  (chaptered ${n(medicalChaptered)}, unfiled ${n(medicalUnfiled)}, past-paper sets ${n(medicalPapers)})`);
   console.log(
-    `  other-bank questions ${otherTotal}  (USAT-M ${USAT_ELITE_BANK.length}, HEC scholarship papers ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych ${NUMS_PSYCH_BANK.length}, NUMS 2025 papers ${NUMS_2025_PAPERS.length})`
+    `  other-bank questions ${otherTotal}  (BFAP Pre-Medical ${USAT_ELITE_BANK.length}, unkeyed HEC scan transcriptions ${HEC_SCHOLARSHIP_PAPERS.length}, NUST NET ${NUST_NET_BANK.length}, PMA ${PMA_QUESTIONS.length}, NUMS psych scenarios ${NUMS_PSYCH_BANK.length}, NUMS 2025 memory-based set ${NUMS_2025_PAPERS.length})`
   );
 console.log(`  question records     ${records.length + scenarioRecords}  unique keys ${keys.size}`);
 console.log(`  flashcards           ${cardsWritten} in ${FLASHCARD_DECKS.length} decks`);

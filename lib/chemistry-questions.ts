@@ -19,6 +19,8 @@ export type ResourceQuestion = {
   source: string
 }
 
+import { CHEMISTRY_GAP_QUESTIONS } from './chemistry-gap-questions.ts'
+
 export const CHEMISTRY_QUESTIONS: ResourceQuestion[] = [
   {
     key: '3aea5fc4-e954-5d57-b31e-c24014e5ed73',
@@ -2552,4 +2554,5 @@ export const CHEMISTRY_QUESTIONS: ResourceQuestion[] = [
         difficulty: 'hard',
         source: 'PMDC MDCAT Exam Style',
       },
-    ]
+          ...CHEMISTRY_GAP_QUESTIONS,
+]

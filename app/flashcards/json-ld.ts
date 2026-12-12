@@ -27,7 +27,7 @@ export const flashcardsJsonLd = {
       name: 'Which subjects do the flashcards cover?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Biology, Chemistry, Physics and English — every deck is written from the PMDC MDCAT syllabus, the same content as the master notes and exam-style MCQs.',
+        text: 'Biology, Chemistry, Physics, English and Mathematics. Thirteen PMDC-syllabus decks serve MDCAT, NUMS and aligned medical boards; three separate decks serve HEC’s Balochistan & ex-FATA Pre-Medical scholarship test (quantitative formulas, verbal pairs and chemistry). Engineering and defence decks are not written yet.',
       },
     },
   ],
