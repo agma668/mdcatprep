@@ -193,19 +193,19 @@ export default function FAQPage() {
               <div key={category}>
                 <h2 className="text-xl font-extrabold text-[var(--color-accent-light)] mb-6">{category}</h2>
                 <div className="space-y-3">
-                  {items.map(({ q, a }) => (
+                  {items.map((item) => (
                     <details
-                      key={q}
+                      key={item.q}
                       className="group bg-white/[0.06] border border-white/10 rounded-[var(--radius-lg)] overflow-hidden"
                     >
                       <summary className="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer list-none select-none hover:bg-white/[0.08] transition-colors">
-                        <span className="font-semibold text-white text-sm">{q}</span>
+                        <span className="font-semibold text-white text-sm">{item.q}</span>
                         <span className="shrink-0 w-6 h-6 flex items-center justify-center rounded-full bg-white/10 transition-transform duration-200 group-open:rotate-180 text-[var(--color-accent-light)]">
                           ↓
                         </span>
                       </summary>
                       <div className="px-6 pb-5 pt-1">
-                        <p className="text-sm text-white/70 leading-relaxed">{a}</p>
+                        <p className="text-sm text-white/70 leading-relaxed" >{item.a}</p>
                         {"sourceUrl" in item && item.sourceUrl ? (
                           <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs font-semibold text-[var(--color-accent-light)] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
                             Official PM&DC regulations (2026)
