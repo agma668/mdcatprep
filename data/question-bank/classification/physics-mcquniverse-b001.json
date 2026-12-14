@@ -39,8 +39,8 @@
   "counts": {
     "total": 300,
     "byStatus": {
-      "REVIEW": 295,
-      "HOLD": 5
+      "REVIEW": 299,
+      "HOLD": 1
     },
     "bySourceSection": {
       "Force & Motion": 6,
@@ -58,17 +58,17 @@
       "Force and Motion": 1,
       "Dawn of Modern Physics": 1,
       "Rotational and Circular Motion": 13,
-      "Oscillations and Waves": 9,
-      "UNASSIGNED": 5,
+      "Oscillations and Waves": 10,
       "Heat and Thermodynamics": 102,
-      "Electricity and Magnetism": 151,
+      "Electricity and Magnetism": 154,
       "Alternating Current": 1,
+      "UNASSIGNED": 1,
       "Electronics": 1
     },
     "byConfidence": {
-      "high": 276,
-      "medium": 19,
-      "low": 5
+      "high": 279,
+      "medium": 20,
+      "low": 1
     },
     "sourceQuestionRange": {
       "min": 2,
@@ -1098,13 +1098,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
       },
-      "confidence": "low",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "The stem explicitly refers to Newton's formula for sound in a gas and Laplace's adiabatic correction; classify as a sound-wave treatment, pending source crosswalk review.",
       "original_occurrence_preserved": true,
       "same_source_signature_count": 1
     },
@@ -8418,13 +8418,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Electricity and Magnetism",
+        "topic": "Electricity and Magnetism"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "The stem describes self-induction: changing current in a coil produces induced EMF; retain REVIEW pending source crosswalk approval.",
       "original_occurrence_preserved": true,
       "same_source_signature_count": 1
     },
@@ -8748,13 +8748,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Electricity and Magnetism",
+        "topic": "Magnetism"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "The stem describes the Maxwell displacement-current relation between changing electric flux and magnetic field; retain REVIEW pending source crosswalk approval.",
       "original_occurrence_preserved": true,
       "same_source_signature_count": 1
     },
@@ -9078,13 +9078,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Electricity and Magnetism",
+        "topic": "Electricity and Magnetism"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "A device measuring very small currents with high sensitivity is a galvanometer; retain REVIEW pending source crosswalk approval.",
       "original_occurrence_preserved": true,
       "same_source_signature_count": 1
     }
