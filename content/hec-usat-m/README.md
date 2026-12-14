@@ -5,7 +5,7 @@ This folder owns the HEC Balochistan & Ex-FATA Scholarship (Pre-Medical) content
 
 | Kind | Files | Content |
 | --- | --- | --- |
-| `mcqs/` | 5 | 417 questions, one chapter per folder |
+| `mcqs/` | 5 | 465 questions, one chapter per folder |
 | `past-papers/` | 7 | 60 questions in whole-paper sets |
 | `notes/` | 0 | 0 notes units |
 | `flashcards/` | 3 | 90 cards |

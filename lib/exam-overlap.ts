@@ -328,6 +328,11 @@ export const BFAP_SCIENCE_KEY_OVERRIDES: Readonly<Record<string, string>> = {
   "usat-hec3-514": "fsc-bio-plant-water", // guttation through hydathodes
   "usat-hec3-538": "B-01", // HIV / AIDS (viral disease)
   "usat-hec3-548": "fsc-bio-plant-water", // K+ and stomatal opening/closing
+  // Batch-6 explicit FSc-only Monera labels: prevent earlier broad B-02/B-04 rules
+  // from capturing bacterial photosynthesis or bacterial cell-wall items.
+  "bfap-b6-monera-01": "fsc-bio-monera",
+  "bfap-b6-monera-02": "fsc-bio-monera",
+  "bfap-b6-monera-12": "fsc-bio-monera",
 };
 
 /** Resolve one BFAP science row to its shared chapter target (null = unplaced, audited). */

@@ -273,7 +273,7 @@ export function buildExamReadinessReport(): ExamReadinessReport {
   const rows: ReadinessRow[] = [
     {
       id: "mdcat-original",
-      area: "MDCAT original bank (incl. 40 bank-2, 40 P-01/P-12, 147 Batch-1, 60 each Batch-2/3/4 + 48 Batch-5 items)",
+      area: "MDCAT original bank (additive first-party gap and depth batches through Batch 6)",
       total: MDCAT_QUESTIONS.length,
       totalLabel: `${MDCAT_QUESTIONS.length} originals`,
       complete: `${mdcatComplete}/${MDCAT_QUESTIONS.length} have 4 options + A–D key · ${mdcatExplained} with explanation`,

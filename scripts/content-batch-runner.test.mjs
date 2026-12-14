@@ -17,13 +17,18 @@ import { MDCAT_OWN_DEPTH_QUESTIONS } from "../lib/mdcat-own-depth-questions.ts";
 import { MDCAT_OWN_DEPTH_B3_QUESTIONS } from "../lib/mdcat-own-depth-b3-questions.ts";
 import { MDCAT_OWN_DEPTH_B4_QUESTIONS } from "../lib/mdcat-own-depth-b4-questions.ts";
 import { MDCAT_OWN_DEPTH_B5_QUESTIONS } from "../lib/mdcat-own-depth-b5-questions.ts";
+import { MDCAT_OWN_DEPTH_B6_QUESTIONS } from "../lib/mdcat-own-depth-b6-questions.ts";
+import { BFAP_OWN_EXPANSION_B6_QUESTIONS } from "../lib/bfap-own-expansion-b6-questions.ts";
 import { MDCAT_QUESTIONS } from "../lib/mdcat.ts";
+import { USAT_ELITE_BANK } from "../lib/usat-comprehensive-bank.ts";
+import { NUMS_2025_PAPERS } from "../lib/nums-2025-paper.ts";
 import { FLASHCARD_DECKS } from "../lib/flashcards/flashcards-data.ts";
 import { lookupPmdcLabel } from "../lib/pmdc-curriculum.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const REPORT_PATH = path.join(ROOT, "data/question-bank/audits/content-batch-report.json");
 const PROVENANCE = JSON.parse(readFileSync(path.join(ROOT, "data/flashcards/deck-provenance.json"), "utf8"));
+const CONTENT_QUEUE = JSON.parse(readFileSync(path.join(ROOT, "data/question-bank/content-queue.json"), "utf8"));
 const UNITS = new Set(
   (JSON.parse(readFileSync(path.join(ROOT, "data/question-bank/pmdc-2025-units.json"), "utf8")).units ??
     JSON.parse(readFileSync(path.join(ROOT, "data/question-bank/pmdc-2025-units.json"), "utf8"))).map((u) => u.id),
@@ -88,11 +93,11 @@ test("real content queue passes every gate and canonical report is fresh (test n
   try {
     const { report, errors, queue } = await runContentQueueAudit();
     assert.deepEqual(errors, []);
-    assert.equal(report.totals.tasks, 18);
-    assert.equal(report.totals.shipped, 13);
+    assert.equal(report.totals.tasks, 21);
+    assert.equal(report.totals.shipped, 16);
     assert.equal(report.totals.ready_to_author, 3);
     assert.equal(report.totals.blocked_external, 2);
-    assert.equal(report.totals.shippedMcqs, 415); // 40 T3 + 147 Batch-1 + 180 Batch-2/3/4 + 48 Batch-5
+    assert.equal(report.totals.shippedMcqs, 535); // prior 415 + 120 Batch-6 shared/FSc/BFAP/LR originals
     assert.equal(report.totals.shippedFlashcards, 66);
     assert.equal(report.totals.flashcardDecksTotal, 16);
     assert.equal(report.totals.flashcardCardsTotal, 409);
@@ -243,6 +248,49 @@ test("real Batch-5 own-depth batch closes all 4 remaining units with 3/3/3/3 key
   }, MDCAT_OWN_DEPTH_B5_QUESTIONS, [...MDCAT_QUESTIONS]);
   assert.deepEqual(rep.errors, []);
   for (const s of rep.slices) assert.deepEqual(s.keyDistribution, { A: 3, B: 3, C: 3, D: 3 });
+});
+
+test("real Batch-6 MDCAT, NUMS-FSc and BFAP tasks pass exact placement and balanced-key gates", () => {
+  const all = [...MDCAT_QUESTIONS, ...USAT_ELITE_BANK, ...NUMS_2025_PAPERS];
+  const mdcatTask = CONTENT_QUEUE.tasks.find((t) => t.id === "q-mcat-batch6-shared-science-lr-mcq");
+  const numsTask = CONTENT_QUEUE.tasks.find((t) => t.id === "q-nums-batch6-fsc-monera-diversity-mcq");
+  const bfapTask = CONTENT_QUEUE.tasks.find((t) => t.id === "q-hec-batch6-bfap-quant-verbal-mcq");
+  const mdcat = auditMcqBatch(mdcatTask, MDCAT_OWN_DEPTH_B6_QUESTIONS, all);
+  const nums = auditMcqBatch(numsTask, BFAP_OWN_EXPANSION_B6_QUESTIONS, all);
+  const bfap = auditMcqBatch(bfapTask, BFAP_OWN_EXPANSION_B6_QUESTIONS, all);
+  assert.deepEqual(mdcat.errors, []);
+  assert.deepEqual(nums.errors, []);
+  assert.deepEqual(bfap.errors, []);
+  assert.equal(mdcat.count, 72);
+  assert.equal(nums.count + bfap.count, 48);
+  for (const s of [...mdcat.slices, ...nums.slices, ...bfap.slices]) {
+    const counts = Object.values(s.keyDistribution);
+    assert.ok(Math.max(...counts) - Math.min(...counts) <= 1, s.keyPrefix);
+  }
+  for (const s of mdcat.slices.slice(0, 5)) assert.deepEqual(s.keyDistribution, { A: 3, B: 3, C: 3, D: 3 });
+  assert.deepEqual(nums.slices.map((s) => [s.chapterId, s.numsAreaId]), [
+    ["fsc-bio-monera", "NB-10"],
+    ["fsc-bio-diversity", "NB-06"],
+  ]);
+  assert.deepEqual(bfap.slices.map((s) => s.count), [8, 4, 6, 6]);
+});
+
+test("BFAP MCQ gate rejects wrong FSc/NUMS chapters, undeclared topics and misrouted drill sections", () => {
+  const all = [...MDCAT_QUESTIONS, ...USAT_ELITE_BANK, ...NUMS_2025_PAPERS];
+  const numsTask = CONTENT_QUEUE.tasks.find((t) => t.id === "q-nums-batch6-fsc-monera-diversity-mcq");
+  const bfapTask = CONTENT_QUEUE.tasks.find((t) => t.id === "q-hec-batch6-bfap-quant-verbal-mcq");
+  let task = structuredClone(numsTask);
+  task.slices[0].numsAreaId = "NB-06";
+  assert.match(auditMcqBatch(task, BFAP_OWN_EXPANSION_B6_QUESTIONS, all).errors.join("\n"), /official FSc chapter for NUMS area/);
+  task = structuredClone(numsTask);
+  delete task.slices[0].topics;
+  assert.match(auditMcqBatch(task, BFAP_OWN_EXPANSION_B6_QUESTIONS, all).errors.join("\n"), /explicit non-empty fine-topics/);
+  task = structuredClone(bfapTask);
+  task.slices[0].section = "Numbers, Ratios & Fractions";
+  assert.match(auditMcqBatch(task, BFAP_OWN_EXPANSION_B6_QUESTIONS, all).errors.join("\n"), /BFAP drill must place/);
+  task = structuredClone(bfapTask);
+  task.slices[2].topics = ["Parts of speech — modal auxiliaries"];
+  assert.match(auditMcqBatch(task, BFAP_OWN_EXPANSION_B6_QUESTIONS, all).errors.join("\n"), /a declared fine topic/);
 });
 
 test("MCQ gate rejects unbalanced keys, wrong crosswalk, past-paper tags, third-party sources, key collisions and near-dup stems", () => {

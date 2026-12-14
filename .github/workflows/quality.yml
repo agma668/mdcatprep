@@ -48,8 +48,8 @@ jobs:
       - name: Verify gated content batches
         run: npm run content:verify
 
-      - name: Verify read-only corpus reconciliation (143 pinned inputs)
+      - name: Verify read-only corpus reconciliation (158 pinned inputs)
         run: node --no-warnings scripts/reconcile-tracked-questions.mjs --check > /dev/null
 
-      - name: Verify anti-leakage PMDC item sorter (18 pinned inputs)
+      - name: Verify anti-leakage PMDC item sorter (30 pinned inputs)
         run: node --no-warnings scripts/propose-pmdc-item-units.mjs --check > /dev/null

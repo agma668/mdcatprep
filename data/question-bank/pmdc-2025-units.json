@@ -1884,18 +1884,13 @@
       "subject": "Logical Reasoning",
       "label": "Cause and Effect",
       "disposition": "review",
-      "unit_id": null,
+      "unit_id": "LR-06",
       "candidate_unit_ids": [
-        "LR-01",
-        "LR-02",
-        "LR-03",
-        "LR-04",
-        "LR-05",
         "LR-06"
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "runtime_title": null,
-      "evidence": "Critical-thinking/argument leaf; exact PMDC 5.x theme pending PDF transcription."
+      "evidence": "Verbatim NUMS-2026 TOS §6 National MDCAT theme 5.6 (LR-06 Cause and Effect, p. 33); PMDC-2025 verbatim 5.x PDF heading remains untranscribed, so registry keeps review/medium while lib/lr-themes.ts places original paired-statement causal items by this NUMS TOS title."
     },
     {
       "subject": "Logical Reasoning",

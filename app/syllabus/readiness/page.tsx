@@ -8,6 +8,7 @@ import { formatReviewedOn } from "@/lib/dated-claims";
 import { getSiteUrl } from "@/lib/site";
 import { MDCAT_QUESTIONS } from "@/lib/mdcat";
 import { USAT_ELITE_BANK } from "@/lib/usat-comprehensive-bank";
+import { BFAP_SCIENCE_KEY_OVERRIDES } from "@/lib/exam-overlap";
 
 const siteUrl = getSiteUrl();
 
@@ -47,6 +48,10 @@ export default function ReadinessPage() {
   const report = getExamReadinessReport();
   const h = report.headline;
   const u = report.mdcatOfficialUnits;
+  const bfapScienceCount = USAT_ELITE_BANK.filter((q) => ["Biology", "Chemistry", "Physics"].includes(q.subject)).length;
+  const bfapQuantCount = USAT_ELITE_BANK.filter((q) => q.subject === "Quantitative").length;
+  const bfapVerbalCount = USAT_ELITE_BANK.filter((q) => q.subject === "Verbal").length;
+  const bfapScienceOverrideCount = Object.keys(BFAP_SCIENCE_KEY_OVERRIDES).length;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -323,9 +328,9 @@ export default function ReadinessPage() {
               </h2>
               <ul className="mt-2 list-disc space-y-1 pl-4 text-xs leading-relaxed text-[var(--color-text-secondary)]">
                 <li><strong>Scholarship paper, not standard USAT-M:</strong> 100 MCQs in 100 minutes with no essays (Batch-IV weightages: 20 Biology, 11 Chemistry, 11 Physics, 26 Verbal, 32 Quantitative). Standard HEC USAT-M is a different 75-MCQ + 2-essay test and stays <em>Coming soon</em>.</li>
-                <li><strong>Science grouping is shared FSc core:</strong> HEC publishes subject weightages, not a numbered unit list. 177 science items map by topic rules plus 26 stem-verified key overrides; shared MDCAT/FSc chapters are labelled shared rather than HEC-authored.</li>
-                <li><strong>Quant &amp; Verbal are HEC-only:</strong> 129 Quantitative + 111 Verbal items sit in their own named sections and are never counted inside MDCAT or NUMS science units.</li>
-                <li><strong>Held separately:</strong> 60 HEC scan transcriptions remain outside the verified 417-item bank until review; canonical DB ingestion and cross-device durable analytics are still blocked.</li>
+                <li><strong>Science grouping is shared FSc core:</strong> HEC publishes subject weightages, not a numbered unit list. {bfapScienceCount} science items are placed by topic rules (including {bfapScienceOverrideCount} stem-verified key overrides); shared MDCAT/FSc chapters are labelled shared rather than HEC-authored.</li>
+                <li><strong>Quant &amp; Verbal are HEC-only:</strong> {bfapQuantCount} Quantitative + {bfapVerbalCount} Verbal items sit in their own named sections and are never counted inside MDCAT or NUMS science units.</li>
+                <li><strong>Held separately:</strong> 60 HEC scan transcriptions remain outside the verified {USAT_ELITE_BANK.length}-item bank until review; canonical DB ingestion and cross-device durable analytics are still blocked.</li>
               </ul>
               <p className="mt-3 text-xs text-[var(--color-text-muted)]">
                 <Link href="/practice?exam=hec-pre-med" className="font-semibold text-[var(--color-primary-light)] hover:underline">

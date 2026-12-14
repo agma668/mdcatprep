@@ -151,6 +151,8 @@ test("every hand-written MDCAT question topic is reachable in MDCAT_TAXONOMY and
   assert.equal(lookupPmdcLabel("Physics", "Simple Harmonic Motion")?.unit_id, "P-06");
   assert.equal(lookupPmdcLabel("English", "Spelling")?.disposition, "review");
   assert.equal(lookupPmdcLabel("Logical Reasoning", "Clock and Calendar")?.disposition, "review");
+  assert.equal(lookupPmdcLabel("Logical Reasoning", "Cause and Effect")?.unit_id, "LR-06");
+  assert.equal(lookupPmdcLabel("Logical Reasoning", "Cause and Effect")?.confidence, "medium");
 });
 
 test("Nov-28 chapter crosswalk and notes directories stay covered by the canonical registry", () => {

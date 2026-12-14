@@ -40,7 +40,7 @@ export const dynamic = "force-dynamic";
  *   ?subject=…&college=NUMS|HEC USAT-M|UHS…   resolves to the same track engine
  *   ?bank=usat[&group=…]                      BFAP own-bank run; an UNKNOWN
  *                                             ?group= now stops honestly
- *                                             instead of serving all 417 rows.
+ *                                             instead of serving the whole bank.
  */
 export default async function PracticeSessionPage({
   searchParams,

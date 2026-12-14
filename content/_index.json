@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:09:09.099Z",
+  "generated_at": "2026-12-14T01:29:23.395Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -20,17 +20,17 @@
     "chapter_file": "test, kind, subject, chapter, count, questions[]"
   },
   "totals": {
-    "questions": 17329,
+    "questions": 17377,
     "medical_questions": 16647,
     "medical_chaptered": 9536,
     "medical_unfiled": 4448,
     "medical_past_paper_sets": 2663,
-    "other_bank_questions": 682,
+    "other_bank_questions": 730,
     "flashcards": 409,
     "flashcard_decks": 16,
     "notes_units": 52,
     "files": 168,
-    "bytes": 9212412
+    "bytes": 9264018
   },
   "banks": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "source": "lib/usat-comprehensive-bank.ts",
-      "rows": 417,
+      "rows": 465,
       "owner": "content/hec-usat-m/mcqs"
     },
     {
@@ -80,9 +80,9 @@
     }
   ],
   "reconciliation": {
-    "expected_question_records": 17329,
-    "written_question_records": 17329,
-    "unique_keys": 17329,
+    "expected_question_records": 17377,
+    "written_question_records": 17377,
+    "unique_keys": 17377,
     "ok": true
   },
   "tests": {

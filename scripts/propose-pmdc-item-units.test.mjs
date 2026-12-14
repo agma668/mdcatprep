@@ -203,6 +203,10 @@ test("read-only PMDC item sorter matches canonical audits, conserves counts, and
       const u = summary.unitMatrix.find((x) => x.unitId === id);
       assert.ok(u.nonRuntimeSupply.firstPartyMappedLeaf >= 12, `${id} Batch-5 originals missing`);
     }
+    for (const id of ["C-07", "C-17", "C-19", "P-04", "P-11"]) {
+      const u = summary.unitMatrix.find((x) => x.unitId === id);
+      assert.ok(u.nonRuntimeSupply.firstPartyMappedLeaf >= 24, `${id} Batch-6 originals missing`);
+    }
     // Optionless residue is still never reported as four-option fill supply after Batch 3.
     const c12 = summary.unitMatrix.find((x) => x.unitId === "C-12");
     assert.ok(c12.nonRuntimeSupply.kbOptionlessStillIncomplete > 0);

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "queueVersion": "2026-12-11.t5-batch5",
+  "queueVersion": "2026-12-10.t6-batch6",
   "purpose": "Deterministic in-repo content execution queue (NOT a background daemon). `npm run content:next` lists the next actionable batch in MDCAT -> NUMS -> HEC order; after authoring into the declared first-party file/deck and recording provenance, flip status to `shipped` with a batchId and pass `npm run content:verify`, then regenerate content/ via scripts/build-content-library.mjs and refresh read-only audits.",
   "hardRules": [
     "Never rewrite, re-key, reorder or delete existing bank rows; new MCQs go in separate first-party addition arrays with new stable keys.",
@@ -347,7 +347,7 @@
       "kind": "exam_workflow",
       "status": "blocked_external",
       "title": "Mainstream six-stream HEC USAT: dedicated 75-MCQ stream banks + Part-II two-essay (40 min) rubric/workflow",
-      "blocker": "Current 417-item bank is BFAP Pre-Medical (100 MCQs, no essays). Keep hec-usat as a coming_soon guide card until a separate standard-USAT bank and essay-review workflow are built; never relabel the BFAP bank as USAT-M."
+      "blocker": "The current bank is BFAP Pre-Medical (100 MCQs, no essays). Keep hec-usat as a coming_soon guide card until a separate standard-USAT bank and essay-review workflow are built; never relabel the BFAP bank as USAT-M."
     },
     {
       "id": "q-mcat-batch3-own-unit-depth-mcq",
@@ -483,6 +483,200 @@
           "subject": "Physics",
           "topic": "Nuclear Physics",
           "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch6-shared-science-lr-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t6-batch6-thin-decks",
+      "title": "Expand thin shared C-07/C-17/C-19/P-04/P-11 decks (MDCAT + NUMS + BFAP) and National-MDCAT LR-05/LR-06 with 72 autopsy-backed originals",
+      "file": "lib/mdcat-own-depth-b6-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B6_QUESTIONS",
+      "targetCount": 72,
+      "slices": [
+        {
+          "keyPrefix": "chem-b6-c07-",
+          "unitId": "C-07",
+          "subject": "Chemistry",
+          "topic": "Reaction Kinetics",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-b6-c17-",
+          "unitId": "C-17",
+          "subject": "Chemistry",
+          "topic": "Aldehydes and Ketones",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-b6-c19-",
+          "unitId": "C-19",
+          "subject": "Chemistry",
+          "topic": "Macromolecules",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-b6-p04-",
+          "unitId": "P-04",
+          "subject": "Physics",
+          "topic": "Rotational and Circular Motion",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-b6-p11-",
+          "unitId": "P-11",
+          "subject": "Physics",
+          "topic": "Electromagnetic Induction",
+          "count": 12
+        },
+        {
+          "keyPrefix": "lr-b6-t05-",
+          "unitId": "LR-05",
+          "subject": "Logical Reasoning",
+          "topic": "Course of Action",
+          "count": 6,
+          "placement": "national_mdcat_lr_theme"
+        },
+        {
+          "keyPrefix": "lr-b6-t06-",
+          "unitId": "LR-06",
+          "subject": "Logical Reasoning",
+          "topic": "Cause and Effect",
+          "count": 6,
+          "placement": "national_mdcat_lr_theme"
+        }
+      ]
+    },
+    {
+      "id": "q-nums-batch6-fsc-monera-diversity-mcq",
+      "track": "nums",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t6-batch6-thin-decks",
+      "title": "Close NUMS-only Prokaryotes (NB-10) and Animal Diversity (NB-06) supply gaps with 24 FSc/BFAP originals",
+      "file": "lib/bfap-own-expansion-b6-questions.ts",
+      "exportName": "BFAP_OWN_EXPANSION_B6_QUESTIONS",
+      "targetCount": 24,
+      "slices": [
+        {
+          "keyPrefix": "bfap-b6-monera-",
+          "placement": "bfap_fsc_extra",
+          "chapterId": "fsc-bio-monera",
+          "numsAreaId": "NB-10",
+          "subject": "Biology",
+          "topics": [
+            "Bacterial Cell Walls & Gram Stain",
+            "Bacterial Cell-Wall Antibiotics",
+            "Bacterial Ribosomes & Selective Toxicity",
+            "Bacterial Binary Fission",
+            "Bacterial Conjugation & Plasmids",
+            "Bacterial Endospores",
+            "Bacterial Shapes & Arrangements",
+            "Bacterial Surface Appendages & Capsule",
+            "Bacterial Oxygen Requirements",
+            "Bacterial Growth Curve",
+            "Bacterial Control by Moist Heat",
+            "Bacterial Photosynthesis — Cyanobacteria"
+          ],
+          "count": 12
+        },
+        {
+          "keyPrefix": "bfap-b6-animal-",
+          "placement": "bfap_fsc_extra",
+          "chapterId": "fsc-bio-diversity",
+          "numsAreaId": "NB-06",
+          "subject": "Biology",
+          "topics": [
+            "Kingdom Animalia — Porifera",
+            "Kingdom Animalia — Cnidaria",
+            "Kingdom Animalia — Platyhelminthes",
+            "Kingdom Animalia — Nematoda",
+            "Kingdom Animalia — Annelida",
+            "Kingdom Animalia — Mollusca",
+            "Kingdom Animalia — Arthropoda",
+            "Kingdom Animalia — Echinodermata",
+            "Kingdom Animalia — Chordate Characters",
+            "Kingdom Animalia — Fishes",
+            "Kingdom Animalia — Amniotes",
+            "Kingdom Animalia — Mammalian Diversity"
+          ],
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-hec-batch6-bfap-quant-verbal-mcq",
+      "track": "hec",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t6-batch6-thin-decks",
+      "title": "Expand BFAP-only Geometry/Mensuration, Work/Pipes, Parts of Speech and Comprehension/Idioms with 24 originals",
+      "file": "lib/bfap-own-expansion-b6-questions.ts",
+      "exportName": "BFAP_OWN_EXPANSION_B6_QUESTIONS",
+      "targetCount": 24,
+      "slices": [
+        {
+          "keyPrefix": "bfap-b6-geom-",
+          "placement": "bfap_aptitude",
+          "section": "Geometry, Mensuration & Trigonometry",
+          "subject": "Quantitative",
+          "topics": [
+            "Geometry — Regular Polygons",
+            "Coordinate Geometry — Transformations",
+            "Coordinate Geometry — Enlargement",
+            "Mensuration — Rectangle Perimeter",
+            "Geometry — Parallel Lines & Triangles",
+            "Mensuration — Circle Sectors",
+            "Mensuration — Cones & Cylinders",
+            "Coordinate Geometry — Straight Lines"
+          ],
+          "count": 8
+        },
+        {
+          "keyPrefix": "bfap-b6-work-",
+          "placement": "bfap_aptitude",
+          "section": "Pipes, Cisterns & Work",
+          "subject": "Quantitative",
+          "topics": [
+            "Time & Work — Partial Collaboration",
+            "Time & Work — Wage Distribution",
+            "Pipes & Cisterns — Infer a Leak",
+            "Pipes & Cisterns — Scheduled Valves"
+          ],
+          "count": 4
+        },
+        {
+          "keyPrefix": "bfap-b6-pos-",
+          "placement": "bfap_aptitude",
+          "section": "Parts of Speech",
+          "subject": "Verbal",
+          "topics": [
+            "Parts of speech — pronoun function",
+            "Parts of speech — gerunds and participles",
+            "Parts of speech — modal auxiliaries",
+            "Parts of speech — conjunction types",
+            "Parts of speech — adjective positions",
+            "Parts of speech — particles and prepositions"
+          ],
+          "count": 6
+        },
+        {
+          "keyPrefix": "bfap-b6-comp-",
+          "placement": "bfap_aptitude",
+          "section": "Comprehension & Idioms",
+          "subject": "Verbal",
+          "topics": [
+            "Comprehension — Main Argument",
+            "Comprehension — Qualified Inference",
+            "Comprehension — Author's Purpose",
+            "Idioms & Phrases — Contextual Meaning",
+            "Idioms & Phrases — Contextual Meaning",
+            "Idioms & Phrases — Contextual Meaning"
+          ],
+          "count": 6
         }
       ]
     }

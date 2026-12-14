@@ -30,11 +30,11 @@ export const USAT_DRILL_CHAPTERS: Record<string, UsatChapter[]> = {
     },
     {
       name: "Averages, Ages & Speed",
-      test: (t) => /average|age|speed|clock|motion problem/i.test(t),
+      test: (t) => /\baverages?\b|\bages?\b|\bspeed\b|\bclock\b|motion problem/i.test(t),
     },
     {
       name: "Numbers, Ratios & Fractions",
-      test: (t) => /ratio|fraction|bodmas|inverse|hcf|lcm|modular|number series|ordering|word problem/i.test(t),
+      test: (t) => /\bratios?\b|\bfractions?\b|bodmas|inverse|\bhcf\b|\blcm\b|modular|number series|ordering|word problem/i.test(t),
     },
     {
       name: "Pipes, Cisterns & Work",
@@ -68,7 +68,9 @@ export const USAT_DRILL_CHAPTERS: Record<string, UsatChapter[]> = {
     },
     {
       name: "Grammar & Usage",
-      test: (t) => /concord|subject-verb|conditional|voice|preposition|phrasal|verb form|time clause|used to|grammatical/i.test(t),
+      // Explicit Parts-of-Speech labels win over incidental terms such as "verb form"
+      // or "preposition" in their fine topic; chapter rules are otherwise first-match.
+      test: (t) => !/^parts of speech\b/i.test(t) && /concord|subject-verb|conditional|voice|preposition|phrasal|verb form|time clause|used to|grammatical/i.test(t),
     },
     {
       name: "Parts of Speech",

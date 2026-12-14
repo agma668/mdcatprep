@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "audited_on": "2026-12-10",
+  "purpose": "Metadata-only reconciliation of founder-supplied GitHub and Google Drive candidates before Batch 6. No third-party question payloads, answer tables or commercial PDFs are copied into this audit.",
+  "policy": {
+    "mounted_batch": "t6-batch6-thin-decks",
+    "new_original_mcqs": 120,
+    "bulk_third_party_rows_mounted": 0,
+    "rule": "Founder possession of a file is not treated as proof of authorship, official-board provenance or redistribution rights. Commercial/academy and uncertain-provenance files are concept references only; live additions are independently authored MED Prep originals."
+  },
+  "github": {
+    "repository": "agma668/med-bank-data",
+    "ref": "main",
+    "observed_commits": [
+      "6d0b6282e5",
+      "db494e8784"
+    ],
+    "bank_jsonl_rows": 14428,
+    "scalar_keyed_rows": 4422,
+    "exact_mounted_stem_matches": 4146,
+    "raw_complete_keyed_unmatched_non_source_duplicate_upper_bound": 1218,
+    "exact_match_key_conflicts": 14,
+    "important_exclusions": [
+      "05-sorted/med-website and other website copies are existing supply, not new questions.",
+      "med-website-crossref is circular key evidence, not independent verification.",
+      "Digital BIO/CHEM 2021-2025 PYQ files and Physics-set2-test overlap mounted supply and must not be remounted.",
+      "Older UHS/ETEA/Dogars/SZABMU OCR rows have shifted keys, broken formulas, missing figures or absent keys.",
+      "The 44,607 headline summary and stale STATS.json do not agree with actual file-level counts."
+    ],
+    "disposition": "read_only_triage_upper_bound_not_an_import_approval"
+  },
+  "drive_documents": [
+    {
+      "file": "Chemistry-Revision-Bank.pdf",
+      "drive_id": "1xyGOTC2DwByXy4yRRpfiGvpUm6zREEGt",
+      "bytes": 453116,
+      "md5": "152ee1941ed780ab35096c1a7416d702",
+      "sha256": "ef35caff5007ff10c751feb7fdd65146b261c8a0f96679843690a2ddfbfd4ddd",
+      "pages": 74,
+      "structured_questions": 205,
+      "complete_four_option_rows": 205,
+      "answer_table_keys_after_line_wrap_repair": 205,
+      "explanations": 205,
+      "printed_key_vs_explanation_letter_mismatches": 0,
+      "known_defects_minimum": [
+        "Q75: calculated internal-energy changes differ between paths despite the state-function conclusion.",
+        "Q80: printed A (-906 kJ/mol) conflicts with its own -1170.8 kJ/mol calculation and subsequent 'Closest is C' correction.",
+        "Q8: explanation contains a stray corrupted 'a01' reference."
+      ],
+      "disposition": "hold_verbatim_and_bulk_mount; Nearpeer-branded/uncertain-rights concept reference only; structural parsing is not academic clearance"
+    },
+    {
+      "file": "Physics-Revision-Bank.pdf",
+      "drive_id": "1v49OXKXB0UtIm_PELglR0pbBuvE74uqa",
+      "bytes": 462548,
+      "md5": "04afb0ca6da83d9b8e4f39bafe345ca4",
+      "sha256": "01659a01e29a2ac35697d1d7158b19f6ece6a3d138ec41c8d09696b4c56ea5aa",
+      "pages": 72,
+      "structured_questions": 169,
+      "complete_four_option_rows": 169,
+      "answer_table_keys_after_line_wrap_repair": 169,
+      "explanations": 169,
+      "printed_key_vs_explanation_letter_mismatches": 0,
+      "known_defects_minimum": [
+        "Q7: perpendicularity conclusion fails in the B = C edge case because the zero vector is not assigned a perpendicular direction."
+      ],
+      "disposition": "hold_verbatim_and_bulk_mount; Nearpeer-branded/uncertain-rights concept reference only; structural parsing is not academic clearance"
+    },
+    {
+      "file": "MDCAT 2025 Logical Reasoning All Boards 45 MCQs.pdf",
+      "drive_id": "1vXkREhjigtCAUXSBEFEySKMx_mw8Tl76",
+      "bytes": 284415,
+      "md5": "5c2b53cc4b21ee83c8ef417fdb209f1e",
+      "sha256": "0e72c0c123155fef19fe6900cbfc2db3ab5d58ad70e7e994df92331178982498",
+      "pages": 10,
+      "structured_questions": 45,
+      "printed_keys": 45,
+      "explanations": 45,
+      "known_defects_minimum": [
+        "Q4: target word is not an anagram of SURGEON (F replaces E), so equal sum does not follow.",
+        "Q29: arbitrary series with no recoverable rule; explanation merely asserts an 'official' key.",
+        "Q30: explanation admits the evident rule does not produce any offered option.",
+        "Q38: required picture is missing.",
+        "Q1, Q12, Q13 and Q45: context-free or relation-ambiguous best-answer claims.",
+        "Q34: plain reversed text does not show the mirrored letter glyphs required for a visual mirror-image item."
+      ],
+      "disposition": "hold_all_45; Nearpeer promotional compilation is not official-board key evidence and is not bulk-mounted"
+    },
+    {
+      "file": "Document from Haziq.pdf",
+      "drive_id": "17bJ1yDuzbkJ-oG6afpjVFHS5ZkTbqs9g",
+      "bytes": 3425856,
+      "md5": "5694388d34ab8402d320bb14b2df2fc9",
+      "sha256": "170a20920f3b8f9c6a2c432c564523de2d0213312bcf56d3e35ae33191f6226c",
+      "pages": 20,
+      "embedded_question_text": false,
+      "visual_pages_inspected": 20,
+      "contents": "Mixed school assessment: constructed-response Mathematics, English composition/comprehension/grammar, Islamiat and Urdu responses, and 25 General Science MCQs; no verified answer key.",
+      "disposition": "not_an_mdcat_or_bfap_past_paper; mathematics concept blueprint only for independent BFAP originals"
+    }
+  ],
+  "other_drive_sources": {
+    "commercial_or_unclear_reference_folders": [
+      "A Series FLPs",
+      "Kips Mock Tests",
+      "Steps nums flps 2026",
+      "KPK MDCAT Past Papers",
+      "88 MB BOM compilation"
+    ],
+    "disposition": "reference_only_until_page_level_provenance_rights_and_key_verification_exist"
+  },
+  "verification_boundary": "Every shipped Batch-6 row passed complete-shape, balanced-key, explanation, autopsy, destination and duplicate gates. The recovered third-party rows themselves are NOT certified academically correct by this structural audit and remain unmounted."
+}

@@ -10,8 +10,9 @@
 // A task can only stay `shipped` when its real deliverables pass every gate:
 //   • mcq_batch: exact counts, unique new keys, four distinct options, A–D key,
 //     worked rationale, balanced keys per unit slice, exact high-confidence PMDC
-//     crosswalk mapping, no past-paper tag, no third-party source marker, and no
-//     exact/near duplicate stem against pre-existing hand-written rows.
+//     crosswalk mapping (or verified National-LR / NUMS-FSc / BFAP-drill placement),
+//     no past-paper tag, no third-party source marker, and no exact/near duplicate
+//     stem against pre-existing hand-written rows.
 //   • flashcard_deck: exact count, stable prefixed IDs, no same-audience
 //     duplicate/near-duplicate prompt, complete card-level provenance, and every
 //     `keyed_bank_item` citation resolving to a complete KEYED bundled row
@@ -28,6 +29,12 @@ import { FLASHCARD_DECKS } from "../lib/flashcards/flashcards-data.ts";
 import { USAT_M_NOTES_SECTIONS } from "../lib/usat-notes.ts";
 import { lookupPmdcLabel } from "../lib/pmdc-curriculum.ts";
 import { lrThemeUnitFor, NUMS_TOS_LR_THEME_TITLE_TO_UNIT } from "../lib/lr-themes.ts";
+import {
+  BFAP_FSC_EXTRA_CHAPTERS,
+  NUMS_CONTENT_AREAS,
+  bfapScienceTarget,
+} from "../lib/exam-overlap.ts";
+import { deriveUsatDrill } from "../lib/usat-drill.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const QUEUE_PATH = "data/question-bank/content-queue.json";
@@ -100,7 +107,12 @@ function sameAudience(deckA, deckB) {
 }
 
 /** Pure MCQ-batch gate (exported for negative-path unit tests). */
-export function auditMcqBatch(task, rows, allBundledRows, deps = { lookupPmdcLabel, lrThemeUnitFor, NUMS_TOS_LR_THEME_TITLE_TO_UNIT }) {
+export function auditMcqBatch(task, rows, allBundledRows, deps = {}) {
+  const lookup = deps.lookupPmdcLabel ?? lookupPmdcLabel;
+  const lrUnitFor = deps.lrThemeUnitFor ?? lrThemeUnitFor;
+  const lrTitles = deps.NUMS_TOS_LR_THEME_TITLE_TO_UNIT ?? NUMS_TOS_LR_THEME_TITLE_TO_UNIT;
+  const scienceTarget = deps.bfapScienceTarget ?? bfapScienceTarget;
+  const drillFor = deps.deriveUsatDrill ?? deriveUsatDrill;
   const errors = [];
   if (!Array.isArray(rows)) return { errors: [`Export ${task.exportName} is not an array`] };
   const batchRows = rows.filter((q) => task.slices.some((s) => String(q.key ?? "").startsWith(s.keyPrefix)));
@@ -119,14 +131,32 @@ export function auditMcqBatch(task, rows, allBundledRows, deps = { lookupPmdcLab
     }
     const keyDist = { A: 0, B: 0, C: 0, D: 0 };
     const isLrTheme = slice.placement === "national_mdcat_lr_theme";
+    const isBfapFsc = slice.placement === "bfap_fsc_extra";
+    const isBfapAptitude = slice.placement === "bfap_aptitude";
+    const hasFineTopics = isBfapFsc || isBfapAptitude;
     if (
       isLrTheme &&
-      (slice.subject !== "Logical Reasoning" ||
-        deps.NUMS_TOS_LR_THEME_TITLE_TO_UNIT[slice.topic] !== slice.unitId)
+      (slice.subject !== "Logical Reasoning" || lrTitles[slice.topic] !== slice.unitId)
     ) {
       errors.push(
         `${slice.keyPrefix}: ${slice.subject}/${slice.topic} is not a verbatim NUMS-2026 TOS §6 National-MDCAT theme title for ${slice.unitId}`,
       );
+    }
+    if (hasFineTopics && (!Array.isArray(slice.topics) || slice.topics.length === 0)) {
+      errors.push(`${slice.keyPrefix}: BFAP placement requires an explicit non-empty fine-topics list`);
+    }
+    if (isBfapFsc) {
+      const chapter = BFAP_FSC_EXTRA_CHAPTERS[slice.chapterId];
+      const numsArea = NUMS_CONTENT_AREAS.find((a) => a.id === slice.numsAreaId);
+      if (!chapter || chapter.subject !== slice.subject) {
+        errors.push(`${slice.keyPrefix}: unknown or wrong-subject BFAP FSc chapter ${slice.chapterId}`);
+      }
+      if (!numsArea || !(numsArea.fsc_chapter_ids ?? []).includes(slice.chapterId)) {
+        errors.push(`${slice.keyPrefix}: ${slice.chapterId} is not an official FSc chapter for NUMS area ${slice.numsAreaId}`);
+      }
+    }
+    if (isBfapAptitude && !["Quantitative", "Verbal"].includes(slice.subject)) {
+      errors.push(`${slice.keyPrefix}: BFAP aptitude placement is restricted to Quantitative/Verbal, got ${slice.subject}`);
     }
     for (const q of sliceRows) {
       const id = q.key ?? "(missing key)";
@@ -145,12 +175,15 @@ export function auditMcqBatch(task, rows, allBundledRows, deps = { lookupPmdcLab
       }
       if (q.pastPaper) errors.push(`${id}: original item must not carry a pastPaper tag`);
       if (FORBIDDEN_SOURCE.test(String(q.source ?? ""))) errors.push(`${id}: forbidden third-party source ${q.source}`);
-      if (q.subject !== slice.subject || q.topic !== slice.topic) {
-        errors.push(`${id}: expected ${slice.subject} / ${slice.topic}, got ${q.subject} / ${q.topic}`);
+      const topicOk = hasFineTopics
+        ? Array.isArray(slice.topics) && slice.topics.includes(q.topic)
+        : q.topic === slice.topic;
+      if (q.subject !== slice.subject || !topicOk) {
+        errors.push(`${id}: expected ${slice.subject} / ${hasFineTopics ? "a declared fine topic" : slice.topic}, got ${q.subject} / ${q.topic}`);
       }
-      const mapping = deps.lookupPmdcLabel(q.subject, q.topic);
       if (isLrTheme) {
-        const themeUnit = deps.lrThemeUnitFor(q.key, q.topic);
+        const mapping = lookup(q.subject, q.topic);
+        const themeUnit = lrUnitFor(q.key, q.topic);
         if (themeUnit !== slice.unitId) {
           errors.push(`${id}: lib/lr-themes.ts must place ${q.topic} to ${slice.unitId}, got ${themeUnit}`);
         }
@@ -159,8 +192,21 @@ export function auditMcqBatch(task, rows, allBundledRows, deps = { lookupPmdcLab
         if (!mapping || mapping.disposition !== "review" || mapping.unit_id !== slice.unitId) {
           errors.push(`${id}: PMDC-PDF-pending LR registry entry must stay review:${slice.unitId}, got ${mapping?.disposition}:${mapping?.unit_id}`);
         }
-      } else if (!mapping || mapping.disposition !== "map" || mapping.unit_id !== slice.unitId || mapping.confidence !== "high") {
-        errors.push(`${id}: crosswalk must map high-confidence to ${slice.unitId}, got ${mapping?.disposition}:${mapping?.unit_id}`);
+      } else if (isBfapFsc) {
+        const target = scienceTarget(q.subject, q.topic, q.key);
+        if (target !== slice.chapterId) {
+          errors.push(`${id}: BFAP science router must place ${q.topic} in ${slice.chapterId}, got ${target}`);
+        }
+      } else if (isBfapAptitude) {
+        const sections = drillFor([{ subject: q.subject, topic: q.topic }])[q.subject] ?? [];
+        if (!sections.some((s) => s.name === slice.section)) {
+          errors.push(`${id}: BFAP drill must place ${q.topic} in ${slice.section}, got ${sections.map((s) => s.name).join(", ") || "unplaced"}`);
+        }
+      } else {
+        const mapping = lookup(q.subject, q.topic);
+        if (!mapping || mapping.disposition !== "map" || mapping.unit_id !== slice.unitId || mapping.confidence !== "high") {
+          errors.push(`${id}: crosswalk must map high-confidence to ${slice.unitId}, got ${mapping?.disposition}:${mapping?.unit_id}`);
+        }
       }
       const stemNorm = normText(q.question_text);
       const stemTokens = tokenSet(q.question_text);
@@ -182,7 +228,9 @@ export function auditMcqBatch(task, rows, allBundledRows, deps = { lookupPmdcLab
     }
     sliceSummaries.push({
       keyPrefix: slice.keyPrefix,
-      unitId: slice.unitId,
+      unitId: slice.unitId ?? null,
+      ...(slice.chapterId ? { chapterId: slice.chapterId, numsAreaId: slice.numsAreaId } : {}),
+      ...(slice.section ? { section: slice.section } : {}),
       count: sliceRows.length,
       keyDistribution: keyDist,
       difficulties: sliceRows.reduce((m, q) => ((m[q.difficulty ?? "unset"] = (m[q.difficulty ?? "unset"] ?? 0) + 1), m), {}),
@@ -384,6 +432,12 @@ export async function runContentQueueAudit({ root = ROOT } = {}) {
       title: t.title,
       target: t.plannedDeckId ?? t.plannedFile ?? null,
       crosswalkPreview: (t.slices ?? []).map((s) => {
+        if (s.placement === "bfap_fsc_extra") {
+          return `${s.subject}/${(s.topics ?? []).length} fine topics -> ${s.chapterId} + NUMS ${s.numsAreaId}`;
+        }
+        if (s.placement === "bfap_aptitude") {
+          return `${s.subject}/${(s.topics ?? []).length} fine topics -> BFAP ${s.section}`;
+        }
         const m = lookupPmdcLabel(s.subject, s.topic);
         return `${s.subject}/${s.topic} -> ${m?.disposition}:${m?.unit_id} (${m?.confidence})`;
       }),

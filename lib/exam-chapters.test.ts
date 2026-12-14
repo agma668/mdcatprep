@@ -49,9 +49,9 @@ function makeRow(over: Partial<ClassifiedOriginalRow> & { optionA?: string; opti
   };
 }
 
-test("all 26 stem-verified BFAP science overrides resolve to real bank rows", () => {
+test("all 29 stem/topic-verified BFAP science overrides resolve to real bank rows", () => {
   const entries = Object.entries(BFAP_SCIENCE_KEY_OVERRIDES);
-  assert.equal(entries.length, 26);
+  assert.equal(entries.length, 29);
   const byKey = new Map(USAT_ELITE_BANK.map((q) => [q.key, q]));
   for (const [key, target] of entries) {
     const q = byKey.get(key);
@@ -130,14 +130,14 @@ test("re-lettered / parenthetical-reordered twins collapse while bank rows stay 
   assert.equal(MDCAT_QUESTIONS.find((q) => q.key === "bank2-bio-007-fertilisation-site")?.correct_answer, "C");
 });
 
-test("accounting conserves every MDCAT (1,304 after Batch 5) and BFAP (417) input row with zero unplaced", () => {
+test("accounting conserves every MDCAT (1,376 after Batch 6) and BFAP (465) input row with zero unplaced", () => {
   const d = getExamChapterData();
   const mdcatTotal = MDCAT_QUESTIONS.length;
-  assert.equal(mdcatTotal, 1304); // 929 base + 147 Batch-1 + 180 Batch-2/3/4 + 48 Batch-5
-  assert.equal(USAT_ELITE_BANK.length, 417);
-  assert.equal(d.accounting.inputRows, mdcatTotal + 417);
+  assert.equal(mdcatTotal, 1376); // prior 1,304 + 72 Batch-6 shared-science/LR rows
+  assert.equal(USAT_ELITE_BANK.length, 465);
+  assert.equal(d.accounting.inputRows, mdcatTotal + 465);
   assert.equal(d.accounting.mdcatAccounted, mdcatTotal);
-  assert.equal(d.accounting.bfapAccounted, 417);
+  assert.equal(d.accounting.bfapAccounted, 465);
   assert.deepEqual(d.accounting.unplacedRows, []);
   assert.equal(d.accounting.unplayableRows, 0);
   const officialRuns = Object.entries(d.runs).filter(([id]) => /^mdcat:(?:B|C|P|E|LR)-\d{2}$/.test(id));
@@ -146,22 +146,22 @@ test("accounting conserves every MDCAT (1,304 after Batch 5) and BFAP (417) inpu
   assert.equal(officialRuns.filter(([id]) => /^mdcat:[BCP]-/.test(id)).length, 52);
 
   const placedSum = Object.values(d.accounting.placedByBankAndTarget).reduce((a, b) => a + b, 0);
-  assert.equal(placedSum, mdcatTotal + 417);
+  assert.equal(placedSum, mdcatTotal + 465);
 
   // MDCAT own rows: playable + collapsed own = mdcatTotal.
   const mdcatOwnCollapsed = d.accounting.collapsedPairs.filter((p) => p.track === "mdcat" && p.bank === "mdcat").length;
   assert.equal(d.tracks.mdcat.totals.ownPlayable + mdcatOwnCollapsed, mdcatTotal);
-  // BFAP own rows: playable + collapsed own = 417.
+  // BFAP own rows: playable + collapsed own = 465.
   const bfapOwnCollapsed = d.accounting.collapsedPairs.filter((p) => p.track === "bfap" && p.bank === "bfap").length;
-  assert.equal(d.tracks.bfap.totals.ownPlayable + bfapOwnCollapsed, 417);
-  // Cross-bank union on MDCAT = mdcatTotal MDCAT + 177 BFAP science (240 BFAP Quant/Verbal stay out).
+  assert.equal(d.tracks.bfap.totals.ownPlayable + bfapOwnCollapsed, 465);
+  // Cross-bank union on MDCAT = mdcatTotal MDCAT + 201 BFAP science (264 BFAP Quant/Verbal stay out).
   const bfapScience = USAT_ELITE_BANK.filter((q) => ["Biology", "Chemistry", "Physics"].includes(q.subject)).length;
   const mdcatCollapsedTotal = d.accounting.collapsedPairs.filter((p) => p.track === "mdcat").length;
   assert.equal(d.tracks.mdcat.totals.playable + mdcatCollapsedTotal, mdcatTotal + bfapScience);
-  // Cross-bank union on BFAP = 417 BFAP + MDCAT science (MDCAT English + LR stay out).
+  // Cross-bank union on BFAP = 465 BFAP + MDCAT science (MDCAT English + LR stay out).
   const mdcatScience = MDCAT_QUESTIONS.filter((q) => ["Biology", "Chemistry", "Physics"].includes(q.subject)).length;
   const bfapCollapsedTotal = d.accounting.collapsedPairs.filter((p) => p.track === "bfap").length;
-  assert.equal(d.tracks.bfap.totals.playable + bfapCollapsedTotal, 417 + mdcatScience);
+  assert.equal(d.tracks.bfap.totals.playable + bfapCollapsedTotal, 465 + mdcatScience);
   // Verified cross-bank allosteric-inhibitor twin collapses inside B-06.
   const planB06 = d.runs["mdcat:B-06"];
   assert.ok(planB06.sharedKeys.includes("usat-el-b-013"));
@@ -171,6 +171,42 @@ test("accounting conserves every MDCAT (1,304 after Batch 5) and BFAP (417) inpu
   const planP10 = d.runs["mdcat:P-10"];
   assert.ok(planP10.ownKeys.includes("cd4480fd-4dcb-5100-9e80-9d966948d30d"));
   assert.ok(planP10.sharedKeys.includes("usat-el-p-007"));
+});
+
+test("Batch 6 expands exact thin MDCAT/NUMS/BFAP decks without claiming FSc-only PMDC units", () => {
+  const d = getExamChapterData();
+  const chapter = (track: "mdcat" | "nums" | "bfap", id: string) =>
+    d.tracks[track].subjects.flatMap((s) => s.chapters).find((c) => c.id === id);
+
+  for (const [mdcatId, numsId] of [
+    ["C-07", "NC-07"],
+    ["C-17", "NC-17"],
+    ["C-19", "NC-19"],
+    ["P-04", "NP-03"],
+    ["P-11", "NP-09"],
+  ] as const) {
+    assert.equal(chapter("mdcat", mdcatId)?.ownCount, 24, mdcatId);
+    assert.equal(chapter("nums", numsId)?.playableCount, 24, numsId);
+    assert.equal(chapter("bfap", mdcatId)?.playableCount, 24, `bfap:${mdcatId}`);
+  }
+  assert.equal(chapter("mdcat", "LR-05")?.ownCount, 8);
+  assert.equal(chapter("mdcat", "LR-06")?.ownCount, 9);
+  assert.equal(chapter("nums", "NB-10")?.playableCount, 15);
+  assert.equal(chapter("nums", "NB-06")?.playableCount, 19);
+  assert.equal(chapter("bfap", "fsc:fsc-bio-monera")?.ownCount, 15);
+  assert.equal(chapter("bfap", "fsc:fsc-bio-diversity")?.ownCount, 19);
+
+  // FSc-only Monera/Animalia supplement MDCAT's broader FSc union, never its 61-unit own count.
+  assert.equal(chapter("mdcat", "NB-10"), undefined);
+  assert.equal(Object.keys(d.runs).filter((id) => /^mdcat:(?:B|C|P|E|LR)-\d{2}$/.test(id)).length, 61);
+  for (const k of ["bfap-b6-monera-01", "bfap-b6-monera-02", "bfap-b6-monera-12"]) {
+    const q = USAT_ELITE_BANK.find((row) => row.key === k)!;
+    assert.equal(bfapScienceTarget(q.subject, q.topic, q.key), "fsc-bio-monera");
+  }
+  assert.deepEqual(
+    [d.tracks.mdcat.totals.playable, d.tracks.nums.totals.playable, d.tracks.bfap.totals.playable],
+    [1573, 1230, 1603],
+  );
 });
 
 test("own-first ordering holds for MDCAT, NUMS and BFAP chapter runs", () => {
@@ -253,6 +289,19 @@ test("BFAP drill has no catch-all More Verbal / More Quantitative buckets", () =
       [],
     );
   }
+  const sectionOf = (subject: string, topic: string) => deriveUsatDrill([{ subject, topic }])[subject][0]?.name;
+  assert.equal(sectionOf("Quantitative", "Mensuration — Circle Sectors"), "Geometry, Mensuration & Trigonometry");
+  assert.equal(sectionOf("Quantitative", "Time & Work — Partial Collaboration"), "Pipes, Cisterns & Work");
+  assert.equal(sectionOf("Quantitative", "Time & Work — Wage Distribution"), "Pipes, Cisterns & Work");
+  assert.equal(sectionOf("Verbal", "Parts of speech — verb form"), "Parts of Speech");
+  assert.equal(sectionOf("Verbal", "Parts of speech — particles and prepositions"), "Parts of Speech");
+  const d = getExamChapterData();
+  assert.equal(d.runs["bfap:bfap-group:Quantitative:Geometry, Mensuration & Trigonometry"].orderedKeys.length, 21);
+  assert.equal(d.runs["bfap:bfap-group:Quantitative:Pipes, Cisterns & Work"].orderedKeys.length, 14);
+  assert.equal(d.runs["bfap:bfap-group:Verbal:Parts of Speech"].orderedKeys.length, 13);
+  assert.equal(d.runs["bfap:bfap-group:Verbal:Comprehension & Idioms"].orderedKeys.length, 11);
+  assert.ok(d.runs["bfap:bfap-group:Verbal:Parts of Speech"].orderedKeys.includes("usat-el-v-060"));
+  assert.ok(d.runs["bfap:bfap-group:Verbal:Parts of Speech"].orderedKeys.includes("usat-el-v-059"));
 });
 
 test("all 16 flashcard decks have chapter metadata and every unit reference is real", () => {

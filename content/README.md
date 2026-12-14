@@ -22,7 +22,7 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **16,647** medical questions: 9,536 chaptered, 4,448 unfiled, 2,663 in past-paper sets
-- **682** questions in the other test banks (BFAP Pre-Medical 417, unkeyed HEC scholarship scan transcriptions 60, NUST NET 81, PMA 41, NUMS psych scenarios 3, NUMS 2025 memory-based set 80)
+- **730** questions in the other test banks (BFAP Pre-Medical 465, unkeyed HEC scholarship scan transcriptions 60, NUST NET 81, PMA 41, NUMS psych scenarios 3, NUMS 2025 memory-based set 80)
 - **409** flashcards in 16 decks
 - **52** notes units
 
