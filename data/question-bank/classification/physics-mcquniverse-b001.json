@@ -3,6 +3,8 @@
   "batch_id": "PHYS-MCQUNIVERSE-2026-12-14-B001",
   "classification_layer": "question_level_candidate_metadata",
   "created_at": "2026-12-14",
+  "base_ref": "main",
+  "base_commit": "5d6f0e7e47f1bcd3f4438c8838000a88f035f2da",
   "source": {
     "path": "knowledge-base/questions/Physics/physics_mcquniverse.md",
     "git_blob_sha": "a1c622f79d24cdba7a2d0c30359982be990441d3",
@@ -15,7 +17,8 @@
   },
   "taxonomy": {
     "path": "lib/mdcat-topics.ts",
-    "status": "runtime_taxonomy_candidates_only",
+    "runtime_taxonomy_blob_sha": "f14251e73b07a98bed7d0ef7931e53e529b8088a",
+    "status": "candidate_destinations_only",
     "crosswalk_status": "no approved crosswalk for this source"
   },
   "syllabus_version": "PMDC-2025-provisional",
@@ -27,8 +30,8 @@
   "counts": {
     "total": 300,
     "byStatus": {
-      "REVIEW": 282,
-      "HOLD": 18
+      "REVIEW": 290,
+      "HOLD": 10
     },
     "bySection": {
       "Force & Motion": 93,
@@ -38,19 +41,20 @@
     },
     "byCandidate": {
       "Vectors and Equilibrium": 4,
-      "Kinematics": 27,
-      "Force and Motion": 39,
+      "Kinematics": 39,
+      "Force and Motion": 26,
       "Work and Energy": 60,
-      "Rotational and Circular Motion": 50,
-      "UNASSIGNED": 18,
-      "Oscillations and Waves": 93,
+      "Rotational and Circular Motion": 55,
+      "Measurements": 1,
+      "UNASSIGNED": 10,
+      "Oscillations and Waves": 95,
       "Light and Optics": 2,
-      "Heat and Thermodynamics": 7
+      "Heat and Thermodynamics": 8
     },
     "byConfidence": {
-      "medium": 45,
-      "high": 237,
-      "low": 18
+      "medium": 86,
+      "high": 204,
+      "low": 10
     }
   },
   "validation": {
@@ -58,6 +62,7 @@
     "all_fingerprints_present": true,
     "source_occurrences": 300,
     "source_markers": 820,
+    "source_blob_unchanged": true,
     "original_content_modified": false,
     "all_records_preserved": true
   },
@@ -169,8 +174,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -198,8 +203,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -285,8 +290,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -633,8 +638,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -749,8 +754,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -1184,8 +1189,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -1358,8 +1363,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -1677,8 +1682,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -2112,8 +2117,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -2199,13 +2204,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Measurements",
+        "topic": "Measurement"
       },
-      "confidence": "low",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -2228,13 +2233,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Kinematics",
-        "topic": "Kinematics"
+        "chapter": null,
+        "topic": null
       },
-      "confidence": "high",
+      "confidence": "low",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "REVIEW",
-      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
+      "status": "HOLD",
+      "reason": "The stem depends on orbital mechanics and does not support a unique available chapter without further syllabus/topic review.",
       "original_occurrence_preserved": true
     },
     {
@@ -2344,8 +2349,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -2402,8 +2407,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -2495,7 +2500,7 @@
       "confidence": "low",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "reason": "The stem does not specify which conserved quantity is being tested; options/context are required to distinguish the topic.",
       "original_occurrence_preserved": true
     },
     {
@@ -2605,8 +2610,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -2692,8 +2697,8 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Force and Motion",
-        "topic": "Force and Motion"
+        "chapter": "Kinematics",
+        "topic": "Kinematics"
       },
       "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
@@ -3191,7 +3196,7 @@
       "confidence": "low",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "reason": "Escape-velocity questions concern gravitation, for which the current Physics taxonomy has no dedicated chapter; do not force them into Work and Energy or circular motion.",
       "original_occurrence_preserved": true
     },
     {
@@ -3220,7 +3225,7 @@
       "confidence": "low",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "reason": "Escape-velocity questions concern gravitation, for which the current Physics taxonomy has no dedicated chapter; do not force them into Work and Energy or circular motion.",
       "original_occurrence_preserved": true
     },
     {
@@ -3365,7 +3370,7 @@
       "confidence": "low",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "reason": "Escape-velocity questions concern gravitation, for which the current Physics taxonomy has no dedicated chapter; do not force them into Work and Energy or circular motion.",
       "original_occurrence_preserved": true
     },
     {
@@ -3417,13 +3422,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Work and Energy",
+        "topic": "Work and Energy"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -4061,7 +4066,7 @@
       "confidence": "low",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "reason": "Escape-velocity questions concern gravitation, for which the current Physics taxonomy has no dedicated chapter; do not force them into Work and Energy or circular motion.",
       "original_occurrence_preserved": true
     },
     {
@@ -4232,7 +4237,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4261,7 +4266,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4290,7 +4295,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4319,7 +4324,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4348,7 +4353,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4377,7 +4382,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4406,7 +4411,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4435,7 +4440,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4464,7 +4469,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4493,7 +4498,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4522,7 +4527,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4551,7 +4556,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4580,7 +4585,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4609,7 +4614,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4638,7 +4643,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4667,7 +4672,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4696,7 +4701,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4722,13 +4727,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Rotational and Circular Motion",
+        "topic": "Rotational and Circular Motion"
       },
-      "confidence": "low",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -4751,13 +4756,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Rotational and Circular Motion",
+        "topic": "Rotational and Circular Motion"
       },
-      "confidence": "low",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -4957,7 +4962,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -4986,7 +4991,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5015,7 +5020,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5044,7 +5049,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5073,7 +5078,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5102,7 +5107,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5131,7 +5136,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5157,13 +5162,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Rotational and Circular Motion",
+        "topic": "Rotational and Circular Motion"
       },
-      "confidence": "low",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -5189,7 +5194,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5247,7 +5252,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5276,7 +5281,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5305,7 +5310,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5334,7 +5339,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5360,13 +5365,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Rotational and Circular Motion",
+        "topic": "Rotational and Circular Motion"
       },
-      "confidence": "low",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -5421,7 +5426,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5450,7 +5455,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5479,7 +5484,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5508,7 +5513,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5563,10 +5568,10 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": "Work and Energy",
-        "topic": "Work and Energy"
+        "chapter": "Rotational and Circular Motion",
+        "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5595,7 +5600,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -5624,7 +5629,7 @@
         "chapter": "Rotational and Circular Motion",
         "topic": "Rotational and Circular Motion"
       },
-      "confidence": "high",
+      "confidence": "medium",
       "syllabus_version": "PMDC-2025-provisional",
       "status": "REVIEW",
       "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
@@ -7419,13 +7424,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -8173,13 +8178,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     },
     {
@@ -8753,13 +8758,13 @@
       },
       "candidate": {
         "subject": "Physics",
-        "chapter": null,
-        "topic": null
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
       },
-      "confidence": "low",
+      "confidence": "high",
       "syllabus_version": "PMDC-2025-provisional",
-      "status": "HOLD",
-      "reason": "Question-level evidence does not support a sufficiently specific canonical topic.",
+      "status": "REVIEW",
+      "reason": "Question stem supports this candidate; the source-to-canonical crosswalk for this collection is not approved, so retain REVIEW pending reconciliation.",
       "original_occurrence_preserved": true
     }
   ]
