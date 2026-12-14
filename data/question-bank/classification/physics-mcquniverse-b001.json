@@ -83,7 +83,9 @@
     "source_markers": 820,
     "source_blob_unchanged": true,
     "original_content_modified": false,
-    "duplicate_source_signatures_preserved": true
+    "duplicate_source_signatures_preserved": true,
+    "duplicate_source_signature_groups": 0,
+    "occurrences_in_duplicate_source_groups": 0
   },
   "records": [
     {
