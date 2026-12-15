@@ -68,7 +68,8 @@ const FAQS = [
     items: [
       {
         q: "What is the difference between MDCAT and NUMS?",
-        a: "MDCAT is the national medical admission test conducted by PMDC (Pakistan Medical and Dental Council) — it is mandatory for MBBS/BDS admission in public and private colleges. NUMS (National University of Medical Sciences) runs its own entry test for its affiliated institutions; NUMS MDCAT is held separately, usually before the national MDCAT.",
+        a: "The national MDCAT is used for undergraduate medical and dental admissions through the provincial and federal admitting process. NUMS is the admitting university for Armed Forces-administered medical and dental colleges and conducts its own test; the PM&DC 2026 regulations state that the NUMS admission test is considered only for those colleges. Check the current prospectus of the institution you are applying to.",
+        sourceUrl: "https://pmdc.pk/Documents/law/PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
       },
       {
         q: "What subjects are in the MDCAT, and what is the marks distribution?",
@@ -80,11 +81,12 @@ const FAQS = [
       },
       {
         q: "What is the eligibility criteria for MDCAT?",
-        a: "You need at least 60% marks in FSc pre-medical (or an equivalent A-Level combination of Biology, Chemistry and Physics). DAE and other equivalent holders should verify their case with PMDC directly. There is no age limit.",
+        a: "The general academic requirement is at least 60% in HSSC or an equivalent 12th-grade qualification, with Biology and Chemistry as mandatory subjects; Physics or Mathematics may be the other qualifying subject. The Council may notify a higher percentage, and category-specific rules can differ, so check the current PM&DC regulations and your admitting university’s notice.",
+        sourceUrl: "https://pmdc.pk/Documents/law/PM%26DC%20%28ADMISSIONS%2C%20CURRICULUM%20AND%20CONDUCT%29%20POLICY%20AND%20REGULATIONS%202026.pdf",
       },
       {
         q: "How many times can I attempt MDCAT?",
-        a: "There is currently no limit on MDCAT attempts — repeaters sit the test every year. A gap year with focused practice is a common and proven route to a better score.",
+        a: "If you are applying again, check the current year’s PM&DC registration notice and the relevant admitting university’s rules before applying. This FAQ does not claim an unlimited lifetime attempt allowance; follow the conditions published for the examination cycle you intend to sit.",
       },
     ],
   },
@@ -190,19 +192,24 @@ export default function FAQPage() {
               <div key={category}>
                 <h2 className="text-xl font-extrabold text-[var(--color-accent-light)] mb-6">{category}</h2>
                 <div className="space-y-3">
-                  {items.map(({ q, a }) => (
+                  {items.map((item) => (
                     <details
-                      key={q}
+                      key={item.q}
                       className="group bg-white/[0.06] border border-white/10 rounded-[var(--radius-lg)] overflow-hidden"
                     >
                       <summary className="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer list-none select-none hover:bg-white/[0.08] transition-colors">
-                        <span className="font-semibold text-white text-sm">{q}</span>
+                        <span className="font-semibold text-white text-sm">{item.q}</span>
                         <span className="shrink-0 w-6 h-6 flex items-center justify-center rounded-full bg-white/10 transition-transform duration-200 group-open:rotate-180 text-[var(--color-accent-light)]">
                           ↓
                         </span>
                       </summary>
                       <div className="px-6 pb-5 pt-1">
-                        <p className="text-sm text-white/70 leading-relaxed">{a}</p>
+                        <p className="text-sm text-white/70 leading-relaxed" >{item.a}</p>
+                        {"sourceUrl" in item && item.sourceUrl ? (
+                          <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs font-semibold text-[var(--color-accent-light)] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+                            Official PM&DC regulations (2026)
+                          </a>
+                        ) : null}
                       </div>
                     </details>
                   ))}
