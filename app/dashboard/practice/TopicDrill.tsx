@@ -2,10 +2,59 @@
 
 import { TrackedLink } from '@/components/TrackedLink';
 import { useState, useMemo } from 'react'
-import Link from 'next/link'
 import { ChevronDown, ChevronRight, BookOpen, ArrowRight } from 'lucide-react'
-import { MDCAT_TAXONOMY } from '@/lib/mdcat-topics'
+import {
+  MDCAT_TAXONOMY,
+  taxonomyChapterPlacement,
+  type TaxonomyChapterPlacement,
+} from '@/lib/mdcat-topics'
 import { subjectIcon } from '@/lib/subjects'
+
+/** Official PMDC-2025 units in unit order first, then combined and pre-2025 FSc groupings. */
+const PLACED_TAXONOMY: Record<string, TaxonomyChapterPlacement[]> = Object.fromEntries(
+  Object.entries(MDCAT_TAXONOMY).map(([subject, tax]) => {
+    const placed = tax.chapters.map((chapter, index) => ({
+      ...taxonomyChapterPlacement(subject, chapter),
+      index,
+    }))
+    placed.sort((a, b) => {
+      const rank = (x: (typeof placed)[number]) => (x.isLegacy ? 2 : x.isCombined ? 1 : 0)
+      const diff = rank(a) - rank(b)
+      if (diff !== 0) return diff
+      if (rank(a) === 0 && a.unit && b.unit) return a.unit.unit - b.unit.unit || a.index - b.index
+      return a.index - b.index
+    })
+    return [
+      subject,
+      placed.map(({ index: _index, ...placement }) => {
+        void _index
+        return placement
+      }),
+    ]
+  })
+)
+
+/** Honest tile subtitle: distinct official PMDC units vs broader / pre-2025 / scope-only groupings. */
+const TAXONOMY_SUBTITLE: Record<string, string> = Object.fromEntries(
+  Object.entries(PLACED_TAXONOMY).map(([subject, placed]) => {
+    if (subject === 'English') {
+      return [subject, `${placed.length} practice groupings · PMDC PDF headings pending`]
+    }
+    if (subject === 'Logical Reasoning') {
+      return [subject, `${placed.length} reasoning groupings · PMDC PDF headings pending`]
+    }
+    const unitIds = new Set(
+      placed.flatMap((p) => (p.unit && !p.isLegacy ? [p.unit.id] : []))
+    )
+    const exactChapters = placed.filter((p) => p.unit && !p.isLegacy && !p.isCombined).length
+    const groupings = placed.length - exactChapters
+    const text =
+      unitIds.size === 0
+        ? `${placed.length} practice ${placed.length === 1 ? 'grouping' : 'groupings'}`
+        : `${unitIds.size} PMDC units${groupings > 0 ? ` · ${groupings} broader/FSc ${groupings === 1 ? 'grouping' : 'groupings'}` : ''}`
+    return [subject, text]
+  })
+)
 
 type Props = {
   subjects: string[]
@@ -85,9 +134,7 @@ export function TopicDrill({ subjects, bankTopicsBySubject, bankCountsBySubject 
                     {subject}
                   </span>
                   <span className="block text-xs text-[var(--color-text-muted)] mt-0.5">
-                    {taxonomy
-                      ? `${taxonomy.chapters.length} chapters`
-                      : 'No taxonomy data'}
+                    {taxonomy ? TAXONOMY_SUBTITLE[subject] : 'No taxonomy data'}
                   </span>
                 </span>
                 <span className="text-[11px] font-bold text-[var(--color-text-muted)] bg-white/[0.04] border border-white/10 rounded-full px-2.5 py-1 shrink-0">
@@ -103,7 +150,7 @@ export function TopicDrill({ subjects, bankTopicsBySubject, bankCountsBySubject 
               {/* Chapters */}
               {isExpanded && taxonomy && (
                 <div className="border-t border-white/5 bg-white/[0.01]">
-                  {taxonomy.chapters.map(chapter => {
+                  {(PLACED_TAXONOMY[subject] ?? []).map(({ chapter, unit, isLegacy, isCombined }) => {
                     const chCount = chapterCounts[subject]?.[chapter.name] ?? 0
                     const chExpanded = expandedChapter === `${subject}::${chapter.name}`
 
@@ -122,6 +169,17 @@ export function TopicDrill({ subjects, bankTopicsBySubject, bankCountsBySubject 
                             </span>
                             <span className="block text-xs text-[var(--color-text-muted)]">
                               {chapter.topics.length} topic{chapter.topics.length === 1 ? '' : 's'}
+                              {isLegacy
+                                ? ' · pre-2025 FSc grouping'
+                                : unit
+                                  ? ` · PMDC ${unit.id}${isCombined ? ' primary' : ''}${
+                                      unit.title.toLowerCase() !== chapter.name.toLowerCase()
+                                        ? `: ${unit.title}`
+                                        : ''
+                                    }`
+                                  : isCombined && subject === 'Logical Reasoning'
+                                    ? ' · NUMS / reasoning grouping'
+                                    : ''}
                             </span>
                           </span>
                           <span className="text-[10px] font-bold text-[var(--color-text-muted)] bg-white/[0.04] border border-white/10 rounded-full px-2 py-0.5 shrink-0">

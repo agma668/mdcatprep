@@ -1,8 +1,13 @@
 // Physics — MDCAT exam-style MCQs written from the PMDC MDCAT syllabus.
-// Covers Measurement, Kinematics, Dynamics, Work-Energy-Power, Fluids,
-// Oscillations, Waves, Light & Optics, Heat, Electricity & Magnetism and Modern Physics.
+// Covers Measurement, Vectors & Equilibrium (P-01), Kinematics, Dynamics,
+// Work-Energy-Power, Fluids, Oscillations, Waves, Light & Optics, Heat,
+// Electricity & Magnetism, Alternating Current (P-12) and Modern Physics.
+// New original gap batches live in lib/physics-gap-questions.ts so existing
+// rows, keys and option order below remain byte-for-byte untouched.
 
 // Same shape as lib/resources.ts so the practice session renders it.
+
+import { PHYSICS_GAP_QUESTIONS } from './physics-gap-questions.ts'
 
 export type ResourceQuestion = {
   key: string
@@ -20,6 +25,7 @@ export type ResourceQuestion = {
 }
 
 export const PHYSICS_QUESTIONS: ResourceQuestion[] = [
+  ...PHYSICS_GAP_QUESTIONS,
   {
     key: 'af9c49aa-0f70-5010-b356-c0bb428f867f',
     subject: 'Physics',

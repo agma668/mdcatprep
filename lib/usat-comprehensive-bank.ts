@@ -7,6 +7,8 @@
 // PORTAL_BANK_COUNTS.usat from USAT_ELITE_BANK.length, so adding questions
 // updates every surface (portal page, /exams hub, hero) automatically.
 
+import { BFAP_OWN_EXPANSION_B6_QUESTIONS } from "./bfap-own-expansion-b6-questions.ts";
+
 export type USATEliteQuestion = {
   key: string;
   subject: 'Quantitative' | 'Verbal' | 'Biology' | 'Chemistry' | 'Physics';
@@ -5921,4 +5923,6 @@ export const USAT_ELITE_BANK: USATEliteQuestion[] = [
     source: '2023 HEC paper pattern',
   },
 
+  // --- FIRST-PARTY BATCH 6: NUMS FSC-ONLY + BFAP THIN DECKS (48) ---
+  ...BFAP_OWN_EXPANSION_B6_QUESTIONS,
 ];

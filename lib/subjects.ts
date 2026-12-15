@@ -22,12 +22,13 @@ export function subjectIcon(name: string | null | undefined): string {
 
 
 /**
- * Exam-specific subject mappings. Each entry test covers specific subjects.
- * Students should only see subjects relevant to their target exam. MDCAT and
- * NUMS share the PMDC syllabus, except that NUMS Paper-I also carries a Logical
- * Reasoning section — that bank now exists (lib/past-paper-bank.ts), which is
- * why NUMS lists it and the national MDCAT does not.
+ * Exam-specific subject mappings. National MDCAT follows PMDC-2025 (81 Bio ·
+ * 45 Chem · 36 Phys · 9 English · 9 Logical Reasoning). NUMS-2026 Paper-I has
+ * its own TOS (55/40/40/15 across 4 subjects): TOS §6 lists Logical Reasoning
+ * for National MDCAT only, so NUMS does NOT list it here.
  */
+const NATIONAL_MDCAT_SUBJECTS = ['Biology', 'Chemistry', 'Physics', 'English', 'Logical Reasoning'] as const
+const NUMS_PAPER_ONE_SUBJECTS = ['Biology', 'Chemistry', 'Physics', 'English'] as const
 /**
  * Subject names of the HEC USAT bank (lib/usat-comprehensive-bank.ts) — these
  * literal strings must match the bank's `subject` values exactly, because
@@ -42,11 +43,11 @@ export const USAT_SUBJECTS: readonly string[] = [
 ]
 
 export const COLLEGE_SUBJECTS: Record<string, readonly string[]> = {
-  'MDCAT': ['Biology', 'Chemistry', 'Physics', 'English'],
-  'NUMS': ['Biology', 'Chemistry', 'Physics', 'English', 'Logical Reasoning'],
-  'UHS': ['Biology', 'Chemistry', 'Physics', 'English'],
-  'SZABMU': ['Biology', 'Chemistry', 'Physics', 'English'],
-  'ETEA': ['Biology', 'Chemistry', 'Physics', 'English'],
+  'MDCAT': NATIONAL_MDCAT_SUBJECTS,
+  'NUMS': NUMS_PAPER_ONE_SUBJECTS,
+  'UHS': NATIONAL_MDCAT_SUBJECTS,
+  'SZABMU': NATIONAL_MDCAT_SUBJECTS,
+  'ETEA': NATIONAL_MDCAT_SUBJECTS,
   // Matches the signup value "HEC USAT-M" (and any USAT.* target text).
   'USAT-M': USAT_SUBJECTS,
   'USAT': USAT_SUBJECTS,
@@ -58,9 +59,8 @@ export const COLLEGE_SUBJECTS: Record<string, readonly string[]> = {
 
 /**
  * The full subject taxonomy the product covers — the union of every exam's
- * subject mapping. The MDCAT boards share 4 (Biology, Chemistry, Physics,
- * English, +5th NUMS Logical Reasoning); the USAT bank adds its quantitative
- * and verbal sections.
+ * subject mapping. National MDCAT boards share 5 subjects (incl. Logical
+ * Reasoning), NUMS Paper-I has 4; the BFAP bank adds Quantitative & Verbal.
  */
 export function coveredSubjectCount(): number {
   const all = new Set<string>()
@@ -88,7 +88,12 @@ export function getSubjectsForCollege(
   examTarget: string | null | undefined,
   allSubjects: string[]
 ): string[] {
-  if (!examTarget) return allSubjects
+  // Canonical `public.questions` is currently empty: never let an empty DB
+  // read collapse the exam's real bundled subjects to [].
+  const available = allSubjects.length > 0 ? allSubjects : null
+  if (!examTarget) {
+    return available ?? [...new Set([...CCH_SUBJECT_NAMES, ...USAT_SUBJECTS])]
+  }
 
   const target = examTarget.toLowerCase()
 
@@ -101,8 +106,12 @@ export function getSubjectsForCollege(
   }
 
   // If we matched at least one subject, filter; otherwise show all
-  if (matchedSubjects.size === 0) return allSubjects
+  if (matchedSubjects.size === 0) {
+    return available ?? [...new Set([...CCH_SUBJECT_NAMES, ...USAT_SUBJECTS])]
+  }
 
-  // Return only subjects that exist in the database, preserving order
-  return allSubjects.filter(s => matchedSubjects.has(s))
+  // Preserve canonical exam order; when DB rows exist, restrict to those present.
+  const ordered = [...new Set([...CCH_SUBJECT_NAMES, ...USAT_SUBJECTS, ...matchedSubjects])]
+    .filter((s) => matchedSubjects.has(s))
+  return available ? available.filter((s) => matchedSubjects.has(s)) : ordered
 }

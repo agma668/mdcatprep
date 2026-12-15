@@ -67,7 +67,7 @@ export function TestPrepChooser({
   const selected = tests.find((t) => t.id === choice);
 
   return (
-    <div className="rounded-[var(--radius-md)] bg-white/[0.04] p-3 ring-1 ring-white/[0.08]">
+    <div className="min-w-0 max-w-full rounded-[var(--radius-md)] bg-white/[0.04] p-3 ring-1 ring-white/[0.08]">
       <label className="block text-[10px] font-bold uppercase tracking-[0.14em] text-white/45">
         Preparing for
       </label>
@@ -79,7 +79,7 @@ export function TestPrepChooser({
           aria-label={`Choose the test you are preparing for in the ${family} preparation area`}
           value={choice ?? ALL_ID}
           onChange={(e) => select(e.target.value)}
-          className="w-full appearance-none truncate text-ellipsis rounded-[var(--radius-sm)] bg-[var(--srf-2)] py-2 pl-8 pr-7 text-xs font-bold text-white ring-1 ring-white/10 transition-colors hover:ring-white/25 focus:outline-none focus:ring-2 focus:ring-[var(--signal-500)]/60 cursor-pointer"
+          className="w-full min-w-0 appearance-none truncate text-ellipsis rounded-[var(--radius-sm)] bg-[var(--srf-2)] py-2 pl-8 pr-7 text-xs font-bold text-white ring-1 ring-white/10 transition-colors hover:ring-white/25 focus:outline-none focus:ring-2 focus:ring-[var(--signal-500)]/60 cursor-pointer"
         >
           <option value={ALL_ID}>{allLabel[family]}</option>
           {tests.map((t) => (

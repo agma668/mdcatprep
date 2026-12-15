@@ -1,9 +1,16 @@
 import type { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
-import { createServiceClient } from '@/lib/supabase/service'
-import { fetchPublishedQuestions, fillQuestions, shuffleQuestions } from '@/lib/questions-repo'
-import type { BankQuestion, QuizQuestion } from '@/lib/questions'
+import { toQuizQuestion, type QuizQuestion } from '@/lib/questions'
+import { buildTrackMockPaper } from '@/lib/exam-mock'
+import {
+  CUSTOM_MOCK_SPECS,
+  NUMS_PAPER1_MOCK_SPEC,
+  PMDC_MOCK_SPEC,
+  normalizeSeed,
+  scoringRuleLabel,
+  type OfficialMockSpec,
+} from '@/lib/exam-mock-core'
 import { USAT_ELITE_BANK } from '@/lib/usat-comprehensive-bank'
 import { buildUsatMockPaper, USAT_MOCK_MINUTES } from '@/lib/usat-mock'
 import { NUST_NET_BANK } from '@/lib/nust-questions'
@@ -19,32 +26,42 @@ import { MockTestPlayer } from './MockTestPlayer'
 export const metadata: Metadata = { title: 'Mock Test' }
 export const dynamic = 'force-dynamic'
 
-const TEST_CONFIGS: Record<string, { duration: number; sections: { name: string; count: number }[] }> = {
-  full: {
-    duration: 180,
-    sections: [
-      { name: 'Biology', count: 34 },
-      { name: 'Chemistry', count: 24 },
-      { name: 'Physics', count: 30 },
-      { name: 'English', count: 12 },
-    ],
-  },
-  'bio-heavy': {
-    duration: 60,
-    sections: [{ name: 'Biology', count: 40 }],
-  },
-  quick: {
-    duration: 30,
-    sections: [{ name: 'Mixed', count: 25 }],
-  },
+function toPlayerQuestions(rows: readonly Parameters<typeof toQuizQuestion>[0][], keys: readonly string[]): QuizQuestion[] {
+  return rows.map((q, i) => ({ ...toQuizQuestion(q), id: undefined, key: keys[i] }))
 }
 
-export default async function MockTestPage({ searchParams }: { searchParams: Promise<{ format?: string }> }) {
+function renderTrackMock(track: 'mdcat' | 'nums', spec: OfficialMockSpec, seedParam?: string) {
+  const seed = normalizeSeed(seedParam) || crypto.randomUUID()
+  const built = buildTrackMockPaper(track, spec, { seed, strict: spec.kind === 'official-blueprint' })
+  return (
+    <div className="dark-surface p-4 md:p-8 max-w-3xl mx-auto w-full">
+      <MockTestPlayer
+        questions={toPlayerQuestions(built.questions, built.questions.map((q) => q.key))}
+        durationMinutes={built.spec.minutes}
+        title={built.spec.title}
+        rulesNote={`${scoringRuleLabel()} · ${built.spec.provenance}`}
+      />
+    </div>
+  )
+}
+
+export default async function MockTestPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ format?: string; seed?: string }>
+}) {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect('/login')
 
-  const { format } = await searchParams
+  const { format, seed } = await searchParams
+
+  if (format === 'pmdc-180') return renderTrackMock('mdcat', PMDC_MOCK_SPEC, seed)
+  if (format === 'nums-150') return renderTrackMock('nums', NUMS_PAPER1_MOCK_SPEC, seed)
+  if (format === 'full' || format === 'bio-heavy' || format === 'quick' || !format) {
+    const spec = CUSTOM_MOCK_SPECS[(format || 'quick') as keyof typeof CUSTOM_MOCK_SPECS]
+    return renderTrackMock('mdcat', spec, seed)
+  }
 
   // The USAT paper never touches the Supabase pool: it is assembled from the
   // bundled USAT bank at the official scholarship split, reshuffled every run.
@@ -92,34 +109,5 @@ export default async function MockTestPage({ searchParams }: { searchParams: Pro
     )
   }
 
-  const config = TEST_CONFIGS[format || 'quick']
-  if (!config) redirect('/dashboard/mock-test')
-
-  // Fetch each section's questions (subject-filtered except the quick-test
-  // Mixed pool), topped up from the general pool, then shuffled. The select
-  // shape, publish gate, fill and shuffle all live in the question repo.
-  const service = createServiceClient()
-  const sectionSets = await Promise.all(
-    config.sections.map((section) =>
-      fetchPublishedQuestions(
-        service,
-        section.name === 'Mixed' ? { limit: section.count } : { subject: section.name, limit: section.count }
-      )
-    )
-  )
-  const totalNeeded = config.sections.reduce((sum, sec) => sum + sec.count, 0)
-  const combined: QuizQuestion[] = []
-  for (const set of sectionSets) combined.push(...set)
-  // Rows without an id can't be recorded, so they are dropped.
-  const questions = shuffleQuestions(await fillQuestions(service, combined, totalNeeded))
-    .filter((q): q is BankQuestion => Boolean(q.id))
-
-  return (
-    <div className="p-4 md:p-8 max-w-3xl mx-auto w-full">
-      <MockTestPlayer
-        questions={questions}
-        durationMinutes={config.duration}
-      />
-    </div>
-  )
+  redirect('/dashboard/mock-test')
 }

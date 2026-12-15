@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "policy": "Every card authored in lib/flashcards/flashcards-gap-decks.ts lists its basis. `keyed_bank_item` keys must resolve to complete bundled rows with an A–D key (never unkeyed scans such as hecsch-* or null-key rows); `concept` entries cite PMDC-2025 unit ids and/or clean lib/usat-notes.ts section numbers. Deep auto-converted lib/mcat-*-notes.ts bullets are forbidden.",
+  "decks": {
+    "physics-vectors-ac": {
+      "batchId": "t3-flashcards-core",
+      "cards": {
+        "phy-vac-01": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-01"] },
+        "phy-vac-02": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-02", "phy-p01-03"] },
+        "phy-vac-03": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-04"] },
+        "phy-vac-04": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-05", "phy-p01-06"] },
+        "phy-vac-05": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-07", "phy-p01-09"] },
+        "phy-vac-06": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-08"] },
+        "phy-vac-07": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-10"] },
+        "phy-vac-08": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-11"] },
+        "phy-vac-09": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-12"] },
+        "phy-vac-10": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-14", "phy-p01-15", "phy-p01-16"] },
+        "phy-vac-11": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-17", "phy-p01-18"] },
+        "phy-vac-12": { "kind": "keyed_bank_item", "unitIds": ["P-01"], "questionKeys": ["phy-p01-19"] },
+        "phy-vac-13": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-01", "phy-p12-04"] },
+        "phy-vac-14": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-02", "phy-p12-19"] },
+        "phy-vac-15": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-03"] },
+        "phy-vac-16": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-05", "phy-p12-06", "phy-p12-07"] },
+        "phy-vac-17": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-08", "phy-p12-10"] },
+        "phy-vac-18": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-09", "phy-p12-11"] },
+        "phy-vac-19": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-17", "phy-p12-18"] },
+        "phy-vac-20": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-15", "phy-p12-16"] },
+        "phy-vac-21": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-12", "phy-p12-13", "phy-p12-14"] },
+        "phy-vac-22": { "kind": "keyed_bank_item", "unitIds": ["P-12"], "questionKeys": ["phy-p12-20"] },
+        "phy-vac-23": { "kind": "concept", "unitIds": ["P-12"], "note": "Standard FSc sinusoidal peak-to-peak relation Vpp = 2V0 = 2*sqrt(2)*Vrms." },
+        "phy-vac-24": { "kind": "concept", "unitIds": ["P-11", "P-12"], "note": "Ideal transformer turns/voltage/current ratio extending existing phy-el-15 AC-only card." }
+      }
+    },
+    "bio-bioenergetics-immunity": {
+      "batchId": "t3-flashcards-core",
+      "cards": {
+        "bio-bio-01": { "kind": "keyed_bank_item", "unitIds": ["B-02"], "questionKeys": ["usat-hec3-534"] },
+        "bio-bio-02": { "kind": "keyed_bank_item", "unitIds": ["B-02"], "questionKeys": ["usat-el-b-009"] },
+        "bio-bio-03": { "kind": "concept", "unitIds": ["B-02"], "note": "FSc photosystems P700/P680 and cyclic photophosphorylation." },
+        "bio-bio-04": { "kind": "keyed_bank_item", "unitIds": ["B-02"], "questionKeys": ["usat-el-b-004"] },
+        "bio-bio-05": { "kind": "keyed_bank_item", "unitIds": ["B-02"], "questionKeys": ["usat-hec3-535", "usat-hec3-507"] },
+        "bio-bio-06": { "kind": "concept", "unitIds": ["B-02"], "note": "FSc chemiosmotic ATP synthesis." },
+        "bio-bio-07": { "kind": "concept", "unitIds": ["B-02"], "note": "FSc glycolysis site and net products." },
+        "bio-bio-08": { "kind": "concept", "unitIds": ["B-02"], "note": "FSc Krebs cycle site and per-acetyl-CoA yield." },
+        "bio-bio-09": { "kind": "concept", "unitIds": ["B-02"], "note": "FSc terminal oxidation: O2 as final electron acceptor." },
+        "bio-bio-10": { "kind": "concept", "unitIds": ["B-02"], "note": "FSc anaerobic respiration: lactate vs alcoholic fermentation and NAD+ regeneration." },
+        "bio-bio-11": { "kind": "concept", "unitIds": ["B-01"], "note": "FSc viral structure: single nucleic-acid type + capsid, obligate intracellular parasite." },
+        "bio-bio-12": { "kind": "keyed_bank_item", "unitIds": ["B-01", "B-12"], "questionKeys": ["usat-hec3-538", "usat-hec3-550"] },
+        "bio-bio-13": { "kind": "keyed_bank_item", "unitIds": ["B-12"], "questionKeys": ["usat-el-b-005"] },
+        "bio-bio-14": { "kind": "concept", "unitIds": ["B-12"], "note": "FSc humoral vs cell-mediated immunity effectors." },
+        "bio-bio-15": { "kind": "concept", "unitIds": ["B-12"], "note": "FSc active vs passive natural/artificial immunity examples." },
+        "bio-bio-16": { "kind": "concept", "unitIds": ["B-12"], "note": "FSc antigen/epitope and neutralisation/opsonisation." },
+        "bio-bio-17": { "kind": "concept", "unitIds": ["B-12"], "note": "FSc non-specific defence: phagocytes and inflammatory response." },
+        "bio-bio-18": { "kind": "concept", "unitIds": ["B-16"], "note": "FSc recombinant DNA enzymes: restriction endonuclease and DNA ligase." },
+        "bio-bio-19": { "kind": "keyed_bank_item", "unitIds": ["B-16"], "questionKeys": ["usat-hec3-509", "usat-hec3-510", "usat-hec3-511"] },
+        "bio-bio-20": { "kind": "concept", "unitIds": ["B-16"], "note": "FSc biotechnology: PCR cycle temperatures and thermostable Taq polymerase." },
+        "bio-bio-21": { "kind": "concept", "unitIds": ["B-16"], "note": "FSc DNA gel electrophoresis polarity and size separation." },
+        "bio-bio-22": { "kind": "concept", "unitIds": ["B-16"], "note": "FSc cDNA synthesis from mature mRNA (intron-free eukaryotic expression)." },
+        "bio-bio-23": { "kind": "keyed_bank_item", "unitIds": ["B-15"], "questionKeys": ["usat-hec3-514"] },
+        "bio-bio-24": { "kind": "keyed_bank_item", "unitIds": ["B-15"], "questionKeys": ["usat-el-b-015", "usat-hec3-548"] }
+      }
+    },
+    "hec-pre-med-chem": {
+      "batchId": "t3-flashcards-core",
+      "cards": {
+        "hec-chem-01": { "kind": "keyed_bank_item", "unitIds": ["C-01"], "notesSections": [4], "questionKeys": ["usat-el-c-010"] },
+        "hec-chem-02": { "kind": "keyed_bank_item", "unitIds": ["C-14"], "questionKeys": ["usat-el-c-007"] },
+        "hec-chem-03": { "kind": "keyed_bank_item", "unitIds": ["C-01", "C-02"], "questionKeys": ["usat-el-c-008"] },
+        "hec-chem-04": { "kind": "keyed_bank_item", "unitIds": ["C-02"], "questionKeys": ["usat-el-c-004", "usat-hec3-417"] },
+        "hec-chem-05": { "kind": "keyed_bank_item", "unitIds": ["C-11"], "notesSections": [4], "questionKeys": ["usat-el-c-011"] },
+        "hec-chem-06": { "kind": "keyed_bank_item", "unitIds": ["C-11"], "notesSections": [4], "questionKeys": ["usat-el-c-005", "usat-hec3-415"] },
+        "hec-chem-07": { "kind": "keyed_bank_item", "unitIds": ["C-03"], "notesSections": [4], "questionKeys": ["usat-el-c-016", "usat-hec3-403"] },
+        "hec-chem-08": { "kind": "keyed_bank_item", "unitIds": ["C-10"], "questionKeys": ["usat-hec3-405"] },
+        "hec-chem-09": { "kind": "keyed_bank_item", "unitIds": ["C-10"], "notesSections": [4], "questionKeys": ["usat-el-c-012", "usat-hec3-407"] },
+        "hec-chem-10": { "kind": "keyed_bank_item", "unitIds": ["C-04"], "notesSections": [4], "questionKeys": ["usat-el-c-013"] },
+        "hec-chem-11": { "kind": "keyed_bank_item", "unitIds": ["C-06"], "notesSections": [4], "questionKeys": ["usat-el-c-014", "usat-hec3-406"] },
+        "hec-chem-12": { "kind": "keyed_bank_item", "unitIds": ["C-01"], "notesSections": [4], "questionKeys": ["usat-el-c-015", "usat-hec3-402", "usat-hec3-410"] },
+        "hec-chem-13": { "kind": "keyed_bank_item", "unitIds": ["C-08"], "questionKeys": ["usat-el-c-009", "usat-hec3-409"] },
+        "hec-chem-14": { "kind": "keyed_bank_item", "unitIds": ["C-06"], "questionKeys": ["usat-el-c-001", "usat-hec3-416"] },
+        "hec-chem-15": { "kind": "keyed_bank_item", "unitIds": ["C-09"], "questionKeys": ["usat-el-c-002"] },
+        "hec-chem-16": { "kind": "keyed_bank_item", "unitIds": ["C-11"], "questionKeys": ["usat-hec3-408"] },
+        "hec-chem-17": { "kind": "keyed_bank_item", "unitIds": ["C-15"], "questionKeys": ["usat-el-c-003"] },
+        "hec-chem-18": { "kind": "keyed_bank_item", "unitIds": ["C-18"], "questionKeys": ["usat-el-c-006"] }
+      }
+    }
+  }
+}

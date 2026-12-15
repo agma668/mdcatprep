@@ -2,16 +2,11 @@
 
 import { useState, useRef, useEffect } from 'react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { MEDICAL_PREP_TESTS } from '@/lib/prep-tests'
 
-const EXAMS = [
-  { name: 'MDCAT', mark: '🩺', note: 'PMDC syllabus — all Pakistan' },
-  { name: 'NUMS', mark: '🎖️', note: 'National University of Medical Sciences' },
-  { name: 'UHS', mark: '🧬', note: 'University of Health Sciences, Lahore' },
-  { name: 'SZABMU', mark: '⚕️', note: 'Shaheed Zulfiqar Ali Bhutto Medical University' },
-  { name: 'ETEA', mark: '🏔️', note: 'KMU ETEA — Khyber Pakhtunkhwa' },
-  { name: 'Shifa', mark: '🏥', note: 'Shifa Tameer-e-Millat University, Islamabad' },
-  { name: 'HEC USAT-M', mark: '🎓', note: 'HEC scholarship test — Balo/FATA' },
-]
+// Single source of truth: the chooser renders MEDICAL_PREP_TESTS directly
+// instead of keeping a second hardcoded list that can drift on exam truths.
+const EXAMS = MEDICAL_PREP_TESTS.map((t) => ({ id: t.id, name: t.label, mark: t.mark, note: t.note }))
 
 interface ExamSelectorProps {
   selectedCollege: string | null
@@ -73,11 +68,11 @@ export function CollegeSelector({ selectedCollege, onSelect }: ExamSelectorProps
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
           {EXAMS.map((exam) => {
-            const isSelected = selectedSlug.includes(exam.name.toLowerCase())
+            const isSelected = selectedSlug === exam.id.toLowerCase() || (exam.id !== 'MDCAT' && selectedSlug.includes(exam.id.toLowerCase()))
             return (
               <button
-                key={exam.name}
-                onClick={() => onSelect(isSelected ? null : exam.name)}
+                key={exam.id}
+                onClick={() => onSelect(isSelected ? null : exam.id)}
                 className={
                   'shrink-0 flex items-center gap-3 px-4 py-3 rounded-[var(--radius-lg)] border transition-all duration-300 min-w-[180px] ' +
                   (isSelected

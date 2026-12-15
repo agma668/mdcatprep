@@ -12,7 +12,7 @@ import { ArrowRight, FileText, ShieldCheck } from "lucide-react";
  * Every number below is transcribed from PM&amp;DC's own 24-page Uniform
  * Curriculum MDCAT-2025 (the copy the site holds at
  * data/papers/pmdc/2025-2026-curriculum.pdf, downloaded 2026-11-28): 180 MCQs,
- * 180 minutes, 81/45/36/9/9, 15/70/15 difficulty, 55% MBBS and 50% BDS pass
+ * 210 minutes (3h 30m), 81/45/36/9/9, 15/70/15 difficulty, 55% MBBS and 50% BDS pass
  * marks, no negative marking.
  *
  * What this page deliberately does NOT contain: a unit-by-unit topic tree, and
@@ -23,7 +23,8 @@ import { ArrowRight, FileText, ShieldCheck } from "lucide-react";
  */
 
 const siteUrl = getSiteUrl();
-const CHECKED_ON = "2026-11-28";
+const TRANSCRIBED_ON = "2026-11-28";
+const CHECKED_ON = "2026-12-10";
 
 const CURRICULUM_URL =
   "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf";
@@ -74,7 +75,7 @@ const SECTIONS = [
 export const metadata: Metadata = {
   title: "MDCAT Syllabus 2026 — Official PMDC Pattern & Weightage",
   description:
-    "PM&DC's MDCAT curriculum as published: 180 MCQs in 180 minutes, Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9, no negative marking, 55% MBBS and 50% BDS pass marks.",
+    "PM&DC's MDCAT curriculum as published: 180 MCQs in 210 minutes (3 hours 30 minutes), Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9, no negative marking, 55% MBBS and 50% BDS pass marks.",
   keywords: [
     "MDCAT syllabus 2026",
     "MDCAT syllabus 2026 pdf download",
@@ -111,16 +112,18 @@ export default function MdcatSyllabusPage() {
             MDCAT syllabus and paper pattern
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            The national MDCAT is one paper for every province: 180 multiple-choice questions in 180
-            minutes, paper-based, with no negative marking. PM&amp;DC sets the curriculum; the
-            provincial universities (UHS, KMU, SZABMU, SIBA and BUMHS) conduct the sitting.
+            The national MDCAT is one paper for every province: 180 multiple-choice questions in 210
+            minutes (3 hours 30 minutes), paper-based, with no negative marking. PM&amp;DC sets the curriculum; the
+            provincial universities (UHS, KMU, SZABMU, SIBA and BUMHS) conduct the sitting. Clock note:
+            PMDC&apos;s MDCAT-2026 notice sets 3 hours 30 minutes (210 min); older 2025 map notes and
+            third-party paper covers print &quot;3 hours&quot;. Always follow your current admit card.
           </p>
 
           {/* Headline facts */}
           <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[
               { k: "Questions", v: "180" },
-              { k: "Time", v: "180 min" },
+              { k: "Time", v: "210 min" },
               { k: "Negative marking", v: "None" },
               { k: "Pass marks", v: "55% / 50%" },
             ].map((item) => (
@@ -244,10 +247,12 @@ export default function MdcatSyllabusPage() {
           <section className="mt-10 rounded-2xl border border-border bg-card p-5 sm:p-6">
             <h2 className="text-lg font-bold">Which syllabus applies right now</h2>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              This is PM&amp;DC&apos;s <strong className="text-foreground">Uniform Curriculum MDCAT-2025</strong>.
-              PM&amp;DC stated that the same curriculum applies to MDCAT 2026, and has published no
-              replacement for a later sitting. If a new curriculum is issued, this page is wrong until
-              it is updated — the official PDF linked below is always the authority.
+              This is PM&amp;DC&apos;s <strong className="text-foreground">Uniform Curriculum MDCAT-2025</strong>,
+              officially carried into MDCAT 2026. PM&amp;DC&apos;s syllabus listing still publishes that document
+              and no official MDCAT 2027 syllabus had been published when rechecked on {formatReviewedOn(CHECKED_ON)}.
+              We therefore do not relabel this outline &ldquo;2027&rdquo;. The Practice browser lists all 61 unit
+              slots under this edition and keeps extra FSc / legacy drills separate. If a new curriculum
+              is issued, this page must be versioned and updated — the official PDF below is always the authority.
             </p>
             <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
               <a
@@ -259,7 +264,7 @@ export default function MdcatSyllabusPage() {
                 Official curriculum PDF (PM&amp;DC) <ArrowRight className="h-3 w-3" aria-hidden="true" />
               </a>
               <span className="text-muted-foreground">
-                Transcribed and last checked {formatReviewedOn(CHECKED_ON)}.
+                Transcribed {formatReviewedOn(TRANSCRIBED_ON)} · official listing rechecked {formatReviewedOn(CHECKED_ON)}.
               </span>
             </p>
           </section>
@@ -280,19 +285,24 @@ export default function MdcatSyllabusPage() {
             <Link href="/syllabus/nums" className="font-semibold text-accent underline underline-offset-4">
               NUMS MDCAT syllabus page
             </Link>{" "}
-            transcribes NUMS&apos;s 2026 Table of Specifications.
+            transcribes NUMS&apos;s 2026 Table of Specifications. Exact per-unit own, shared and
+            public-keyed counts for all 61 PMDC units live on the{" "}
+            <Link href="/syllabus/readiness#mdcat" className="font-semibold text-accent underline underline-offset-4">
+              exam readiness audit
+            </Link>.
           </p>
 
           {/* Practice links */}
           <section className="mt-8 grid gap-4 sm:grid-cols-3">
             <Link
-              href="/topicals"
+              href="/practice?exam=mdcat"
               className="rounded-2xl border border-border bg-card p-5 transition-colors hover:border-accent/50"
             >
               <div className="text-xs font-bold uppercase tracking-wider text-accent">Practice</div>
-              <div className="mt-1 font-bold">Chapter-wise drills</div>
+              <div className="mt-1 font-bold">MDCAT chapter browser</div>
               <p className="mt-1 text-xs text-muted-foreground">
-                Pick a chapter and answer it with explanations on.
+                Official-unit runs with separate public topical sets — unit-by-unit gaps on{" "}
+                <span className="underline underline-offset-2">readiness</span>.
               </p>
             </Link>
             <Link

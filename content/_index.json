@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:08:20.036Z",
+  "generated_at": "2026-12-15T00:41:20.933Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -20,17 +20,17 @@
     "chapter_file": "test, kind, subject, chapter, count, questions[]"
   },
   "totals": {
-    "questions": 17329,
+    "questions": 17377,
     "medical_questions": 16647,
     "medical_chaptered": 9536,
     "medical_unfiled": 4448,
     "medical_past_paper_sets": 2663,
-    "other_bank_questions": 682,
-    "flashcards": 343,
-    "flashcard_decks": 13,
+    "other_bank_questions": 730,
+    "flashcards": 463,
+    "flashcard_decks": 22,
     "notes_units": 52,
-    "files": 165,
-    "bytes": 9190144
+    "files": 174,
+    "bytes": 9287465
   },
   "banks": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "source": "lib/usat-comprehensive-bank.ts",
-      "rows": 417,
+      "rows": 465,
       "owner": "content/hec-usat-m/mcqs"
     },
     {
@@ -80,9 +80,9 @@
     }
   ],
   "reconciliation": {
-    "expected_question_records": 17329,
-    "written_question_records": 17329,
-    "unique_keys": 17329,
+    "expected_question_records": 17377,
+    "written_question_records": 17377,
+    "unique_keys": 17377,
     "ok": true
   },
   "tests": {
@@ -94,7 +94,7 @@
     },
     "nums": {
       "label": "NUMS",
-      "note": "National University of Medical Sciences",
+      "note": "National University of Medical Sciences — shares the FSc medical core here; dedicated current NUMS syllabus & Paper-II specification not yet reconciled",
       "bank": "medical",
       "owner": "mdcat"
     },
@@ -123,8 +123,8 @@
       "owner": "mdcat"
     },
     "hec-usat-m": {
-      "label": "HEC USAT-M",
-      "note": "HEC scholarship test — Balochistan / ex-FATA, own bank",
+      "label": "HEC Balochistan & Ex-FATA Scholarship (Pre-Medical)",
+      "note": "100-MCQ / 100-min Pre-Medical scholarship bank (canonical id `HEC USAT-M` kept for compatibility); distinct from mainstream six-stream USAT-M (75 MCQs + 2 essays)",
       "bank": "usat",
       "owner": "hec-usat-m"
     },
@@ -445,8 +445,11 @@
     "etea/README.md",
     "giki/README.md",
     "hec-usat-m/README.md",
+    "hec-usat-m/flashcards/biology/hec-pre-med-bio/cards.json",
+    "hec-usat-m/flashcards/chemistry/hec-pre-med-chem/cards.json",
     "hec-usat-m/flashcards/english/usat-m-vocab/cards.json",
     "hec-usat-m/flashcards/mathematics/usat-m-core/cards.json",
+    "hec-usat-m/flashcards/physics/hec-pre-med-phys/cards.json",
     "hec-usat-m/mcqs/biology/questions.json",
     "hec-usat-m/mcqs/chemistry/questions.json",
     "hec-usat-m/mcqs/physics/questions.json",
@@ -462,16 +465,22 @@
     "issb/README.md",
     "lums/README.md",
     "mdcat/README.md",
+    "mdcat/flashcards/biology/bio-bioenergetics-immunity/cards.json",
     "mdcat/flashcards/biology/bio-cell/cards.json",
     "mdcat/flashcards/biology/bio-genetics/cards.json",
     "mdcat/flashcards/biology/bio-molecules/cards.json",
     "mdcat/flashcards/biology/bio-physiology/cards.json",
+    "mdcat/flashcards/biology/nums-shared-fsc-bio/cards.json",
     "mdcat/flashcards/chemistry/chem-foundation/cards.json",
     "mdcat/flashcards/chemistry/chem-organic/cards.json",
     "mdcat/flashcards/chemistry/chem-reactions/cards.json",
+    "mdcat/flashcards/chemistry/nums-shared-fsc-chem/cards.json",
     "mdcat/flashcards/english/eng-vocab/cards.json",
     "mdcat/flashcards/english/english-grammar-vocab/cards.json",
+    "mdcat/flashcards/physics/nums-shared-fsc-physics/cards.json",
+    "mdcat/flashcards/physics/physics-atomic-nuclear/cards.json",
     "mdcat/flashcards/physics/physics-motion/cards.json",
+    "mdcat/flashcards/physics/physics-vectors-ac/cards.json",
     "mdcat/flashcards/physics/physics-waves-electricity/cards.json",
     "mdcat/mcqs/biology/_unfiled/questions.json",
     "mdcat/mcqs/biology/acellular-life/questions.json",

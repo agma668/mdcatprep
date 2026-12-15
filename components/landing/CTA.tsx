@@ -7,7 +7,7 @@ import { Reveal, ScaleIn } from "@/components/ui/Motion";
 const WHATSAPP_GROUP = "https://chat.whatsapp.com/GbhjI1A6FvBBtAd4PZR2NU";
 
 const FREE_FEATURES = [
-  "Live online group classes with teachers",
+  "Official-blueprint mock tests",
   "Exam-style MCQ practice",
   "Study notes library",
   "Progress tracking dashboard",
@@ -54,8 +54,8 @@ export function CTA() {
               <span className="text-liquid-gold">Free During Beta</span>
             </h2>
             <p className="mx-auto max-w-2xl text-xl leading-relaxed text-[var(--steel-300)]">
-              MCQ practice, study notes, progress tracking, and live WhatsApp classes with teachers —
-              free while the platform is in beta for every student preparing for MDCAT, NUMS and
+              Exam-style MCQ practice with explanations, study notes, official-blueprint mocks and
+              progress tracking — free while the platform is in beta for every student preparing for MDCAT, NUMS and
               medical entrance tests. No credit card, no trial, no hidden charges.
             </p>
           </div>
@@ -96,7 +96,7 @@ export function CTA() {
                 <div className="mb-2 flex items-center gap-2">
                   <Users className="h-5 w-5 text-[var(--signal-300)]" aria-hidden="true" />
                   <p className="text-sm font-semibold text-[var(--steel-300)]">
-                    Group Classes
+                    Free Beta Access
                   </p>
                 </div>
                 <div className="mb-1 flex items-end gap-2">
@@ -105,7 +105,7 @@ export function CTA() {
                   </span>
                 </div>
                 <p className="text-sm text-[var(--steel-400)]">
-                  Live group classes with teachers — open to all students, always free.
+                  Original MCQs with explanations, study notes and blueprint mocks — free during beta.
                 </p>
               </div>
 

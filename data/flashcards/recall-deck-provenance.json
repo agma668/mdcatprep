@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "policy": "Exact one-to-one card provenance for lib/flashcards/flashcards-recall-decks.ts. keyed_bank_item citations must be complete A-D bundled rows; concept entries cite clean lib/usat-notes.ts sections and/or PMDC units. Deep mcat-*-notes bullets, hecsch-* scans, held revision material and every rejectedAnchors key are forbidden. NUMS-informed cards additionally require data/flashcards/nums-recall-key-audit.json.",
+  "rejectedAnchors": {
+    "usat-hec3-513": "Textbook-figure trap (500 ml water per gram of ammonia nitrogen); excluded from recall cards as required.",
+    "usat-el-p-010": "Asks for a base SI unit but keys length, which is a base quantity; metre would be the unit.",
+    "usat-el-p-018": "Same quantity-versus-unit defect as usat-el-p-010.",
+    "usat-el-b-012": "Causal explanation reduces PSII water splitting to absorbed-energy difference; correct mechanism requires the oxygen-evolving complex and P680+ redox chemistry."
+  },
+  "decks": {
+    "physics-atomic-nuclear": {
+      "batchId": "t7-recall-decks",
+      "academicReview": "Every cited P-14/P-15/P-16 first-party row and the two photoelectric runtime rows were re-derived against standard SI/quantum/Bohr/nuclear relations on 2026-12-10. Existing phy-el-07/08/16/17/18/19 and chem-atom-11 are either omitted or strictly deepened; queue reference chem-atom-20 did not exist.",
+      "cards": {
+        "phy-atn-01": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "phy-p14-10"
+          ]
+        },
+        "phy-atn-02": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "usat-el-p-002",
+            "usat-el-p-008"
+          ],
+          "note": "Independent Einstein-equation extension: Kmax = hf - phi = eVs; strictly deepens phy-el-16."
+        },
+        "phy-atn-03": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "phy-p14-02",
+            "phy-p14-03",
+            "phy-p14-04"
+          ]
+        },
+        "phy-atn-04": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "phy-p14-05",
+            "phy-p14-06",
+            "phy-p14-07"
+          ]
+        },
+        "phy-atn-05": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "phy-p14-08",
+            "phy-p14-09"
+          ]
+        },
+        "phy-atn-06": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "phy-p14-11"
+          ]
+        },
+        "phy-atn-07": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-14"
+          ],
+          "questionKeys": [
+            "phy-p14-12"
+          ]
+        },
+        "phy-atn-08": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-01",
+            "phy-p15-02"
+          ],
+          "note": "Strictly deepens phy-el-19 with quantised angular-momentum and radius scaling."
+        },
+        "phy-atn-09": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-03",
+            "phy-p15-04"
+          ]
+        },
+        "phy-atn-10": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-12"
+          ]
+        },
+        "phy-atn-11": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-05"
+          ],
+          "note": "Strictly deepens chem-atom-11 from spectral region to transition-energy/wavelength calculation."
+        },
+        "phy-atn-12": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-06",
+            "phy-p15-07",
+            "phy-p15-11"
+          ]
+        },
+        "phy-atn-13": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-08"
+          ]
+        },
+        "phy-atn-14": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-15"
+          ],
+          "questionKeys": [
+            "phy-p15-09",
+            "phy-p15-10"
+          ]
+        },
+        "phy-atn-15": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-16"
+          ],
+          "questionKeys": [
+            "phy-p16-01",
+            "phy-p16-07"
+          ]
+        },
+        "phy-atn-16": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-16"
+          ],
+          "questionKeys": [
+            "phy-p16-02",
+            "phy-p16-03"
+          ],
+          "note": "Strictly deepens phy-el-08 with activity scaling and background subtraction."
+        },
+        "phy-atn-17": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-16"
+          ],
+          "questionKeys": [
+            "phy-p16-06"
+          ]
+        },
+        "phy-atn-18": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-16"
+          ],
+          "questionKeys": [
+            "phy-p16-04",
+            "phy-p16-12",
+            "usat-el-p-029"
+          ],
+          "note": "Strictly deepens phy-el-18 using binding-energy-per-nucleon and Q-value reasoning."
+        },
+        "phy-atn-19": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-16"
+          ],
+          "questionKeys": [
+            "phy-p16-05",
+            "phy-p16-11"
+          ]
+        },
+        "phy-atn-20": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-16"
+          ],
+          "questionKeys": [
+            "phy-p16-08",
+            "phy-p16-09"
+          ]
+        }
+      }
+    },
+    "nums-shared-fsc-bio": {
+      "batchId": "t7-recall-decks",
+      "cards": {
+        "nums-bio-01": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-03"
+          ],
+          "questionKeys": [
+            "nums2025-solved-57"
+          ]
+        },
+        "nums-bio-02": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-11"
+          ],
+          "questionKeys": [
+            "nums2025-solved-67"
+          ]
+        },
+        "nums-bio-03": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-07"
+          ],
+          "questionKeys": [
+            "nums2025-solved-70"
+          ]
+        },
+        "nums-bio-04": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-07"
+          ],
+          "questionKeys": [
+            "nums2025-solved-78"
+          ]
+        },
+        "nums-bio-05": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-10"
+          ],
+          "questionKeys": [
+            "nums2025-solved-84"
+          ]
+        },
+        "nums-bio-06": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-07"
+          ],
+          "questionKeys": [
+            "nums2025-solved-95"
+          ]
+        }
+      },
+      "academicReview": "Every card was checked against standard FSc relations on 2026-12-10; keyed rows and clean notes were cross-checked, and defective or ambiguous source items were explicitly excluded rather than silently re-keyed. Per-anchor derivations, printed-option checks and overlap exclusions are bound in nums-recall-key-audit.json."
+    },
+    "nums-shared-fsc-chem": {
+      "batchId": "t7-recall-decks",
+      "cards": {
+        "nums-chem-01": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "C-01"
+          ],
+          "questionKeys": [
+            "nums2025-solved-47"
+          ]
+        },
+        "nums-chem-02": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "C-04"
+          ],
+          "questionKeys": [
+            "nums2025-solved-56"
+          ]
+        },
+        "nums-chem-03": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "C-18"
+          ],
+          "questionKeys": [
+            "nums2025-solved-87"
+          ]
+        },
+        "nums-chem-04": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "C-10"
+          ],
+          "questionKeys": [
+            "nums2025-solved-89"
+          ]
+        },
+        "nums-chem-05": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "C-14"
+          ],
+          "questionKeys": [
+            "nums2025-solved-90"
+          ]
+        }
+      },
+      "academicReview": "Every card was checked against standard FSc relations on 2026-12-10; keyed rows and clean notes were cross-checked, and defective or ambiguous source items were explicitly excluded rather than silently re-keyed. Stoichiometry, kinetic evaporation, hydrogen bonding, MO filling and Markovnikov addition were independently re-derived."
+    },
+    "nums-shared-fsc-physics": {
+      "batchId": "t7-recall-decks",
+      "cards": {
+        "nums-phy-01": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-09"
+          ],
+          "questionKeys": [
+            "nums2025-solved-19"
+          ]
+        },
+        "nums-phy-02": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-06"
+          ],
+          "questionKeys": [
+            "nums2025-solved-45"
+          ]
+        },
+        "nums-phy-03": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-03"
+          ],
+          "questionKeys": [
+            "nums2025-solved-59"
+          ]
+        },
+        "nums-phy-04": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-10"
+          ],
+          "questionKeys": [
+            "nums2025-solved-92"
+          ]
+        },
+        "nums-phy-05": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-02"
+          ],
+          "questionKeys": [
+            "nums2025-solved-94"
+          ]
+        }
+      },
+      "academicReview": "Every card was checked against standard FSc relations on 2026-12-10; keyed rows and clean notes were cross-checked, and defective or ambiguous source items were explicitly excluded rather than silently re-keyed. SI energy conversion, interference conditions, non-conservative work, Lorentz force and projectile range were independently re-derived."
+    },
+    "hec-pre-med-bio": {
+      "batchId": "t7-recall-decks",
+      "cards": {
+        "hec-bio-01": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-06"
+          ],
+          "questionKeys": [
+            "usat-el-b-032"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-02": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-06"
+          ],
+          "questionKeys": [
+            "usat-el-b-001",
+            "usat-el-b-013"
+          ],
+          "notesSections": [
+            5
+          ],
+          "note": "Kinetic signatures specify the ideal competitive / pure non-competitive Michaelis-Menten models."
+        },
+        "hec-bio-03": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-04"
+          ],
+          "questionKeys": [
+            "usat-el-b-016",
+            "usat-hec3-515"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-04": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-11"
+          ],
+          "questionKeys": [
+            "usat-el-b-020"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-05": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-02"
+          ],
+          "questionKeys": [
+            "usat-hec3-534"
+          ],
+          "notesSections": [
+            5
+          ],
+          "note": "Independent biochemical check: the Mn4Ca oxygen-evolving complex and P680+ redox chemistry split water; usat-el-b-012 and the wavelength-only wording in notes are not used as the causal explanation."
+        },
+        "hec-bio-06": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-02"
+          ],
+          "questionKeys": [
+            "usat-el-b-035"
+          ]
+        },
+        "hec-bio-07": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-08"
+          ],
+          "questionKeys": [
+            "usat-el-b-018",
+            "usat-hec3-518",
+            "usat-hec3-526"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-08": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-10"
+          ],
+          "questionKeys": [
+            "usat-hec3-546"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-09": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-10"
+          ],
+          "questionKeys": [
+            "usat-el-b-017",
+            "usat-hec3-527"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-10": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-09"
+          ],
+          "questionKeys": [
+            "usat-el-b-019",
+            "usat-hec3-508"
+          ],
+          "notesSections": [
+            5
+          ]
+        },
+        "hec-bio-11": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-05"
+          ],
+          "questionKeys": [
+            "usat-el-b-023"
+          ],
+          "notesSections": [
+            5
+          ],
+          "note": "Standard FSc PNS extension adds the 31 spinal-nerve pairs and mixed-nerve composition."
+        },
+        "hec-bio-12": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "B-15"
+          ],
+          "questionKeys": [
+            "usat-el-b-022"
+          ],
+          "notesSections": [
+            5
+          ],
+          "note": "Specifies the thick ascending limb NKCC2 mechanism; thin-limb transport is not overgeneralised."
+        }
+      },
+      "academicReview": "Reviewed on 2026-12-10 against clean USAT section-5 notes and standard FSc physiology/genetics/biochemistry. All six cited usat-hec3 Biology rows were independently checked; PSII uses Mn4Ca/P680+ chemistry rather than the rejected wavelength-only explanation."
+    },
+    "hec-pre-med-phys": {
+      "batchId": "t7-recall-decks",
+      "cards": {
+        "hec-phy-01": {
+          "kind": "concept",
+          "notesSections": [
+            3
+          ],
+          "note": "Clean section-3 SI list. Deliberately excludes usat-el-p-010 and usat-el-p-018 because those stems ask for a base unit but key the base quantity length."
+        },
+        "hec-phy-02": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-06"
+          ],
+          "questionKeys": [
+            "usat-el-p-006",
+            "usat-el-p-024"
+          ],
+          "notesSections": [
+            3
+          ]
+        },
+        "hec-phy-03": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-06"
+          ],
+          "questionKeys": [
+            "usat-el-p-031"
+          ]
+        },
+        "hec-phy-04": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-10"
+          ],
+          "questionKeys": [
+            "usat-el-p-001"
+          ]
+        },
+        "hec-phy-05": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-09"
+          ],
+          "questionKeys": [
+            "usat-el-p-020",
+            "usat-hec3-308"
+          ]
+        },
+        "hec-phy-06": {
+          "kind": "keyed_bank_item",
+          "unitIds": [
+            "P-13"
+          ],
+          "questionKeys": [
+            "usat-el-p-016"
+          ],
+          "notesSections": [
+            3
+          ]
+        }
+      },
+      "academicReview": "Reviewed on 2026-12-10 against clean USAT section-3 notes and standard FSc wave/SHM/electromagnetism/electronics relations. Both cited usat-hec3 Physics rows were checked; length (quantity) is explicitly separated from metre (SI unit)."
+    }
+  }
+}

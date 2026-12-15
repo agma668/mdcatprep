@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
+import { taxonomyLeavesForUnit } from "../lib/mdcat-topics.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourcePath = path.join(root, "knowledge-base/questions/MDCAT_Practice_Questions.md");
@@ -15,46 +16,33 @@ const outputPath = path.join(root, "data/question-bank/audits/mdcat-practice-ban
 const reconciliationOutputPath = path.join(root, "data/question-bank/audits/mdcat-existing-bank-reconciliation.json");
 const crosswalkPath = path.join(root, "data/question-bank/mdcat-chapter-crosswalk.json");
 const crosswalk = JSON.parse(readFileSync(crosswalkPath, "utf8"));
+const pmdcRegistryPath = path.join(root, "data/question-bank/pmdc-2025-units.json");
+const pmdcRegistryRaw = readFileSync(pmdcRegistryPath, "utf8");
+const pmdcRegistry = JSON.parse(pmdcRegistryRaw);
+const normalizeLabel = value => String(value ?? "")
+  .trim()
+  .replace(/-mcqs$/i, "")
+  .replace(/&/g, " and ")
+  .toLowerCase()
+  .replace(/^s\s+and\s+p\s+block\b/, "s and p block")
+  .replace(/[^a-z0-9]+/g, " ")
+  .trim();
+const pmdcLabelRows = new Map();
+for (const entry of pmdcRegistry.labels) {
+  const key = `${entry.subject}|${normalizeLabel(entry.label)}`;
+  if (!pmdcLabelRows.has(key)) pmdcLabelRows.set(key, entry);
+}
 const normalize = value => String(value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const crosswalkRows = new Map();
 for (const [crosswalkSubject, entries] of Object.entries(crosswalk.subjects)) {
-  for (const [sourceChapter, candidateChapter, status, note] of entries) {
-    crosswalkRows.set(`${crosswalkSubject}|${normalize(sourceChapter)}`, { candidateChapter, status, note });
+  for (const [sourceChapter, candidateChapter, status, note, unitId] of entries) {
+    crosswalkRows.set(`${crosswalkSubject}|${normalize(sourceChapter)}`, { candidateChapter, status, note, unitId: unitId ?? null });
   }
 }
 
 const taxonomyPath = path.join(root, "lib/mdcat-topics.ts");
 const taxonomyRaw = readFileSync(taxonomyPath, "utf8");
-const taxonomyRows = new Map();
-const chapterBlock = /\{\s*name:\s*'([^']+)',\s*topics:\s*\[/g;
-let chapterMatch;
-while ((chapterMatch = chapterBlock.exec(taxonomyRaw))) {
-  const chapterName = chapterMatch[1];
-  const blockStart = chapterBlock.lastIndex;
-  let depth = 1;
-  let quoted = false;
-  let escaped = false;
-  for (let index = blockStart; index < taxonomyRaw.length; index++) {
-    const character = taxonomyRaw[index];
-    if (quoted) {
-      if (escaped) escaped = false;
-      else if (character === "\\") escaped = true;
-      else if (character === "'") quoted = false;
-      continue;
-    }
-    if (character === "'") { quoted = true; continue; }
-    if (character === "[") depth++;
-    if (character === "]") {
-      depth--;
-      if (depth === 0) {
-        const topics = [...taxonomyRaw.slice(blockStart, index).matchAll(/name:\s*'([^']+)'/g)].map(match => match[1]);
-        taxonomyRows.set(chapterName, topics);
-        chapterBlock.lastIndex = index + 1;
-        break;
-      }
-    }
-  }
-}
+// Leaf resolution uses the typed taxonomy seam (subject-scoped, unit-verified), never regex scraping.
 
 const runtimeBankPath = path.join(root, "lib/topicals-bank.ts");
 const runtimeBankRaw = readFileSync(runtimeBankPath, "utf8");
@@ -134,7 +122,10 @@ for (let i = 0; i < lines.length; i++) {
   stemOccurrenceLines.set(normalizedStem, stemLines);
   const chapterMapping = crosswalkRows.get(`${subject}|${normalize(chapter)}`);
   const chapterMappingStatus = chapterMapping?.status ?? "missing_crosswalk";
-  const canonicalTopics = chapterMappingStatus === "map" ? (taxonomyRows.get(chapterMapping.candidateChapter) ?? []) : [];
+  const canonicalTopics = chapterMappingStatus === "map"
+    ? taxonomyLeavesForUnit(subject, chapterMapping?.unitId, chapterMapping?.candidateChapter, chapter)
+    : [];
+  const pmdcMapping = pmdcLabelRows.get(`${subject}|${normalizeLabel(chapter)}`) ?? null;
   const options = block.map(line => line.match(/^\s*\*\*([A-D])\.\*\*\s*(.*)$/)).filter(Boolean);
   const marked = block.map(line => line.match(/^\s*\*\*([A-D])\.\*\*.*✓/)).filter(Boolean).map(match => match[1]);
   const answerPresent = block.some(line => /^\s*\*\*Answer:\*\*/i.test(line));
@@ -182,6 +173,10 @@ for (let i = 0; i < lines.length; i++) {
     candidate_chapter: chapterMapping?.candidateChapter ?? null,
     mapped_chapter: chapterMappingStatus === "map" ? chapterMapping.candidateChapter : null,
     mapping_note: chapterMapping?.note ?? "No matching source chapter row in crosswalk.",
+    pmdc_unit_id: chapterMapping?.unitId ?? pmdcMapping?.unit_id ?? null,
+    pmdc_candidate_unit_ids: pmdcMapping?.candidate_unit_ids ?? (chapterMapping?.unitId ? [chapterMapping.unitId] : []),
+    pmdc_registry_disposition: pmdcMapping?.disposition ?? null,
+    pmdc_confidence: chapterMappingStatus === "map" && chapterMapping?.unitId ? "high" : (pmdcMapping?.confidence ?? null),
     mapped_topic: canonicalTopics.length === 1 ? canonicalTopics[0] : null,
     topic_classification_status: canonicalTopics.length === 1 ? "mapped_single_topic_chapter" : canonicalTopics.length > 1 ? "review_multiple_topics" : "not_classified"
   });
@@ -205,6 +200,8 @@ const report = {
   source_path: "knowledge-base/questions/MDCAT_Practice_Questions.md",
   crosswalk_path: "data/question-bank/mdcat-chapter-crosswalk.json",
   crosswalk_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(readFileSync(crosswalkPath, "utf8"))}\0`).update(readFileSync(crosswalkPath, "utf8")).digest("hex"),
+  pmdc_registry_path: "data/question-bank/pmdc-2025-units.json",
+  pmdc_registry_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(pmdcRegistryRaw)}\0`).update(pmdcRegistryRaw).digest("hex"),
   runtime_topicals_path: "lib/topicals-bank.ts",
   runtime_topicals_git_blob_sha: createHash("sha1").update(`blob ${Buffer.byteLength(runtimeBankRaw)}\0`).update(runtimeBankRaw).digest("hex"),
   taxonomy_path: "lib/mdcat-topics.ts",
@@ -225,6 +222,9 @@ const report = {
     records_with_answer_text: records.filter(record => record.answer_text_present).length,
     by_chapter_mapping_status: countBy(record => record.chapter_mapping_status),
     mapped_to_chapter: records.filter(record => record.mapped_chapter).length,
+    by_pmdc_registry_disposition: countBy(record => record.pmdc_registry_disposition ?? "unmapped"),
+    by_pmdc_unit_id: countBy(record => record.pmdc_unit_id ?? (record.pmdc_registry_disposition === "hold" ? "HOLD" : "REVIEW_OR_UNMAPPED")),
+    missing_crosswalk_occurrence_ids: records.filter(record => record.chapter_mapping_status === "missing_crosswalk").map(record => record.source_occurrence_id),
     topic_classification_status: countBy(record => record.topic_classification_status),
     topic_classified: records.filter(record => record.mapped_topic).length,
     topic_classification_method: "single_leaf_topic_from_deterministic_chapter_mapping",

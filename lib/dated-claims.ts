@@ -40,9 +40,17 @@ export type DatedClaim = {
  * The sitemap reads it instead of `new Date()`: stamping every URL as changed on
  * every build is how a crawler learns to ignore `lastmod` altogether.
  */
-export const CONTENT_REVIEWED_ON = '2026-11-28'
+export const CONTENT_REVIEWED_ON = '2026-12-11'
 
 export const DATED_CLAIMS: DatedClaim[] = [
+  {
+    id: 'mdcat-paper-pattern',
+    claim:
+      'PMDC MDCAT (PMDC-2025 curriculum, used for MDCAT 2026): 180 MCQs in 210 minutes (3 hours 30 minutes) — Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9 — with no negative marking.',
+    verifiedOn: '2026-12-11',
+    reviewBy: '2027-06-30',
+    source: 'pmdc.pk (MDCAT-2026 public notice; older 2025 map notes & third-party covers print 3 hours — re-check against each cycle notice)',
+  },
   {
     id: 'mdcat-2026-held',
     claim:
@@ -54,17 +62,17 @@ export const DATED_CLAIMS: DatedClaim[] = [
   {
     id: 'nums-2026-held',
     claim: 'NUMS MDCAT 2026 was held on Sunday, 13 September 2026.',
-    verifiedOn: '2026-11-26',
+    verifiedOn: '2026-12-10',
     reviewBy: '2027-06-30',
-    source: 'numspak.edu.pk',
+    source: 'numspak.edu.pk (official NUMS-Updated-MDCAT-TOS-2026 PDF)',
   },
   {
     id: 'mdcat-2027-unannounced',
     claim:
       'Neither PMDC nor NUMS had published a date, a fee or a syllabus for a 2027 sitting.',
-    verifiedOn: '2026-11-26',
+    verifiedOn: '2026-12-10',
     reviewBy: '2027-03-31',
-    source: 'pmdc.pk · numspak.edu.pk',
+    source: 'pmdc.pk/Publication/Syllabus · numspak.edu.pk (2026 MDCAT schedule and TOS)',
   },
 ]
 
@@ -95,8 +103,9 @@ export function formatReviewedOn(iso: string = CONTENT_REVIEWED_ON): string {
 }
 
 /**
- * Claims whose review date has passed. Exported for the maintenance cron; until
- * that is wired, the FAQ prints its own check date so a reader can see the age.
+ * Claims whose review date has passed. Checked by scripts/content-freshness-check.mjs
+ * on PR/push and by the weekly read-only .github/workflows/content-freshness.yml;
+ * the FAQ also prints its own check date so a reader can see the age.
  */
 export function staleClaims(todayIso: string = new Date().toISOString().slice(0, 10)): DatedClaim[] {
   return DATED_CLAIMS.filter((claim) => claim.reviewBy < todayIso)

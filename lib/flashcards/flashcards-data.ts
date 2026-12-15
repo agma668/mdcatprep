@@ -28,13 +28,16 @@ export type FlashcardDeck = {
   tests?: readonly string[]
 }
 
+import { FLASHCARD_GAP_DECKS } from './flashcards-gap-decks.ts'
+import { FLASHCARD_RECALL_DECKS } from './flashcards-recall-decks.ts'
+
 export const FLASHCARD_DECKS: FlashcardDeck[] = [
   {
     id: 'usat-m-core',
-    title: 'USAT-M Core: Formulas & Rapid Facts',
+    title: 'HEC Pre-Medical: Quantitative Formulas & Paper Facts',
     subject: 'Mathematics',
     icon: '🧮',
-    description: 'High-yield formulas and rapid facts for the HEC USAT-M (and Balochistan/ex-FATA scholarship variant) — built from corpus pattern analysis, all original content.',
+    description: 'Original quantitative shortcuts and paper facts for HEC’s 100-MCQ Balochistan & ex-FATA Pre-Medical scholarship test (legacy USAT-M deck id); core arithmetic also helps mainstream USAT.',
     tests: ['HEC USAT-M'],
     cards: [
       { id: 'usat-m-01', front: 'Simple interest formula?', back: 'SI = P × r × t / 100 (principal × rate% per annum × years).', hint: 'Three factors under 100.' },
@@ -63,15 +66,15 @@ export const FLASHCARD_DECKS: FlashcardDeck[] = [
       { id: 'usat-m-24', front: 'Impedance in an AC circuit is the combined effect of…?', back: 'Resistance and reactance (denoted Z, measured in ohms).', hint: 'Two effects, one symbol.' },
       { id: 'usat-m-25', front: 'Photoelectric effect: what determines the kinetic energy of emitted electrons?', back: 'The frequency of the light (E = hf), NOT its intensity — intensity sets how many electrons are emitted.', hint: 'Einstein: one photon, one electron.' },
       { id: 'usat-m-26', front: 'Methyl orange in a BASIC solution shows which colour?', back: 'Yellow (red in acid, orange near the endpoint).', hint: 'Yellow like soap solution.' },
-      { id: 'usat-m-27', front: 'Exam order strategy for the 100-MCQ Balochistan/FATA HEC test?', back: 'Science (42) first — easiest; then English (26); leave Maths (32) for last as it is the most time-consuming.', hint: 'Easy → moderate → hard.' },
+      { id: 'usat-m-27', front: 'BFAP Pre-Medical scholarship paper split (Batch-IV)?', back: '100 MCQs in 100 minutes, 50% pass, no essay part: Verbal 26 · Quantitative 32 · Physics 11 · Chemistry 11 · Biology 20 (~60 s/MCQ overall). Mainstream USAT-M is 75 MCQs + 2 essays.', hint: '100 questions · 100 minutes.' },
     ],
   },
   {
     id: 'usat-m-vocab',
-    title: 'USAT-M Verbal: High-Yield Vocabulary',
+    title: 'HEC Pre-Medical Verbal: Synonym & Antonym Pairs',
     subject: 'English',
     icon: '📚',
-    description: 'Synonym/antonym pairs that recur across HEC USAT papers and prep corpora — drilled with the contrast word so the antonym is pre-armed. All original content.',
+    description: 'Original synonym/antonym drills for HEC Pre-Medical verbal practice, each paired with its contrast word so the antonym is pre-armed (useful for mainstream USAT verbal too).',
     tests: ['HEC USAT-M'],
     cards: [
       { id: 'usat-v-01', front: 'Prudent — synonym and antonym?', back: 'Synonym: cautious / careful. Antonym: reckless.', hint: 'Careful judgement.' },
@@ -491,6 +494,8 @@ export const FLASHCARD_DECKS: FlashcardDeck[] = [
       { id: 'eng-16', front: 'Physician vs physicist vs pharmacist?', back: 'Physician = medical doctor; physicist = physics scientist; pharmacist = dispensing medicines.' },
     ],
   },
+  ...FLASHCARD_GAP_DECKS,
+  ...FLASHCARD_RECALL_DECKS,
 ]
 
 export const FLASHCARD_META = {

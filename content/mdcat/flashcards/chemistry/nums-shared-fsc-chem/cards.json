@@ -1,0 +1,36 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "nums-shared-fsc-chem",
+  "title": "Shared FSc Recall — Chemistry (NUMS-informed)",
+  "subject": "Chemistry",
+  "description": "Five original FSc quantitative and concept cards built from independently verified, non-overlapping NUMS-2025 memory-based anchors. Shared syllabus revision—not an official NUMS paper or key.",
+  "count": 5,
+  "cards": [
+    {
+      "id": "nums-chem-01",
+      "front": "First balance sodium hydroxide neutralised by sulfuric acid. If 40 g NaOH meets 49 g H₂SO₄, how much water forms?",
+      "back": "2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. Here 1.0 mol NaOH and 0.50 mol acid are in exact 2:1 ratio, giving 1.0 mol H₂O = 18 g ≈ 6.022 × 10²³ molecules (6 × 10²³ rounded)."
+    },
+    {
+      "id": "nums-chem-02",
+      "front": "Identical shallow dishes hold 50 cm³ and 100 cm³ of water at equal temperature and humidity: compare initial evaporation rates and drying times.",
+      "back": "With equal exposed area and conditions, initial evaporation rates are equal; liquid amount does not set the rate. The 100 cm³ sample takes about twice as long. Temperature, exposed area, humidity/airflow and intermolecular forces do affect rate."
+    },
+    {
+      "id": "nums-chem-03",
+      "front": "Why does ethanoic acid boil higher than ethanol despite comparable molecular size, and what associated structure explains it?",
+      "back": "Carboxylic acids hydrogen-bond strongly: two molecules often form a cyclic dimer held by two O–H···O=C interactions. This roughly doubles effective particle size and raises boiling point beyond a comparable alcohol."
+    },
+    {
+      "id": "nums-chem-04",
+      "front": "MO filling for O₂ gives 10 bonding and 6 antibonding electrons: calculate link multiplicity and predict the effect of adding one π* electron.",
+      "back": "Bond order = (N_b − N_a)/2 = (10 − 6)/2 = 2. Adding an electron to π* forms O₂⁻ with bond order (10 − 7)/2 = 1.5: a longer, weaker bond, still with one unpaired electron."
+    },
+    {
+      "id": "nums-chem-05",
+      "front": "Two moles of HBr add successively to one mole of HC≡CH under Markovnikov conditions: show both stages and name the final product.",
+      "back": "HC≡CH + HBr → CH₂=CHBr; a second HBr gives CH₃–CHBr₂, 1,1-dibromoethane (a geminal dibromide), not the 1,2-isomer. The second H adds to the CH₂ carbon."
+    }
+  ]
+}

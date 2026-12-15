@@ -1,0 +1,1025 @@
+{
+  "schema_version": 1,
+  "queueVersion": "2026-12-10.t7-recall-decks",
+  "queueSha256": "85bf769932bee9fbd59f9e6780f6ceb5c2032a6f55f97f524c569a32d9cc2a2e",
+  "totals": {
+    "tasks": 21,
+    "shipped": 19,
+    "ready_to_author": 0,
+    "blocked_external": 2,
+    "shippedMcqs": 535,
+    "shippedFlashcards": 120,
+    "verifiedRecallCards": 16,
+    "flashcardDecksTotal": 22,
+    "flashcardCardsTotal": 463
+  },
+  "shippedBatches": [
+    {
+      "taskId": "q-mcat-p01-p12-mcq",
+      "batchId": "t3-phys-p01-p12",
+      "kind": "mcq_batch",
+      "count": 40,
+      "slices": [
+        {
+          "keyPrefix": "phy-p01-",
+          "unitId": "P-01",
+          "count": 20,
+          "keyDistribution": {
+            "A": 5,
+            "B": 5,
+            "C": 5,
+            "D": 5
+          },
+          "difficulties": {
+            "easy": 10,
+            "medium": 6,
+            "hard": 4
+          }
+        },
+        {
+          "keyPrefix": "phy-p12-",
+          "unitId": "P-12",
+          "count": 20,
+          "keyDistribution": {
+            "A": 5,
+            "B": 5,
+            "C": 5,
+            "D": 5
+          },
+          "difficulties": {
+            "easy": 8,
+            "medium": 8,
+            "hard": 4
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-flashcards-vectors-ac",
+      "batchId": "t3-flashcards-core",
+      "kind": "flashcard_deck",
+      "deckId": "physics-vectors-ac",
+      "subject": "Physics",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 24,
+      "keyedBankDerivedCards": 22,
+      "conceptCards": 2,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-mcat-flashcards-bioenergetics-immunity",
+      "batchId": "t3-flashcards-core",
+      "kind": "flashcard_deck",
+      "deckId": "bio-bioenergetics-immunity",
+      "subject": "Biology",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 24,
+      "keyedBankDerivedCards": 9,
+      "conceptCards": 15,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-mcat-p13-electronics-mcq",
+      "batchId": "t5-batch1-gaps",
+      "kind": "mcq_batch",
+      "count": 20,
+      "slices": [
+        {
+          "keyPrefix": "phy-p13-",
+          "unitId": "P-13",
+          "count": 20,
+          "keyDistribution": {
+            "A": 5,
+            "B": 5,
+            "C": 5,
+            "D": 5
+          },
+          "difficulties": {
+            "easy": 8,
+            "medium": 11,
+            "hard": 1
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch1-phys-gaps-mcq",
+      "batchId": "t5-batch1-gaps",
+      "kind": "mcq_batch",
+      "count": 40,
+      "slices": [
+        {
+          "keyPrefix": "phy-p04-",
+          "unitId": "P-04",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 5,
+            "medium": 6,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "phy-p08-",
+          "unitId": "P-08",
+          "count": 16,
+          "keyDistribution": {
+            "A": 4,
+            "B": 4,
+            "C": 4,
+            "D": 4
+          },
+          "difficulties": {
+            "medium": 9,
+            "easy": 6,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "phy-p11-",
+          "unitId": "P-11",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 3,
+            "medium": 8,
+            "hard": 1
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch1-lr-themes-mcq",
+      "batchId": "t5-batch1-gaps",
+      "kind": "mcq_batch",
+      "count": 3,
+      "slices": [
+        {
+          "keyPrefix": "lr-b1-t01-",
+          "unitId": "LR-01",
+          "count": 2,
+          "keyDistribution": {
+            "A": 1,
+            "B": 0,
+            "C": 1,
+            "D": 0
+          },
+          "difficulties": {
+            "medium": 1,
+            "easy": 1
+          }
+        },
+        {
+          "keyPrefix": "lr-b1-t05-",
+          "unitId": "LR-05",
+          "count": 1,
+          "keyDistribution": {
+            "A": 0,
+            "B": 0,
+            "C": 1,
+            "D": 0
+          },
+          "difficulties": {
+            "medium": 1
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch2-own-unit-depth-mcq",
+      "batchId": "t5-batch2-depth",
+      "kind": "mcq_batch",
+      "count": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b12-",
+          "unitId": "B-12",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 4,
+            "medium": 5,
+            "hard": 3
+          }
+        },
+        {
+          "keyPrefix": "phy-p15-",
+          "unitId": "P-15",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 7,
+            "hard": 3
+          }
+        },
+        {
+          "keyPrefix": "bio-b07-",
+          "unitId": "B-07",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "easy": 3,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "phy-p14-",
+          "unitId": "P-14",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 1,
+            "medium": 8,
+            "hard": 3
+          }
+        },
+        {
+          "keyPrefix": "bio-b16-",
+          "unitId": "B-16",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 7,
+            "easy": 3,
+            "hard": 2
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-atomic-nuclear-flashcards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "physics-atomic-nuclear",
+      "subject": "Physics",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 20,
+      "keyedBankDerivedCards": 20,
+      "conceptCards": 0,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-mcat-c03-c05-states-mcq",
+      "batchId": "t5-batch1-gaps",
+      "kind": "mcq_batch",
+      "count": 24,
+      "slices": [
+        {
+          "keyPrefix": "chem-c03-",
+          "unitId": "C-03",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 6,
+            "medium": 6
+          }
+        },
+        {
+          "keyPrefix": "chem-c05-",
+          "unitId": "C-05",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 4,
+            "medium": 8
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch1-chem-gaps-mcq",
+      "batchId": "t5-batch1-gaps",
+      "kind": "mcq_batch",
+      "count": 60,
+      "slices": [
+        {
+          "keyPrefix": "chem-c04-",
+          "unitId": "C-04",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 6,
+            "medium": 6
+          }
+        },
+        {
+          "keyPrefix": "chem-c07-",
+          "unitId": "C-07",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 4,
+            "medium": 7,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "chem-c17-",
+          "unitId": "C-17",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 4,
+            "medium": 8
+          }
+        },
+        {
+          "keyPrefix": "chem-c19-",
+          "unitId": "C-19",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 3,
+            "medium": 9
+          }
+        },
+        {
+          "keyPrefix": "chem-c20-",
+          "unitId": "C-20",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 3,
+            "medium": 9
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-nums-recall-verified-cards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "nums-shared-fsc-bio",
+      "taskTargetCount": 16,
+      "subject": "Biology",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 6,
+      "keyedBankDerivedCards": 6,
+      "conceptCards": 0,
+      "verifiedRecallCards": 6
+    },
+    {
+      "taskId": "q-nums-recall-verified-cards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "nums-shared-fsc-chem",
+      "taskTargetCount": 16,
+      "subject": "Chemistry",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 5,
+      "keyedBankDerivedCards": 5,
+      "conceptCards": 0,
+      "verifiedRecallCards": 5
+    },
+    {
+      "taskId": "q-nums-recall-verified-cards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "nums-shared-fsc-physics",
+      "taskTargetCount": 16,
+      "subject": "Physics",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 5,
+      "keyedBankDerivedCards": 5,
+      "conceptCards": 0,
+      "verifiedRecallCards": 5
+    },
+    {
+      "taskId": "q-hec-flashcards-pre-med-chem",
+      "batchId": "t3-flashcards-core",
+      "kind": "flashcard_deck",
+      "deckId": "hec-pre-med-chem",
+      "subject": "Chemistry",
+      "tests": [
+        "HEC USAT-M"
+      ],
+      "count": 18,
+      "keyedBankDerivedCards": 18,
+      "conceptCards": 0,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-hec-flashcards-pre-med-bio-phys",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "hec-pre-med-bio",
+      "taskTargetCount": 18,
+      "subject": "Biology",
+      "tests": [
+        "HEC USAT-M"
+      ],
+      "count": 12,
+      "keyedBankDerivedCards": 12,
+      "conceptCards": 0,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-hec-flashcards-pre-med-bio-phys",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "hec-pre-med-phys",
+      "taskTargetCount": 18,
+      "subject": "Physics",
+      "tests": [
+        "HEC USAT-M"
+      ],
+      "count": 6,
+      "keyedBankDerivedCards": 5,
+      "conceptCards": 1,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-mcat-batch3-own-unit-depth-mcq",
+      "batchId": "t5-batch3-depth",
+      "kind": "mcq_batch",
+      "count": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b14-",
+          "unitId": "B-14",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 6,
+            "easy": 3,
+            "hard": 3
+          }
+        },
+        {
+          "keyPrefix": "chem-c12-",
+          "unitId": "C-12",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 7,
+            "easy": 3,
+            "hard": 2
+          }
+        },
+        {
+          "keyPrefix": "chem-c13-",
+          "unitId": "C-13",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 6,
+            "hard": 4
+          }
+        },
+        {
+          "keyPrefix": "chem-c15-",
+          "unitId": "C-15",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 5,
+            "easy": 2,
+            "hard": 5
+          }
+        },
+        {
+          "keyPrefix": "chem-c16-",
+          "unitId": "C-16",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "easy": 3,
+            "hard": 1
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch4-own-unit-depth-mcq",
+      "batchId": "t5-batch4-depth",
+      "kind": "mcq_batch",
+      "count": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b01-",
+          "unitId": "B-01",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "bio-b06-",
+          "unitId": "B-06",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "bio-b11-",
+          "unitId": "B-11",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "hard": 2,
+            "medium": 8,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "chem-c01-",
+          "unitId": "C-01",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        },
+        {
+          "keyPrefix": "chem-c18-",
+          "unitId": "C-18",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 2,
+            "easy": 2
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch5-own-unit-depth-mcq",
+      "batchId": "t5-batch5-depth",
+      "kind": "mcq_batch",
+      "count": 48,
+      "slices": [
+        {
+          "keyPrefix": "bio-b13-",
+          "unitId": "B-13",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 8,
+            "hard": 2
+          }
+        },
+        {
+          "keyPrefix": "phy-p02-",
+          "unitId": "P-02",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 8,
+            "hard": 2
+          }
+        },
+        {
+          "keyPrefix": "phy-p09-",
+          "unitId": "P-09",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 8,
+            "hard": 2
+          }
+        },
+        {
+          "keyPrefix": "phy-p16-",
+          "unitId": "P-16",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 8,
+            "hard": 2
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-mcat-batch6-shared-science-lr-mcq",
+      "batchId": "t6-batch6-thin-decks",
+      "kind": "mcq_batch",
+      "count": 72,
+      "slices": [
+        {
+          "keyPrefix": "chem-b6-c07-",
+          "unitId": "C-07",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 6,
+            "easy": 2,
+            "hard": 4
+          }
+        },
+        {
+          "keyPrefix": "chem-b6-c17-",
+          "unitId": "C-17",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 7,
+            "hard": 3
+          }
+        },
+        {
+          "keyPrefix": "chem-b6-c19-",
+          "unitId": "C-19",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 3,
+            "medium": 9
+          }
+        },
+        {
+          "keyPrefix": "phy-b6-p04-",
+          "unitId": "P-04",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 6,
+            "hard": 5,
+            "easy": 1
+          }
+        },
+        {
+          "keyPrefix": "phy-b6-p11-",
+          "unitId": "P-11",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "hard": 4
+          }
+        },
+        {
+          "keyPrefix": "lr-b6-t05-",
+          "unitId": "LR-05",
+          "count": 6,
+          "keyDistribution": {
+            "A": 2,
+            "B": 1,
+            "C": 1,
+            "D": 2
+          },
+          "difficulties": {
+            "medium": 5,
+            "easy": 1
+          }
+        },
+        {
+          "keyPrefix": "lr-b6-t06-",
+          "unitId": "LR-06",
+          "count": 6,
+          "keyDistribution": {
+            "A": 2,
+            "B": 1,
+            "C": 2,
+            "D": 1
+          },
+          "difficulties": {
+            "easy": 3,
+            "medium": 3
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-nums-batch6-fsc-monera-diversity-mcq",
+      "batchId": "t6-batch6-thin-decks",
+      "kind": "mcq_batch",
+      "count": 24,
+      "slices": [
+        {
+          "keyPrefix": "bfap-b6-monera-",
+          "unitId": null,
+          "chapterId": "fsc-bio-monera",
+          "numsAreaId": "NB-10",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "medium": 8,
+            "easy": 2,
+            "hard": 2
+          }
+        },
+        {
+          "keyPrefix": "bfap-b6-animal-",
+          "unitId": null,
+          "chapterId": "fsc-bio-diversity",
+          "numsAreaId": "NB-06",
+          "count": 12,
+          "keyDistribution": {
+            "A": 3,
+            "B": 3,
+            "C": 3,
+            "D": 3
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 9,
+            "hard": 1
+          }
+        }
+      ]
+    },
+    {
+      "taskId": "q-hec-batch6-bfap-quant-verbal-mcq",
+      "batchId": "t6-batch6-thin-decks",
+      "kind": "mcq_batch",
+      "count": 24,
+      "slices": [
+        {
+          "keyPrefix": "bfap-b6-geom-",
+          "unitId": null,
+          "section": "Geometry, Mensuration & Trigonometry",
+          "count": 8,
+          "keyDistribution": {
+            "A": 2,
+            "B": 2,
+            "C": 2,
+            "D": 2
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 5,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "bfap-b6-work-",
+          "unitId": null,
+          "section": "Pipes, Cisterns & Work",
+          "count": 4,
+          "keyDistribution": {
+            "A": 1,
+            "B": 1,
+            "C": 1,
+            "D": 1
+          },
+          "difficulties": {
+            "medium": 3,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "bfap-b6-pos-",
+          "unitId": null,
+          "section": "Parts of Speech",
+          "count": 6,
+          "keyDistribution": {
+            "A": 1,
+            "B": 1,
+            "C": 2,
+            "D": 2
+          },
+          "difficulties": {
+            "easy": 2,
+            "medium": 3,
+            "hard": 1
+          }
+        },
+        {
+          "keyPrefix": "bfap-b6-comp-",
+          "unitId": null,
+          "section": "Comprehension & Idioms",
+          "count": 6,
+          "keyDistribution": {
+            "A": 1,
+            "B": 1,
+            "C": 2,
+            "D": 2
+          },
+          "difficulties": {
+            "medium": 2,
+            "hard": 1,
+            "easy": 3
+          }
+        }
+      ]
+    }
+  ],
+  "nextActions": [],
+  "blocked": [
+    {
+      "id": "q-nums-2026-syllabus-reconcile",
+      "track": "nums",
+      "title": "Reconcile the next official NUMS syllabus cycle and a populated Paper-II psychological specification",
+      "blocker": "The official NUMS-2026 Paper-I TOS is SHA-pinned, but its Paper-II content page is blank and no official next-cycle NUMS syllabus or populated psych specification is stored in-repo. Until an official document is supplied, NUMS stays Content in progress, uses shared PMDC-family decks, and keeps Paper-II psych unadvertised."
+    },
+    {
+      "id": "q-hec-standard-usat-workflow",
+      "track": "hec",
+      "title": "Mainstream six-stream HEC USAT: dedicated 75-MCQ stream banks + Part-II two-essay (40 min) rubric/workflow",
+      "blocker": "The current bank is BFAP Pre-Medical (100 MCQs, no essays). Keep hec-usat as a coming_soon guide card until a separate standard-USAT bank and essay-review workflow are built; never relabel the BFAP bank as USAT-M."
+    }
+  ],
+  "inputHashes": {
+    "data/flashcards/deck-provenance.json": "975794fbc9a9c247e26242698e0e20fe5b7bc9636296ece45896695916ab93f3",
+    "data/flashcards/nums-recall-key-audit.json": "be376b5a03144b0e7142c5aa63dc3039658dcbd22909792a37cb6c8369aa2c6c",
+    "data/flashcards/recall-deck-provenance.json": "0a407bc1c6554a2a897006a299f2da65fc287e03b1021e20185d0db66ecb030b",
+    "data/question-bank/content-queue.json": "85bf769932bee9fbd59f9e6780f6ceb5c2032a6f55f97f524c569a32d9cc2a2e",
+    "lib/bfap-own-expansion-b6-questions.ts": "8ea22c3f27dff148bc24edd670149140beb51c3c4713ef33136a61d4e0972583",
+    "lib/chemistry-gap-questions.ts": "16a9a25bae46fd385e00f3ca4a6ae6266f4af2e6619bf400554e623858a8b514",
+    "lib/flashcards/deck-chapters.ts": "e57b796c7ba68d1aa12e1e9be671c0b51fb993a16dff7895d752ebe0528c89b0",
+    "lib/flashcards/flashcards-data.ts": "46483528e6542f32aeb68070b3c391747c92ae09a9ab1a2c5930602bdd4aa34c",
+    "lib/flashcards/flashcards-gap-decks.ts": "c273b048265970128fd2d55346ca07d3499a74a7a6a1da2d10f41e0c447847e9",
+    "lib/flashcards/flashcards-recall-decks.ts": "6f9cf0f12c2b299598aab88098b18b5c9ac8a54c1aa0c4f48ca789bf75a795e3",
+    "lib/lr-gap-questions.ts": "7a7e9e3390c34cb664d60f210de86cd510e55818f0bc43f9b07d78af20ec9410",
+    "lib/mdcat-own-depth-b3-questions.ts": "31c5a41906d9b663580f4e35419edbf085444d99a34d7b52533833ed2d591994",
+    "lib/mdcat-own-depth-b4-questions.ts": "29eb09e54f730b46d1314523869b0b8772ae666fdf99d4a62a39cbdd020f7571",
+    "lib/mdcat-own-depth-b5-questions.ts": "bc220b3d22370e87cf454f1a0d2a554b95c3735307440c2cff67bdbd91e92787",
+    "lib/mdcat-own-depth-b6-questions.ts": "7a85097e4fb5eae58177e7a79c17eb641ec7c96395cc2876e83dbb0181ae97a6",
+    "lib/mdcat-own-depth-questions.ts": "d758e3d1c37c1980d92b8667dbba4c0569cfd0c4c1efa620b8f7877065d06a79",
+    "lib/mdcat.ts": "b474ece47b1a2c336a35c78bc4fdf97424b2eea27261149dac2a32c3b38cde40",
+    "lib/nums-2025-paper.ts": "23de13051b9b058c70cf21b65d7c0a850a9667d28598639cbd3d5b503d778fbc",
+    "lib/physics-gap-questions.ts": "f5620e971a35028defe448a1a189cc18d1c0afcbcfda87e5391bd22decd84c50",
+    "lib/usat-comprehensive-bank.ts": "920bcc0c70bac43fd1a23c0f1d58b9e293f6f9ecef561d362c25da0037941324",
+    "lib/usat-notes.ts": "18c8084c586a35bf64bd0136b4642057cd02f16465e10fb635248d255e2f9418"
+  }
+}

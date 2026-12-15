@@ -20,7 +20,7 @@ export default async function AdminPrepSpacesPage() {
   const groups = [
     { category: "medical", title: "Medical" },
     { category: "engineering", title: "Engineering" },
-    { category: "scholarship", title: "Scholarship" },
+    { category: "scholarship", title: "HEC aptitude & other scholarships" },
     { category: "defence", title: "Defence" },
   ] as const;
 
@@ -62,6 +62,7 @@ export default async function AdminPrepSpacesPage() {
       <div className="space-y-8">
         {groups.map((group) => {
           const spaces = PREP_SPACES.filter((space) => space.category === group.category);
+          if (spaces.length === 0) return null;
           return (
             <section key={group.category} aria-labelledby={`inventory-${group.category}`}>
               <h2 id={`inventory-${group.category}`} className="mb-3 text-lg font-bold text-white">{group.title}</h2>

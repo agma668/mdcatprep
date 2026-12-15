@@ -62,14 +62,16 @@ export const EXAM_TOOLKITS: Record<ExamToolsId, ExamToolkit> = {
     },
   },
   usat: {
-    label: "HEC USAT",
+    // Stored toolkit id kept for BFAP Pre-Medical surfaces; standard USAT-M is
+    // a different 75-MCQ + 2-essay paper and is not served by this bank.
+    label: "HEC Pre-Medical",
     calculator: {
       status: "banned",
       note: "HEC's candidate instructions list calculators among the prohibited items at USAT centres. Use this to check arithmetic while practising.",
     },
     flashcards: {
       href: "/flashcards",
-      note: "Includes the USAT-M mathematics deck.",
+      note: "Includes the HEC Pre-Medical quantitative mathematics deck.",
     },
   },
   pma: {

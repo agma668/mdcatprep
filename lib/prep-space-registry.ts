@@ -67,11 +67,14 @@ export const PREP_SPACES = [
     id: "hec-bfap-scholarship-pre-medical",
     slug: "hec-bfap-scholarship",
     name: "HEC Balochistan & Ex-FATA Scholarship — Pre-Medical",
-    category: "scholarship",
+    // Pre-Medical stream of HEC's Balochistan & ex-FATA undergraduate scholarship
+    // test: students meet it alongside MDCAT and NUMS. Stable ID and slug stay
+    // unchanged so goals/entitlements keep resolving; only the catalogue group moves.
+    category: "medical",
     readiness: "beta",
     summary:
-      "Limited practice for the distinct scholarship-test pattern. This is not standard HEC USAT-M.",
-    capabilities: ["mcq_practice", "scaled_timed_mock"],
+      "HEC's Pre-Medical scholarship test for Balochistan & ex-FATA (Batch-IV: 100 MCQs / 100 min, 50% pass; Verbal 26 · Quant 32 · Physics 11 · Chemistry 11 · Biology 20). Own bank, notes and decks — not standard HEC USAT-M.",
+    capabilities: ["mcq_practice", "scaled_timed_mock", "flashcards", "concept_notes"],
     legacyRoute: "/usat/practice",
   },
   {
@@ -79,13 +82,15 @@ export const PREP_SPACES = [
     slug: "hec-usat",
     name: "HEC USAT",
     category: "scholarship",
-    // A 417-question USAT drill is live at /usat/practice. Calling it "Coming
-    // soon" was the single worst contradiction on this page.
-    readiness: "beta",
+    // /usat/practice serves the 100-MCQ BFAP Pre-Medical scholarship bank, NOT
+    // mainstream USAT (75 MCQs / 100 min + two essays / 40 min across six streams).
+    // Pointing both cards at that drill made one bank look like two live tests.
+    // Match EXAM-READINESS-MATRIX.md ("Coming soon") and offer the honest guide.
+    readiness: "coming_soon",
     summary:
-      "Quantitative, verbal and science practice on the USAT pattern. No released USAT papers exist, so every question is written from the syllabus.",
-    capabilities: ["mcq_practice"],
-    legacyRoute: "/usat/practice",
+      "Mainstream HEC admission test across six streams: USAT-M is 75 MCQs (100 min) plus two essays (40 min). No dedicated standard-USAT bank is released yet; the guide compares its published structure with the separate Pre-Medical scholarship paper under Medical.",
+    capabilities: [],
+    legacyRoute: "/notes/usat-m",
   },
   {
     id: "nust-net-engineering",

@@ -158,12 +158,12 @@ export default async function Home() {
   // A tile that shows its real bank size is proof; the old copy ("shares the
   // engineering bank") told a GIKI student there was nothing here for them.
   const tileMeta: Record<string, string> = {
-    MDCAT: `${mcqs.toLocaleString("en-US")} questions`,
+    MDCAT: `${stats.hero.mdcatPlayable.toLocaleString("en-US")} playable MCQs`,
     NUMS: `${PAST_PAPER_COUNT} released papers`,
     "NUST NET": `${PORTAL_BANK_COUNTS.nust} questions`,
     GIKI: `${PORTAL_BANK_COUNTS.nust} shared questions`,
     LUMS: `${PORTAL_BANK_COUNTS.nust} shared questions`,
-    "HEC USAT": `${PORTAL_BANK_COUNTS.usat} questions`,
+    "HEC USAT": `${PORTAL_BANK_COUNTS.usat} Pre-Med originals`,
     PMA: `${PORTAL_BANK_COUNTS.pma} questions`,
     ISSB: "reasoning drills",
   };

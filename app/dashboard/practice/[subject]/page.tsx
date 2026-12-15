@@ -1,9 +1,9 @@
 import { TrackedLink } from '@/components/TrackedLink';
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { subjectIcon } from '@/lib/subjects'
+import { pmdcSubject } from '@/lib/pmdc-curriculum'
 import { PenLine } from 'lucide-react'
 import { TimeLimitSelector } from './TimeLimitSelector'
 
@@ -32,6 +32,20 @@ export default async function SubjectPracticePage({
 
   const subject = decodeURIComponent((await params).subject)
 
+  // Canonical `public.questions` is intentionally empty while ingestion remains
+  // founder-gated. Never send a National MDCAT subject into the legacy DB-count
+  // empty state when all 61 bundled syllabus units already have playable runs.
+  const nationalSubject = pmdcSubject(subject)
+  if (nationalSubject) {
+    const query = new URLSearchParams({
+      exam: 'mdcat',
+      subject: nationalSubject.subject,
+    })
+    redirect(`/dashboard/practice?${query.toString()}#chapters`)
+  }
+
+  // Non-PMDC custom/legacy subjects (for example Quantitative or Verbal) retain
+  // the old DB-backed route until they have their own signed-in catalog URL.
   const { data: published } = await supabase
     .from('questions')
     .select('topic, difficulty')

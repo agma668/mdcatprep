@@ -35,7 +35,7 @@ export const FAQS: FAQItem[] = [
   {
     question: "What subjects and marks does the MDCAT paper cover?",
     answer:
-      "The PMDC MDCAT paper is 180 MCQs completed in 3 hours, with no negative marking. Biology carries the largest share, followed by Chemistry and Physics, with English and Logical Reasoning as the smaller sections. Confirm the exact year's split on pmdc.pk — it is the official source.",
+      "The PMDC MDCAT paper is 180 MCQs in 3 hours 30 minutes (210 minutes), with no negative marking: Biology 81 · Chemistry 45 · Physics 36 · English 9 · Logical Reasoning 9 (PMDC-2025 curriculum, used for MDCAT 2026). Confirm each year's notice on pmdc.pk — it is the official source.",
   },
   {
     question: "Do you promise a score or a rank?",

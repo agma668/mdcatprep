@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "queueVersion": "2026-12-10.t7-recall-decks",
+  "purpose": "Deterministic in-repo content execution queue (NOT a background daemon). `npm run content:next` lists the next actionable batch in MDCAT -> NUMS -> HEC order; after authoring into the declared first-party file/deck and recording provenance, flip status to `shipped` with a batchId and pass `npm run content:verify`, then regenerate content/ via scripts/build-content-library.mjs and refresh read-only audits.",
+  "hardRules": [
+    "Never rewrite, re-key, reorder or delete existing bank rows; new MCQs go in separate first-party addition arrays with new stable keys.",
+    "No verbatim third-party paper, coaching or prep-site text; no KIPS / STEP / Nearpeer / MCQUniverse / Prep Titans / Medquack / prepdummy / AKU sourcing.",
+    "Every MCQ batch needs four distinct non-empty options, a verified A-D key, a worked rationale (>=40 chars), balanced keys per unit (max-min <= 1), no pastPaper tag on original items, and an exact high-confidence PMDC crosswalk leaf for PMDC-unit tasks.",
+    "Flashcards come only from verified syllabus concepts, clean prose notes, or complete academically cleared keyed rows; unkeyed scans (hecsch-*, null-key runtime rows) and truncated lib/mcat-*-notes.ts deep bullets are forbidden. Every deck has exactly one honest subject. Multi-subject tasks declare per-deck counts/prefixes/units summing to targetCount. NUMS memory-based cards require the default-deny verified-anchor audit, exclude the full cross-source disagreement family, and rewrite rather than reproduce recall stems.",
+    "Mainstream HEC USAT-M (75 MCQs + 2 essays) and BFAP Pre-Medical scholarship (100 MCQs / 100 min) are never conflated. The SHA-pinned NUMS-2026 Paper-I TOS governs current shared placement; any next-cycle weightage change or populated Paper-II content claim waits for an official NUMS source."
+  ],
+  "tracks": {
+    "mdcat": {
+      "rank": 1,
+      "label": "MDCAT (and shared PMDC-family medical core)"
+    },
+    "nums": {
+      "rank": 2,
+      "label": "NUMS"
+    },
+    "hec": {
+      "rank": 3,
+      "label": "HEC (BFAP Pre-Medical first; mainstream USAT kept separate)"
+    }
+  },
+  "tasks": [
+    {
+      "id": "q-mcat-p01-p12-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t3-phys-p01-p12",
+      "title": "Close zero-supply PMDC Physics units P-01 Vectors & Equilibrium and P-12 Alternating Current",
+      "file": "lib/physics-gap-questions.ts",
+      "exportName": "PHYSICS_GAP_QUESTIONS",
+      "targetCount": 40,
+      "slices": [
+        {
+          "keyPrefix": "phy-p01-",
+          "unitId": "P-01",
+          "subject": "Physics",
+          "topic": "Vectors and Equilibrium",
+          "count": 20
+        },
+        {
+          "keyPrefix": "phy-p12-",
+          "unitId": "P-12",
+          "subject": "Physics",
+          "topic": "Alternating Current",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-flashcards-vectors-ac",
+      "track": "mdcat",
+      "kind": "flashcard_deck",
+      "status": "shipped",
+      "batchId": "t3-flashcards-core",
+      "title": "Concept + keyed-batch recall deck for P-01 Vectors & Equilibrium and P-12 Alternating Current",
+      "deckId": "physics-vectors-ac",
+      "idPrefix": "phy-vac-",
+      "targetCount": 24,
+      "provenanceFile": "data/flashcards/deck-provenance.json",
+      "expectedTests": null
+    },
+    {
+      "id": "q-mcat-flashcards-bioenergetics-immunity",
+      "track": "mdcat",
+      "kind": "flashcard_deck",
+      "status": "shipped",
+      "batchId": "t3-flashcards-core",
+      "title": "Concept + keyed-bank recall deck for uncovered B-01, B-02, B-12, B-15 and B-16 (shared with NUMS)",
+      "deckId": "bio-bioenergetics-immunity",
+      "idPrefix": "bio-bio-",
+      "targetCount": 24,
+      "provenanceFile": "data/flashcards/deck-provenance.json",
+      "expectedTests": null
+    },
+    {
+      "id": "q-mcat-p13-electronics-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch1-gaps",
+      "title": "Original no-calculator P-13 Electronics MCQs (diodes, rectification, transistor currents/beta, op-amp basics, logic gates) — currently optionless-stems-only",
+      "file": "lib/physics-gap-questions.ts",
+      "exportName": "PHYSICS_GAP_QUESTIONS",
+      "targetCount": 20,
+      "slices": [
+        {
+          "keyPrefix": "phy-p13-",
+          "unitId": "P-13",
+          "subject": "Physics",
+          "topic": "Electronics",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch1-phys-gaps-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch1-gaps",
+      "title": "Close zero-supply & rights-held Physics units P-04, P-08 and P-11 with 40 balanced originals + per-option autopsies",
+      "file": "lib/physics-gap-questions.ts",
+      "exportName": "PHYSICS_GAP_QUESTIONS",
+      "targetCount": 40,
+      "slices": [
+        {
+          "keyPrefix": "phy-p04-",
+          "unitId": "P-04",
+          "subject": "Physics",
+          "topic": "Rotational and Circular Motion",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p08-",
+          "unitId": "P-08",
+          "subject": "Physics",
+          "topic": "Electrostatics",
+          "count": 16
+        },
+        {
+          "keyPrefix": "phy-p11-",
+          "unitId": "P-11",
+          "subject": "Physics",
+          "topic": "Electromagnetic Induction",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch1-lr-themes-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch1-gaps",
+      "title": "Top up National-MDCAT-only LR-01 Critical Thinking (+2) and LR-05 Course of Action (+1) via NUMS-2026 TOS §6 titles + per-option autopsies",
+      "file": "lib/lr-gap-questions.ts",
+      "exportName": "LR_GAP_QUESTIONS",
+      "targetCount": 3,
+      "slices": [
+        {
+          "keyPrefix": "lr-b1-t01-",
+          "unitId": "LR-01",
+          "subject": "Logical Reasoning",
+          "topic": "Critical Thinking",
+          "count": 2,
+          "placement": "national_mdcat_lr_theme"
+        },
+        {
+          "keyPrefix": "lr-b1-t05-",
+          "unitId": "LR-05",
+          "subject": "Logical Reasoning",
+          "topic": "Course of Action",
+          "count": 1,
+          "placement": "national_mdcat_lr_theme"
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch2-own-unit-depth-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch2-depth",
+      "title": "Batch-2 MDCAT-own depth for the five thinnest exact-map science units (B-12, P-15, B-07, P-14, B-16) — 60 originals + per-option autopsies",
+      "file": "lib/mdcat-own-depth-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_QUESTIONS",
+      "targetCount": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b12-",
+          "unitId": "B-12",
+          "subject": "Biology",
+          "topic": "Immunity",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p15-",
+          "unitId": "P-15",
+          "subject": "Physics",
+          "topic": "Atomic Spectra",
+          "count": 12
+        },
+        {
+          "keyPrefix": "bio-b07-",
+          "unitId": "B-07",
+          "subject": "Biology",
+          "topic": "Evolution",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p14-",
+          "unitId": "P-14",
+          "subject": "Physics",
+          "topic": "Dawn of Modern Physics",
+          "count": 12
+        },
+        {
+          "keyPrefix": "bio-b16-",
+          "unitId": "B-16",
+          "subject": "Biology",
+          "topic": "Biotechnology",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-atomic-nuclear-flashcards",
+      "track": "mdcat",
+      "kind": "flashcard_deck",
+      "status": "shipped",
+      "title": "P-14 Modern Physics, P-15 Atomic Spectra & P-16 Nuclear Physics depth deck (shared MDCAT/NUMS)",
+      "targetCount": 20,
+      "unitIds": [
+        "P-14",
+        "P-15",
+        "P-16"
+      ],
+      "batchId": "t7-recall-decks",
+      "deckId": "physics-atomic-nuclear",
+      "idPrefix": "phy-atn-",
+      "subject": "Physics",
+      "provenanceFile": "data/flashcards/recall-deck-provenance.json",
+      "expectedTests": null,
+      "allowedQuestionKeyPrefixes": [
+        "phy-p14-",
+        "phy-p15-",
+        "phy-p16-"
+      ],
+      "allowedQuestionKeys": [
+        "usat-el-p-002",
+        "usat-el-p-008",
+        "usat-el-p-029"
+      ],
+      "requireAcademicReview": true
+    },
+    {
+      "id": "q-mcat-c03-c05-states-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch1-gaps",
+      "title": "Original C-03 Gases & C-05 Solids MCQs (kinetic theory, real-gas deviation/compressibility, Dalton/Graham, crystal types & unit-cell basics) — currently optionless-stems-only",
+      "file": "lib/chemistry-gap-questions.ts",
+      "exportName": "CHEMISTRY_GAP_QUESTIONS",
+      "targetCount": 24,
+      "slices": [
+        {
+          "keyPrefix": "chem-c03-",
+          "unitId": "C-03",
+          "subject": "Chemistry",
+          "topic": "Gases",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c05-",
+          "unitId": "C-05",
+          "subject": "Chemistry",
+          "topic": "Solids",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch1-chem-gaps-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch1-gaps",
+      "title": "Close zero-supply & rights-held Chemistry units C-04, C-07, C-17, C-19, C-20 with 60 balanced originals + per-option autopsies",
+      "file": "lib/chemistry-gap-questions.ts",
+      "exportName": "CHEMISTRY_GAP_QUESTIONS",
+      "targetCount": 60,
+      "slices": [
+        {
+          "keyPrefix": "chem-c04-",
+          "unitId": "C-04",
+          "subject": "Chemistry",
+          "topic": "Liquids",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c07-",
+          "unitId": "C-07",
+          "subject": "Chemistry",
+          "topic": "Reaction Kinetics",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c17-",
+          "unitId": "C-17",
+          "subject": "Chemistry",
+          "topic": "Aldehydes and Ketones",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c19-",
+          "unitId": "C-19",
+          "subject": "Chemistry",
+          "topic": "Macromolecules",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c20-",
+          "unitId": "C-20",
+          "subject": "Chemistry",
+          "topic": "Industrial Chemistry",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-nums-recall-verified-cards",
+      "track": "nums",
+      "kind": "flashcard_deck",
+      "status": "shipped",
+      "title": "Shared FSc recall cards from independently verified NUMS 2025 memory-based concepts (rewritten, never verbatim recall text)",
+      "targetCount": 16,
+      "batchId": "t7-recall-decks",
+      "decks": [
+        {
+          "deckId": "nums-shared-fsc-bio",
+          "idPrefix": "nums-bio-",
+          "subject": "Biology",
+          "targetCount": 6,
+          "unitIds": [
+            "B-03",
+            "B-07",
+            "B-10",
+            "B-11"
+          ]
+        },
+        {
+          "deckId": "nums-shared-fsc-chem",
+          "idPrefix": "nums-chem-",
+          "subject": "Chemistry",
+          "targetCount": 5,
+          "unitIds": [
+            "C-01",
+            "C-04",
+            "C-10",
+            "C-14",
+            "C-18"
+          ]
+        },
+        {
+          "deckId": "nums-shared-fsc-physics",
+          "idPrefix": "nums-phy-",
+          "subject": "Physics",
+          "targetCount": 5,
+          "unitIds": [
+            "P-02",
+            "P-03",
+            "P-06",
+            "P-09",
+            "P-10"
+          ]
+        }
+      ],
+      "provenanceFile": "data/flashcards/recall-deck-provenance.json",
+      "verificationFile": "data/flashcards/nums-recall-key-audit.json",
+      "expectedTests": null,
+      "requireAcademicReview": true
+    },
+    {
+      "id": "q-nums-2026-syllabus-reconcile",
+      "track": "nums",
+      "kind": "syllabus_reconcile",
+      "status": "blocked_external",
+      "title": "Reconcile the next official NUMS syllabus cycle and a populated Paper-II psychological specification",
+      "blocker": "The official NUMS-2026 Paper-I TOS is SHA-pinned, but its Paper-II content page is blank and no official next-cycle NUMS syllabus or populated psych specification is stored in-repo. Until an official document is supplied, NUMS stays Content in progress, uses shared PMDC-family decks, and keeps Paper-II psych unadvertised."
+    },
+    {
+      "id": "q-hec-flashcards-pre-med-chem",
+      "track": "hec",
+      "kind": "flashcard_deck",
+      "status": "shipped",
+      "batchId": "t3-flashcards-core",
+      "title": "BFAP Pre-Medical Chemistry rapid-recall deck from clean HEC notes + keyed first-party bank concepts",
+      "deckId": "hec-pre-med-chem",
+      "idPrefix": "hec-chem-",
+      "targetCount": 18,
+      "provenanceFile": "data/flashcards/deck-provenance.json",
+      "expectedTests": [
+        "HEC USAT-M"
+      ]
+    },
+    {
+      "id": "q-hec-flashcards-pre-med-bio-phys",
+      "track": "hec",
+      "kind": "flashcard_deck",
+      "status": "shipped",
+      "title": "BFAP Pre-Medical Biology & Physics recall decks (12 Biology + 6 Physics, matching 20:11 section weighting)",
+      "targetCount": 18,
+      "batchId": "t7-recall-decks",
+      "decks": [
+        {
+          "deckId": "hec-pre-med-bio",
+          "idPrefix": "hec-bio-",
+          "subject": "Biology",
+          "targetCount": 12,
+          "unitIds": [
+            "B-02",
+            "B-04",
+            "B-05",
+            "B-06",
+            "B-08",
+            "B-09",
+            "B-10",
+            "B-11",
+            "B-15"
+          ]
+        },
+        {
+          "deckId": "hec-pre-med-phys",
+          "idPrefix": "hec-phy-",
+          "subject": "Physics",
+          "targetCount": 6,
+          "unitIds": [
+            "P-06",
+            "P-09",
+            "P-10",
+            "P-13"
+          ]
+        }
+      ],
+      "provenanceFile": "data/flashcards/recall-deck-provenance.json",
+      "expectedTests": [
+        "HEC USAT-M"
+      ],
+      "allowedNotesSections": [
+        3,
+        5
+      ],
+      "allowedQuestionKeyPrefixes": [
+        "usat-el-"
+      ],
+      "requireAcademicReview": true,
+      "allowedQuestionKeys": [
+        "usat-hec3-515",
+        "usat-hec3-518",
+        "usat-hec3-526",
+        "usat-hec3-534",
+        "usat-hec3-546",
+        "usat-hec3-527",
+        "usat-hec3-508",
+        "usat-hec3-308"
+      ]
+    },
+    {
+      "id": "q-hec-standard-usat-workflow",
+      "track": "hec",
+      "kind": "exam_workflow",
+      "status": "blocked_external",
+      "title": "Mainstream six-stream HEC USAT: dedicated 75-MCQ stream banks + Part-II two-essay (40 min) rubric/workflow",
+      "blocker": "The current bank is BFAP Pre-Medical (100 MCQs, no essays). Keep hec-usat as a coming_soon guide card until a separate standard-USAT bank and essay-review workflow are built; never relabel the BFAP bank as USAT-M."
+    },
+    {
+      "id": "q-mcat-batch3-own-unit-depth-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch3-depth",
+      "title": "Batch-3 MDCAT-own depth for five shared-only exact-map units (B-14, C-12, C-13, C-15, C-16) — 60 originals + per-option autopsies",
+      "file": "lib/mdcat-own-depth-b3-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B3_QUESTIONS",
+      "targetCount": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b14-",
+          "unitId": "B-14",
+          "subject": "Biology",
+          "topic": "Digestion",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c12-",
+          "unitId": "C-12",
+          "subject": "Chemistry",
+          "topic": "Transition Elements",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c13-",
+          "unitId": "C-13",
+          "subject": "Chemistry",
+          "topic": "Fundamental Principles of Organic Chemistry",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c15-",
+          "unitId": "C-15",
+          "subject": "Chemistry",
+          "topic": "Alkyl Halides",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c16-",
+          "unitId": "C-16",
+          "subject": "Chemistry",
+          "topic": "Alcohols and Phenols",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch4-own-unit-depth-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch4-depth",
+      "title": "Batch-4 MDCAT-own depth for the next five shared-only exact-map units (B-01 Acellular Life, B-06 Enzymes, B-11 Circulation, C-01 Fundamental Concepts, C-18 Carboxylic Acids) — 60 originals + per-option autopsies",
+      "file": "lib/mdcat-own-depth-b4-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B4_QUESTIONS",
+      "targetCount": 60,
+      "slices": [
+        {
+          "keyPrefix": "bio-b01-",
+          "unitId": "B-01",
+          "subject": "Biology",
+          "topic": "Acellular Life",
+          "count": 12
+        },
+        {
+          "keyPrefix": "bio-b06-",
+          "unitId": "B-06",
+          "subject": "Biology",
+          "topic": "Enzymes",
+          "count": 12
+        },
+        {
+          "keyPrefix": "bio-b11-",
+          "unitId": "B-11",
+          "subject": "Biology",
+          "topic": "Circulation",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c01-",
+          "unitId": "C-01",
+          "subject": "Chemistry",
+          "topic": "Fundamental Concepts of Chemistry",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-c18-",
+          "unitId": "C-18",
+          "subject": "Chemistry",
+          "topic": "Carboxylic Acids",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch5-own-unit-depth-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t5-batch5-depth",
+      "title": "Batch-5 final MDCAT-own unit coverage (B-13 Human Respiratory System, P-02 Force/Momentum/Collisions, P-09 Current Electricity, P-16 Nuclear Physics) — 48 originals + per-option autopsies",
+      "file": "lib/mdcat-own-depth-b5-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B5_QUESTIONS",
+      "targetCount": 48,
+      "slices": [
+        {
+          "keyPrefix": "bio-b13-",
+          "unitId": "B-13",
+          "subject": "Biology",
+          "topic": "Human Respiratory System",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p02-",
+          "unitId": "P-02",
+          "subject": "Physics",
+          "topic": "Force, Momentum and Collisions",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p09-",
+          "unitId": "P-09",
+          "subject": "Physics",
+          "topic": "Current Electricity",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-p16-",
+          "unitId": "P-16",
+          "subject": "Physics",
+          "topic": "Nuclear Physics",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-mcat-batch6-shared-science-lr-mcq",
+      "track": "mdcat",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t6-batch6-thin-decks",
+      "title": "Expand thin shared C-07/C-17/C-19/P-04/P-11 decks (MDCAT + NUMS + BFAP) and National-MDCAT LR-05/LR-06 with 72 autopsy-backed originals",
+      "file": "lib/mdcat-own-depth-b6-questions.ts",
+      "exportName": "MDCAT_OWN_DEPTH_B6_QUESTIONS",
+      "targetCount": 72,
+      "slices": [
+        {
+          "keyPrefix": "chem-b6-c07-",
+          "unitId": "C-07",
+          "subject": "Chemistry",
+          "topic": "Reaction Kinetics",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-b6-c17-",
+          "unitId": "C-17",
+          "subject": "Chemistry",
+          "topic": "Aldehydes and Ketones",
+          "count": 12
+        },
+        {
+          "keyPrefix": "chem-b6-c19-",
+          "unitId": "C-19",
+          "subject": "Chemistry",
+          "topic": "Macromolecules",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-b6-p04-",
+          "unitId": "P-04",
+          "subject": "Physics",
+          "topic": "Rotational and Circular Motion",
+          "count": 12
+        },
+        {
+          "keyPrefix": "phy-b6-p11-",
+          "unitId": "P-11",
+          "subject": "Physics",
+          "topic": "Electromagnetic Induction",
+          "count": 12
+        },
+        {
+          "keyPrefix": "lr-b6-t05-",
+          "unitId": "LR-05",
+          "subject": "Logical Reasoning",
+          "topic": "Course of Action",
+          "count": 6,
+          "placement": "national_mdcat_lr_theme"
+        },
+        {
+          "keyPrefix": "lr-b6-t06-",
+          "unitId": "LR-06",
+          "subject": "Logical Reasoning",
+          "topic": "Cause and Effect",
+          "count": 6,
+          "placement": "national_mdcat_lr_theme"
+        }
+      ]
+    },
+    {
+      "id": "q-nums-batch6-fsc-monera-diversity-mcq",
+      "track": "nums",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t6-batch6-thin-decks",
+      "title": "Close NUMS-only Prokaryotes (NB-10) and Animal Diversity (NB-06) supply gaps with 24 FSc/BFAP originals",
+      "file": "lib/bfap-own-expansion-b6-questions.ts",
+      "exportName": "BFAP_OWN_EXPANSION_B6_QUESTIONS",
+      "targetCount": 24,
+      "slices": [
+        {
+          "keyPrefix": "bfap-b6-monera-",
+          "placement": "bfap_fsc_extra",
+          "chapterId": "fsc-bio-monera",
+          "numsAreaId": "NB-10",
+          "subject": "Biology",
+          "topics": [
+            "Bacterial Cell Walls & Gram Stain",
+            "Bacterial Cell-Wall Antibiotics",
+            "Bacterial Ribosomes & Selective Toxicity",
+            "Bacterial Binary Fission",
+            "Bacterial Conjugation & Plasmids",
+            "Bacterial Endospores",
+            "Bacterial Shapes & Arrangements",
+            "Bacterial Surface Appendages & Capsule",
+            "Bacterial Oxygen Requirements",
+            "Bacterial Growth Curve",
+            "Bacterial Control by Moist Heat",
+            "Bacterial Photosynthesis — Cyanobacteria"
+          ],
+          "count": 12
+        },
+        {
+          "keyPrefix": "bfap-b6-animal-",
+          "placement": "bfap_fsc_extra",
+          "chapterId": "fsc-bio-diversity",
+          "numsAreaId": "NB-06",
+          "subject": "Biology",
+          "topics": [
+            "Kingdom Animalia — Porifera",
+            "Kingdom Animalia — Cnidaria",
+            "Kingdom Animalia — Platyhelminthes",
+            "Kingdom Animalia — Nematoda",
+            "Kingdom Animalia — Annelida",
+            "Kingdom Animalia — Mollusca",
+            "Kingdom Animalia — Arthropoda",
+            "Kingdom Animalia — Echinodermata",
+            "Kingdom Animalia — Chordate Characters",
+            "Kingdom Animalia — Fishes",
+            "Kingdom Animalia — Amniotes",
+            "Kingdom Animalia — Mammalian Diversity"
+          ],
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "q-hec-batch6-bfap-quant-verbal-mcq",
+      "track": "hec",
+      "kind": "mcq_batch",
+      "status": "shipped",
+      "batchId": "t6-batch6-thin-decks",
+      "title": "Expand BFAP-only Geometry/Mensuration, Work/Pipes, Parts of Speech and Comprehension/Idioms with 24 originals",
+      "file": "lib/bfap-own-expansion-b6-questions.ts",
+      "exportName": "BFAP_OWN_EXPANSION_B6_QUESTIONS",
+      "targetCount": 24,
+      "slices": [
+        {
+          "keyPrefix": "bfap-b6-geom-",
+          "placement": "bfap_aptitude",
+          "section": "Geometry, Mensuration & Trigonometry",
+          "subject": "Quantitative",
+          "topics": [
+            "Geometry — Regular Polygons",
+            "Coordinate Geometry — Transformations",
+            "Coordinate Geometry — Enlargement",
+            "Mensuration — Rectangle Perimeter",
+            "Geometry — Parallel Lines & Triangles",
+            "Mensuration — Circle Sectors",
+            "Mensuration — Cones & Cylinders",
+            "Coordinate Geometry — Straight Lines"
+          ],
+          "count": 8
+        },
+        {
+          "keyPrefix": "bfap-b6-work-",
+          "placement": "bfap_aptitude",
+          "section": "Pipes, Cisterns & Work",
+          "subject": "Quantitative",
+          "topics": [
+            "Time & Work — Partial Collaboration",
+            "Time & Work — Wage Distribution",
+            "Pipes & Cisterns — Infer a Leak",
+            "Pipes & Cisterns — Scheduled Valves"
+          ],
+          "count": 4
+        },
+        {
+          "keyPrefix": "bfap-b6-pos-",
+          "placement": "bfap_aptitude",
+          "section": "Parts of Speech",
+          "subject": "Verbal",
+          "topics": [
+            "Parts of speech — pronoun function",
+            "Parts of speech — gerunds and participles",
+            "Parts of speech — modal auxiliaries",
+            "Parts of speech — conjunction types",
+            "Parts of speech — adjective positions",
+            "Parts of speech — particles and prepositions"
+          ],
+          "count": 6
+        },
+        {
+          "keyPrefix": "bfap-b6-comp-",
+          "placement": "bfap_aptitude",
+          "section": "Comprehension & Idioms",
+          "subject": "Verbal",
+          "topics": [
+            "Comprehension — Main Argument",
+            "Comprehension — Qualified Inference",
+            "Comprehension — Author's Purpose",
+            "Idioms & Phrases — Contextual Meaning",
+            "Idioms & Phrases — Contextual Meaning",
+            "Idioms & Phrases — Contextual Meaning"
+          ],
+          "count": 6
+        }
+      ]
+    }
+  ]
+}

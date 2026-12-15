@@ -1,0 +1,111 @@
+// Batch t3-flashcards-core: 66 original concept & keyed-bank recall cards (3 decks).
+//
+// Sources are restricted to (a) standard FSc / PMDC-2025 syllabus concepts,
+// (b) clean prose in lib/usat-notes.ts, and (c) KEYED first-party bundled items
+// (lib/physics-gap-questions.ts, lib/usat-comprehensive-bank.ts). Card-level
+// provenance lives in data/flashcards/deck-provenance.json and is verified by
+// scripts/content-batch-runner.mjs. Deep auto-converted bullets in
+// lib/mcat-*-notes.ts and unkeyed scan transcriptions (hecsch-*) are NEVER used.
+//
+// IDs are stable non-index strings; PMDC-family decks omit `tests` so MDCAT,
+// NUMS and the other PMDC-aligned boards share them. HEC Pre-Medical keeps
+// tests: ['HEC USAT-M'] (the canonical prep-test id for the BFAP bank).
+
+import type { FlashcardDeck } from './flashcards-data.ts'
+
+export const FLASHCARD_GAP_DECKS: FlashcardDeck[] = [
+  {
+    id: 'physics-vectors-ac',
+    title: 'Vectors, Equilibrium & AC (P-01 · P-12)',
+    subject: 'Physics',
+    icon: '📐',
+    description: 'PMDC-2025 units P-01 and P-12: vector products, resultants, torque and equilibrium, then RMS values, reactance, resonance and AC power — no-calculator recall.',
+    cards: [
+      { id: 'phy-vac-01', front: 'Rectangular components of a vector F at angle θ above +x?', back: 'Fx = F cos θ (adjacent to θ) and Fy = F sin θ. For 50 N at 37°: Fx = 40 N, Fy = 30 N.', hint: '3–4–5 triangle: cos 37° = 0.8, sin 37° = 0.6.' },
+      { id: 'phy-vac-02', front: 'Formula for A · B, and what does its sign say about the angle θ?', back: 'A · B = AB cos θ. Positive → θ < 90°; zero (non-zero vectors) → θ = 90°; negative → 90° < θ ≤ 180°.' },
+      { id: 'phy-vac-03', front: 'Magnitude and direction of A × B — and when is it zero?', back: '|A × B| = AB sin θ, along n̂ by the right-hand rule. Zero for parallel (0°) or anti-parallel (180°) vectors; maximum AB at 90°.' },
+      { id: 'phy-vac-04', front: 'Right-handed unit-vector cross products: i × j, j × k, k × i — and what flips on reversal?', back: 'i × j = k, j × k = i, k × i = j; i × i = j × j = k × k = 0. Reversing order negates: j × i = −k (anti-commutative).', hint: 'Cyclic i → j → k → i is positive.' },
+      { id: 'phy-vac-05', front: 'Resultant magnitude of forces A and B at angle θ — and the equal-force shortcut?', back: 'R = √(A² + B² + 2AB cos θ). For equal forces F: R = 2F cos(θ/2) along the bisector (so θ = 120° gives R = F).' },
+      { id: 'phy-vac-06', front: 'Range of possible resultant magnitudes for two forces A and B?', back: '|A − B| ≤ R ≤ A + B (minimum anti-parallel, maximum parallel). Example: 7 N and 4 N can give 3 N to 11 N, never 2 N.' },
+      { id: 'phy-vac-07', front: 'How is an equilibrant related to the resultant of the other concurrent forces?', back: 'Equal in magnitude and opposite in direction to their resultant, along the same line — so the full set sums to zero (vectors close head-to-tail).' },
+      { id: 'phy-vac-08', front: 'How do you build the unit vector Â along A = Aₓi + A_yj?', back: 'Divide by |A| = √(Aₓ² + A_y²): Â = A/|A|. For 3i + 4j, |A| = 5, so Â = 0.6i + 0.8j.' },
+      { id: 'phy-vac-09', front: 'Displacement vector between initial r₁ = (x₁, y₁) and final r₂ = (x₂, y₂)?', back: 'Δr = r₂ − r₁ = (x₂ − x₁)i + (y₂ − y₁)j — subtract coordinates, do not add them.' },
+      { id: 'phy-vac-10', front: 'Torque formula and meaning of moment arm?', back: 'τ = rF sin θ = F × (moment arm), where moment arm is the perpendicular distance from the pivot to the force’s line of action. Maximum at 90°.' },
+      { id: 'phy-vac-11', front: 'Both conditions for complete mechanical equilibrium of a rigid body?', back: 'First: ΣF = 0 (no linear acceleration — translational). Second: Στ = 0 about any axis (no angular acceleration — rotational). ΣF = 0 alone still allows a couple.' },
+      { id: 'phy-vac-12', front: 'Net force and net torque of a couple (equal opposite forces F separated by d)?', back: 'ΣF = 0, but torque = Fd ≠ 0 about ANY point in the plane — produces pure rotation without translation of the centre of mass.' },
+      { id: 'phy-vac-13', front: 'Sinusoidal AC: convert between peak (V₀, I₀) and RMS values?', back: 'V_rms = V₀/√2 and I_rms = I₀/√2 (V₀ = √2 V_rms). Mains V₀ ≈ 311 V ↔ V_rms ≈ 220 V; I_rms = 5 A ↔ I₀ ≈ 7.1 A.' },
+      { id: 'phy-vac-14', front: 'Physical definition of RMS current, and why is the plain cycle average not used?', back: 'I_rms is the steady DC current giving the same average heating (I²R) in the same resistor. The signed mean of a symmetric sine wave over a full cycle is zero.' },
+      { id: 'phy-vac-15', front: 'Relation between AC frequency f and period T (and T for 50 Hz mains)?', back: 'T = 1/f (and ω = 2πf). At f = 50 Hz, T = 1/50 = 0.020 s = 20 ms.' },
+      { id: 'phy-vac-16', front: 'Phase of current vs voltage across pure R, pure L and pure C?', back: 'Pure R: in phase (φ = 0). Pure L: current LAGS voltage by 90° (ELI). Pure C: current LEADS voltage by 90° (ICE).' },
+      { id: 'phy-vac-17', front: 'Inductive reactance formula and its frequency scaling?', back: 'X_L = ωL = 2πfL (ohms) — directly proportional to f and L. Doubling f doubles X_L; L = 1/π H at 50 Hz gives X_L = 100 Ω.' },
+      { id: 'phy-vac-18', front: 'Capacitive reactance formula — why does a capacitor block steady DC yet pass high-frequency AC?', back: 'X_C = 1/(ωC) = 1/(2πfC) (ohms) — inversely proportional to f and C. Steady DC (f → 0) gives X_C → ∞; high f gives X_C → 0. Doubling f halves X_C.' },
+      { id: 'phy-vac-19', front: 'Series RLC impedance formula, and how does the sign of X_L − X_C set the phase?', back: 'Z = √(R² + (X_L − X_C)²). X_L > X_C → net inductive (current lags); X_C > X_L → net capacitive (current leads). R = 30 Ω with X_L − X_C = 40 Ω gives Z = 50 Ω.' },
+      { id: 'phy-vac-20', front: 'Series RLC resonance: condition, f₀, impedance, current and power factor?', back: 'X_L = X_C at f₀ = 1/(2π√(LC)). Impedance is minimum (Z = R), current is maximum (V_rms/R) and in phase (cos φ = 1). Quadrupling L halves f₀.' },
+      { id: 'phy-vac-21', front: 'Average AC power formula and power factor for pure R vs ideal pure L or C?', back: 'P_avg = V_rms I_rms cos φ = I_rms²R. Pure R: cos φ = 1 (P = V_rms I_rms = V_rms²/R). Ideal pure L or C: φ = 90°, cos φ = 0 → zero average power.' },
+      { id: 'phy-vac-22', front: 'Why does an inductive choke limit AC current with less heating than a series resistor?', back: 'X_L opposes current by storing and returning magnetic energy (ideal average power = 0), instead of dissipating I_rms²R as heat; only winding resistance heats.' },
+      { id: 'phy-vac-23', front: 'Peak-to-peak voltage V_pp in terms of V₀ and V_rms for a sinusoid?', back: 'V_pp = 2V₀ = 2√2 V_rms (about 622 V for 220 V RMS mains).', hint: 'From negative peak to positive peak.' },
+      { id: 'phy-vac-24', front: 'Ideal transformer: voltage, turns and current ratios?', back: 'V_s/V_p = N_s/N_p = I_p/I_s (with P_out ≈ P_in = V_p I_p). Step-up raises voltage and lowers current in the same ratio — and needs changing AC flux.' },
+    ],
+  },
+  {
+    id: 'bio-bioenergetics-immunity',
+    title: 'Bioenergetics, Viruses, Immunity & Biotech',
+    subject: 'Biology',
+    icon: '🧪',
+    description: 'Uncovered PMDC-2025 biology units B-01, B-02, B-12, B-15 and B-16: photosynthesis and respiration stages, viral basics, immune responses, plant water relations, recombinant DNA, PCR and electrophoresis.',
+    cards: [
+      { id: 'bio-bio-01', front: 'Light-dependent reactions of photosynthesis: site and net products?', back: 'Thylakoid (grana) membranes of chloroplasts → ATP + NADPH, releasing O₂ from photolysis of water (at Photosystem II).' },
+      { id: 'bio-bio-02', front: 'Final electron acceptor of non-cyclic photophosphorylation?', back: 'NADP⁺, reduced to NADPH (electrons flow H₂O → PSII → electron chain → PSI → NADP⁺).' },
+      { id: 'bio-bio-03', front: 'Reaction-centre chlorophyll a peaks of Photosystem I vs II, and what cyclic flow makes?', back: 'PSI = P700, PSII = P680. Cyclic photophosphorylation around PSI makes ATP only — no NADPH and no O₂.' },
+      { id: 'bio-bio-04', front: 'Calvin cycle: site, carboxylation reaction, and what it consumes?', back: 'Stroma. Rubisco fixes CO₂ onto RuBP (5C) → two 3-PGA (3C), reduced to G3P using ATP and NADPH from the light reactions; RuBP is regenerated.' },
+      { id: 'bio-bio-05', front: 'Central metal in chlorophyll, and role of carotenoids?', back: 'Magnesium (Mg²⁺) sits in the porphyrin head of chlorophyll; yellow-orange carotenoids (carotenes/xanthophylls) absorb extra wavelengths and protect against photo-oxidation.' },
+      { id: 'bio-bio-06', front: 'Chemiosmosis: how is a proton gradient turned into ATP?', back: 'Electron transport pumps H⁺ across a membrane (thylakoid or inner mitochondrial); H⁺ flows back down its electrochemical gradient through ATP synthase, driving ADP + Pi → ATP.' },
+      { id: 'bio-bio-07', front: 'Glycolysis: location, end products per glucose, and does it need O₂ directly?', back: 'Cytosol; glucose → 2 pyruvate with net 2 ATP (substrate-level) + 2 NADH + 2 H₂O. Does not directly require O₂.' },
+      { id: 'bio-bio-08', front: 'Krebs (citric acid) cycle: eukaryotic site and yield per acetyl-CoA?', back: 'Mitochondrial matrix: acetyl-CoA (2C) → 2 CO₂ + 3 NADH + 1 FADH₂ + 1 ATP (or GTP); two turns per glucose.' },
+      { id: 'bio-bio-09', front: 'Final electron acceptor of aerobic respiration and where oxidative phosphorylation occurs?', back: 'Molecular oxygen (O₂), reduced to water — on the inner mitochondrial membrane (cristae) in eukaryotes.' },
+      { id: 'bio-bio-10', front: 'Lactic-acid vs alcoholic fermentation: products and why regenerate NAD⁺?', back: 'Muscle/some bacteria: pyruvate → lactate (no CO₂). Yeast: pyruvate → ethanol + CO₂. Both re-oxidise NADH to NAD⁺ so glycolysis can keep making its net 2 ATP; neither adds extra ATP itself.' },
+      { id: 'bio-bio-11', front: 'Basic structure of a virus and why is it an obligate intracellular parasite?', back: 'Acellular genome of EITHER DNA or RNA inside a protein capsid (capsomeres), sometimes lipid-enveloped; lacks ribosomes and independent metabolism, so it replicates only inside host cells.' },
+      { id: 'bio-bio-12', front: 'What makes HIV a retrovirus, and which immune cells does it target?', back: 'Enveloped single-stranded RNA virus carrying reverse transcriptase (RNA → DNA provirus); infects CD4⁺ helper T lymphocytes.' },
+      { id: 'bio-bio-13', front: 'Which cells secrete antibodies, and why is a secondary immune response faster?', back: 'Plasma cells (differentiated B lymphocytes) secrete specific immunoglobulins; long-lived memory B and T cells from primary exposure respond faster and more strongly on re-exposure.' },
+      { id: 'bio-bio-14', front: 'Humoral vs cell-mediated adaptive immunity — main effectors?', back: 'Humoral: B cells → plasma cells → antibodies against extracellular antigens/toxins. Cell-mediated: cytotoxic T (CD8) kill infected/abnormal cells; helper T (CD4) coordinate via cytokines.' },
+      { id: 'bio-bio-15', front: 'Active vs passive immunity — natural and artificial examples?', back: 'Active (own memory): infection (natural) or vaccination (artificial) — slower onset, durable. Passive (ready-made antibody, no memory): placental IgG / colostral IgA (natural) or antiserum/antivenom (artificial) — immediate, short-lived.' },
+      { id: 'bio-bio-16', front: 'Antigen vs epitope, and how does antibody binding neutralise or mark a target?', back: 'Antigen = molecule eliciting/binding an immune response; epitope = the specific determinant recognised by one paratope. Binding can neutralise toxins/viruses or opsonise microbes for phagocytosis.' },
+      { id: 'bio-bio-17', front: 'Roles of neutrophils, macrophages and inflammation in innate defence?', back: 'Neutrophils arrive early to phagocytose microbes; macrophages phagocytose and present antigen; histamine-driven vasodilation and increased capillary permeability bring fluid and leukocytes (redness, heat, swelling).' },
+      { id: 'bio-bio-18', front: 'Restriction endonuclease vs DNA ligase in recombinant DNA?', back: 'Type II restriction endonucleases cut dsDNA at specific palindromic sites (sticky or blunt ends); DNA ligase seals sugar-phosphate backbones by forming phosphodiester bonds.' },
+      { id: 'bio-bio-19', front: 'What are plasmid vectors pBR322 and pSC101, and why carry resistance markers?', back: 'Bacterial cloning plasmids: pBR322 carries ampicillin- and tetracycline-resistance genes; pSC101 carries tetracycline resistance. Selectable markers identify cells that took up plasmid (and insertional inactivation flags inserts).' },
+      { id: 'bio-bio-20', front: 'Three temperatures/steps of one PCR cycle, and why Taq polymerase?', back: 'Denaturation (~94–95 °C, separate strands) → primer annealing (~50–65 °C, primer-dependent) → extension (~72 °C). Thermostable Taq (from Thermus aquaticus) survives repeated melting.' },
+      { id: 'bio-bio-21', front: 'Agarose gel electrophoresis of DNA: which electrode does DNA move toward, and which fragments go farther?', back: 'Toward the positive anode (phosphate backbone is negatively charged); smaller fragments weave through pores faster and travel farther than larger ones.' },
+      { id: 'bio-bio-22', front: 'Why is cDNA (made from mature mRNA by reverse transcriptase) used to express human proteins in bacteria?', back: 'Mature mRNA has introns spliced out, so its cDNA copy is intron-free and can be translated correctly by bacteria when placed behind a suitable bacterial expression promoter.' },
+      { id: 'bio-bio-23', front: 'Guttation vs transpiration in plants?', back: 'Guttation = liquid water droplets exuded via hydathodes (often at night/high root pressure, containing salts); transpiration = water VAPOUR loss, mainly through stomata.' },
+      { id: 'bio-bio-24', front: 'Ion driving stomatal opening, and how does it open the pore?', back: 'K⁺ uptake into guard cells (with proton pumping and counter-ions/malate) lowers water potential → water enters by osmosis → unevenly thickened guard-cell walls bow apart to open the stoma.' },
+    ],
+  },
+  {
+    id: 'hec-pre-med-chem',
+    title: 'HEC Pre-Medical: Chemistry Rapid Recall',
+    subject: 'Chemistry',
+    icon: '⚗️',
+    description: 'Original recall cards for the Balochistan & ex-FATA Pre-Medical scholarship chemistry section (11 of 100 MCQs), distilled from clean HEC notes and keyed first-party bank concepts.',
+    tests: ['HEC USAT-M'],
+    cards: [
+      { id: 'hec-chem-01', front: 'Moles, mass and particle count — and why is 100 g CaCO₃ exactly 1 mol?', back: 'n = m/M and N = n × 6.02 × 10²³. M(CaCO₃) = 40 + 12 + 3(16) = 100 g/mol, so 100 g = 1 mol = 6.02 × 10²³ formula units.' },
+      { id: 'hec-chem-02', front: 'Balanced combustion of propane (C₃H₈) — how many moles O₂ per mole fuel?', back: 'C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O: 5 mol O₂ per mol propane. Alkane CₙH₂ₙ₊₂ needs (3n + 1)/2 mol O₂.' },
+      { id: 'hec-chem-03', front: 'Neutron count from mass number A and atomic number Z (e.g. Fe-56, Z = 26)?', back: 'Neutrons = A − Z. For iron-56: 56 − 26 = 30 neutrons (26 protons).' },
+      { id: 'hec-chem-04', front: 'Maximum electrons in shell n, and what does the Aufbau principle say?', back: '2n² electrons in shell n (n = 3 → 18; subshell caps s = 2, p = 6, d = 10 still apply). Aufbau: fill lower-energy orbitals first.' },
+      { id: 'hec-chem-05', front: 'Atomic radius trend down a group vs across a period?', back: 'Down a group: increases (new electron shells + shielding). Across a period left → right: decreases (rising effective nuclear charge at the same shell).' },
+      { id: 'hec-chem-06', front: 'First ionisation energy trend, and which element has the highest?', back: 'Decreases down a group (larger radius, more shielding) and generally rises across a period; helium has the highest first ionisation energy.' },
+      { id: 'hec-chem-07', front: 'Match Boyle’s, Charles’s and Graham’s laws to variable and relation?', back: 'Boyle (T constant): P ∝ 1/V. Charles (P constant): V ∝ T(K). Graham (same T, P): diffusion/effusion rate ∝ 1/√molar mass.' },
+      { id: 'hec-chem-08', front: 'VSEPR shapes and angles of CH₄, NH₃, H₂O and BF₃?', back: 'CH₄: tetrahedral 109.5° (4 bonding pairs); NH₃: trigonal pyramidal ~107° (1 lone pair); H₂O: bent ~104.5° (2 lone pairs); BF₃: trigonal planar 120° (3 bonding pairs).' },
+      { id: 'hec-chem-09', front: 'Quick hybridisation count (σ-bond directions + lone pairs) with C₂H₆, C₂H₄, C₂H₂ examples?', back: '4 domains → sp³ (CH₄, C₂H₆); 3 → sp² (C₂H₄, BF₃); 2 → sp (C₂H₂, CO₂). Unhybridised p orbitals form π bonds.' },
+      { id: 'hec-chem-10', front: 'How does a non-volatile solute change vapour pressure, and why do electrolytes lower it more per mole?', back: 'Lowers vapour pressure below that of pure solvent (pure water has the highest). Colligative effects track solute PARTICLE count, so dissociating electrolytes give more particles per formula unit.' },
+      { id: 'hec-chem-11', front: 'Methyl orange vs litmus colours in acid and base?', back: 'Methyl orange: red in acid → yellow in base (orange near endpoint). Litmus: red in acid → blue in base.' },
+      { id: 'hec-chem-12', front: 'Match separation job to technique: ink dyes, pure solid from solution, insoluble solid?', back: 'Ink dyes → chromatography (differential adsorption/partition); pure dissolved solid → crystallisation (solubility difference); insoluble solid → filtration; volatile solid → sublimation.' },
+      { id: 'hec-chem-13', front: 'Sign of ΔH for exothermic vs endothermic reactions, and what is enthalpy of solution?', back: 'Exothermic: ΔH < 0 (heat released); endothermic: ΔH > 0 (heat absorbed). Enthalpy of solution: heat change when 1 mol solute dissolves so further dilution causes no detectable heat change.' },
+      { id: 'hec-chem-14', front: 'Heating an exothermic equilibrium shifts it which way — and what does K ≫ 1 mean?', back: 'Shifts toward the reverse (endothermic) side; temperature is what changes K. K ≫ 1 means products strongly predominate at equilibrium (reaction goes nearly to completion).' },
+      { id: 'hec-chem-15', front: 'Galvanic (voltaic) cell: anode vs cathode processes and electron-flow direction?', back: 'Oxidation at the anode, reduction at the cathode (AN OX / RED CAT); electrons travel through the external wire from anode to cathode.' },
+      { id: 'hec-chem-16', front: 'What makes Al(OH)₃ amphoteric?', back: 'It reacts with BOTH acids (as a base → Al³⁺ salt + water) and strong bases (as an acid → aluminate [Al(OH)₄]⁻ in water). Zn(OH)₂ behaves similarly.' },
+      { id: 'hec-chem-17', front: 'Which alkyl halide reacts fastest by SN1 — e.g. why (CH₃)₃C–I — and what order?', back: 'Tertiary > secondary > primary for SN1 because rate-determining ionisation forms a carbocation stabilised by alkyl groups (3° most stable); iodide is also a good leaving group.' },
+      { id: 'hec-chem-18', front: 'Ester linkage and how an ester forms?', back: '–COO– (–C(=O)–O–), formed when a carboxylic acid condenses with an alcohol (conc. H₂SO₄ catalyst) eliminating water.' },
+    ],
+  },
+]

@@ -14,7 +14,7 @@ const SECTIONS: { heading: string; body: string[] }[] = [
   {
     heading: "Who we are",
     body: [
-      "MED Prep (“we”, “us”) is a non-profit community initiative helping students prepare for MDCAT, NUMS and other medical entry tests across Pakistan. This policy explains what we collect, why, and the choices you have — including deletion of your entire account.",
+      "MED Prep (“we”, “us”) is a student-first exam-preparation platform (free during beta) helping students prepare for MDCAT, NUMS and other medical entry tests across Pakistan. This policy explains what we collect, why, and the choices you have — including deletion of your entire account.",
       "Questions about this policy can be asked through the WhatsApp contact button at the bottom of this page (it opens a direct chat with us), or through the feedback button on any page.",
     ],
   },
@@ -153,7 +153,7 @@ export default function PrivacyPage() {
         </div>
 
         <p className="mt-8 text-center text-xs text-[var(--steel-400)]">
-          MED Prep · non-profit community initiative · Pakistan
+          MED Prep · student-first initiative · free during beta · Pakistan
         </p>
       </div>
     </div>

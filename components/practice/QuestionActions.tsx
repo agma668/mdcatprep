@@ -13,6 +13,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState, useTransition } from "react";
 import { Check, Flag, Layers, Send, X } from "lucide-react";
+import { hasVisibleKeyboardTrap } from "@/lib/keyboard-trap";
 import { REPORT_REASONS, type ReportReason } from "@/lib/question-reports";
 import { reportQuestion, saveQuestionAsCard } from "@/app/actions/practice-cards";
 import type { QuizQuestion } from "@/lib/questions";
@@ -36,12 +37,15 @@ export function QuestionActions({
   signedIn = true,
   signupHref = "/signup",
   page,
+  reportAlign = "left",
 }: {
   question: QuizQuestion;
   signedIn?: boolean;
   signupHref?: string;
   /** Recorded with a report so an admin knows where it was served. */
   page?: string;
+  /** Anchor toward the nearest card edge so narrow screens do not clip it. */
+  reportAlign?: "left" | "right";
 }) {
   const [cardState, setCardState] = useState<"idle" | "saved" | "exists" | "needsAuth">("idle");
   const [cardError, setCardError] = useState<string | null>(null);
@@ -113,6 +117,15 @@ export function QuestionActions({
       const el = event.target as HTMLElement | null;
       if (el && (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable)) return;
       const key = event.key.toLowerCase();
+      // Neither a tool panel nor this report popover may leave F/R/1–4 acting
+      // on the question behind it. Escape closes the report only, not the run.
+      if (hasVisibleKeyboardTrap()) {
+        if (reportOpen && key === "escape") {
+          event.preventDefault();
+          setReportOpen(false);
+        }
+        return;
+      }
       if (key === "f") {
         event.preventDefault();
         saveCard();
@@ -125,7 +138,7 @@ export function QuestionActions({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [saveCard]);
+  }, [saveCard, reportOpen]);
 
   const cardLabel =
     cardState === "saved"
@@ -198,8 +211,11 @@ export function QuestionActions({
       {reportOpen && (
         <div
           role="dialog"
+          data-quiz-keyboard-trap="true"
           aria-label="Report this question"
-          className="absolute left-0 top-full z-30 mt-2 w-[min(21rem,calc(100vw-2rem))] rounded-[14px] border border-white/12 bg-[#101a15] p-3 text-left shadow-2xl"
+          className={`absolute top-full z-30 mt-2 w-[min(21rem,calc(100vw-3rem))] rounded-[14px] border border-white/12 bg-[#101a15] p-3 text-left shadow-2xl ${
+            reportAlign === "right" ? "right-0" : "left-0"
+          }`}
         >
           <div className="mb-2 flex items-start justify-between gap-2">
             <p className="text-xs font-bold text-white">What is wrong with this question?</p>

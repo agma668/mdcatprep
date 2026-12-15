@@ -1,6 +1,12 @@
 // FAQ structured data for the public flashcards page. Exported separately so
 // the server component (which owns metadata) and the client island can share
-// it without pulling 'use client' into the metadata module.
+// it without pulling 'use client' into the metadata module. Counts come from
+// the same track-eligibility seam as the UI so additive decks cannot drift.
+import { FLASHCARD_DECKS } from '@/lib/flashcards/flashcards-data'
+import { deckFitForTrack } from '@/lib/flashcards/deck-chapters'
+
+const pmdcDeckCount = FLASHCARD_DECKS.filter((deck) => !deck.tests).length
+const hecDeckCount = FLASHCARD_DECKS.filter((deck) => deckFitForTrack(deck.id, 'bfap').fit === 'own').length
 
 export const flashcardsJsonLd = {
   '@context': 'https://schema.org',
@@ -27,7 +33,7 @@ export const flashcardsJsonLd = {
       name: 'Which subjects do the flashcards cover?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Biology, Chemistry, Physics and English — every deck is written from the PMDC MDCAT syllabus, the same content as the master notes and exam-style MCQs.',
+        text: `Biology, Chemistry, Physics, English and Mathematics. ${pmdcDeckCount} shared PMDC-syllabus decks serve MDCAT, NUMS and aligned medical boards; ${hecDeckCount} separately labelled HEC Pre-Medical decks serve the Balochistan & ex-FATA scholarship test (quantitative formulas, verbal pairs, biology, chemistry and physics). HEC science decks are also shown to BFAP learners, and eligible NUMS learners see partial-fit scope notes rather than an assumed whole-deck match. Engineering and defence decks are not written yet.`,
       },
     },
   ],

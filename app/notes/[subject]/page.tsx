@@ -5,7 +5,8 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { getSiteUrl } from "@/lib/site";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { topicalSubject } from "@/lib/topicals";
+import { topicalChapterForUnit, topicalSubject } from "@/lib/topicals";
+import { pmdcUnitsForSubject } from "@/lib/pmdc-curriculum";
 import {
   PUBLIC_NOTES_SUBJECTS,
   countTopics,
@@ -126,6 +127,13 @@ export default async function SubjectNotesPage({ params }: Props) {
   // The chapters we actually hold questions for, resolved from the same registry
   // the drill route uses — so this list can never point at a page that 404s.
   const drills = topicalSubject(subject.slug);
+  const scienceUnits = pmdcUnitsForSubject(subject.name).filter((u) => u.notes_unit !== null);
+  const unitForSection = (title: string) => {
+    const match = title.match(/^u(\d+)\b/);
+    if (!match) return null;
+    const num = Number(match[1]);
+    return scienceUnits.find((u) => u.notes_unit === num) ?? null;
+  };
   const otherSubjects = PUBLIC_NOTES_SUBJECTS.filter((s) => s.slug !== subject.slug);
 
   return (
@@ -202,16 +210,42 @@ export default async function SubjectNotesPage({ params }: Props) {
                   <h2 className="text-2xl font-extrabold">Exam-depth notes — {subject.name}</h2>
                 </div>
                 <p className="text-sm text-[var(--steel-400)] mb-6 max-w-3xl">
-                  Fact-level revision notes derived from the MDCAT past-paper corpus — every major
-                  PMDC unit, bucket by bucket. “×n” on a fact marks how many corpus questions ask
-                  the same thing (×3 = a near-certain repeat).
+                  Fact-level revision notes derived from the MDCAT past-paper corpus, in PMDC-2025
+                  unit order. “×n” on a fact marks how many questions in that corpus asked the same
+                  thing — a frequency in our corpus, not a prediction about a future paper.
                 </p>
                 <div className="space-y-4">
-                  {subject.deep.map((s) => (
-                    <div key={s.title} id={slugify(s.title)} className="scroll-mt-24">
-                      <SectionCard section={s} compact />
-                    </div>
-                  ))}
+                  {subject.deep.map((s) => {
+                    const unit = unitForSection(s.title);
+                    const drillLink = unit ? topicalChapterForUnit(subject.slug, unit.id) : null;
+                    return (
+                      <div key={s.title} id={slugify(s.title)} className="scroll-mt-24">
+                        <SectionCard section={s} compact />
+                        {unit && (
+                          <div className="mt-2 flex flex-wrap items-center justify-between gap-2 px-1 text-xs">
+                            <span className="text-[var(--steel-500)]">
+                              PMDC {unit.id} · {unit.title}
+                              {drillLink && !drillLink.exact && " · public drill uses a broader source chapter"}
+                            </span>
+                            {drillLink ? (
+                              <Link
+                                href={`/topicals/${drillLink.subject.slug}/${drillLink.chapter.slug}`}
+                                className={`inline-flex min-h-11 items-center font-semibold text-[var(--signal-300)] hover:underline ${linkFocus}`}
+                              >
+                                {drillLink.exact ? "Drill this unit" : `Open ${drillLink.chapter.title}`} ({
+                                  drillLink.chapter.count
+                                } Qs, {drillLink.chapter.keyedCount} keyed) →
+                              </Link>
+                            ) : (
+                              <span className="text-[var(--steel-500)]">
+                                No dedicated public chapter drill yet
+                              </span>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
                 </div>
               </section>
             )}
@@ -238,8 +272,16 @@ export default async function SubjectNotesPage({ params }: Props) {
                         href={`/topicals/${drills.slug}/${chapter.slug}`}
                         className={`group flex items-baseline justify-between gap-3 text-sm ${linkFocus}`}
                       >
-                        <span className="text-[var(--steel-200)] transition-colors group-hover:text-[var(--steel-100)] group-hover:underline">
+                        <span className="min-w-0 text-[var(--steel-200)] transition-colors group-hover:text-[var(--steel-100)] group-hover:underline">
+                          {chapter.curriculumStatus === "pmdc-2025" && chapter.unitId && (
+                            <span className="mr-1.5 text-[10px] font-bold text-[var(--steel-500)]">
+                              {chapter.unitId}
+                            </span>
+                          )}
                           {chapter.title}
+                          {chapter.curriculumStatus === "legacy" && (
+                            <span className="ml-1.5 text-[10px] text-amber-300/70">pre-2025</span>
+                          )}
                         </span>
                         <span className="shrink-0 text-[11px] tabular-nums text-[var(--steel-500)]">
                           {chapter.count} Qs

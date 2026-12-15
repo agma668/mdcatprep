@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { ANALYSIS_CORPUS, formatStat } from "@/lib/stats";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { getSiteUrl, getWhatsAppLink } from "@/lib/site";
@@ -73,7 +72,7 @@ const FAQS = [
       },
       {
         q: "What subjects are in the MDCAT, and what is the marks distribution?",
-        a: "The PMDC MDCAT paper is 180 MCQs, completed in 3 hours with no negative marking. Biology carries the most weight, so your study plan should reflect that. Check pmdc.pk for the official split of the current year.",
+        a: "The PMDC MDCAT paper is 180 MCQs in 3 hours 30 minutes (210 minutes), with no negative marking: Biology 81 (45%), Chemistry 45 (25%), Physics 36 (20%), English 9 (5%) and Logical Reasoning 9 (5%), following the PMDC-2025 curriculum used for MDCAT 2026. Check pmdc.pk for each year's official notice.",
       },
       {
         q: "When is the next MDCAT?",
@@ -98,7 +97,7 @@ const FAQS = [
       },
       {
         q: "Does MED Prep have past papers?",
-        a: `Yes. The Past Papers section lists the MDCAT and NUMS papers we hold, sorted by board and year, and each one says whether an official answer key exists. Our high-yield notes are built from analysis of ${formatStat(ANALYSIS_CORPUS)} real-paper questions, with repeat facts marked by how often they appear. The exam-style MCQ bank is original writing that models the actual test pattern.`,
+        a: `Yes. The Past Papers section lists the MDCAT and NUMS papers we hold, sorted by board and year, and each one says whether an official answer key exists. Our concept notes follow the published PMDC, NUMS and HEC syllabi and themes visible in the released keyed papers listed there. The exam-style MCQ bank is original writing that models the actual test pattern.`,
       },
       {
         q: "Can I use MED Prep on my phone?",

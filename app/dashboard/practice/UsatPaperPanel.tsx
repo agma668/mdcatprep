@@ -33,23 +33,24 @@ export function UsatPaperPanel({
 }) {
   const bankTotal = USAT_SUBJECTS.reduce((sum, s) => sum + (countsBySubject[s] ?? 0), 0)
 
-  // Keep this honest: the pattern line named it as the scholarship-variant
-  // paper; the bank is not a 100-question mock, it is the drill bank sized 212.
+  // Keep this honest: this is a drill bank (count derived above), not a 100-question mock, and
+  // it follows the Balochistan / ex-FATA scholarship Pre-Medical variant (hec-bfap-scholarship-pre-medical),
+  // not standard six-stream HEC USAT.
   return (
     <div>
       <div className="mb-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 text-[var(--color-primary)] text-xs font-semibold">
         <span aria-hidden="true">🎓</span>
-        HEC USAT-M paper practice — a different paper than the MDCAT boards
+        HEC Balochistan &amp; ex-FATA scholarship (Pre-Medical) — not standard HEC USAT
       </div>
 
       <p className="text-sm text-[var(--color-text-secondary)] mb-6 max-w-2xl">
-        The Balochistan / ex-FATA scholarship paper runs{' '}
+        Published HEC Batch-IV weightages for this scholarship paper:{' '}
         <span className="font-bold text-[var(--color-text-primary)]">
           100 MCQs · 100 minutes — Verbal 26 · Quantitative 32 · Physics 11 · Chemistry 11 ·
           Biology 20
         </span>
-        , with a 50% pass mark. Every question below comes from the dedicated USAT bank, written
-        to that pattern — not to the PMDC syllabus.
+        , with a 50% pass mark. Every question below comes from the dedicated scholarship bank
+        (legacy USAT-M route label), written to that pattern — not standard HEC USAT or the PMDC syllabus.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -84,7 +85,7 @@ export function UsatPaperPanel({
               </div>
               <h3 className="mt-4 font-bold text-[var(--color-text-primary)] text-lg">{subject}</h3>
               <p className="text-sm text-[var(--color-text-muted)] mt-1 flex-1">
-                {count} question{count === 1 ? '' : 's'} written to the USAT-M pattern
+                {count} question{count === 1 ? '' : 's'} in the scholarship Pre-Medical bank
               </p>
               <span className="inline-flex items-center gap-1.5 mt-4 text-sm font-bold text-[var(--color-primary)]">
                 Practice {subject}

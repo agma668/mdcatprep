@@ -35,7 +35,7 @@ const REASONS: { icon: LucideIcon; title: string; description: string }[] = [
     icon: HeartHandshake,
     title: "A Community Service",
     description:
-      "MED Prep Platform is a non-profit initiative — a community effort to help pre-medical students from every corner of Pakistan access quality exam preparation without barriers.",
+      "MED Prep is free during beta — a student-first community effort to help pre-medical students from every corner of Pakistan access quality exam preparation without barriers.",
   },
   {
     icon: MapPinned,

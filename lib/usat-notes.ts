@@ -18,11 +18,11 @@ import type { NoteSection } from './mcat-notes';
 export type { NoteSection } from './mcat-notes';
 
 export const USAT_M_NOTES_PREAMBLE: string =
-  'Easy-language notes for the HEC USAT-M (Pre-Medical) test — written to the official HEC weightage structure (75 MCQs: Verbal 20 · Quantitative 25 · Physics 8 · Chemistry 8 · Biology 14; the Balochistan/ex-FATA scholarship variant runs 100 MCQs with Verbal 26 · Quantitative 32 · Physics 11 · Chemistry 11 · Biology 20). Read an explanation, then drill the matching bank questions.';
+  'Two HEC papers, kept distinct: mainstream USAT-M runs 75 MCQs in 100 minutes (Verbal 20 · Quantitative 25 · Physics 8 · Chemistry 8 · Biology 14) plus two essays in 40 minutes, while HEC’s Balochistan & ex-FATA Pre-Medical scholarship test runs 100 MCQs in 100 minutes (Verbal 26 · Quantitative 32 · Physics 11 · Chemistry 11 · Biology 20) with no essay part. Our live drill bank is written to the 100-MCQ Pre-Medical scholarship split; the shared verbal, quantitative and FSc science concepts below help with both.';
 
 export const USAT_M_NOTES_SECTIONS: NoteSection[] = [
   {
-    title: '1. Verbal Reasoning (20 MCQs — or 26 on the 100-question variant)',
+    title: '1. Verbal Reasoning (USAT-M: 20 MCQs · BFAP Pre-Medical: 26)',
     topics: [
       {
         title: 'Analogies — find the relationship first',
@@ -112,7 +112,7 @@ export const USAT_M_NOTES_SECTIONS: NoteSection[] = [
     ],
   },
   {
-    title: '2. Quantitative Reasoning (25 MCQs — or 32 on the 100-question variant)',
+    title: '2. Quantitative Reasoning (USAT-M: 25 MCQs · BFAP Pre-Medical: 32)',
     topics: [
       {
         title: 'Arithmetic (6 MCQs): percentages, profit/loss, simple interest, speed, ages',
@@ -179,7 +179,7 @@ export const USAT_M_NOTES_SECTIONS: NoteSection[] = [
     ],
   },
   {
-    title: '3. Physics (8 MCQs — or 11)',
+    title: '3. Physics (USAT-M: 8 MCQs · BFAP Pre-Medical: 11)',
     topics: [
       {
         title: 'Measurements, vectors and mechanics',
@@ -207,7 +207,7 @@ export const USAT_M_NOTES_SECTIONS: NoteSection[] = [
     ],
   },
   {
-    title: '4. Chemistry (8 MCQs — or 11)',
+    title: '4. Chemistry (USAT-M: 8 MCQs · BFAP Pre-Medical: 11)',
     topics: [
       {
         title: 'Mole concept, gas laws, periodic trends',
@@ -233,7 +233,7 @@ export const USAT_M_NOTES_SECTIONS: NoteSection[] = [
     ],
   },
   {
-    title: '5. Biology (14 MCQs — the largest section; 20 on the 100-question variant)',
+    title: '5. Biology (USAT-M: 14 MCQs · BFAP Pre-Medical: 20 — largest science section)',
     topics: [
       {
         title: 'Cell biology and enzymes',

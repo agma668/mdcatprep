@@ -1,21 +1,17 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-12-10T18:17:38.255Z",
   "source_path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
-  "source_git_blob_sha": "bd6d72d127005a9d1d1a62711a9e807665b44b96",
   "runtime_topicals_path": "lib/topicals-bank.ts",
   "runtime_topicals_git_blob_sha": "a660d88027d430c41a42879082b62fe40e286362",
-  "comparison_method": "NFKC lowercase alphanumeric-normalized stem + ordered A-D option text + marked correct option letter; this is an exact structural comparison, not answer correctness or rights clearance.",
   "totals": {
     "source_occurrences": 3594,
     "runtime_topicals_rows_scanned": 3721,
-    "exact_stem_overlap_all_source_records": 1549,
+    "exact_stem_overlap": 1549,
     "exact_full_record_matches": 1485,
     "same_stem_different_record_review": 58,
-    "four_option_marked_candidates_not_in_runtime_bank": 19,
+    "four_option_marked_candidates_not_in_runtime_bank": 20,
     "navigation_or_promotion_records": 17,
-    "duplicate_stem_groups_excluding_navigation": 9,
-    "duplicate_stem_occurrences_excluding_navigation": 18
+    "duplicate_stem_occurrences": 18
   },
   "occurrence_ids": {
     "exact_full_record_matches": [
@@ -1605,44 +1601,26 @@
       "MDCAT_Practice_Questions.md:L6691",
       "MDCAT_Practice_Questions.md:L6989"
     ],
-    "duplicate_stem_groups_excluding_navigation": [
-      [
-        "MDCAT_Practice_Questions.md:L9172",
-        "MDCAT_Practice_Questions.md:L9242"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L12664",
-        "MDCAT_Practice_Questions.md:L12751"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L12915",
-        "MDCAT_Practice_Questions.md:L13719"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L13146",
-        "MDCAT_Practice_Questions.md:L13594"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L14273",
-        "MDCAT_Practice_Questions.md:L14578"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L14917",
-        "MDCAT_Practice_Questions.md:L17078"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L15483",
-        "MDCAT_Practice_Questions.md:L17419"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L15509",
-        "MDCAT_Practice_Questions.md:L17594"
-      ],
-      [
-        "MDCAT_Practice_Questions.md:L15523",
-        "MDCAT_Practice_Questions.md:L17384"
-      ]
+    "duplicate_stem_occurrences": [
+      "MDCAT_Practice_Questions.md:L9172",
+      "MDCAT_Practice_Questions.md:L9242",
+      "MDCAT_Practice_Questions.md:L12664",
+      "MDCAT_Practice_Questions.md:L12751",
+      "MDCAT_Practice_Questions.md:L12915",
+      "MDCAT_Practice_Questions.md:L13146",
+      "MDCAT_Practice_Questions.md:L13594",
+      "MDCAT_Practice_Questions.md:L13719",
+      "MDCAT_Practice_Questions.md:L14273",
+      "MDCAT_Practice_Questions.md:L14578",
+      "MDCAT_Practice_Questions.md:L14917",
+      "MDCAT_Practice_Questions.md:L15483",
+      "MDCAT_Practice_Questions.md:L15509",
+      "MDCAT_Practice_Questions.md:L15523",
+      "MDCAT_Practice_Questions.md:L17078",
+      "MDCAT_Practice_Questions.md:L17384",
+      "MDCAT_Practice_Questions.md:L17419",
+      "MDCAT_Practice_Questions.md:L17594"
     ]
   },
-  "policy": "Do not delete or import automatically. Exact full-record matches are duplicate candidates already represented in the current Topicals bank. Same-stem/different-record cases require human comparison. Unique candidates still require source-rights review, QA and topic approval."
+  "policy": "Exact record matches are duplicate candidates, not deletion instructions. Same-stem/different-record rows require human comparison. No source record is removed or imported."
 }

@@ -34,6 +34,12 @@ import { CHEMISTRY_QUESTIONS } from './chemistry-questions.ts'
 import { PHYSICS_QUESTIONS } from './physics-questions.ts'
 import { ENGLISH_QUESTIONS } from './english-questions.ts'
 import { PAST_PAPER_BANK } from './past-paper-bank.ts'
+import { LR_GAP_QUESTIONS } from './lr-gap-questions.ts'
+import { MDCAT_OWN_DEPTH_QUESTIONS } from './mdcat-own-depth-questions.ts'
+import { MDCAT_OWN_DEPTH_B3_QUESTIONS } from './mdcat-own-depth-b3-questions.ts'
+import { MDCAT_OWN_DEPTH_B4_QUESTIONS } from './mdcat-own-depth-b4-questions.ts'
+import { MDCAT_OWN_DEPTH_B5_QUESTIONS } from './mdcat-own-depth-b5-questions.ts'
+import { MDCAT_OWN_DEPTH_B6_QUESTIONS } from './mdcat-own-depth-b6-questions.ts'
 
 export const MDCAT_QUESTIONS: ResourceQuestion[] = [
   ...BIOLOGY_QUESTIONS,
@@ -41,6 +47,12 @@ export const MDCAT_QUESTIONS: ResourceQuestion[] = [
   ...PHYSICS_QUESTIONS,
   ...ENGLISH_QUESTIONS,
   ...PAST_PAPER_BANK,
+  ...LR_GAP_QUESTIONS,
+  ...MDCAT_OWN_DEPTH_QUESTIONS,
+  ...MDCAT_OWN_DEPTH_B3_QUESTIONS,
+  ...MDCAT_OWN_DEPTH_B4_QUESTIONS,
+  ...MDCAT_OWN_DEPTH_B5_QUESTIONS,
+  ...MDCAT_OWN_DEPTH_B6_QUESTIONS,
 ]
 
 /** Canonical MDCAT subject list for the practice chooser and notes pages. */

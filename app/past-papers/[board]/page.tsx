@@ -173,7 +173,7 @@ export default async function BoardPage({ params }: Props) {
                               href="/past-papers/uhs-2025"
                               className={`mt-4 inline-flex items-center gap-2 rounded-[var(--radius-md)] border border-[var(--signal-500)]/40 bg-[var(--signal-500)]/10 px-4 py-2 text-xs font-bold text-[var(--signal-300)] transition-colors hover:bg-[var(--signal-500)]/20 ${linkFocus}`}
                             >
-                              Sit this paper timed — 180 questions, 180 minutes →
+                              Sit this paper timed — 180 questions · official key →
                             </Link>
                           )}
                           {s.papers.find((p) => p.note)?.note && (

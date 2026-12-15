@@ -20,7 +20,18 @@ const HIDDEN_ON = new Set(["/pending"]);
 export default function FeedbackWidgetMount() {
   const pathname = usePathname();
   if (HIDDEN_ON.has(pathname ?? "")) return null;
-  // The landing page's CTA pair sits exactly where the floating button lands on
-  // a phone, so the button is desktop-only there.
-  return <FeedbackWidget hideOnMobile={pathname === "/"} />;
+  // Below `lg` the labelled FAB collides with the landing CTA pair and the
+  // right edge of active question cards. Keep feedback on surrounding pages,
+  // but give every public practice player an unobstructed reading canvas.
+  const path = pathname ?? "";
+  const hideBelowDesktop =
+    path === "/" ||
+    [
+      "/practice/session",
+      "/practice/sample",
+      "/offline-practice",
+      "/usat/practice",
+      "/pma/practice",
+    ].some((prefix) => path.startsWith(prefix));
+  return <FeedbackWidget hideBelowDesktop={hideBelowDesktop} />;
 }

@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon'
 import { getWhatsAppLink } from '@/lib/site'
+import { CONTENT_REVIEWED_ON, formatReviewedOn } from '@/lib/dated-claims'
+import { TOPICALS_RIGHTS_HELD_COUNT } from '@/lib/topicals'
 
 export const metadata: Metadata = {
   title: 'Copyright & Terms',
@@ -30,7 +32,7 @@ export default function CopyrightPage() {
           Copyright & Terms of Use
         </h1>
         <p className="text-sm text-[var(--color-text-muted)] mb-8">
-          Last updated: {year}
+          Last updated: {formatReviewedOn(CONTENT_REVIEWED_ON)}
         </p>
 
         <div className="space-y-6">
@@ -39,11 +41,15 @@ export default function CopyrightPage() {
               Ownership
             </h2>
             <p className="text-sm text-[var(--color-text-secondary)] leading-relaxed">
-              © {year} MED Prep. All rights reserved. This website — including its
-              design, source code, question bank, study notes, essays, passages,
-              text content, and graphics — is the original work of the MED Prep team
-              and is protected by copyright law, both in Pakistan and
-              internationally.
+              © {year} MED Prep. All rights reserved for our original work: the site&apos;s
+              design, code, MED Prep-authored exam-style questions and rationales,
+              study notes and graphics. Officially released board papers remain the
+              material of their issuing bodies (PMDC, UHS, NUMS, HEC and others) and
+              are labelled by sitting; nothing here claims ownership of an examining
+              body&apos;s paper or logo. Imported third-party compilations whose
+              republication permission is not documented ({TOPICALS_RIGHTS_HELD_COUNT.toLocaleString("en-US")}{" "}
+              classified rows) are quarantined offline under a default-deny public
+              manifest — de-branding a row is never treated as permission to publish it.
             </p>
           </section>
 
@@ -93,12 +99,46 @@ export default function CopyrightPage() {
             </p>
           </section>
 
-          <section className="glass-tile-glow rounded-[var(--radius-lg)] p-6 sm:p-8">
+          <section id="editorial" className="glass-tile-glow scroll-mt-28 rounded-[var(--radius-lg)] p-6 sm:p-8">
+            <h2 className="mb-2 text-lg font-bold text-[var(--color-text-primary)]">
+              Editorial standards &amp; corrections
+            </h2>
+            <div className="space-y-3 text-sm leading-relaxed text-[var(--color-text-secondary)]">
+              <p>
+                <strong className="text-[var(--color-text-primary)]">Originals vs past papers:</strong>{" "}
+                MED Prep-authored items model the official blueprint and carry no past-paper year tag.
+                Only released sittings are called past papers; memory-based recalls and source-file
+                year labels are named for what they are.
+              </p>
+              <p>
+                <strong className="text-[var(--color-text-primary)]">Syllabus &amp; key control:</strong>{" "}
+                Exam shapes and dated claims follow official PMDC, NUMS and HEC documents and carry a
+                checked-on date. New original batches require four distinct options, one verified key,
+                a worked rationale and balanced answer letters; unkeyed or disputed-key rows are never
+                presented as verified complete.
+              </p>
+              <p>
+                <strong className="text-[var(--color-text-primary)]">How corrections work:</strong>{" "}
+                Send the question&apos;s stable key (shown in review / copied from the practice screen) or
+                page URL, what looks wrong, and the syllabus or primary reference. We hold or fix the
+                item rather than patching copy silently, re-run readiness and freshness checks, and
+                bump the site&apos;s content-reviewed date when material changes.
+              </p>
+              <p>
+                <strong className="text-[var(--color-text-primary)]">Rights &amp; takedown first:</strong>{" "}
+                If you own material that appears here without permission, message us with the URL or
+                question key and proof of ownership. Disputed rows are held first while provenance is
+                checked, then removed or kept only with documented permission.
+              </p>
+            </div>
+          </section>
+
+          <section id="contact" className="glass-tile-glow scroll-mt-28 rounded-[var(--radius-lg)] p-6 sm:p-8">
             <h2 className="text-lg font-bold text-[var(--color-text-primary)] mb-2">
               Contact
             </h2>
             <p className="text-sm text-[var(--color-text-secondary)] leading-relaxed">
-              To report an infringement or request permission, contact us:
+              For a content correction, rights/takedown notice or reuse request, use the Give feedback button on any page or contact us directly:
             </p>
             {WHATSAPP && (
               <a

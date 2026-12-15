@@ -87,7 +87,7 @@ export default function UsatMNotesPage() {
                   href="/usat/practice"
                   className="px-4 py-2 rounded-[var(--radius-md)] border border-[var(--signal-500)]/40 text-sm font-semibold text-[var(--signal-300)] hover:bg-[var(--signal-500)]/10"
                 >
-                  Practice the USAT bank →
+                  Practice the Pre-Medical scholarship bank →
                 </a>
               </div>
             </nav>
@@ -150,10 +150,10 @@ export default function UsatMNotesPage() {
                 className="group block glass-tile-glow rounded-[var(--radius-lg)] border border-[var(--line-2)] p-5 hover:border-[var(--signal-500)]/40 transition-colors"
               >
                 <h3 className="text-sm font-bold mb-1 group-hover:text-[var(--color-accent-light)] transition-colors">
-                  USAT practice bank
+                  Pre-Medical scholarship drill (BFAP)
                 </h3>
                 <p className="text-xs text-[var(--steel-400)] leading-relaxed">
-                  Original exam-style MCQs by subject, with rationale for every answer.
+                  Original MCQs for the 100-question Balochistan &amp; ex-FATA Pre-Medical paper. A separate mainstream-USAT bank is not split out yet.
                 </p>
               </Link>
               <Link
@@ -161,7 +161,7 @@ export default function UsatMNotesPage() {
                 className="group block glass-tile-glow rounded-[var(--radius-lg)] border border-[var(--line-2)] p-5 hover:border-[var(--signal-500)]/40 transition-colors"
               >
                 <h3 className="text-sm font-bold mb-1 group-hover:text-[var(--color-accent-light)] transition-colors">
-                  USAT flashcards
+                  HEC Pre-Medical flashcards
                 </h3>
                 <p className="text-xs text-[var(--steel-400)] leading-relaxed">
                   Formulas, rapid science facts and high-yield vocabulary decks.

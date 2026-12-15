@@ -1,6 +1,8 @@
-// Second original bank: 40 exam-style MCQs written for the sections MDCAT and
-// NUMS actually test, including **Logical Reasoning**, which the first bank had
-// no coverage of at all (NUMS Paper-I carries a reasoning section).
+// Second original bank: 40 exam-style MCQs written for national MDCAT and NUMS
+// sections, including **Logical Reasoning** for national MDCAT (PMDC-2025
+// LR-01…LR-06). Correction (2026-12-10, comments only): NUMS-2026 TOS §6
+// restricts Logical Reasoning to National MDCAT — NUMS Paper-I has no LR
+// section. Keys, stems, options and stored topic labels are unchanged.
 //
 // Provenance: every question here is original writing from the PMDC/NUMS
 // syllabus — same rule as the first bank, same `source` string. None of them
@@ -510,7 +512,7 @@ export const PAST_PAPER_BANK: BankResourceQuestion[] = [
     source: SOURCE,
   },
 
-  // ─── Logical Reasoning (NUMS Paper-I) ──────────────────────────────────────
+  // ─── Logical Reasoning (National MDCAT only; not NUMS Paper-I) ─────────────
   {
     key: 'bank2-lr-001-deduction-roses',
     subject: 'Logical Reasoning',

@@ -7,12 +7,17 @@ import { Button } from '@/components/ui/Button'
 import { QuizOptions } from '@/components/ui/QuizOptions'
 import { QuestionActions } from '@/components/practice/QuestionActions'
 import { NoteLink } from '@/components/practice/NoteLink'
-import { type BankQuestion } from '@/lib/questions'
-import { recordAnswer } from '@/lib/offline-sync'
+import { type BankQuestion, type QuizQuestion } from '@/lib/questions'
+import { recordAnswer, recordBundledAnswer } from '@/lib/offline-sync'
 import { useQuizSession } from '@/lib/quiz-session'
 
+/** Canonical DB rows carry `id`; bundled fallback rows carry `key` (no fake DB id). */
+type PlayableQuestion = (BankQuestion | (QuizQuestion & { id?: undefined; key: string })) & {
+  correct_answer: string
+}
+
 type AnswerRecord = {
-  question: BankQuestion
+  question: PlayableQuestion
   selected: string
   correct: string
   timeSpentSeconds: number
@@ -70,9 +75,12 @@ function TimerDisplay({
 export function McqPlayer({
   questions,
   timeLimitMinutes = 0,
+  poolKind = 'canonical',
 }: {
-  questions: BankQuestion[]
+  questions: PlayableQuestion[]
   timeLimitMinutes?: number
+  /** `bundled` = no canonical public.questions row matched; record via stable question_key. */
+  poolKind?: 'canonical' | 'bundled'
 }) {
   const isTimed = timeLimitMinutes > 0
   const totalSeconds = timeLimitMinutes * 60
@@ -107,9 +115,14 @@ export function McqPlayer({
       if (questionStartTime.current === 0) stampQuestionStart()
       const timeSpent = Math.max(1, Math.round((Date.now() - questionStartTime.current) / 1000))
       setReview(prev => [...prev, { question: q, selected: letter, correct: q.correct_answer, timeSpentSeconds: timeSpent }])
-      // Queue-aware seam: records online, queues on a network failure so a
-      // flickering connection never silently eats a scored answer.
-      void recordAnswer(q.id, letter, timeSpent)
+      // Queue-aware seam: canonical rows record by DB id; bundled rows record by
+      // stable question_key (with text fallback) and queue on-device until the
+      // canonical question table is ingested, just like PracticeSession.
+      if (poolKind === 'bundled' && q.key) {
+        void recordBundledAnswer(q.key, q.question_text, letter, timeSpent)
+      } else if (q.id) {
+        void recordAnswer(q.id, letter, timeSpent)
+      }
     },
     onFinish: () => {
       setTotalElapsedSeconds(
@@ -234,7 +247,7 @@ export function McqPlayer({
             <div className="flex flex-col gap-4">
               {wrongAnswers.map((a, i) => (
                 <div
-                  key={a.question.id}
+                  key={a.question.id ?? a.question.key}
                   className="glass-tile-glow rounded-[var(--radius-lg)] border border-white/10 p-5"
                 >
                   <div className="flex items-center justify-between mb-1">
@@ -272,6 +285,12 @@ export function McqPlayer({
 
   return (
     <div>
+      {poolKind === 'bundled' && (
+        <p className="mb-4 rounded-[var(--radius-md)] border border-[var(--line-2)] bg-white/[0.03] px-4 py-2.5 text-xs leading-relaxed text-[var(--color-text-muted)]">
+          Practising from the bundled bank (canonical question table not yet synced for this filter).
+          Scoring works here; answers are held on this device to sync once canonical rows are live.
+        </p>
+      )}
       <div className="mb-6 flex items-center justify-between gap-4">
         <div className="min-w-0">
           <h1 className="text-lg font-bold text-[var(--color-text-primary)]">

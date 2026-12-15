@@ -22,8 +22,8 @@ bank, then rebuild.
 ## Counts (this build)
 
 - **16,647** medical questions: 9,536 chaptered, 4,448 unfiled, 2,663 in past-paper sets
-- **682** questions in the other test banks (USAT-M 417, HEC scholarship past papers 60, NUST NET 81, PMA 41, NUMS psych 3, NUMS 2025 past papers 80)
-- **343** flashcards in 13 decks
+- **730** questions in the other test banks (BFAP Pre-Medical 465, unkeyed HEC scholarship scan transcriptions 60, NUST NET 81, PMA 41, NUMS psych scenarios 3, NUMS 2025 memory-based set 80)
+- **463** flashcards in 22 decks
 - **52** notes units
 
 `_index.json` carries the same numbers per test and per chapter, plus the
@@ -39,7 +39,7 @@ reconciliation: records in the source banks versus records written here.
 | `szabmu/` | SZABMU | Shares `content/mdcat/` |
 | `etea/` | KMU ETEA | Shares `content/mdcat/` |
 | `shifa/` | Shifa (STMU) | Shares `content/mdcat/` |
-| `hec-usat-m/` | HEC USAT-M | Owns `lib/usat-comprehensive-bank.ts + lib/hec-scholarship-papers.ts (2022 & 2023 past papers)` |
+| `hec-usat-m/` | HEC Balochistan & Ex-FATA Scholarship (Pre-Medical) | Owns `lib/usat-comprehensive-bank.ts + lib/hec-scholarship-papers.ts (2022 & 2023 unkeyed scan transcriptions)` |
 | `nust-net/` | NUST NET | Owns `lib/nust-questions.ts` |
 | `giki/` | GIKI | Shares `content/nust-net/` |
 | `lums/` | LUMS SBASSE | No question bank — SAT, ACT or LCAT guidance only |

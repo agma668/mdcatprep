@@ -14,6 +14,7 @@ import {
   resetGuestCard,
   subscribeGuestReviewState,
 } from '@/lib/flashcards/guest-progress'
+import type { ExamTrackId } from '@/lib/exam-overlap'
 import { flashcardsJsonLd } from './json-ld'
 
 // Interactive guest surface for the public flashcards page. Guest progress is
@@ -21,7 +22,13 @@ import { flashcardsJsonLd } from './json-ld'
 // empty (SSR can't read localStorage), and React re-renders from the client
 // snapshot after mount — no hydration mismatch, no setState-in-effect.
 
-export function PublicFlashcardsClient() {
+export function PublicFlashcardsClient({
+  initialTrack,
+  initialSubject = null,
+}: {
+  initialTrack?: ExamTrackId
+  initialSubject?: string | null
+}) {
   const reviewState = useSyncExternalStore(
     subscribeGuestReviewState,
     getGuestReviewSnapshot,
@@ -44,10 +51,11 @@ export function PublicFlashcardsClient() {
             Free Entry-Test Flashcards
           </h1>
           <p className="text-sm sm:text-base text-[var(--color-text-muted)] max-w-2xl mb-3 leading-relaxed">
-            {FLASHCARD_META.totalDecks} spaced-repetition decks · {FLASHCARD_META.totalCards} cards
-            across Biology, Chemistry, Physics, English and Mathematics, for MDCAT, NUMS and HEC
-            USAT-M. Rate each card honestly — Again, Hard, Good or Easy — and weak cards come back
-            sooner.
+            {FLASHCARD_META.totalDecks} spaced-repetition decks · {FLASHCARD_META.totalCards}{' '}
+            cards across Biology, Chemistry, Physics, English and Mathematics: shared PMDC-syllabus decks
+            for MDCAT &amp; NUMS, plus HEC Balochistan &amp; ex-FATA Pre-Medical scholarship decks
+            (quantitative, verbal, biology, chemistry and physics). Rate each card honestly — Again, Hard, Good or
+            Easy — and weak cards come back sooner.
           </p>
           <p className="text-xs text-[var(--color-text-muted)] max-w-2xl mb-8 leading-relaxed">
             Engineering and defence decks are not written yet — those spaces use practice questions
@@ -66,6 +74,9 @@ export function PublicFlashcardsClient() {
               preview: async (cardId) => previewGuestIntervals(cardId),
             }}
             reviewStateOverride={reviewState}
+            initialTrack={initialTrack}
+            initialSubject={initialSubject}
+            practiceBase="/practice"
             notice={
               <>
                 You&apos;re studying as a guest — progress is saved on this device only.{' '}

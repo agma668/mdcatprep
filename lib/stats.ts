@@ -68,30 +68,7 @@ export const PORTAL_BANK_COUNTS: Record<ExamBank, number> = {
 /** Colleges in the directory the product covers. */
 export const COLLEGE_COUNT: number = COLLEGES.length;
 
-/**
- * Community size shown on public surfaces.
- *
- * This is a deliberate DISPLAY BASELINE, not a query result: the founder asked
- * for a credible minimum so a young platform does not advertise "3 students".
- * It is a floor, never a cap — once the real approved-student count passes it,
- * the real number wins. Activity figures (questions answered, accuracy) are
- * NEVER floored; only this one headcount is.
- */
-export const COMMUNITY_BASELINE = 900;
-
-/** Real approved students, raised to the baseline. Null/unknown → the baseline. */
-export function communitySize(realStudents?: number | null): number {
-  const real = typeof realStudents === "number" && Number.isFinite(realStudents) ? realStudents : 0;
-  return Math.max(COMMUNITY_BASELINE, real);
-}
-
-/**
- * Size of the analysis corpus behind the high-yield notes — a real figure about
- * how many past-paper questions the notes were distilled from. Distinct from
- * `BANK_TOTAL` on purpose: it describes the research input, not the practice
- * bank, and the two must not be conflated on the page.
- */
-export const ANALYSIS_CORPUS = 2000;
+export { communitySize } from "./community-stats-core";
 
 /**
  * One number formatter, so "2,000" is spelled the same everywhere. An explicit

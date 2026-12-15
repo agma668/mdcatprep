@@ -1,0 +1,41 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "nums-shared-fsc-bio",
+  "title": "Shared FSc Recall — Biology (NUMS-informed)",
+  "subject": "Biology",
+  "description": "Six original FSc concept cards informed only by independently checked, non-overlapping NUMS-2025 memory-based anchors. Shared syllabus revision—not an official NUMS paper or key.",
+  "count": 6,
+  "cards": [
+    {
+      "id": "nums-bio-01",
+      "front": "After complete hydrolysis of table sugar, which two monosaccharides appear—and why is the parent disaccharide non-reducing?",
+      "back": "Sucrose yields glucose + fructose. Its glycosidic bond joins glucose C1 to fructose C2, locking both anomeric carbons, so neither ring can open to a free reducing form."
+    },
+    {
+      "id": "nums-bio-02",
+      "front": "During ventricular systole, which left-sided atrioventricular valve closes to stop atrial reflux, and what anchors its cusps?",
+      "back": "The mitral (bicuspid) valve between the left atrium and left ventricle. Chordae tendineae attached to papillary muscles stop its cusps everting into the atrium as ventricular pressure rises."
+    },
+    {
+      "id": "nums-bio-03",
+      "front": "A whale flipper and a bat wing share the pentadactyl limb plan despite different jobs: name this relationship and its insect-wing contrast.",
+      "back": "They are homologous forelimbs—shared structural ancestry with divergent modification. Insect and bat wings are analogous as wings: similar flight function from different structural origins (convergent evolution)."
+    },
+    {
+      "id": "nums-bio-04",
+      "front": "A flood leaves a few survivors whose allele sample differs by chance from the original population: name the event and predict its genetic effect.",
+      "back": "A population bottleneck: drastic size reduction randomly loses alleles and lowers genetic diversity, making later genetic drift stronger. A founder effect is the related chance sampling when a small group starts a new colony."
+    },
+    {
+      "id": "nums-bio-05",
+      "front": "On a transfer-RNA cloverleaf, where are the codon-recognition triplet and amino-acid attachment site—and what reads 5′-AUG-3′?",
+      "back": "The anticodon loop carries 3′-UAC-5′, antiparallel and complementary to AUG; the 3′-CCA acceptor stem carries the amino acid. The D and TΨC loops do not carry the anticodon."
+    },
+    {
+      "id": "nums-bio-06",
+      "front": "Arrange the first fossil appearances of fishes, amphibians, reptiles and birds—and why is this not a ladder of living species transforming?",
+      "back": "Fishes → amphibians → reptiles → birds records first appearances of broad vertebrate grades. Evolution branches through common ancestors; modern groups did not turn into one another, and birds are theropod dinosaurs."
+    }
+  ]
+}

@@ -10,8 +10,9 @@
 //     is ever guessed, and no key is recovered by pattern.
 //   * No academy, coaching brand or university name appears in a row. Rows that still name one in the
 //     stem or an option are dropped rather than reworded, and chapter labels are syllabus terms only.
-//     The founder has confirmed this site is private and personal-use, which is what allows the
-//     de-branded rows below to be served at all; the de-branding is the condition, not a courtesy.
+//     PUBLIC-LAUNCH POLICY (2026-12-11): the earlier "private / personal-use" ruling is retired.
+//     De-branding does NOT grant publication rights: this script refuses any input carrying
+//     non-public or missing visibility, and lib/topicals serves only manifest-cleared rows.
 //   * Every row keeps a source label describing its own provenance. A private (academy-derived) row
 //     gets the generic label — "Keyed collection" / "Practice (no printed key)" — never a brand name.
 //
@@ -130,6 +131,21 @@ const publicReady = ready.filter((r) => r.visibility === 'public');
 const privateReady = ready.filter((r) => r.visibility !== 'public');
 const publicNeedKey = needsKey.filter((r) => r.visibility === 'public').map(withManualKey);
 const privateNeedKey = needsKey.filter((r) => r.visibility !== 'public').map(withManualKey);
+
+// Fail closed: never admit academy/private/unlabelled tiers into a public bundle.
+const privateLikeCount =
+  privateReady.length +
+  needsKey.filter((r) => r.visibility !== 'public').length +
+  (fs.existsSync(path.join(ROOT, 'data/MCQS_INBOX/parsed/questions_e.json')) ? 1 : 0);
+if (privateLikeCount > 0) {
+  console.error(
+    `REFUSED: ${privateReady.length} non-public ready rows, ` +
+      `${needsKey.filter((r) => r.visibility !== 'public').length} non-public needs_key rows` +
+      `${fs.existsSync(path.join(ROOT, 'data/MCQS_INBOX/parsed/questions_e.json')) ? ' and private questions_e inbox' : ''}. ` +
+      'Public bundles require explicit public rights clearance; de-branding is not clearance.'
+  );
+  process.exit(1);
+}
 
 // Exactly the subjects lib/topicals.ts renders. A row for any other subject would sit in the bank and
 // never reach a page, so it is counted as skipped instead of inflating the total. If a subject is
@@ -274,8 +290,8 @@ if (fs.existsSync(EXTRA)) {
     const keyed = ['A', 'B', 'C', 'D'].includes(r.correct_answer);
     // These rows carry no `visibility`, so they must be treated as private: the gate runs on all of
     // them, and their id prefix says where they came from.
-    const asPrivate = { ...r, visibility: 'private' };
-    admit(asPrivate, {
+    if (r.visibility !== 'public') continue; // private/unlabelled inbox rows are never published
+    admit({ ...r, visibility: 'public' }, {
       keyed,
       idPrefix: keyed ? 'ext' : 'extprac',
       source: keyed ? 'Keyed collection' : 'Practice (no printed key)',

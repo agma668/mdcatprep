@@ -1,0 +1,2090 @@
+{
+  "schema_version": 1,
+  "curriculum_version": "PMDC-2025",
+  "applies_to": [
+    "MDCAT-2025",
+    "MDCAT-2026"
+  ],
+  "status": "proposed_review_required",
+  "generated_note": "Curriculum metadata and label dispositions only. No per-unit weightage is published by PM&DC, so none is asserted. Science unit titles follow knowledge-base/notes/PMDC_2025_Syllabus_Map.md and the 52-unit deep-notes order; English (3) and Logical Reasoning (6) counts follow scripts/syllabus-diff-2025.mjs (2026-11-29) with verbatim headings left untranscribed rather than guessed. Source labels in banks are never rewritten by this registry.",
+  "sources": [
+    "knowledge-base/notes/PMDC_2025_Syllabus_Map.md",
+    "scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff; 61 units: 16/20/16/3/6)",
+    "data/question-bank/syllabus-versions.json",
+    "data/question-bank/mdcat-chapter-crosswalk.json",
+    "lib/mcat-biology-notes.ts / lib/mcat-chemistry-notes.ts / lib/mcat-physics-notes.ts (u1… unit order)",
+    "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+    "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2026%20Date%20Announcement.pdf"
+  ],
+  "paper": {
+    "total_mcqs": 180,
+    "duration_minutes": 210,
+    "negative_marking": false,
+    "per_unit_weightage_published": false
+  },
+  "subjects": [
+    {
+      "subject": "Biology",
+      "slug": "biology",
+      "paper_mcqs": 81,
+      "paper_percent": 45,
+      "official_unit_count": 16,
+      "notes_slug": "biology",
+      "umbrella_label": null
+    },
+    {
+      "subject": "Chemistry",
+      "slug": "chemistry",
+      "paper_mcqs": 45,
+      "paper_percent": 25,
+      "official_unit_count": 20,
+      "notes_slug": "chemistry",
+      "umbrella_label": null
+    },
+    {
+      "subject": "Physics",
+      "slug": "physics",
+      "paper_mcqs": 36,
+      "paper_percent": 20,
+      "official_unit_count": 16,
+      "notes_slug": "physics",
+      "umbrella_label": null
+    },
+    {
+      "subject": "English",
+      "slug": "english",
+      "paper_mcqs": 9,
+      "paper_percent": 5,
+      "official_unit_count": 3,
+      "notes_slug": "english",
+      "umbrella_label": "English"
+    },
+    {
+      "subject": "Logical Reasoning",
+      "slug": "logical-reasoning",
+      "paper_mcqs": 9,
+      "paper_percent": 5,
+      "official_unit_count": 6,
+      "notes_slug": null,
+      "umbrella_label": "Logical Reasoning"
+    }
+  ],
+  "units": [
+    {
+      "id": "B-01",
+      "subject": "Biology",
+      "unit": 1,
+      "title": "Acellular Life",
+      "official_heading": "ACELLULAR LIFE",
+      "title_status": "transcribed",
+      "notes_unit": 1,
+      "note": "PMDC-2025 Biology u1; PDF topics column also spills AIDS/HIV text into u2."
+    },
+    {
+      "id": "B-02",
+      "subject": "Biology",
+      "unit": 2,
+      "title": "Bioenergetics",
+      "official_heading": "BIOENERGETICS",
+      "title_status": "transcribed",
+      "notes_unit": 2,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-03",
+      "subject": "Biology",
+      "unit": 3,
+      "title": "Biological Molecules",
+      "official_heading": "BIOLOGICAL MOLECULES",
+      "title_status": "transcribed",
+      "notes_unit": 3,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-04",
+      "subject": "Biology",
+      "unit": 4,
+      "title": "Cell Structure and Function",
+      "official_heading": "CELL STRUCTURE & FUNCTION",
+      "title_status": "transcribed",
+      "notes_unit": 4,
+      "note": "Official heading: CELL STRUCTURE & FUNCTION; runtime banks call it Cell Biology."
+    },
+    {
+      "id": "B-05",
+      "subject": "Biology",
+      "unit": 5,
+      "title": "Coordination and Control",
+      "official_heading": "COORDINATION & CONTROL/ NERVOUS & CHEMICAL COORDINATION",
+      "title_status": "transcribed",
+      "notes_unit": 5,
+      "note": "Official heading adds Nervous & Chemical Coordination."
+    },
+    {
+      "id": "B-06",
+      "subject": "Biology",
+      "unit": 6,
+      "title": "Enzymes",
+      "official_heading": "ENZYMES",
+      "title_status": "transcribed",
+      "notes_unit": 6,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-07",
+      "subject": "Biology",
+      "unit": 7,
+      "title": "Evolution",
+      "official_heading": "EVOLUTION",
+      "title_status": "transcribed",
+      "notes_unit": 7,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-08",
+      "subject": "Biology",
+      "unit": 8,
+      "title": "Reproduction",
+      "official_heading": "REPRODUCTION",
+      "title_status": "transcribed",
+      "notes_unit": 8,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-09",
+      "subject": "Biology",
+      "unit": 9,
+      "title": "Support and Movement",
+      "official_heading": "SUPPORT & MOVEMENT",
+      "title_status": "transcribed",
+      "notes_unit": 9,
+      "note": "PDF topics column spills Mendel’s laws into u9; inheritance items belong to B-10."
+    },
+    {
+      "id": "B-10",
+      "subject": "Biology",
+      "unit": 10,
+      "title": "Inheritance",
+      "official_heading": "INHERITANCE",
+      "title_status": "transcribed",
+      "notes_unit": 10,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-11",
+      "subject": "Biology",
+      "unit": 11,
+      "title": "Circulation",
+      "official_heading": "CIRCULATION",
+      "title_status": "transcribed",
+      "notes_unit": 11,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-12",
+      "subject": "Biology",
+      "unit": 12,
+      "title": "Immunity",
+      "official_heading": "IMMUNITY",
+      "title_status": "transcribed",
+      "notes_unit": 12,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-13",
+      "subject": "Biology",
+      "unit": 13,
+      "title": "Respiration",
+      "official_heading": "RESPIRATION",
+      "title_status": "transcribed",
+      "notes_unit": 13,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-14",
+      "subject": "Biology",
+      "unit": 14,
+      "title": "Digestion",
+      "official_heading": "DIGESTION",
+      "title_status": "transcribed",
+      "notes_unit": 14,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "B-15",
+      "subject": "Biology",
+      "unit": 15,
+      "title": "Homeostasis",
+      "official_heading": "HOMEOSTASIS",
+      "title_status": "transcribed",
+      "notes_unit": 15,
+      "note": "PDF shares one table row with u16 Biotechnology; digestive-system text spills into u15."
+    },
+    {
+      "id": "B-16",
+      "subject": "Biology",
+      "unit": 16,
+      "title": "Biotechnology",
+      "official_heading": "BIOTECHNOLOGY",
+      "title_status": "transcribed",
+      "notes_unit": 16,
+      "note": "Shares unit 15’s printed table row; treated as its own examinable unit."
+    },
+    {
+      "id": "C-01",
+      "subject": "Chemistry",
+      "unit": 1,
+      "title": "Fundamental Concepts of Chemistry",
+      "official_heading": "FUNDAMENTAL CONCEPTS OF CHEMISTRY",
+      "title_status": "transcribed",
+      "notes_unit": 1,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-02",
+      "subject": "Chemistry",
+      "unit": 2,
+      "title": "Atomic Structure",
+      "official_heading": "ATOMIC STRUCTURE",
+      "title_status": "transcribed",
+      "notes_unit": 2,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-03",
+      "subject": "Chemistry",
+      "unit": 3,
+      "title": "Gases",
+      "official_heading": "GASES",
+      "title_status": "transcribed",
+      "notes_unit": 3,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-04",
+      "subject": "Chemistry",
+      "unit": 4,
+      "title": "Liquids",
+      "official_heading": "LIQUIDS",
+      "title_status": "inferred_from_outcomes",
+      "notes_unit": 4,
+      "note": "Unit number 4 has no name in the PDF Unit column (jumps 3 -> 5); title inferred from outcomes 4.1–4.4 and liquid-state topics."
+    },
+    {
+      "id": "C-05",
+      "subject": "Chemistry",
+      "unit": 5,
+      "title": "Solids",
+      "official_heading": "SOLIDS",
+      "title_status": "transcribed",
+      "notes_unit": 5,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-06",
+      "subject": "Chemistry",
+      "unit": 6,
+      "title": "Chemical Equilibrium",
+      "official_heading": "CHEMICAL EQUILIBRIUM",
+      "title_status": "transcribed",
+      "notes_unit": 6,
+      "note": "PDF text layer spells EQULIBRUM; buffers, solubility product and common-ion effect sit here."
+    },
+    {
+      "id": "C-07",
+      "subject": "Chemistry",
+      "unit": 7,
+      "title": "Reaction Kinetics",
+      "official_heading": "REACTION KINETICS",
+      "title_status": "transcribed",
+      "notes_unit": 7,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-08",
+      "subject": "Chemistry",
+      "unit": 8,
+      "title": "Thermochemistry",
+      "official_heading": "THERMOCHEMISTRY / ENERGETICS OF CHEMICAL REACTIONS",
+      "title_status": "transcribed",
+      "notes_unit": 8,
+      "note": "Official heading: Thermochemistry / Energetics of Chemical Reactions; runtime calls it Chemical Energetics."
+    },
+    {
+      "id": "C-09",
+      "subject": "Chemistry",
+      "unit": 9,
+      "title": "Electrochemistry",
+      "official_heading": "ELECTROCHEMISTRY",
+      "title_status": "transcribed",
+      "notes_unit": 9,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-10",
+      "subject": "Chemistry",
+      "unit": 10,
+      "title": "Chemical Bonding",
+      "official_heading": "CHEMICAL BONDING",
+      "title_status": "transcribed",
+      "notes_unit": 10,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-11",
+      "subject": "Chemistry",
+      "unit": 11,
+      "title": "s- and p-Block Elements",
+      "official_heading": "S- AND P- BLOCK ELEMENTS",
+      "title_status": "transcribed",
+      "notes_unit": 11,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-12",
+      "subject": "Chemistry",
+      "unit": 12,
+      "title": "Transition Elements",
+      "official_heading": "TRANSITION ELEMENTS",
+      "title_status": "transcribed",
+      "notes_unit": 12,
+      "note": "Official notes title expands to Transition Elements and Coordination Chemistry."
+    },
+    {
+      "id": "C-13",
+      "subject": "Chemistry",
+      "unit": 13,
+      "title": "Fundamental Principles of Organic Chemistry",
+      "official_heading": "FUNDAMENTAL PRINCIPLES OF ORGANIC CHEMISTRY",
+      "title_status": "transcribed",
+      "notes_unit": 13,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-14",
+      "subject": "Chemistry",
+      "unit": 14,
+      "title": "Chemistry of Hydrocarbons",
+      "official_heading": "CHEMISTRY OF HYDROCARBONS",
+      "title_status": "transcribed",
+      "notes_unit": 14,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-15",
+      "subject": "Chemistry",
+      "unit": 15,
+      "title": "Alkyl Halides",
+      "official_heading": "ALKYL HALIDES",
+      "title_status": "transcribed",
+      "notes_unit": 15,
+      "note": "PDF text layer spells ALKYL HALIDES."
+    },
+    {
+      "id": "C-16",
+      "subject": "Chemistry",
+      "unit": 16,
+      "title": "Alcohols and Phenols",
+      "official_heading": "ALCOHOLS AND PHENOLS",
+      "title_status": "transcribed",
+      "notes_unit": 16,
+      "note": "Unit name spills into the Topics column in the PDF (…AND PHENOLS); restored."
+    },
+    {
+      "id": "C-17",
+      "subject": "Chemistry",
+      "unit": 17,
+      "title": "Aldehydes and Ketones",
+      "official_heading": "ALDEHYDES AND KETONES",
+      "title_status": "transcribed",
+      "notes_unit": 17,
+      "note": "Unit name spills into the Topics column in the PDF (…KETONES); restored."
+    },
+    {
+      "id": "C-18",
+      "subject": "Chemistry",
+      "unit": 18,
+      "title": "Carboxylic Acids",
+      "official_heading": "CARBOXYLIC ACIDS",
+      "title_status": "transcribed",
+      "notes_unit": 18,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-19",
+      "subject": "Chemistry",
+      "unit": 19,
+      "title": "Macromolecules",
+      "official_heading": "MACROMOLECULES",
+      "title_status": "transcribed",
+      "notes_unit": 19,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "C-20",
+      "subject": "Chemistry",
+      "unit": 20,
+      "title": "Industrial Chemistry",
+      "official_heading": "INDUSTRIAL CHEMISTRY",
+      "title_status": "transcribed",
+      "notes_unit": 20,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-01",
+      "subject": "Physics",
+      "unit": 1,
+      "title": "Vectors and Equilibrium",
+      "official_heading": "VECTORS AND EQUILIBRIUM",
+      "title_status": "transcribed",
+      "notes_unit": 1,
+      "note": "PMDC-2025 folds basic displacement/velocity/acceleration graphs and projectile introduction into Vectors and Equilibrium; legacy FSc Measurements/Kinematics labels are separate."
+    },
+    {
+      "id": "P-02",
+      "subject": "Physics",
+      "unit": 2,
+      "title": "Force and Motion",
+      "official_heading": "FORCE AND MOTION",
+      "title_status": "transcribed",
+      "notes_unit": 2,
+      "note": "Covers Newton’s laws, momentum, collisions and projectile parameters; legacy FSc Dynamics is a separate bank label."
+    },
+    {
+      "id": "P-03",
+      "subject": "Physics",
+      "unit": 3,
+      "title": "Work and Energy",
+      "official_heading": "WORK AND ENERGY",
+      "title_status": "transcribed",
+      "notes_unit": 3,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-04",
+      "subject": "Physics",
+      "unit": 4,
+      "title": "Rotational and Circular Motion",
+      "official_heading": "ROTATIONAL AND CIRCULAR MOTION",
+      "title_status": "transcribed",
+      "notes_unit": 4,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-05",
+      "subject": "Physics",
+      "unit": 5,
+      "title": "Fluid Dynamics",
+      "official_heading": "FLUID DYNAMICS",
+      "title_status": "transcribed",
+      "notes_unit": 5,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-06",
+      "subject": "Physics",
+      "unit": 6,
+      "title": "Waves",
+      "official_heading": "WAVES",
+      "title_status": "transcribed",
+      "notes_unit": 6,
+      "note": "Official heading is WAVES; topics include SHM, sound, superposition, stationary waves and organ pipes. Runtime calls it Waves or Oscillations and Waves."
+    },
+    {
+      "id": "P-07",
+      "subject": "Physics",
+      "unit": 7,
+      "title": "Thermodynamics",
+      "official_heading": "THERMODYNAMICS",
+      "title_status": "transcribed",
+      "notes_unit": 7,
+      "note": "Official heading: THERMODYNAMICS; runtime calls it Heat and Thermodynamics."
+    },
+    {
+      "id": "P-08",
+      "subject": "Physics",
+      "unit": 8,
+      "title": "Electrostatics",
+      "official_heading": "ELECTROSTATICS",
+      "title_status": "transcribed",
+      "notes_unit": 8,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-09",
+      "subject": "Physics",
+      "unit": 9,
+      "title": "Current Electricity",
+      "official_heading": "CURRENT ELECTRICITY",
+      "title_status": "transcribed",
+      "notes_unit": 9,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-10",
+      "subject": "Physics",
+      "unit": 10,
+      "title": "Electromagnetism",
+      "official_heading": "ELECTROMAGNETISM",
+      "title_status": "transcribed",
+      "notes_unit": 10,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-11",
+      "subject": "Physics",
+      "unit": 11,
+      "title": "Electromagnetic Induction",
+      "official_heading": "ELECTROMAGNETIC INDUCTION",
+      "title_status": "transcribed",
+      "notes_unit": 11,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-12",
+      "subject": "Physics",
+      "unit": 12,
+      "title": "Alternating Current",
+      "official_heading": "ALTERNATING CURRENT",
+      "title_status": "transcribed",
+      "notes_unit": 12,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-13",
+      "subject": "Physics",
+      "unit": 13,
+      "title": "Electronics",
+      "official_heading": "ELECTRONICS",
+      "title_status": "transcribed",
+      "notes_unit": 13,
+      "note": "EM-waves text spills into u13’s PDF row; rectification and PN junction spill into u14. Do not file EM-spectrum or elasticity items under Electronics without item-level review."
+    },
+    {
+      "id": "P-14",
+      "subject": "Physics",
+      "unit": 14,
+      "title": "Dawn of Modern Physics",
+      "official_heading": "DAWN OF MODERN PHYSICS",
+      "title_status": "transcribed",
+      "notes_unit": 14,
+      "note": "Official heading: Dawn of Modern Physics."
+    },
+    {
+      "id": "P-15",
+      "subject": "Physics",
+      "unit": 15,
+      "title": "Atomic Spectra",
+      "official_heading": "ATOMIC SPECTRA",
+      "title_status": "transcribed",
+      "notes_unit": 15,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "P-16",
+      "subject": "Physics",
+      "unit": 16,
+      "title": "Nuclear Physics",
+      "official_heading": "NUCLEAR PHYSICS",
+      "title_status": "transcribed",
+      "notes_unit": 16,
+      "note": "Transcribed from PMDC_2025_Syllabus_Map.md; PDF topic-column spillover is not treated as a subtopic list."
+    },
+    {
+      "id": "E-01",
+      "subject": "English",
+      "unit": 1,
+      "title": "Reading skills",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "E-02",
+      "subject": "English",
+      "unit": 2,
+      "title": "Grammar and lexis",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "E-03",
+      "subject": "English",
+      "unit": 3,
+      "title": "Writing skills",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "LR-01",
+      "subject": "Logical Reasoning",
+      "unit": 1,
+      "title": "Logical Reasoning theme 5.1",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "LR-02",
+      "subject": "Logical Reasoning",
+      "unit": 2,
+      "title": "Logical Reasoning theme 5.2",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "LR-03",
+      "subject": "Logical Reasoning",
+      "unit": 3,
+      "title": "Logical Reasoning theme 5.3",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "LR-04",
+      "subject": "Logical Reasoning",
+      "unit": 4,
+      "title": "Logical Reasoning theme 5.4",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "LR-05",
+      "subject": "Logical Reasoning",
+      "unit": 5,
+      "title": "Logical Reasoning theme 5.5",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    },
+    {
+      "id": "LR-06",
+      "subject": "Logical Reasoning",
+      "unit": 6,
+      "title": "Logical Reasoning theme 5.6",
+      "official_heading": null,
+      "title_status": "scope_only_pending_pdf_transcription",
+      "notes_unit": null,
+      "note": "Unit count and numbering are recorded in scripts/syllabus-diff-2025.mjs (2026-11-29 PDF diff), but the verbatim PDF heading was not preserved in tracked files and data/papers/pmdc/2025-2026-curriculum.pdf is absent in this checkout. Do not present this scope label as a verbatim official heading."
+    }
+  ],
+  "labels": [
+    {
+      "subject": "Biology",
+      "label": "Acellular Life",
+      "disposition": "map",
+      "unit_id": "B-01",
+      "candidate_unit_ids": [
+        "B-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Acellular Life",
+      "evidence": "Exact PMDC-2025 Biology u1 match across KB, structured MD, runtime Topicals and deep notes."
+    },
+    {
+      "subject": "Biology",
+      "label": "Bioenergetics",
+      "disposition": "map",
+      "unit_id": "B-02",
+      "candidate_unit_ids": [
+        "B-02"
+      ],
+      "confidence": "high",
+      "runtime_title": "Bioenergetics",
+      "evidence": "Exact PMDC-2025 Biology u2 match (photosynthesis and cellular respiration)."
+    },
+    {
+      "subject": "Biology",
+      "label": "Biological Molecules",
+      "disposition": "map",
+      "unit_id": "B-03",
+      "candidate_unit_ids": [
+        "B-03"
+      ],
+      "confidence": "high",
+      "runtime_title": "Biological Molecules",
+      "evidence": "Exact PMDC-2025 Biology u3 match."
+    },
+    {
+      "subject": "Biology",
+      "label": "Cell Structure and Function",
+      "disposition": "map",
+      "unit_id": "B-04",
+      "candidate_unit_ids": [
+        "B-04"
+      ],
+      "confidence": "high",
+      "runtime_title": "Cell Biology",
+      "evidence": "PMDC u4 official heading; KB and structured MD use this name, runtime uses Cell Biology / Cell Structure."
+    },
+    {
+      "subject": "Biology",
+      "label": "Cell Biology",
+      "disposition": "map",
+      "unit_id": "B-04",
+      "candidate_unit_ids": [
+        "B-04"
+      ],
+      "confidence": "high",
+      "runtime_title": "Cell Biology",
+      "evidence": "Runtime alias for PMDC u4 Cell Structure & Function; /topicals/biology/cell-structure 308-redirects here."
+    },
+    {
+      "subject": "Biology",
+      "label": "Cell Structure",
+      "disposition": "map",
+      "unit_id": "B-04",
+      "candidate_unit_ids": [
+        "B-04"
+      ],
+      "confidence": "high",
+      "runtime_title": "Cell Biology",
+      "evidence": "Short alias for PMDC u4 Cell Structure & Function (legacy redirect)."
+    },
+    {
+      "subject": "Biology",
+      "label": "Coordination and Control",
+      "disposition": "map",
+      "unit_id": "B-05",
+      "candidate_unit_ids": [
+        "B-05"
+      ],
+      "confidence": "high",
+      "runtime_title": "Coordination and Control",
+      "evidence": "PMDC u5 (nervous & chemical coordination)."
+    },
+    {
+      "subject": "Biology",
+      "label": "Enzymes",
+      "disposition": "map",
+      "unit_id": "B-06",
+      "candidate_unit_ids": [
+        "B-06"
+      ],
+      "confidence": "high",
+      "runtime_title": "Enzymes",
+      "evidence": "Exact PMDC-2025 Biology u6 match."
+    },
+    {
+      "subject": "Biology",
+      "label": "Evolution",
+      "disposition": "map",
+      "unit_id": "B-07",
+      "candidate_unit_ids": [
+        "B-07"
+      ],
+      "confidence": "high",
+      "runtime_title": "Evolution",
+      "evidence": "Exact PMDC-2025 Biology u7 match."
+    },
+    {
+      "subject": "Biology",
+      "label": "Reproduction",
+      "disposition": "map",
+      "unit_id": "B-08",
+      "candidate_unit_ids": [
+        "B-08"
+      ],
+      "confidence": "high",
+      "runtime_title": "Reproduction",
+      "evidence": "Exact PMDC-2025 Biology u8 match (human reproduction, menstrual cycle, STIs); plant reproduction items need item-level check when sourced from mixed plant sets."
+    },
+    {
+      "subject": "Biology",
+      "label": "Support and Movement",
+      "disposition": "map",
+      "unit_id": "B-09",
+      "candidate_unit_ids": [
+        "B-09"
+      ],
+      "confidence": "high",
+      "runtime_title": "Support and Movement",
+      "evidence": "Exact PMDC-2025 Biology u9 match; Mendelian items spilled into the PDF row belong to B-10."
+    },
+    {
+      "subject": "Biology",
+      "label": "Inheritance",
+      "disposition": "map",
+      "unit_id": "B-10",
+      "candidate_unit_ids": [
+        "B-10"
+      ],
+      "confidence": "high",
+      "runtime_title": "Inheritance",
+      "evidence": "Exact PMDC-2025 Biology u10 match."
+    },
+    {
+      "subject": "Biology",
+      "label": "Genetics",
+      "disposition": "map",
+      "unit_id": "B-10",
+      "candidate_unit_ids": [
+        "B-10"
+      ],
+      "confidence": "high",
+      "runtime_title": "Inheritance",
+      "evidence": "Runtime/textbook alias folded into Inheritance (PMDC u10) in lib/topicals.ts."
+    },
+    {
+      "subject": "Biology",
+      "label": "Circulation",
+      "disposition": "map",
+      "unit_id": "B-11",
+      "candidate_unit_ids": [
+        "B-11"
+      ],
+      "confidence": "high",
+      "runtime_title": "Body Fluids and Circulation",
+      "evidence": "Official PMDC u11 title; runtime Topicals uses Body Fluids and Circulation."
+    },
+    {
+      "subject": "Biology",
+      "label": "Body Fluids and Circulation",
+      "disposition": "map",
+      "unit_id": "B-11",
+      "candidate_unit_ids": [
+        "B-11"
+      ],
+      "confidence": "high",
+      "runtime_title": "Body Fluids and Circulation",
+      "evidence": "Fuller textbook title for PMDC u11 Circulation (heart, vessels, blood, lymph)."
+    },
+    {
+      "subject": "Biology",
+      "label": "Hemostasis",
+      "disposition": "review",
+      "unit_id": "B-11",
+      "candidate_unit_ids": [
+        "B-11"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Clotting/coagulation sits within blood & circulation (PMDC u11), not a separate 2025 unit; verify item context before filing."
+    },
+    {
+      "subject": "Biology",
+      "label": "Immunity",
+      "disposition": "map",
+      "unit_id": "B-12",
+      "candidate_unit_ids": [
+        "B-12"
+      ],
+      "confidence": "high",
+      "runtime_title": "Immunity",
+      "evidence": "Exact PMDC-2025 Biology u12 match; present in KB/structured MD and deep notes, currently 0 public Topicals chapter rows."
+    },
+    {
+      "subject": "Biology",
+      "label": "Respiration",
+      "disposition": "review",
+      "unit_id": "B-13",
+      "candidate_unit_ids": [
+        "B-13",
+        "B-02"
+      ],
+      "confidence": "medium",
+      "runtime_title": "Respiration",
+      "evidence": "PMDC u13 covers the human respiratory system; gas-exchange/ventilation items map here, while aerobic/anaerobic cellular respiration belongs to B-02 Bioenergetics."
+    },
+    {
+      "subject": "Biology",
+      "label": "Human Respiratory System",
+      "disposition": "map",
+      "unit_id": "B-13",
+      "candidate_unit_ids": [
+        "B-13"
+      ],
+      "confidence": "high",
+      "runtime_title": "Human Respiratory System",
+      "evidence": "First-party-only disambiguation label restricted to PMDC u13 human ventilation, respiratory anatomy and gas exchange. Cellular respiration stays B-02; the legacy broad Respiration label remains review/medium and no existing row is promoted."
+    },
+    {
+      "subject": "Biology",
+      "label": "Digestion",
+      "disposition": "map",
+      "unit_id": "B-14",
+      "candidate_unit_ids": [
+        "B-14"
+      ],
+      "confidence": "high",
+      "runtime_title": "Digestion",
+      "evidence": "Exact PMDC-2025 Biology u14 match."
+    },
+    {
+      "subject": "Biology",
+      "label": "Homeostasis",
+      "disposition": "map",
+      "unit_id": "B-15",
+      "candidate_unit_ids": [
+        "B-15"
+      ],
+      "confidence": "high",
+      "runtime_title": "Homeostasis",
+      "evidence": "Exact PMDC-2025 Biology u15 match (kidney/osmoregulation, thermoregulation, excretion)."
+    },
+    {
+      "subject": "Biology",
+      "label": "Biotechnology",
+      "disposition": "map",
+      "unit_id": "B-16",
+      "candidate_unit_ids": [
+        "B-16"
+      ],
+      "confidence": "high",
+      "runtime_title": "Biotechnology",
+      "evidence": "Exact PMDC-2025 Biology u16 match."
+    },
+    {
+      "subject": "Biology",
+      "label": "Ecology",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [],
+      "confidence": "high",
+      "runtime_title": "Ecology",
+      "evidence": "FSc Biology unit omitted from PMDC-2025’s 16 Biology units (confirmed by PMDC_2025_Syllabus_Map.md and the 2026-11-29 PDF diff). Kept visible as legacy, not labelled PMDC-2025."
+    },
+    {
+      "subject": "Biology",
+      "label": "Plants",
+      "disposition": "hold",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "B-02",
+        "B-08",
+        "B-09"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Mixed plant structure, transport, photosynthesis and reproduction; no PMDC-2025 Plants unit. Requires per-question placement."
+    },
+    {
+      "subject": "Biology",
+      "label": "Plant Functions",
+      "disposition": "hold",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "B-02",
+        "B-08",
+        "B-09"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Structured-MD heading for plant physiology; same mixed scope as KB plants-mcqs. Requires per-question placement."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Fundamental Concepts of Chemistry",
+      "disposition": "map",
+      "unit_id": "C-01",
+      "candidate_unit_ids": [
+        "C-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Basic Concepts",
+      "evidence": "Official PMDC u1 title (moles, stoichiometry, limiting reactant, yield, solutions)."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Fundamental Concepts",
+      "disposition": "map",
+      "unit_id": "C-01",
+      "candidate_unit_ids": [
+        "C-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Basic Concepts",
+      "evidence": "Short title used by deep notes for PMDC u1."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Basic Concept",
+      "disposition": "map",
+      "unit_id": "C-01",
+      "candidate_unit_ids": [
+        "C-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Basic Concepts",
+      "evidence": "KB/MDCAT_Practice_Questions singular label for PMDC u1."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Basic Concepts",
+      "disposition": "map",
+      "unit_id": "C-01",
+      "candidate_unit_ids": [
+        "C-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Basic Concepts",
+      "evidence": "Runtime/structured-MD label for PMDC u1; states-of-matter items inside broad pipeline rows may belong to C-03/C-04/C-05 on item review."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Atomic Structure",
+      "disposition": "map",
+      "unit_id": "C-02",
+      "candidate_unit_ids": [
+        "C-02"
+      ],
+      "confidence": "high",
+      "runtime_title": "Atomic Structure",
+      "evidence": "Exact PMDC-2025 Chemistry u2 match."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Gases",
+      "disposition": "map",
+      "unit_id": "C-03",
+      "candidate_unit_ids": [
+        "C-03"
+      ],
+      "confidence": "high",
+      "runtime_title": "Gases",
+      "evidence": "Exact PMDC-2025 Chemistry u3 match; in KB/structured MD/notes, currently no public Topicals chapter."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Liquids",
+      "disposition": "map",
+      "unit_id": "C-04",
+      "candidate_unit_ids": [
+        "C-04"
+      ],
+      "confidence": "high",
+      "runtime_title": "Liquids",
+      "evidence": "Single-candidate exact PMDC-2025 u4 mapping (only C-04): outcomes 4.1–4.4 cover evaporation, boiling point, vapour pressure, hydrogen bonding and anomalous water behaviour, and mdcat-chapter-crosswalk.json records Liquids as an exact PMDC 2025 unit. Unit title_status stays inferred_from_outcomes because the PDF Unit column omits 4."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Solids",
+      "disposition": "map",
+      "unit_id": "C-05",
+      "candidate_unit_ids": [
+        "C-05"
+      ],
+      "confidence": "high",
+      "runtime_title": "Solids",
+      "evidence": "Exact PMDC-2025 Chemistry u5 match (crystals, lattice energy); not Physics elasticity."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Chemical Equilibrium",
+      "disposition": "map",
+      "unit_id": "C-06",
+      "candidate_unit_ids": [
+        "C-06"
+      ],
+      "confidence": "high",
+      "runtime_title": "Chemical Equilibrium",
+      "evidence": "PMDC u6 (PDF text layer: EQULIBRUM), including Kc/Kp, Le Chatelier, buffers, Ksp and common ion."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Reaction Kinetics",
+      "disposition": "map",
+      "unit_id": "C-07",
+      "candidate_unit_ids": [
+        "C-07"
+      ],
+      "confidence": "high",
+      "runtime_title": "Reaction Kinetics",
+      "evidence": "Exact PMDC-2025 Chemistry u7 match; in KB/structured MD/notes, currently no public Topicals chapter."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Thermochemistry",
+      "disposition": "map",
+      "unit_id": "C-08",
+      "candidate_unit_ids": [
+        "C-08"
+      ],
+      "confidence": "high",
+      "runtime_title": "Chemical Energetics",
+      "evidence": "Official PMDC u8 title (Thermochemistry / Energetics of Chemical Reactions)."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Chemical Energetics",
+      "disposition": "map",
+      "unit_id": "C-08",
+      "candidate_unit_ids": [
+        "C-08"
+      ],
+      "confidence": "high",
+      "runtime_title": "Chemical Energetics",
+      "evidence": "Runtime alias for PMDC u8 Thermochemistry."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Electrochemistry",
+      "disposition": "map",
+      "unit_id": "C-09",
+      "candidate_unit_ids": [
+        "C-09"
+      ],
+      "confidence": "high",
+      "runtime_title": "Electrochemistry",
+      "evidence": "Exact PMDC-2025 Chemistry u9 match."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Chemical Bonding",
+      "disposition": "map",
+      "unit_id": "C-10",
+      "candidate_unit_ids": [
+        "C-10"
+      ],
+      "confidence": "high",
+      "runtime_title": "Chemical Bonding",
+      "evidence": "Exact PMDC-2025 Chemistry u10 match."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "s- and p-Block Elements",
+      "disposition": "map",
+      "unit_id": "C-11",
+      "candidate_unit_ids": [
+        "C-11"
+      ],
+      "confidence": "high",
+      "runtime_title": "s and p Block Elements",
+      "evidence": "PMDC u11 (s- and p-block); d-block items belong to C-12."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "s and p Block Elements",
+      "disposition": "map",
+      "unit_id": "C-11",
+      "candidate_unit_ids": [
+        "C-11"
+      ],
+      "confidence": "high",
+      "runtime_title": "s and p Block Elements",
+      "evidence": "Punctuation/case variant of PMDC u11 used by KB and runtime."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Transition Elements",
+      "disposition": "map",
+      "unit_id": "C-12",
+      "candidate_unit_ids": [
+        "C-12"
+      ],
+      "confidence": "high",
+      "runtime_title": "Transition Elements",
+      "evidence": "PMDC u12 (Transition Elements and Coordination Chemistry in deep notes); no public Topicals chapter yet."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Fundamental Principles of Organic Chemistry",
+      "disposition": "map",
+      "unit_id": "C-13",
+      "candidate_unit_ids": [
+        "C-13"
+      ],
+      "confidence": "high",
+      "runtime_title": "Organic Chemistry",
+      "evidence": "Official PMDC u13 title (structure, classification, functional groups, nomenclature, isomerism)."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Organic Chemistry",
+      "disposition": "review",
+      "unit_id": "C-13",
+      "candidate_unit_ids": [
+        "C-13",
+        "C-14",
+        "C-15",
+        "C-16",
+        "C-17",
+        "C-18"
+      ],
+      "confidence": "medium",
+      "runtime_title": "Organic Chemistry",
+      "evidence": "Broad runtime/pipeline bucket: fundamentals belong to C-13, but hydrocarbon/halide/oxygen-functional-group items need item-level routing to C-14…C-18."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Chemistry of Hydrocarbons",
+      "disposition": "map",
+      "unit_id": "C-14",
+      "candidate_unit_ids": [
+        "C-14"
+      ],
+      "confidence": "high",
+      "runtime_title": "Hydrocarbons",
+      "evidence": "Official PMDC u14 title."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Hydrocarbons",
+      "disposition": "map",
+      "unit_id": "C-14",
+      "candidate_unit_ids": [
+        "C-14"
+      ],
+      "confidence": "high",
+      "runtime_title": "Hydrocarbons",
+      "evidence": "Bank short title for PMDC u14 Chemistry of Hydrocarbons."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Alkyl Halides",
+      "disposition": "map",
+      "unit_id": "C-15",
+      "candidate_unit_ids": [
+        "C-15"
+      ],
+      "confidence": "high",
+      "runtime_title": "Alkyl Halides",
+      "evidence": "PMDC u15 (PDF text layer: ALKYL HALIDES)."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Alcohols and Phenols",
+      "disposition": "map",
+      "unit_id": "C-16",
+      "candidate_unit_ids": [
+        "C-16"
+      ],
+      "confidence": "high",
+      "runtime_title": "Alcohols and Phenols",
+      "evidence": "Exact PMDC-2025 Chemistry u16 match (title-case And variant folded)."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Aldehydes and Ketones",
+      "disposition": "map",
+      "unit_id": "C-17",
+      "candidate_unit_ids": [
+        "C-17"
+      ],
+      "confidence": "high",
+      "runtime_title": "Aldehydes and Ketones",
+      "evidence": "Exact PMDC-2025 Chemistry u17 match (title-case And variant folded)."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Carboxylic Acid",
+      "disposition": "map",
+      "unit_id": "C-18",
+      "candidate_unit_ids": [
+        "C-18"
+      ],
+      "confidence": "high",
+      "runtime_title": "Carboxylic Acids",
+      "evidence": "KB singular label for PMDC u18 Carboxylic Acids."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Carboxylic Acids",
+      "disposition": "map",
+      "unit_id": "C-18",
+      "candidate_unit_ids": [
+        "C-18"
+      ],
+      "confidence": "high",
+      "runtime_title": "Carboxylic Acids",
+      "evidence": "Exact PMDC-2025 Chemistry u18 match; in KB/notes, currently no public Topicals chapter."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Macromolecules",
+      "disposition": "map",
+      "unit_id": "C-19",
+      "candidate_unit_ids": [
+        "C-19"
+      ],
+      "confidence": "high",
+      "runtime_title": "Macromolecules",
+      "evidence": "PMDC Chemistry u19 (polymers/proteins/enzymes as macromolecules in chemistry scope); distinguish from Biology B-03 by item context."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Industrial Chemistry",
+      "disposition": "map",
+      "unit_id": "C-20",
+      "candidate_unit_ids": [
+        "C-20"
+      ],
+      "confidence": "high",
+      "runtime_title": "Industrial Chemistry",
+      "evidence": "Exact PMDC-2025 Chemistry u20 match (biocatalysts, adhesives, dyes, polymers); Haber/process items in equilibrium sets need item context."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Acids and Bases",
+      "disposition": "review",
+      "unit_id": "C-06",
+      "candidate_unit_ids": [
+        "C-06",
+        "C-01"
+      ],
+      "confidence": "medium",
+      "runtime_title": "Acids, Bases and Salts",
+      "evidence": "Taxonomy leaf under legacy Acids, Bases and Salts; pH/buffers/hydrolysis belong to C-06, molarity/neutralisation stoichiometry to C-01."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Acids, Bases and Salts",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "C-06",
+        "C-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Acids, Bases and Salts",
+      "evidence": "Legacy FSc heading with no standalone PMDC-2025 unit; buffer/pH content is now inside C-06 Chemical Equilibrium and solution stoichiometry in C-01."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "States of Matter",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "C-03",
+        "C-04",
+        "C-05"
+      ],
+      "confidence": "high",
+      "runtime_title": "States of Matter",
+      "evidence": "Legacy hand-written taxonomy chapter (gas laws, vapour pressure/boiling, phase changes, plasma); PMDC-2025 splits Gases (C-03), Liquids (C-04) and Solids (C-05), so no single unit is asserted."
+    },
+    {
+      "subject": "Chemistry",
+      "label": "Hydrocarbons and Fuels",
+      "disposition": "map",
+      "unit_id": "C-14",
+      "candidate_unit_ids": [
+        "C-14"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Taxonomy leaf under broad Organic Chemistry; hydrocarbon chemistry maps to C-14 (fuel/combustion energetics may touch C-08)."
+    },
+    {
+      "subject": "Physics",
+      "label": "Vectors and Equilibrium",
+      "disposition": "map",
+      "unit_id": "P-01",
+      "candidate_unit_ids": [
+        "P-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Vectors and Equilibrium",
+      "evidence": "Exact PMDC-2025 Physics u1 match; in taxonomy/notes, no public Topicals chapter yet."
+    },
+    {
+      "subject": "Physics",
+      "label": "Force and Motion",
+      "disposition": "review",
+      "unit_id": "P-02",
+      "candidate_unit_ids": [
+        "P-02",
+        "P-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Force and Motion",
+      "evidence": "PMDC u2; basic kinematics graphs/uniform acceleration also appear in P-01 in PMDC-2025, so pure kinematics items keep a P-01 secondary candidate."
+    },
+    {
+      "subject": "Physics",
+      "label": "Force, Momentum and Collisions",
+      "disposition": "map",
+      "unit_id": "P-02",
+      "candidate_unit_ids": [
+        "P-02"
+      ],
+      "confidence": "high",
+      "runtime_title": "Force, Momentum and Collisions",
+      "evidence": "First-party-only exact-unit authoring label for PMDC u2 Newton’s laws, linear momentum, impulse, explosive forces and collisions. It deliberately excludes pure P-01 kinematics; legacy Force and Motion stays review/high with its P-01 secondary candidate."
+    },
+    {
+      "subject": "Physics",
+      "label": "Work and Energy",
+      "disposition": "map",
+      "unit_id": "P-03",
+      "candidate_unit_ids": [
+        "P-03"
+      ],
+      "confidence": "high",
+      "runtime_title": "Work and Energy",
+      "evidence": "Exact PMDC-2025 Physics u3 match; Work And Energy (top-*) and Work and Energy (pipe-*) share one slug and are titled consistently."
+    },
+    {
+      "subject": "Physics",
+      "label": "Rotational and Circular Motion",
+      "disposition": "map",
+      "unit_id": "P-04",
+      "candidate_unit_ids": [
+        "P-04"
+      ],
+      "confidence": "high",
+      "runtime_title": "Rotational and Circular Motion",
+      "evidence": "Exact PMDC-2025 Physics u4 match (title-case And variant folded)."
+    },
+    {
+      "subject": "Physics",
+      "label": "Fluid Dynamics",
+      "disposition": "map",
+      "unit_id": "P-05",
+      "candidate_unit_ids": [
+        "P-05"
+      ],
+      "confidence": "high",
+      "runtime_title": "Fluid Dynamics",
+      "evidence": "Exact PMDC-2025 Physics u5 match; static pressure/elasticity items in legacy sets need item context."
+    },
+    {
+      "subject": "Physics",
+      "label": "Waves",
+      "disposition": "map",
+      "unit_id": "P-06",
+      "candidate_unit_ids": [
+        "P-06"
+      ],
+      "confidence": "high",
+      "runtime_title": "Waves",
+      "evidence": "Official PMDC u6 title; includes SHM, sound, superposition and stationary waves."
+    },
+    {
+      "subject": "Physics",
+      "label": "Waves and Oscillations",
+      "disposition": "map",
+      "unit_id": "P-06",
+      "candidate_unit_ids": [
+        "P-06"
+      ],
+      "confidence": "high",
+      "runtime_title": "Waves",
+      "evidence": "Deep-notes ordering of PMDC u6."
+    },
+    {
+      "subject": "Physics",
+      "label": "Oscillations and Waves",
+      "disposition": "map",
+      "unit_id": "P-06",
+      "candidate_unit_ids": [
+        "P-06"
+      ],
+      "confidence": "high",
+      "runtime_title": "Waves",
+      "evidence": "Runtime/taxonomy alias folded into Waves (/topicals/physics/oscillations-and-waves 308-redirects to /topicals/physics/waves)."
+    },
+    {
+      "subject": "Physics",
+      "label": "Simple Harmonic Motion",
+      "disposition": "map",
+      "unit_id": "P-06",
+      "candidate_unit_ids": [
+        "P-06"
+      ],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Hand-written Physics topic: SHM is explicitly inside PMDC u6 (PMDC_2025_Syllabus_Map.md u6)."
+    },
+    {
+      "subject": "Physics",
+      "label": "Thermodynamics",
+      "disposition": "map",
+      "unit_id": "P-07",
+      "candidate_unit_ids": [
+        "P-07"
+      ],
+      "confidence": "high",
+      "runtime_title": "Heat and Thermodynamics",
+      "evidence": "Official PMDC u7 title."
+    },
+    {
+      "subject": "Physics",
+      "label": "Heat and Thermodynamics",
+      "disposition": "map",
+      "unit_id": "P-07",
+      "candidate_unit_ids": [
+        "P-07"
+      ],
+      "confidence": "high",
+      "runtime_title": "Heat and Thermodynamics",
+      "evidence": "Runtime/taxonomy alias for PMDC u7 Thermodynamics."
+    },
+    {
+      "subject": "Physics",
+      "label": "Electrostatics",
+      "disposition": "map",
+      "unit_id": "P-08",
+      "candidate_unit_ids": [
+        "P-08"
+      ],
+      "confidence": "high",
+      "runtime_title": "Electrostatics",
+      "evidence": "Exact PMDC-2025 Physics u8 match; in KB/structured MD/notes, no public Topicals chapter yet."
+    },
+    {
+      "subject": "Physics",
+      "label": "Current Electricity",
+      "disposition": "map",
+      "unit_id": "P-09",
+      "candidate_unit_ids": [
+        "P-09"
+      ],
+      "confidence": "high",
+      "runtime_title": "Current Electricity",
+      "evidence": "Exact PMDC-2025 Physics u9 match."
+    },
+    {
+      "subject": "Physics",
+      "label": "Electromagnetism",
+      "disposition": "map",
+      "unit_id": "P-10",
+      "candidate_unit_ids": [
+        "P-10"
+      ],
+      "confidence": "high",
+      "runtime_title": "Electromagnetism",
+      "evidence": "Exact PMDC-2025 Physics u10 match; in KB/structured MD/notes."
+    },
+    {
+      "subject": "Physics",
+      "label": "Magnetism",
+      "disposition": "map",
+      "unit_id": "P-10",
+      "candidate_unit_ids": [
+        "P-10"
+      ],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Taxonomy leaf under Electricity and Magnetism; maps to PMDC u10 Electromagnetism."
+    },
+    {
+      "subject": "Physics",
+      "label": "Electromagnetic Induction",
+      "disposition": "map",
+      "unit_id": "P-11",
+      "candidate_unit_ids": [
+        "P-11"
+      ],
+      "confidence": "high",
+      "runtime_title": "Electromagnetic Induction",
+      "evidence": "Exact PMDC-2025 Physics u11 match (Faraday, Lenz, transformers)."
+    },
+    {
+      "subject": "Physics",
+      "label": "Alternating Current",
+      "disposition": "map",
+      "unit_id": "P-12",
+      "candidate_unit_ids": [
+        "P-12"
+      ],
+      "confidence": "high",
+      "runtime_title": "Alternating Current",
+      "evidence": "Exact PMDC-2025 Physics u12 match; AC/power-factor items currently sit inside Electromagnetic Induction in Topicals and need item-level split before creating a chapter."
+    },
+    {
+      "subject": "Physics",
+      "label": "Electronics",
+      "disposition": "map",
+      "unit_id": "P-13",
+      "candidate_unit_ids": [
+        "P-13"
+      ],
+      "confidence": "high",
+      "runtime_title": "Electronics",
+      "evidence": "Exact PMDC-2025 Physics u13 match (PN junction, rectification); not legacy elasticity Solid State."
+    },
+    {
+      "subject": "Physics",
+      "label": "Dawn of Modern Physics",
+      "disposition": "map",
+      "unit_id": "P-14",
+      "candidate_unit_ids": [
+        "P-14"
+      ],
+      "confidence": "high",
+      "runtime_title": "Dawn of Modern Physics",
+      "evidence": "Exact PMDC-2025 Physics u14 match."
+    },
+    {
+      "subject": "Physics",
+      "label": "Atomic Spectra",
+      "disposition": "map",
+      "unit_id": "P-15",
+      "candidate_unit_ids": [
+        "P-15"
+      ],
+      "confidence": "high",
+      "runtime_title": "Atomic Spectra",
+      "evidence": "Exact PMDC-2025 Physics u15 match; in KB/notes, no public Topicals chapter yet."
+    },
+    {
+      "subject": "Physics",
+      "label": "Nuclear Physics",
+      "disposition": "map",
+      "unit_id": "P-16",
+      "candidate_unit_ids": [
+        "P-16"
+      ],
+      "confidence": "high",
+      "runtime_title": "Nuclear Physics",
+      "evidence": "Exact PMDC-2025 Physics u16 match; in KB/structured MD/notes, no public Topicals chapter yet."
+    },
+    {
+      "subject": "Physics",
+      "label": "Electricity and Magnetism",
+      "disposition": "review",
+      "unit_id": "P-10",
+      "candidate_unit_ids": [
+        "P-08",
+        "P-09",
+        "P-10",
+        "P-11"
+      ],
+      "confidence": "medium",
+      "runtime_title": "Electricity and Magnetism",
+      "evidence": "Broad pipeline/taxonomy bucket spanning Electrostatics (P-08), Current Electricity (P-09), Electromagnetism (P-10) and Induction (P-11); point-charge sample pipe-df23295a is electrostatics."
+    },
+    {
+      "subject": "Physics",
+      "label": "Modern Physics",
+      "disposition": "review",
+      "unit_id": "P-14",
+      "candidate_unit_ids": [
+        "P-14",
+        "P-15",
+        "P-16"
+      ],
+      "confidence": "medium",
+      "runtime_title": "Modern Physics",
+      "evidence": "Broad pipeline/taxonomy bucket spanning Dawn of Modern Physics (P-14), Atomic Spectra (P-15) and Nuclear Physics (P-16)."
+    },
+    {
+      "subject": "Physics",
+      "label": "Electromagnetic Waves",
+      "disposition": "review",
+      "unit_id": "P-06",
+      "candidate_unit_ids": [
+        "P-06",
+        "P-13"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Hand-written Physics topic: spectrum/wave properties align with P-06 wave concepts; PDF spills EM waves into P-13 Electronics row. Needs item-level confirmation, not Electronics by default."
+    },
+    {
+      "subject": "Physics",
+      "label": "Measurements",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "P-01"
+      ],
+      "confidence": "high",
+      "runtime_title": "Measurements",
+      "evidence": "Legacy FSc chapter outside PMDC-2025’s 16 Physics units (2026-11-29 PDF diff); SI units/uncertainty support P-01 quantitative work."
+    },
+    {
+      "subject": "Physics",
+      "label": "Measurement",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "P-01"
+      ],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Hand-written taxonomy leaf under legacy Measurements."
+    },
+    {
+      "subject": "Physics",
+      "label": "Kinematics",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "P-01",
+        "P-02"
+      ],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Legacy FSc chapter; Topicals folds it into Force and Motion (308 redirect), while PMDC-2025 splits basic kinematics graphs across P-01 and projectile motion across P-01/P-02."
+    },
+    {
+      "subject": "Physics",
+      "label": "Dynamics",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "P-02"
+      ],
+      "confidence": "high",
+      "runtime_title": "Dynamics",
+      "evidence": "Legacy FSc chapter outside PMDC-2025’s 16 Physics units; Newton’s laws/momentum content corresponds to P-02 Force and Motion."
+    },
+    {
+      "subject": "Physics",
+      "label": "Light and Optics",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "P-06"
+      ],
+      "confidence": "high",
+      "runtime_title": "Light and Optics",
+      "evidence": "Legacy FSc chapter outside PMDC-2025’s 16 Physics units; interference/diffraction overlap wave optics adjacent to P-06."
+    },
+    {
+      "subject": "Physics",
+      "label": "Physics of Solids",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Legacy FSc elasticity chapter (Hooke’s law, stress/strain, Young’s modulus); no standalone PMDC-2025 unit."
+    },
+    {
+      "subject": "Physics",
+      "label": "Physics of Solids (Elasticity — legacy)",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Explicit navigator title for the legacy Solid State elasticity topic so it is never confused with P-13 Electronics or C-05 Solids."
+    },
+    {
+      "subject": "Physics",
+      "label": "Solid State",
+      "disposition": "legacy",
+      "unit_id": null,
+      "candidate_unit_ids": [],
+      "confidence": "high",
+      "runtime_title": null,
+      "evidence": "Hand-written Physics topic samples are Hooke’s law, Young’s modulus, stress/strain and elastic limit (legacy FSc Physics of Solids — elasticity), NOT crystal lattices (C-05) or semiconductors (P-13). No direct PMDC-2025 unit."
+    },
+    {
+      "subject": "English",
+      "label": "Vocabulary",
+      "disposition": "review",
+      "unit_id": "E-02",
+      "candidate_unit_ids": [
+        "E-02"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Hand-written English topic (synonyms/antonyms/word meanings); aligns with PMDC English grammar & lexis scope (unit 2), exact PDF heading pending."
+    },
+    {
+      "subject": "English",
+      "label": "Spelling",
+      "disposition": "review",
+      "unit_id": "E-03",
+      "candidate_unit_ids": [
+        "E-03",
+        "E-02"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Hand-written English topic; orthography/word-choice sits between writing skills (E-03) and lexis (E-02). Generic stem reused across distinct option sets — never dedup on stem alone."
+    },
+    {
+      "subject": "English",
+      "label": "Grammar",
+      "disposition": "review",
+      "unit_id": "E-02",
+      "candidate_unit_ids": [
+        "E-02"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Hand-written English topic (tenses, agreement, articles, prepositions, punctuation); aligns with English unit 2 scope."
+    },
+    {
+      "subject": "English",
+      "label": "Sentence Completion",
+      "disposition": "review",
+      "unit_id": "E-02",
+      "candidate_unit_ids": [
+        "E-02",
+        "E-03"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Hand-written Sentence Skills leaf; spans grammar/lexis (E-02) and writing conventions (E-03)."
+    },
+    {
+      "subject": "English",
+      "label": "Comprehension",
+      "disposition": "review",
+      "unit_id": "E-01",
+      "candidate_unit_ids": [
+        "E-01"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Hand-written Reading Comprehension leaf; aligns with English reading-skills unit 1 scope."
+    },
+    {
+      "subject": "English",
+      "label": "Reading Comprehension",
+      "disposition": "review",
+      "unit_id": "E-01",
+      "candidate_unit_ids": [
+        "E-01"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Taxonomy chapter holding Comprehension; aligns with English reading-skills unit 1 scope."
+    },
+    {
+      "subject": "English",
+      "label": "Sentence Skills",
+      "disposition": "review",
+      "unit_id": "E-02",
+      "candidate_unit_ids": [
+        "E-02",
+        "E-03"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Taxonomy chapter holding Sentence Completion; spans grammar/lexis (E-02) and writing conventions (E-03)."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Logical Deduction",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "NUMS Paper-I / hand-written LR leaf under Verbal Reasoning; PMDC-2025 has 6 themes (5.1–5.6) whose verbatim headings are not yet transcribed, so no single LR unit is asserted."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Cause and Effect",
+      "disposition": "review",
+      "unit_id": "LR-06",
+      "candidate_unit_ids": [
+        "LR-06"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Verbatim NUMS-2026 TOS §6 National MDCAT theme 5.6 (LR-06 Cause and Effect, p. 33); PMDC-2025 verbatim 5.x PDF heading remains untranscribed, so registry keeps review/medium while lib/lr-themes.ts places original paired-statement causal items by this NUMS TOS title."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Letter Coding",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Coding/pattern leaf; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Word Pattern",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Hand-written LR topic (codes, opposites, analogies); NUMS-style verbal patterns — exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Letter Series",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Series leaf under Non-Verbal Reasoning; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Number Series",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Series leaf under Non-Verbal Reasoning; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Direction Sense",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Spatial/analytical leaf; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Blood Relations",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Analytical puzzle leaf; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Clock and Calendar",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Hand-written NUMS-style quantitative/analytical puzzle topic; PMDC-2025 LR is critical-thinking themes (5.1–5.6), so held as review rather than forced into a theme."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Verbal Reasoning",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Taxonomy grouping chapter for deduction, cause/effect, coding and word patterns; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Non-Verbal Reasoning",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Taxonomy grouping chapter for letter/number series and direction sense; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Analytical Reasoning",
+      "disposition": "review",
+      "unit_id": null,
+      "candidate_unit_ids": [
+        "LR-01",
+        "LR-02",
+        "LR-03",
+        "LR-04",
+        "LR-05",
+        "LR-06"
+      ],
+      "confidence": "low",
+      "runtime_title": null,
+      "evidence": "Umbrella analytical leaf; exact PMDC 5.x theme pending PDF transcription."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Critical Thinking",
+      "disposition": "review",
+      "unit_id": "LR-01",
+      "candidate_unit_ids": [
+        "LR-01"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Verbatim NUMS-2026 TOS §6 National MDCAT theme 5.1 (LR-01 Critical Thinking, p. 31); PMDC-2025 verbatim 5.x PDF heading remains untranscribed, so registry keeps review/medium while lib/lr-themes.ts places original assumption/argument items by this NUMS TOS title."
+    },
+    {
+      "subject": "Logical Reasoning",
+      "label": "Course of Action",
+      "disposition": "review",
+      "unit_id": "LR-05",
+      "candidate_unit_ids": [
+        "LR-05"
+      ],
+      "confidence": "medium",
+      "runtime_title": null,
+      "evidence": "Verbatim NUMS-2026 TOS §6 National MDCAT theme 5.5 (LR-05 Course of Action, p. 32); PMDC-2025 verbatim 5.x PDF heading remains untranscribed, so registry keeps review/medium while lib/lr-themes.ts places original statement/action items by this NUMS TOS title."
+    }
+  ]
+}

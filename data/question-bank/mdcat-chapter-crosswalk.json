@@ -2,86 +2,99 @@
   "schema_version": 1,
   "source": "knowledge-base/questions/MDCAT_Practice_Questions.md",
   "status": "proposed_review_required",
-  "note": "Crosswalk checked against the repository's PMDC_2025_Syllabus_Map.md and additive destinations in lib/mdcat-topics.ts. Source chapter labels remain immutable. Some entries remain review/hold because source headings can contain mixed concepts or current runtime groupings differ from PMDC unit boundaries.",
+  "note": "Crosswalk checked against knowledge-base/notes/PMDC_2025_Syllabus_Map.md, lib/mdcat-topics.ts and the canonical 61-unit registry data/question-bank/pmdc-2025-units.json. Source chapter labels remain immutable. candidateChapter is the navigator chapter name; the optional fifth tuple element is the canonical PMDC-2025 unit id. Entries remain review/hold where a heading spans unit boundaries, needs topic-level choice, or mixes concepts.",
   "subjects": {
     "Biology": [
       [
         "Acellular Life",
         "Acellular Life",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "B-01"
       ],
       [
         "Bioenergetics",
         "Bioenergetics",
         "map",
-        "Direct match."
+        "Direct match.",
+        "B-02"
       ],
       [
         "Biological Molecules",
         "Biological Molecules",
         "map",
-        "Direct match."
+        "Direct match.",
+        "B-03"
       ],
       [
         "Biotechnology",
         "Biotechnology",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "B-16"
       ],
       [
         "Body Fluids and Circulation",
         "Circulation",
         "map",
-        "Map to official circulation unit."
+        "Map to official circulation unit.",
+        "B-11"
       ],
       [
         "Cell Structure and Function",
         "Cell Biology",
         "map",
-        "Direct concept match; retain original label."
+        "Direct concept match; retain original label.",
+        "B-04"
       ],
       [
         "Coordination and Control",
         "Coordination and Control",
         "map",
-        "Direct match."
+        "Direct match.",
+        "B-05"
       ],
       [
         "Digestion",
         "Digestion",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "B-14"
       ],
       [
         "Enzymes",
         "Enzymes",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "B-06"
       ],
       [
         "Evolution",
         "Evolution",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "B-07"
       ],
       [
         "Hemostasis",
         "Circulation",
         "review",
-        "Circulation-related; verify question context and preserve source label."
+        "Circulation-related; verify question context and preserve source label.",
+        "B-11"
       ],
       [
         "Immunity",
         "Immunity",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "B-12"
       ],
       [
         "Inheritance",
         "Genetics",
         "map",
-        "Direct concept match."
+        "Direct concept match.",
+        "B-10"
       ],
       [
         "Plants",
@@ -93,19 +106,22 @@
         "Reproduction",
         "Reproduction",
         "map",
-        "Direct match."
+        "Direct match.",
+        "B-08"
       ],
       [
         "Respiration",
         "Respiration",
         "review",
-        "PMDC unit covers human respiratory system; inspect for cellular respiration items that may belong to Bioenergetics."
+        "PMDC unit covers human respiratory system; inspect for cellular respiration items that may belong to Bioenergetics.",
+        "B-13"
       ],
       [
         "Support and Movement",
         "Support and Movement",
         "map",
-        "Direct match."
+        "Direct match.",
+        "B-09"
       ]
     ],
     "Chemistry": [
@@ -113,121 +129,141 @@
         "Alcohols and Phenols",
         "Alcohols and Phenols",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-16"
       ],
       [
         "Aldehydes and Ketones",
         "Aldehydes and Ketones",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-17"
       ],
       [
         "Alkyl Halides",
         "Alkyl Halides",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-15"
       ],
       [
         "Atomic Structure",
         "Atomic Structure",
         "map",
-        "Direct match."
+        "Direct match.",
+        "C-02"
       ],
       [
         "Basic Concept",
         "Fundamental Concepts of Chemistry",
         "map",
-        "Canonical PMDC unit."
+        "Canonical PMDC unit.",
+        "C-01"
       ],
       [
         "Carboxylic Acid",
         "Carboxylic Acids",
         "map",
-        "Canonical pluralized PMDC unit."
+        "Canonical pluralized PMDC unit.",
+        "C-18"
       ],
       [
         "Chemical Bonding",
         "Chemical Bonding",
         "map",
-        "Direct match."
+        "Direct match.",
+        "C-10"
       ],
       [
         "Chemical Equilibrium",
         "Chemical Equilibrium",
         "map",
-        "Direct match."
+        "Direct match.",
+        "C-06"
       ],
       [
         "Electrochemistry",
         "Electrochemistry",
         "map",
-        "Direct match."
+        "Direct match.",
+        "C-09"
       ],
       [
         "Fundamental Principles of Organic Chemistry",
         "Organic Chemistry",
         "review",
-        "Existing site taxonomy's broad Organic Chemistry chapter is retained; PMDC unit has a more specific title."
+        "Existing site taxonomy's broad Organic Chemistry chapter is retained; PMDC unit has a more specific title.",
+        "C-13"
       ],
       [
         "Gases",
         "Gases",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-03"
       ],
       [
         "Hydrocarbons",
         "Chemistry of Hydrocarbons",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-14"
       ],
       [
         "Industrial Chemistry",
         "Industrial Chemistry",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-20"
       ],
       [
         "Liquids",
         "Liquids",
         "map",
-        "Exact PMDC 2025 unit; syllabus source notes this unit is omitted from the printed unit column but its topics are included."
+        "Exact PMDC 2025 unit; syllabus source notes this unit is omitted from the printed unit column but its topics are included.",
+        "C-04"
       ],
       [
         "Macromolecules",
         "Macromolecules",
         "map",
-        "Exact PMDC 2025 unit; inspect overlap with biology terminology."
+        "Exact PMDC 2025 unit; inspect overlap with biology terminology.",
+        "C-19"
       ],
       [
         "Reaction Kinetics",
         "Reaction Kinetics",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-07"
       ],
       [
         "s and p Block Elements",
         "s and p Block Elements",
         "map",
-        "Direct match."
+        "Direct match.",
+        "C-11"
       ],
       [
         "Solids",
         "Solids",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-05"
       ],
       [
         "Thermochemistry",
         "Chemical Energetics",
-        "review",
-        "Use the existing runtime chapter; PMDC's unit label is Thermochemistry / Energetics of Chemical Reactions."
+        "map",
+        "PMDC-2025 C-08 is Thermochemistry / Energetics of Chemical Reactions; maps to the single-leaf Chemical Energetics chapter (PMDC C-08).",
+        "C-08"
       ],
       [
         "Transition Elements",
         "Transition Elements",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "C-12"
       ]
     ],
     "Physics": [
@@ -235,80 +271,94 @@
         "Atomic Spectra",
         "Atomic Spectra",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "P-15"
       ],
       [
         "Current Electricity",
-        "Electricity and Magnetism",
-        "review",
-        "Runtime combines current electricity with electromagnetism; preserve the PMDC source label."
+        "Current Electricity",
+        "map",
+        "Exact PMDC-2025 unit P-09; dedicated single-leaf chapter now exists in lib/mdcat-topics.ts instead of folding into Electricity and Magnetism.",
+        "P-09"
       ],
       [
         "Dawn of Modern Physics",
         "Dawn of Modern Physics",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "P-14"
       ],
       [
         "Electromagnetic Induction",
-        "Electricity and Magnetism",
-        "review",
-        "Runtime combines induction with electricity and magnetism; preserve the PMDC source label."
+        "Electromagnetic Induction",
+        "map",
+        "Exact PMDC-2025 unit P-11; dedicated single-leaf chapter now exists in lib/mdcat-topics.ts.",
+        "P-11"
       ],
       [
         "Electromagnetism",
-        "Electricity and Magnetism",
-        "review",
-        "Runtime combines electromagnetism with electricity and magnetism; preserve the PMDC source label."
+        "Electromagnetism",
+        "map",
+        "Exact PMDC-2025 unit P-10; dedicated single-leaf chapter now exists in lib/mdcat-topics.ts.",
+        "P-10"
       ],
       [
         "Electronics",
         "Electronics",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "P-13"
       ],
       [
         "Electrostatics",
-        "Electricity and Magnetism",
-        "review",
-        "Runtime combines electrostatics with electricity and magnetism; preserve the PMDC source label."
+        "Electrostatics",
+        "map",
+        "Exact PMDC-2025 unit P-08; dedicated single-leaf chapter now exists in lib/mdcat-topics.ts.",
+        "P-08"
       ],
       [
         "Force and Motion",
         "Force and Motion",
         "review",
-        "PMDC chapter is broad; split vector/projectile/dynamics concepts per question where needed."
+        "PMDC chapter is broad; split vector/projectile/dynamics concepts per question where needed.",
+        "P-02"
       ],
       [
         "Nuclear Physics",
         "Nuclear Physics",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "P-16"
       ],
       [
         "Rotational and Circular Motion",
         "Rotational and Circular Motion",
         "map",
-        "Exact PMDC 2025 unit."
+        "Exact PMDC 2025 unit.",
+        "P-04"
       ],
       [
         "Thermodynamics",
         "Heat and Thermodynamics",
-        "review",
-        "Runtime combines thermodynamics with heat; preserve the PMDC source label."
+        "map",
+        "PMDC-2025 P-07 official title is Thermodynamics; maps to the single-leaf Heat and Thermodynamics chapter (PMDC P-07).",
+        "P-07"
       ],
       [
         "Waves",
         "Oscillations and Waves",
         "review",
-        "Runtime groups Waves with oscillations; preserve the PMDC source label."
+        "PMDC-2025 P-06 official title is Waves; navigator chapter Oscillations and Waves now has three leaves (Oscillations and Waves, Simple Harmonic Motion, Electromagnetic Waves), so leaf selection stays review.",
+        "P-06"
       ],
       [
         "Work and Energy",
         "Work and Energy",
         "map",
-        "Direct match."
+        "Direct match.",
+        "P-03"
       ]
     ]
-  }
+  },
+  "canonical_registry": "data/question-bank/pmdc-2025-units.json"
 }
