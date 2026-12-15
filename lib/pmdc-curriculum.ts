@@ -116,6 +116,12 @@ export const PMDC_LABEL_MAPPINGS: readonly PmdcLabelMapping[] = VALIDATED_LABELS
 
 const UNIT_BY_ID = new Map(PMDC_UNITS.map((u) => [u.id, u]));
 const SUBJECT_BY_NAME = new Map(PMDC_SUBJECTS.map((s) => [s.subject, s]));
+const SUBJECT_BY_URL_KEY = new Map<string, PmdcSubjectSummary>();
+for (const summary of PMDC_SUBJECTS) {
+  for (const value of [summary.subject, summary.slug]) {
+    SUBJECT_BY_URL_KEY.set(value.toLowerCase().replace(/[^a-z0-9]+/g, ""), summary);
+  }
+}
 
 /** Same heading-slug rules as app/notes/[subject]/page.tsx so anchors match the DOM ids. */
 export function notesHeadingId(title: string): string {
@@ -146,7 +152,11 @@ export function pmdcUnit(id: string | null | undefined): PmdcUnit | null {
 export function pmdcSubject(
   name: string | null | undefined
 ): PmdcSubjectSummary | null {
-  return name ? (SUBJECT_BY_NAME.get(name as CurriculumSubjectName) ?? null) : null;
+  if (!name) return null;
+  const exact = SUBJECT_BY_NAME.get(name as CurriculumSubjectName);
+  if (exact) return exact;
+  const key = name.trim().toLowerCase().replace(/[^a-z0-9]+/g, "");
+  return SUBJECT_BY_URL_KEY.get(key) ?? null;
 }
 
 export function pmdcUnitsForSubject(subject: string): PmdcUnit[] {

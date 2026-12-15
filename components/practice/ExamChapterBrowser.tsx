@@ -10,20 +10,17 @@ import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
   ArrowRight,
-  BookOpen,
   CheckCircle2,
   FileText,
   History,
-  Layers,
   Play,
-  RotateCcw,
   Search,
-  Sparkles,
+  ShieldCheck,
 } from "lucide-react";
-import type {
-  ChapterEntry,
-  ExamTrackCatalog,
-  ExamTrackId,
+import {
+  partitionTrackChapters,
+  type ExamTrackCatalog,
+  type ExamTrackId,
 } from "@/lib/exam-chapters-core";
 import type { ChapterRunIndexEntry } from "@/lib/exam-chapters";
 import {
@@ -33,11 +30,17 @@ import {
   type ChapterResumeSummary,
 } from "@/lib/chapter-resume";
 import { writePrepChoice } from "@/lib/prep-tests";
+import { subjectIcon } from "@/lib/subjects";
+import { DATED_CLAIMS, formatReviewedOn } from "@/lib/dated-claims";
+import { ChapterList } from "./ChapterList";
+import { EXAM_TRACK_ORDER, sessionHref, slugify } from "./chapter-browser-utils";
 
-export const EXAM_TRACK_ORDER: readonly ExamTrackId[] = ["mdcat", "nums", "bfap"];
+export { EXAM_TRACK_ORDER, sessionHref };
 
 const TRACK_MARKS: Record<ExamTrackId, string> = { mdcat: "🩺", nums: "🎖️", bfap: "🎓" };
-const OVERLAP_SHORT: Record<ExamTrackId, string> = { mdcat: "MDCAT", nums: "NUMS", bfap: "HEC" };
+const MDCAT_2027_VERIFIED_ON =
+  DATED_CLAIMS.find((claim) => claim.id === "mdcat-2027-unannounced")?.verifiedOn ??
+  "2026-12-10";
 
 const MDCAT_BOARDS = [
   { id: "MDCAT", label: "National MDCAT" },
@@ -92,45 +95,44 @@ function getServerResumes(): ChapterResumeSummary[] {
   return SERVER_RESUMES;
 }
 
-export function sessionHref(
-  track: ExamTrackId,
-  chapterId: string,
-  extra?: Record<string, string>,
-): string {
-  const p = new URLSearchParams({ exam: track, chapter: chapterId, ...extra });
-  return `/practice/session?${p.toString()}`;
+function primaryNoun(track: ExamTrackId, subject: string, count: number): string {
+  const plural = count === 1 ? "" : "s";
+  if (track === "nums") return `TOS area${plural}`;
+  if (track === "bfap") return `core chapter${plural}`;
+  if (subject === "English") return `official skill area${plural}`;
+  if (subject === "Logical Reasoning") return `official reasoning theme${plural}`;
+  return `official unit${plural}`;
 }
 
-function slugify(s: string): string {
-  return s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+function primaryQuestionLabel(track: ExamTrackId): string {
+  return track === "mdcat" ? "syllabus Qs" : track === "nums" ? "TOS Qs" : "core Qs";
 }
 
-function statusBadge(ch: ChapterEntry): { label: string; cls: string } {
-  switch (ch.status) {
-    case "ready":
-      return ch.ownCount > 0 && ch.sharedCount > 0
-        ? { label: "Own + shared", cls: "border-[var(--signal-400)]/35 bg-[var(--signal-500)]/10 text-[var(--signal-300)]" }
-        : ch.sharedCount > 0
-          ? { label: "Shared core", cls: "border-[var(--signal-400)]/30 bg-[var(--signal-500)]/[0.08] text-[var(--signal-300)]" }
-          : { label: "Own bank", cls: "border-[var(--color-primary)]/30 bg-[var(--color-primary)]/10 text-[var(--color-primary-light)]" };
-    case "shared_only":
-      return { label: "Shared core only", cls: "border-[var(--signal-400)]/30 bg-[var(--signal-500)]/[0.08] text-[var(--signal-300)]" };
-    case "public_drill_only":
-      return { label: "Public drill ready · 0 originals", cls: "border-[var(--brass)]/35 bg-[var(--brass)]/10 text-[var(--brass)]" };
-    case "notes_or_cards_only":
-      return { label: "Notes / cards only · 0 Qs", cls: "border-white/15 bg-white/[0.04] text-[var(--color-text-secondary)]" };
-    default:
-      return { label: "Scope / originals pending", cls: "border-white/15 bg-white/[0.03] text-[var(--color-text-muted)]" };
-  }
+function paperWeight(weightLabel: string | null): string | null {
+  return weightLabel ? weightLabel.split(" · ").slice(0, 2).join(" · ") : null;
 }
 
-function sectionLabel(ch: ChapterEntry, track: ExamTrackId): string {
-  if (ch.kind === "official_unit") return track === "bfap" ? "Shared FSc science core (PMDC unit order)" : "Official PMDC-2025 syllabus order";
-  if (ch.kind === "nums_area") return "Official NUMS-2026 TOS content areas";
-  if (ch.kind === "bfap_section") return `HEC Pre-Medical ${ch.subject} sections`;
-  if (ch.kind === "fsc_extra") return "FSc chapters beyond standalone PMDC-2025 units";
-  if (ch.kind === "legacy_grouping") return "Pre-2025 / FSc broader chapters (kept separate from exact unit counts)";
-  return "Broader multi-unit chapter groupings";
+/** Keep chapter deep-links accurate without a server round-trip on every tab pick. */
+function syncBrowserLocation(track: ExamTrackId, subject: string | null, revealChapters: boolean) {
+  if (typeof window === "undefined") return;
+  const url = new URL(window.location.href);
+  url.searchParams.set("exam", track);
+  url.searchParams.delete("college");
+  if (subject) url.searchParams.set("subject", subject);
+  else url.searchParams.delete("subject");
+  url.hash = revealChapters ? "chapters" : "";
+  window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
+}
+
+function revealChapterHeading() {
+  window.requestAnimationFrame(() => {
+    const section = document.getElementById("chapters");
+    const heading = document.getElementById("chapter-list-heading");
+    if (!section || !heading) return;
+    heading.focus({ preventScroll: true });
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    section.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  });
 }
 
 export function ExamChapterBrowser({
@@ -171,16 +173,35 @@ export function ExamChapterBrowser({
   }, [resumes]);
 
   const catalog = catalogs[track];
+  const wantedSubject = subjectByTrack[track]?.trim().toLowerCase();
   const activeSubject =
-    catalog.subjects.find((s) => s.name === subjectByTrack[track]) ?? catalog.subjects[0];
+    catalog.subjects.find((s) => s.name.toLowerCase() === wantedSubject) ?? catalog.subjects[0];
+  const activePartition = activeSubject
+    ? partitionTrackChapters(activeSubject.chapters, track)
+    : { primary: [], supplemental: [] };
+  const activePrimaryPlayable = activePartition.primary.reduce((sum, ch) => sum + ch.playableCount, 0);
 
   const chooseTrack = (next: ExamTrackId) => {
+    const nextSubject =
+      catalogs[next].subjects.find(
+        (s) => s.name.toLowerCase() === subjectByTrack[next]?.trim().toLowerCase(),
+      )?.name ?? catalogs[next].subjects[0]?.name ?? null;
     setTrack(next);
     setQuery("");
     setFilter("all");
+    syncBrowserLocation(next, nextSubject, false);
     const prepId = next === "bfap" ? "HEC USAT-M" : next === "nums" ? "NUMS" : boardId;
     if (syncPrepChoice) writePrepChoice("medical", prepId);
     onTrackChange?.(next, prepId);
+  };
+
+  const chooseSubject = (name: string) => {
+    setSubjectByTrack((prev) => ({ ...prev, [track]: name }));
+    // A subject pick is an explicit request to see its complete syllabus list.
+    setQuery("");
+    setFilter("all");
+    syncBrowserLocation(track, name, true);
+    revealChapterHeading();
   };
 
   const chooseBoard = (id: string) => {
@@ -235,6 +256,18 @@ export function ExamChapterBrowser({
           {EXAM_TRACK_ORDER.map((id) => {
             const c = catalogs[id];
             const active = id === track;
+            const primaryTotal = c.subjects.reduce(
+              (sum, subject) => sum + partitionTrackChapters(subject.chapters, id).primary.length,
+              0,
+            );
+            const primaryPlayable = c.subjects.reduce(
+              (sum, subject) =>
+                sum +
+                partitionTrackChapters(subject.chapters, id).primary.filter(
+                  (chapter) => chapter.playableCount > 0,
+                ).length,
+              0,
+            );
             return (
               <button
                 key={id}
@@ -290,7 +323,9 @@ export function ExamChapterBrowser({
                 </span>
                 <span className="mt-2 block text-[10px] font-semibold text-[var(--color-text-muted)]">
                   {c.totals.ownPlayable} own + {c.totals.sharedPlayable} shared ·{" "}
-                  {c.totals.chaptersPlayable}/{c.totals.chaptersTotal} chapters playable
+                  {id === "mdcat"
+                    ? `${primaryPlayable}/${primaryTotal} official units playable · ${c.totals.chaptersTotal - primaryTotal} extra drills`
+                    : `${c.totals.chaptersPlayable}/${c.totals.chaptersTotal} chapters playable`}
                 </span>
               </button>
             );
@@ -331,6 +366,31 @@ export function ExamChapterBrowser({
             <span className="w-full text-[10px] text-[var(--color-text-muted)] sm:w-auto sm:flex-1 sm:text-right">
               Common PMDC-2025 national syllabus — same chapter order, board label kept for context.
             </span>
+          </div>
+        )}
+
+        {track === "mdcat" && (
+          <div
+            data-testid="mdcat-syllabus-status"
+            className="mt-3 flex flex-col gap-3 rounded-[var(--radius-lg)] border border-[var(--signal-400)]/25 bg-[var(--signal-500)]/[0.055] p-4 sm:flex-row sm:items-start"
+          >
+            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[var(--signal-300)]" aria-hidden="true" />
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-extrabold text-[var(--color-text-primary)]">
+                Verified edition: PMDC-2025 curriculum · officially used for MDCAT 2026
+              </p>
+              <p className="mt-1 text-[11px] leading-relaxed text-[var(--color-text-secondary)]">
+                All <strong>61 official syllabus rows</strong> appear below in PMDC order; 18 extra FSc / broader / legacy drills stay separate.
+                PM&amp;DC had not published a 2027 syllabus when checked on {formatReviewedOn(MDCAT_2027_VERIFIED_ON)}, so this is not relabelled “MDCAT 2027”.
+                English and Logical Reasoning rows whose verbatim PDF headings still need transcription are marked inline.
+              </p>
+            </div>
+            <Link
+              href="/syllabus/mdcat"
+              className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-[var(--color-primary-light)] hover:underline"
+            >
+              Edition &amp; official source <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
           </div>
         )}
       </section>
@@ -387,56 +447,130 @@ export function ExamChapterBrowser({
         </section>
       )}
 
-      {/* STEP 2 — Subject tabs in official weight order */}
+      {/* STEP 2 — Every subject in official paper-weight order */}
       <section aria-label="2. Choose a subject">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--color-primary-light)]">Step 2 · Subject</p>
-            <h2 className="text-lg font-extrabold text-[var(--color-text-primary)]">{catalog.shortLabel} subjects</h2>
+            <h2 className="text-lg font-extrabold text-[var(--color-text-primary)]">
+              Choose an {catalog.shortLabel} subject
+            </h2>
+            <p className="mt-0.5 text-[11px] text-[var(--color-text-muted)]">
+              Select a subject to reveal its complete syllabus-ordered chapter list.
+            </p>
           </div>
           <Link
             href={`/practice/session?exam=${track}`}
+            title="Untimed practice across the full playable bank; includes any labelled supplemental drills"
             className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-1.5 text-xs font-bold text-[var(--color-text-primary)] hover:border-[var(--color-primary)]/40"
           >
-            Full {catalog.shortLabel} run · {catalog.totals.playable} Qs <ArrowRight className="h-3.5 w-3.5" />
+            All-bank {catalog.shortLabel} practice · {catalog.totals.playable} Qs <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
-        <div role="tablist" aria-label={`${catalog.shortLabel} subjects`} className="flex flex-wrap gap-2">
-          {catalog.subjects.map((s) => {
+
+        <div
+          role="group"
+          aria-label={`${catalog.shortLabel} subjects in official weight order`}
+          className={`grid grid-cols-2 gap-2.5 md:grid-cols-3 ${catalog.subjects.length === 4 ? "xl:grid-cols-4" : "xl:grid-cols-5"}`}
+        >
+          {catalog.subjects.map((s, index) => {
             const active = s.name === activeSubject?.name;
+            const partition = partitionTrackChapters(s.chapters, track);
+            const primaryPlayable = partition.primary.reduce((sum, ch) => sum + ch.playableCount, 0);
+            const weight = paperWeight(s.weightLabel);
+            const spansLastMobileRow =
+              catalog.subjects.length % 2 === 1 && index === catalog.subjects.length - 1;
             return (
               <button
                 key={s.name}
                 type="button"
-                role="tab"
-                aria-selected={active}
+                aria-pressed={active}
+                aria-expanded={active}
+                aria-controls="chapters"
                 data-testid={`exam-subject-tab-${slugify(s.name)}`}
-                onClick={() => setSubjectByTrack((prev) => ({ ...prev, [track]: s.name }))}
-                className={`touch-chip rounded-[var(--radius-md)] border px-3.5 py-2 text-left transition-colors ${
+                onClick={() => chooseSubject(s.name)}
+                className={`group flex min-h-[196px] flex-col rounded-[var(--radius-lg)] border p-3.5 text-left transition-all duration-[var(--transition-fast)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] ${
+                  spansLastMobileRow ? "col-span-2 md:col-span-1" : ""
+                } ${
                   active
-                    ? "border-[var(--color-primary)]/55 bg-[var(--color-primary)]/15 text-[var(--color-primary-light)]"
-                    : "border-white/10 bg-white/[0.03] text-[var(--color-text-secondary)] hover:bg-white/[0.06]"
+                    ? "border-[var(--color-primary)]/60 bg-[var(--color-primary)]/[0.12] shadow-[0_0_0_1px_var(--color-primary)/15]"
+                    : "border-white/10 bg-white/[0.03] hover:-translate-y-0.5 hover:border-[var(--color-primary)]/35 hover:bg-white/[0.05]"
                 }`}
               >
-                <span className="block text-xs font-extrabold">{s.name}</span>
-                <span className="mt-0.5 block text-[10px] tabular-nums text-[var(--color-text-muted)]">
-                  {s.playableCount} Qs{s.publicCount > 0 ? ` · ${s.publicCount.toLocaleString("en-PK")} public` : ""}
+                <span className="flex items-start justify-between gap-2">
+                  <span
+                    aria-hidden="true"
+                    className={`icon-tile flex h-9 w-9 items-center justify-center rounded-[var(--radius-md)] text-xl ${
+                      active ? "bg-[var(--color-primary)]/20" : "bg-white/[0.06]"
+                    }`}
+                  >
+                    {subjectIcon(s.name)}
+                  </span>
+                  {active && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[var(--color-primary)]/20 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[var(--color-primary-light)]">
+                      <CheckCircle2 className="h-3 w-3" aria-hidden="true" /> Selected
+                    </span>
+                  )}
+                </span>
+                <span className={`mt-3 block text-sm font-extrabold leading-snug ${active ? "text-[var(--color-primary-light)]" : "text-[var(--color-text-primary)]"}`}>
+                  {s.name}
+                </span>
+                {weight && (
+                  <span className="mt-0.5 block text-[10px] font-semibold tabular-nums text-[var(--color-text-muted)]">
+                    {weight} of paper
+                  </span>
+                )}
+                <span className="mt-3 grid grid-cols-2 gap-1.5">
+                  <span className="rounded-[var(--radius-sm)] bg-white/[0.045] px-2 py-1.5">
+                    <span className="block text-sm font-extrabold tabular-nums text-[var(--color-text-primary)]">
+                      {partition.primary.length}
+                    </span>
+                    <span className="block text-[9px] leading-tight text-[var(--color-text-muted)]">
+                      {primaryNoun(track, s.name, partition.primary.length)}
+                    </span>
+                  </span>
+                  <span className="rounded-[var(--radius-sm)] bg-white/[0.045] px-2 py-1.5">
+                    <span className="block text-sm font-extrabold tabular-nums text-[var(--color-text-primary)]">
+                      {primaryPlayable}
+                    </span>
+                    <span className="block text-[9px] leading-tight text-[var(--color-text-muted)]">
+                      {primaryQuestionLabel(track)}
+                    </span>
+                  </span>
+                </span>
+                <span className="mt-auto flex items-end justify-between gap-2 pt-3">
+                  <span className="text-[9px] leading-tight text-[var(--color-text-muted)]">
+                    {partition.supplemental.length > 0
+                      ? `+${partition.supplemental.length} supplemental drill${partition.supplemental.length === 1 ? "" : "s"}`
+                      : s.publicCount > 0
+                        ? `${s.publicCount.toLocaleString("en-PK")} public drill Qs`
+                        : `${s.playableCount} total Qs`}
+                  </span>
+                  <span className={`inline-flex shrink-0 items-center gap-0.5 text-[10px] font-bold ${active ? "text-[var(--color-primary-light)]" : "text-[var(--color-text-secondary)] group-hover:text-[var(--color-primary-light)]"}`}>
+                    {active ? "Showing" : "Chapters"}
+                    <ArrowRight className={`h-3 w-3 transition-transform ${active ? "rotate-90" : "group-hover:translate-x-0.5"}`} aria-hidden="true" />
+                  </span>
                 </span>
               </button>
             );
           })}
         </div>
+
         {activeSubject && (
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--color-text-muted)]">
             <span>
               {activeSubject.weightLabel ? <strong className="font-semibold text-[var(--color-text-secondary)]">{activeSubject.weightLabel}</strong> : null}
               {activeSubject.weightLabel ? " · " : ""}
-              {activeSubject.chapters.length} chapters in order · {activeSubject.playableCount} original/shared Qs
+              {activePrimaryPlayable} {primaryQuestionLabel(track)}
+              {activePartition.supplemental.length > 0
+                ? ` + ${activeSubject.playableCount - activePrimaryPlayable} in ${activePartition.supplemental.length} supplemental drills`
+                : ""}
               {activeSubject.cardCount > 0 ? ` · ${activeSubject.cardCount} cards` : ""}
               {needsOriginals > 0 ? ` · ${needsOriginals} awaiting original Qs` : ""}
             </span>
             <Link
               href={`/practice/session?exam=${track}&subject=${encodeURIComponent(activeSubject.name)}`}
+              title={activePartition.supplemental.length > 0 ? "Includes official rows and labelled supplemental drills" : undefined}
               className="font-semibold text-[var(--color-primary-light)] hover:underline"
             >
               Run all {activeSubject.name} ({activeSubject.playableCount}) →
@@ -502,26 +636,39 @@ export function ExamChapterBrowser({
         </section>
       )}
 
-      {/* STEP 3 — Syllabus-ordered chapter list */}
+      {/* STEP 3 — Official syllabus spine first; MDCAT extras stay separate */}
       {activeSubject && (
-        <section aria-label={`3. ${activeSubject.name} chapters in syllabus order`}>
+        <section
+          id="chapters"
+          aria-labelledby="chapter-list-heading"
+          className="scroll-mt-24"
+        >
           <div className="mb-3 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--color-primary-light)]">
-                Step 3 · Syllabus chapters in order
+                Step 3 · {activePartition.primary.length} {primaryNoun(track, activeSubject.name, activePartition.primary.length)} in syllabus order
               </p>
-              <h2 className="text-lg font-extrabold text-[var(--color-text-primary)]">
-                {activeSubject.name} chapters
+              <h2
+                id="chapter-list-heading"
+                tabIndex={-1}
+                className="scroll-mt-24 text-lg font-extrabold text-[var(--color-text-primary)] focus:outline-none"
+              >
+                {activeSubject.name} {track === "mdcat" ? "· official syllabus chapters" : "chapters"}
               </h2>
+              {track === "mdcat" && (
+                <p className="mt-1 text-[11px] text-[var(--color-text-muted)]">
+                  Every row below has a working original/shared practice run. No per-unit weightage is published by PM&amp;DC.
+                </p>
+              )}
             </div>
             <label className="relative w-full sm:w-72">
               <span className="sr-only">Search chapters</span>
-              <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--color-text-muted)]" />
+              <Search aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--color-text-muted)]" />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder={`Filter ${activeSubject.name} chapters…`}
+                placeholder={track === "mdcat" ? `Search ${activeSubject.name} units & extra drills…` : `Filter ${activeSubject.name} chapters…`}
                 className="w-full rounded-[var(--radius-md)] border border-white/10 bg-white/[0.04] py-2 pl-9 pr-3 text-xs text-[var(--color-text-primary)] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-primary)]/50 focus:outline-none"
               />
             </label>
@@ -540,7 +687,7 @@ export function ExamChapterBrowser({
                     : "bg-white/[0.04] text-[var(--color-text-secondary)] ring-1 ring-white/10 hover:bg-white/[0.08]"
                 }`}
               >
-                {f.label}
+                {f.id === "all" && track === "mdcat" ? "All official units" : f.label}
                 {f.id === "needs_originals" && needsOriginals > 0 ? ` (${needsOriginals})` : ""}
               </button>
             ))}
@@ -552,188 +699,20 @@ export function ExamChapterBrowser({
             <strong className="text-[var(--color-text-secondary)]">Public drill</strong> = larger open topical bank (keyed + unkeyed mix shown on its page).
           </p>
 
-          <ol className="space-y-2.5">
-            {filteredChapters.map((ch, idx) => {
-              const sec = sectionLabel(ch, track);
-              const prev = idx > 0 ? filteredChapters[idx - 1] : null;
-              const showSection = !prev || sectionLabel(prev, track) !== sec;
-              const badge = statusBadge(ch);
-              const saved = resumeByRunId.get(`${track}:${ch.id}`);
-              const hasSaved = Boolean(saved && saved.answered > 0);
-              const rowSlug = slugify(ch.id);
-              return (
-                <li key={ch.id} data-testid={`chapter-row-${rowSlug}`}>
-                  {showSection && (
-                    <p className="pb-1 pt-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--color-text-muted)] first:pt-0">
-                      {sec}
-                    </p>
-                  )}
-                  <article
-                    className={`rounded-[var(--radius-lg)] border p-4 transition-colors ${
-                      ch.playableCount > 0
-                        ? "border-white/10 bg-white/[0.03] hover:border-[var(--color-primary)]/30"
-                        : "border-white/[0.07] bg-white/[0.015]"
-                    }`}
-                  >
-                    <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
-                      <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-2">
-                          {ch.code && (
-                            <span className="rounded-[var(--radius-sm)] border border-white/15 bg-white/[0.05] px-2 py-0.5 font-mono text-[11px] font-bold text-[var(--color-text-primary)]">
-                              {ch.code}
-                            </span>
-                          )}
-                          <h3 className="text-sm font-extrabold text-[var(--color-text-primary)]">{ch.title}</h3>
-                          <span className={`rounded-full border px-2 py-0.5 text-[9px] font-bold ${badge.cls}`}>
-                            {badge.label}
-                          </span>
-                        </div>
-
-                        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[11px] text-[var(--color-text-secondary)]">
-                          <span className="tabular-nums">
-                            {ch.playableCount > 0 ? (
-                              <>
-                                <strong className="text-[var(--color-text-primary)]">{ch.playableCount} Qs</strong>{" "}
-                                ({ch.ownCount} own + {ch.sharedCount} shared
-                                {ch.duplicatesCollapsed > 0 ? ` · −${ch.duplicatesCollapsed} twin${ch.duplicatesCollapsed === 1 ? "" : "s"}` : ""})
-                              </>
-                            ) : (
-                              <span className="text-[var(--color-text-muted)]">0 original/shared Qs yet</span>
-                            )}
-                          </span>
-                          <span className="flex items-center gap-1" aria-label={`Available in: ${ch.overlaps.map((o) => OVERLAP_SHORT[o]).join(", ")}`}>
-                            {EXAM_TRACK_ORDER.map((t) => {
-                              const on = ch.overlaps.includes(t);
-                              return (
-                                <span
-                                  key={t}
-                                  className={`rounded-full px-1.5 py-0.5 text-[9px] font-bold ${
-                                    on
-                                      ? t === track
-                                        ? "bg-[var(--color-primary)]/20 text-[var(--color-primary-light)] ring-1 ring-[var(--color-primary)]/35"
-                                        : "bg-[var(--signal-500)]/10 text-[var(--signal-300)]"
-                                      : "bg-white/[0.03] text-white/25 line-through"
-                                  }`}
-                                >
-                                  {OVERLAP_SHORT[t]}
-                                </span>
-                              );
-                            })}
-                          </span>
-                          {ch.cardCount > 0 && (
-                            <Link
-                              href={`${flashcardsBase}?exam=${track}&subject=${encodeURIComponent(ch.subject)}`}
-                              className="inline-flex items-center gap-1 font-semibold text-[var(--color-primary-light)] hover:underline"
-                            >
-                              <Layers className="h-3 w-3" /> {ch.cardCount} cards
-                            </Link>
-                          )}
-                        </div>
-
-                        {ch.officialNote && (
-                          <p className="mt-1.5 text-[11px] leading-relaxed text-[var(--color-text-muted)]">{ch.officialNote}</p>
-                        )}
-
-                        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px]">
-                          {ch.publicDrill && (
-                            <Link href={ch.publicDrill.href} className="font-semibold text-[var(--color-primary-light)] hover:underline">
-                              Public drill: {ch.publicDrill.count.toLocaleString("en-PK")} Qs ({ch.publicDrill.keyedCount.toLocaleString("en-PK")} keyed ·{" "}
-                              {ch.publicDrill.exact ? "exact unit" : "broader chapter"}) →
-                            </Link>
-                          )}
-                          {ch.extraPublicDrills.map((d) => (
-                            <Link key={d.href} href={d.href} className="text-[var(--color-text-secondary)] hover:text-[var(--color-primary-light)] hover:underline">
-                              + {d.title} ({d.count})
-                            </Link>
-                          ))}
-                          {ch.notesHref && (
-                            <Link href={ch.notesHref} className="inline-flex items-center gap-1 font-semibold text-[var(--color-text-secondary)] hover:text-[var(--color-primary-light)]">
-                              <BookOpen className="h-3 w-3" /> Deep notes
-                            </Link>
-                          )}
-                        </div>
-                      </div>
-
-                      {/* Actions: Start from beginning / Resume where left off */}
-                      <div className="flex shrink-0 flex-col items-stretch gap-1.5 lg:w-52">
-                        {ch.playableCount > 0 ? (
-                          hasSaved && saved ? (
-                            <>
-                              <Link
-                                data-testid={`chapter-resume-${rowSlug}`}
-                                href={sessionHref(track, ch.id, { resume: "1" })}
-                                className="inline-flex items-center justify-center gap-1.5 rounded-[var(--radius-md)] bg-[var(--color-primary)] px-3.5 py-2 text-xs font-bold text-[var(--color-text-inverse)] hover:bg-[var(--color-primary-light)]"
-                              >
-                                <Play className="h-3.5 w-3.5" />
-                                {saved.finished ? "Review run" : `Resume Q${saved.nextQuestion}`}
-                              </Link>
-                              <div className="h-1 overflow-hidden rounded-full bg-white/[0.08]">
-                                <div className="h-full bg-[var(--signal-400)]" style={{ width: `${Math.round((saved.answered / Math.max(saved.total, 1)) * 100)}%` }} />
-                              </div>
-                              <div className="flex items-center justify-between gap-2 text-[10px]">
-                                <span className="tabular-nums text-[var(--color-text-muted)]">{saved.answered}/{saved.total} answered</span>
-                                <Link
-                                  data-testid={`chapter-start-${rowSlug}`}
-                                  href={sessionHref(track, ch.id, { start: "1" })}
-                                  className="inline-flex items-center gap-1 font-semibold text-[var(--color-text-secondary)] hover:text-white"
-                                >
-                                  <RotateCcw className="h-3 w-3" /> Start from beginning
-                                </Link>
-                              </div>
-                            </>
-                          ) : (
-                            <>
-                              <Link
-                                data-testid={`chapter-start-${rowSlug}`}
-                                href={sessionHref(track, ch.id, { start: "1" })}
-                                className="inline-flex items-center justify-center gap-1.5 rounded-[var(--radius-md)] bg-[var(--color-primary)] px-3.5 py-2 text-xs font-bold text-[var(--color-text-inverse)] hover:bg-[var(--color-primary-light)]"
-                              >
-                                <Play className="h-3.5 w-3.5" /> Start from beginning
-                              </Link>
-                              <Link
-                                href={sessionHref(track, ch.id, { count: "10", start: "1" })}
-                                className="text-center text-[10px] font-semibold text-[var(--color-text-muted)] hover:text-[var(--color-text-primary)]"
-                              >
-                                or 10-question quick drill
-                              </Link>
-                            </>
-                          )
-                        ) : ch.publicDrill ? (
-                          <>
-                            <span className="inline-flex items-center justify-center gap-1 rounded-[var(--radius-md)] border border-white/10 px-3 py-1.5 text-[10px] font-semibold text-[var(--color-text-muted)]">
-                              Original run not ready yet
-                            </span>
-                            <Link
-                              href={ch.publicDrill.href}
-                              className="inline-flex items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--brass)]/40 bg-[var(--brass)]/10 px-3.5 py-2 text-xs font-bold text-[var(--brass)]"
-                            >
-                              <Sparkles className="h-3.5 w-3.5" /> Open public drill ({ch.publicDrill.count})
-                            </Link>
-                          </>
-                        ) : ch.notesHref ? (
-                          <Link
-                            href={ch.notesHref}
-                            className="inline-flex items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-white/15 bg-white/[0.04] px-3.5 py-2 text-xs font-bold text-[var(--color-text-primary)]"
-                          >
-                            <BookOpen className="h-3.5 w-3.5" /> Study notes first
-                          </Link>
-                        ) : (
-                          <span className="inline-flex items-center justify-center gap-1 rounded-[var(--radius-md)] border border-white/10 px-3 py-2 text-[11px] text-[var(--color-text-muted)]">
-                            <CheckCircle2 className="h-3.5 w-3.5 opacity-50" /> Queued for authoring
-                          </span>
-                        )}
-                      </div>
-                    </div>
-                  </article>
-                </li>
-              );
-            })}
-          </ol>
-          {filteredChapters.length === 0 && (
-            <p className="rounded-[var(--radius-lg)] border border-white/10 bg-white/[0.03] p-6 text-center text-sm text-[var(--color-text-muted)]">
-              No {activeSubject.name} chapters match this filter. Try &ldquo;All chapters&rdquo;.
-            </p>
-          )}
+          <ChapterList
+            key={`${track}:${activeSubject.name}`}
+            allChapters={activeSubject.chapters}
+            chapters={filteredChapters}
+            track={track}
+            subjectName={activeSubject.name}
+            resumeByRunId={resumeByRunId}
+            flashcardsBase={flashcardsBase}
+            revealSupplemental={query.trim().length > 0 || filter !== "all"}
+            onResetFilters={() => {
+              setQuery("");
+              setFilter("all");
+            }}
+          />
         </section>
       )}
     </div>

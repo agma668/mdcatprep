@@ -7,11 +7,13 @@ import {
 } from "./exam-overlap.ts";
 import {
   optionsSignature,
+  partitionTrackChapters,
   runFingerprint,
   selectChapterPool,
   stemsAreTwins,
   type ClassifiedOriginalRow,
 } from "./exam-chapters-core.ts";
+import { PMDC_SUBJECTS, PMDC_UNITS } from "./pmdc-curriculum.ts";
 import {
   getExamChapterData,
   resolveChapterSession,
@@ -348,4 +350,57 @@ test("deckFitForTrack exposes shared FSc decks to HEC and holds PMDC-only decks 
   assert.equal(deckFitForTrack("bio-physiology", "nums").fit, "partial");
   assert.equal(deckSubjectForTrack({ id: "usat-m-core", subject: "Mathematics" }, "bfap"), "Quantitative");
   assert.equal(deckSubjectForTrack({ id: "eng-vocab", subject: "English" }, "bfap"), "Verbal");
+});
+
+test("MDCAT Practice lists all 5 subjects and all 61 official units in exact PMDC order, separate from 18 extras", () => {
+  const d = getExamChapterData();
+  const catalog = d.tracks.mdcat;
+  const expectedOrder = ["Biology", "Chemistry", "Physics", "English", "Logical Reasoning"];
+  assert.deepEqual(catalog.subjects.map((s) => s.name), expectedOrder);
+  assert.deepEqual(PMDC_SUBJECTS.map((s) => s.subject), expectedOrder);
+
+  let officialTotal = 0;
+  let supplementalTotal = 0;
+  let officialQuestions = 0;
+  const seenUnitIds = new Set<string>();
+
+  for (const subject of catalog.subjects) {
+    const summary = PMDC_SUBJECTS.find((s) => s.subject === subject.name)!;
+    const registryUnits = PMDC_UNITS.filter((u) => u.subject === subject.name);
+    const { primary, supplemental } = partitionTrackChapters(subject.chapters, "mdcat");
+
+    assert.equal(primary.length, summary.official_unit_count, subject.name);
+    assert.deepEqual(primary.map((c) => c.id), registryUnits.map((u) => u.id), subject.name);
+    assert.deepEqual(primary.map((c) => c.code), registryUnits.map((u) => u.id), subject.name);
+    assert.equal(primary.length + supplemental.length, subject.chapters.length, subject.name);
+
+    for (const chapter of primary) {
+      assert.equal(chapter.kind, "official_unit", chapter.id);
+      assert.ok(chapter.playableCount > 0, `${chapter.id} must have a playable run`);
+      assert.ok(!seenUnitIds.has(chapter.id), `duplicate ${chapter.id}`);
+      seenUnitIds.add(chapter.id);
+      const run = resolveChapterSession(`mdcat:${chapter.id}`, 10);
+      assert.ok(run, `${chapter.id} session resolves`);
+      assert.equal(run.questions.length, Math.min(10, chapter.playableCount), chapter.id);
+    }
+    for (const chapter of supplemental) {
+      assert.ok(
+        ["fsc_extra", "broader_grouping", "legacy_grouping"].includes(chapter.kind),
+        `${chapter.id} must remain explicitly supplemental`,
+      );
+      assert.ok(!seenUnitIds.has(chapter.id), `${chapter.id} cannot shadow an official unit`);
+      assert.ok(chapter.playableCount > 0, `${chapter.id} supplemental run stays playable`);
+    }
+
+    officialTotal += primary.length;
+    supplementalTotal += supplemental.length;
+    officialQuestions += primary.reduce((sum, c) => sum + c.playableCount, 0);
+  }
+
+  assert.equal(officialTotal, 61);
+  assert.equal(seenUnitIds.size, 61);
+  assert.equal(supplementalTotal, 18);
+  assert.equal(officialTotal + supplementalTotal, catalog.totals.chaptersTotal);
+  assert.ok(officialQuestions < catalog.totals.playable);
+  assert.equal(catalog.totals.playable, 1573);
 });

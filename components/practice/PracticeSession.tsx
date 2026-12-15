@@ -517,7 +517,7 @@ function PracticeSessionBody({
           the subject pill mid-run. */}
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2 sm:flex-nowrap sm:gap-3">
         <button
-          onClick={() => router.push(homeHref)}
+          onClick={() => router.push(chapterRun?.chaptersHref ?? homeHref)}
           className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-white/70 transition-colors hover:border-white/25 hover:text-white"
         >
           <LogOut className="h-3.5 w-3.5" />

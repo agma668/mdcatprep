@@ -117,6 +117,30 @@ export type SubjectCatalog = {
   chapters: ChapterEntry[];
 };
 
+/**
+ * Split the rows a navigator should present as its syllabus spine from extra
+ * FSc / broader / pre-2025 drills. For National MDCAT the spine is exactly the
+ * 61 PMDC-2025 unit rows — never the 18 supplemental groupings. NUMS uses its
+ * own TOS areas; BFAP has its own sections plus the disclosed shared FSc core.
+ */
+export function partitionTrackChapters(
+  chapters: readonly ChapterEntry[],
+  track: ExamTrackId,
+): { primary: ChapterEntry[]; supplemental: ChapterEntry[] } {
+  const primary: ChapterEntry[] = [];
+  const supplemental: ChapterEntry[] = [];
+  for (const chapter of chapters) {
+    const isPrimary =
+      track === "mdcat"
+        ? chapter.kind === "official_unit"
+        : track === "nums"
+          ? chapter.kind === "nums_area"
+          : chapter.kind === "bfap_section" || chapter.kind === "official_unit";
+    (isPrimary ? primary : supplemental).push(chapter);
+  }
+  return { primary, supplemental };
+}
+
 export type SpecialSetSummary = {
   id: string;
   title: string;

@@ -71,18 +71,20 @@ export function PracticeClient({
         ) : (
           <div className="glass-tile-glow flex flex-col gap-4 rounded-[var(--radius-lg)] border border-white/10 p-5 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="text-sm font-bold text-[var(--color-text-primary)]">Timed Mock Test setup</p>
+              <p className="text-sm font-bold text-[var(--color-text-primary)]">
+                {track === "nums" ? "NUMS Paper-I · official 150-MCQ blueprint" : "PMDC MDCAT · official 180-MCQ blueprint"}
+              </p>
               <p className="mt-1 max-w-2xl text-xs leading-relaxed text-[var(--color-text-muted)]">
                 {track === "nums"
-                  ? "NUMS Paper-I is 150 MCQs (55 Bio · 40 Chem · 40 Phys · 15 English) in 2h 45m plus a separate 50-item / 15-minute psychological Paper-II. The existing mock builder uses site-scaled bundles, not an official NUMS Paper-I + II simulation yet."
-                  : "PMDC MDCAT is 180 MCQs (81 Bio · 45 Chem · 36 Phys · 9 English · 9 Logical Reasoning) in 3h 30m. The current mock builder is a generic site-scaled paper — an official 180-MCQ blueprint mock is still on the build queue."}
+                  ? "150 MCQs (55 Bio · 40 Chem · 40 Phys · 15 English) in 2h 45m, with no negative marking and explained first-party originals — not a past paper. The separate 50-item / 15-minute psychological Paper-II is not simulated here."
+                  : "180 MCQs (81 Bio · 45 Chem · 36 Phys · 9 English · 9 Logical Reasoning) in 3h 30m, with no negative marking and explained first-party originals — not a past paper. Chapter runs above are untimed syllabus practice."}
               </p>
             </div>
             <Link
-              href="/dashboard/mock-test"
+              href={track === "nums" ? "/dashboard/mock-test?format=nums-150" : "/dashboard/mock-test?format=pmdc-180"}
               className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-primary)]/35 bg-[var(--color-primary)]/10 px-4 py-2.5 text-xs font-bold text-[var(--color-primary-light)] hover:bg-[var(--color-primary)]/20"
             >
-              Open Mock Test <ArrowRight className="h-3.5 w-3.5" />
+              Open official mock <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
         )}

@@ -70,9 +70,9 @@ export const DATED_CLAIMS: DatedClaim[] = [
     id: 'mdcat-2027-unannounced',
     claim:
       'Neither PMDC nor NUMS had published a date, a fee or a syllabus for a 2027 sitting.',
-    verifiedOn: '2026-11-26',
+    verifiedOn: '2026-12-10',
     reviewBy: '2027-03-31',
-    source: 'pmdc.pk · numspak.edu.pk',
+    source: 'pmdc.pk/Publication/Syllabus · numspak.edu.pk (2026 MDCAT schedule and TOS)',
   },
 ]
 

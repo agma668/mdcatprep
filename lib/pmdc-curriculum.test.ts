@@ -9,6 +9,7 @@ import {
   lookupPmdcLabel,
   notesHeadingId,
   notesHrefForUnit,
+  pmdcSubject,
   pmdcUnit,
 } from "./pmdc-curriculum.ts";
 import { PUBLIC_NOTES_SUBJECTS } from "./public-notes.ts";
@@ -467,4 +468,17 @@ test("taxonomy chapters, crosswalk targets and single-leaf topic inference agree
       assert.equal(placed.unit?.id, unitId);
     }
   }
+});
+
+
+test("PMDC subject lookup canonicalizes legacy Practice URL names without admitting non-MDCAT subjects", () => {
+  assert.equal(pmdcSubject("biology")?.subject, "Biology");
+  assert.equal(pmdcSubject(" Chemistry ")?.subject, "Chemistry");
+  assert.equal(pmdcSubject("PHYSICS")?.subject, "Physics");
+  assert.equal(pmdcSubject("english")?.subject, "English");
+  assert.equal(pmdcSubject("logical-reasoning")?.subject, "Logical Reasoning");
+  assert.equal(pmdcSubject("Logical%20Reasoning"), null); // route decodes params before lookup
+  assert.equal(pmdcSubject("Quantitative"), null);
+  assert.equal(pmdcSubject("Verbal"), null);
+  assert.equal(pmdcSubject(""), null);
 });

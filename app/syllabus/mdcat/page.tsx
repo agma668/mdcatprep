@@ -23,7 +23,8 @@ import { ArrowRight, FileText, ShieldCheck } from "lucide-react";
  */
 
 const siteUrl = getSiteUrl();
-const CHECKED_ON = "2026-11-28";
+const TRANSCRIBED_ON = "2026-11-28";
+const CHECKED_ON = "2026-12-10";
 
 const CURRICULUM_URL =
   "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf";
@@ -246,10 +247,12 @@ export default function MdcatSyllabusPage() {
           <section className="mt-10 rounded-2xl border border-border bg-card p-5 sm:p-6">
             <h2 className="text-lg font-bold">Which syllabus applies right now</h2>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              This is PM&amp;DC&apos;s <strong className="text-foreground">Uniform Curriculum MDCAT-2025</strong>.
-              PM&amp;DC stated that the same curriculum applies to MDCAT 2026, and has published no
-              replacement for a later sitting. If a new curriculum is issued, this page is wrong until
-              it is updated — the official PDF linked below is always the authority.
+              This is PM&amp;DC&apos;s <strong className="text-foreground">Uniform Curriculum MDCAT-2025</strong>,
+              officially carried into MDCAT 2026. PM&amp;DC&apos;s syllabus listing still publishes that document
+              and no official MDCAT 2027 syllabus had been published when rechecked on {formatReviewedOn(CHECKED_ON)}.
+              We therefore do not relabel this outline &ldquo;2027&rdquo;. The Practice browser lists all 61 unit
+              slots under this edition and keeps extra FSc / legacy drills separate. If a new curriculum
+              is issued, this page must be versioned and updated — the official PDF below is always the authority.
             </p>
             <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
               <a
@@ -261,7 +264,7 @@ export default function MdcatSyllabusPage() {
                 Official curriculum PDF (PM&amp;DC) <ArrowRight className="h-3 w-3" aria-hidden="true" />
               </a>
               <span className="text-muted-foreground">
-                Transcribed and last checked {formatReviewedOn(CHECKED_ON)}.
+                Transcribed {formatReviewedOn(TRANSCRIBED_ON)} · official listing rechecked {formatReviewedOn(CHECKED_ON)}.
               </span>
             </p>
           </section>
