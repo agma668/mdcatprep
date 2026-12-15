@@ -3,9 +3,9 @@
  *
  * Why: the deck grid used to treat `tests` as the only axis, which hid every shared
  * FSc science deck from BFAP Pre-Medical students and showed PMDC-only material to
- * NUMS students without warning. Each of the 16 decks now declares the PMDC units it
- * actually spans (checked against its card fronts), whether NUMS-2026 covers all or
- * part of it, and which BFAP section it serves. Card IDs and `tests` are untouched.
+ * NUMS students without warning. Every deck declares the PMDC units it actually
+ * spans (checked against card-level provenance), whether NUMS-2026 covers all or
+ * part of it, and which BFAP section it serves. Card IDs and `tests` stay stable.
  */
 
 import type { ExamTrackId } from "../exam-overlap.ts";
@@ -56,6 +56,61 @@ export const DECK_CHAPTER_META: readonly DeckChapterMeta[] = [
     label: "HEC Pre-Medical Chemistry rapid recall",
     nums: "yes",
     bfap: "own",
+  },
+  {
+    deckId: "hec-pre-med-bio",
+    unitIds: ["B-02", "B-04", "B-05", "B-06", "B-08", "B-09", "B-10", "B-11", "B-15"],
+    primaryUnitId: "B-02",
+    bfapSection: "Biology",
+    label: "HEC Pre-Medical Biology rapid recall",
+    nums: "partial",
+    numsNote: "Most cards match shared FSc units; the morula/blastula/gastrula embryology card extends NB-11's human-reproduction focus for BFAP.",
+    bfap: "own",
+  },
+  {
+    deckId: "hec-pre-med-phys",
+    unitIds: ["P-06", "P-09", "P-10", "P-13"],
+    primaryUnitId: "P-06",
+    bfapSection: "Physics",
+    label: "HEC Pre-Medical Physics rapid recall",
+    nums: "partial",
+    numsNote: "Waves, current instruments, magnetism and logic gates are shared; the SI base-quantity card is BFAP measurement revision outside NUMS's 13 standalone Physics areas.",
+    bfap: "own",
+  },
+  {
+    deckId: "physics-atomic-nuclear",
+    unitIds: ["P-14", "P-15", "P-16"],
+    primaryUnitId: "P-14",
+    label: "P-14 Modern Physics · P-15 Atomic Spectra · P-16 Nuclear Physics",
+    nums: "yes",
+    bfap: "shared",
+  },
+  {
+    deckId: "nums-shared-fsc-bio",
+    unitIds: ["B-03", "B-07", "B-10", "B-11"],
+    primaryUnitId: "B-03",
+    label: "Shared FSc Biology — independently checked NUMS-informed concepts",
+    nums: "yes",
+    numsNote: "Original FSc rewrites of independently checked memory-based concepts; not an official NUMS paper or key.",
+    bfap: "shared",
+  },
+  {
+    deckId: "nums-shared-fsc-chem",
+    unitIds: ["C-01", "C-04", "C-10", "C-14", "C-18"],
+    primaryUnitId: "C-01",
+    label: "Shared FSc Chemistry — independently checked NUMS-informed concepts",
+    nums: "yes",
+    numsNote: "Original FSc rewrites of independently checked memory-based concepts; not an official NUMS paper or key.",
+    bfap: "shared",
+  },
+  {
+    deckId: "nums-shared-fsc-physics",
+    unitIds: ["P-02", "P-03", "P-06", "P-09", "P-10"],
+    primaryUnitId: "P-02",
+    label: "Shared FSc Physics — independently checked NUMS-informed concepts",
+    nums: "yes",
+    numsNote: "Original FSc rewrites of independently checked memory-based concepts; not an official NUMS paper or key.",
+    bfap: "shared",
   },
   {
     deckId: "bio-cell",
@@ -188,42 +243,42 @@ export type DeckTrackInfo = {
 export function deckFitForTrack(deckId: string, track: ExamTrackId): DeckTrackInfo {
   const meta = META_BY_DECK.get(deckId);
   if (!meta) return { eligible: true, fit: "shared", note: null, overlaps: ["mdcat", "nums", "bfap"] };
-  const overlaps = new Set<ExamTrackId>();
-  if (meta.bfap === "own") overlaps.add("bfap");
-  else {
-    overlaps.add("mdcat");
-    if (meta.nums !== "no") overlaps.add("nums");
-    if (meta.bfap === "shared") overlaps.add("bfap");
-  }
+  // A BFAP-authored science deck may serve MDCAT only when every mapped unit is
+  // shared core (`nums: yes`). Partial decks stay visible to NUMS with their exact
+  // scope note, but are not presented to MDCAT as whole-deck syllabus matches.
+  const mdcatEligible = meta.bfap !== "own" || (meta.unitIds.length > 0 && meta.nums === "yes");
+  const numsEligible = meta.nums !== "no";
+  const bfapEligible = meta.bfap !== "no";
+  const overlaps: ExamTrackId[] = [
+    ...(mdcatEligible ? (["mdcat"] as const) : []),
+    ...(numsEligible ? (["nums"] as const) : []),
+    ...(bfapEligible ? (["bfap"] as const) : []),
+  ];
   if (track === "mdcat") {
-    // HEC's chemistry rapid-recall deck spans only shared PMDC/NUMS chemistry units;
-    // HEC Quantitative & Verbal decks have no PMDC unit mapping and stay HEC-only.
-    const mdcatEligible = meta.bfap !== "own" || (meta.unitIds.length > 0 && meta.nums === "yes");
-    if (!mdcatEligible) return { eligible: false, fit: "no", note: null, overlaps: [...overlaps] };
-    if (meta.bfap === "own") overlaps.add("mdcat");
+    if (!mdcatEligible) return { eligible: false, fit: "no", note: null, overlaps };
     return {
       eligible: true,
       fit: meta.bfap === "own" || meta.unitIds.length > 1 ? "shared" : "own",
       note:
         meta.bfap === "own"
-          ? "Authored as HEC Pre-Medical rapid recall; all 9 chemistry units it spans are shared PMDC core."
+          ? "Authored as HEC Pre-Medical rapid recall; every mapped unit is shared PMDC core."
           : null,
-      overlaps: [...overlaps],
+      overlaps,
     };
   }
   if (track === "nums") {
     return {
-      eligible: meta.nums !== "no",
+      eligible: numsEligible,
       fit: meta.nums === "yes" ? "shared" : meta.nums === "partial" ? "partial" : "no",
       note: meta.numsNote ?? null,
-      overlaps: [...overlaps],
+      overlaps,
     };
   }
   return {
-    eligible: meta.bfap !== "no",
+    eligible: bfapEligible,
     fit: meta.bfap === "own" ? "own" : meta.bfap === "shared" ? "shared" : "no",
     note: meta.bfapNote ?? null,
-    overlaps: [...overlaps],
+    overlaps,
   };
 }
 
@@ -344,6 +399,9 @@ export function ineligibleDeckReason(deckId: string, track: ExamTrackId): string
   if (deckFitForTrack(deckId, track).eligible) return null;
   const meta = META_BY_DECK.get(deckId);
   if (track === "nums") return meta?.numsNote ?? "Not part of the NUMS-2026 Paper-I TOS.";
+  if (meta?.bfap === "own" && meta.unitIds.length > 0 && meta.nums === "partial") {
+    return `HEC Pre-Medical ${meta.bfapSection} deck — includes BFAP-specific extras beyond a whole-deck PMDC MDCAT match.`;
+  }
   return meta?.bfapSection
     ? `HEC Pre-Medical ${meta.bfapSection} deck — not part of PMDC MDCAT.`
     : "Not mapped to this exam's syllabus.";

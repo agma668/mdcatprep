@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useReducer, useState, useTransition, type ReactNode } from 'react'
+import { useEffect, useMemo, useReducer, useRef, useState, useTransition, type ReactNode } from 'react'
 import Link from 'next/link'
 import {
   gradeFlashcard,
@@ -159,6 +159,11 @@ export function FlashcardsClient({
   const reviewState = reviewStateOverride ?? ownState
   const setReviewState = setOwnState
   const [session, dispatch] = useReducer(reducer, null)
+  const [sessionViewNonce, setSessionViewNonce] = useState(0)
+  const studyPanelRef = useRef<HTMLDivElement>(null)
+  const returnScrollRef = useRef<number | null>(null)
+  const wasSessionOpenRef = useRef(false)
+  const sessionOpen = session !== null
   const [pending, startTransition] = useTransition()
   const [saveError, setSaveError] = useState<string | null>(null)
   const [subjectFilter, setSubjectFilter] = useState<string>(initialSubject ?? 'All')
@@ -273,8 +278,10 @@ export function FlashcardsClient({
     const limit = mode === 'all' ? fresh.length : Math.max(0, Math.floor(dailyNewLimit))
     const queue =
       mode === 'all' ? [...due, ...fresh, ...notDue] : [...due, ...fresh.slice(0, limit)]
+    if (!session && typeof window !== 'undefined') returnScrollRef.current = window.scrollY
     startTransition(() => {
       setSaveError(null)
+      setSessionViewNonce((n) => n + 1)
       dispatch({ type: 'open', deck, queue, mode })
     })
   }
@@ -349,6 +356,30 @@ export function FlashcardsClient({
     })
   }
 
+  // Opening a deck far down the Test → Subject → Chapter grid must not retain a
+  // footer-level scroll offset after the grid is replaced by a short session.
+  // Bring the study panel below the fixed navbar, then restore the student's
+  // original deck position when they exit. Re-opening from a finished/empty
+  // session increments the nonce without overwriting that original position.
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => {
+      if (sessionOpen) {
+        wasSessionOpenRef.current = true
+        studyPanelRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' })
+      } else if (wasSessionOpenRef.current) {
+        // A nonce render can precede the reducer's session render. Only an
+        // actual open → closed transition may consume the saved grid offset.
+        wasSessionOpenRef.current = false
+        if (returnScrollRef.current !== null) {
+          const top = returnScrollRef.current
+          returnScrollRef.current = null
+          window.scrollTo({ top, behavior: 'instant' })
+        }
+      }
+    })
+    return () => window.cancelAnimationFrame(frame)
+  }, [sessionOpen, sessionViewNonce])
+
   // Keyboard control, Anki-style: Space/Enter flips then grades "good", 1–4
   // pick a rating once the answer is visible, Esc ends the session. Rebound on
   // every render (no dep array) so the handlers always see current state.
@@ -389,7 +420,7 @@ export function FlashcardsClient({
     const deckTotal = session.queue.length
 
     return (
-      <div className="max-w-2xl mx-auto">
+      <div ref={studyPanelRef} data-testid="flashcard-study-session" className="max-w-2xl mx-auto scroll-mt-24">
         <div className="flex items-center justify-between gap-3 mb-4">
           <button
             onClick={() => dispatch({ type: 'close' })}
@@ -609,7 +640,7 @@ export function FlashcardsClient({
 
       <p className="mb-4 text-xs leading-relaxed text-[var(--color-text-muted)]">
         {track === 'bfap'
-          ? 'Includes HEC Pre-Medical Quantitative, Verbal and Chemistry decks plus all shared FSc science and English-usage decks.'
+          ? 'Includes HEC Pre-Medical Quantitative, Verbal, Biology, Chemistry and Physics decks plus all shared FSc science and English-usage decks.'
           : track === 'nums'
             ? 'Ordered by PMDC unit anchors; decks marked “Partial NUMS fit” explain exactly which cards exceed the NUMS-2026 TOS.'
             : 'Single-chapter decks sit under their exact PMDC-2025 unit; multi-chapter revision decks list every unit they span.'}

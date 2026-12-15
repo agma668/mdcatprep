@@ -1,0 +1,41 @@
+{
+  "test": "hec-usat-m",
+  "kind": "flashcards",
+  "deck": "hec-pre-med-phys",
+  "title": "HEC Pre-Medical: Physics Rapid Recall",
+  "subject": "Physics",
+  "description": "Six original cards for BFAP Pre-Medical Physics (11 of 100 MCQs), using clean section-3 notes and verified keyed concepts while correcting quantity-versus-unit traps.",
+  "count": 6,
+  "cards": [
+    {
+      "id": "hec-phy-01",
+      "front": "Write all seven SI base quantity → unit pairs, and explain why “length” itself is not a base unit.",
+      "back": "Length → metre (m); mass → kilogram (kg); time → second (s); current → ampere (A); temperature → kelvin (K); amount → mole (mol); luminous intensity → candela (cd). Length is the quantity; metre is its unit."
+    },
+    {
+      "id": "hec-phy-02",
+      "front": "When sound enters water from air and light enters glass from air, what happens to frequency, speed and wavelength in each case?",
+      "back": "Frequency stays source-fixed in both. Sound speeds up in water, so λ = v/f increases. Light slows in higher-index glass, so λ decreases and an oblique ray bends toward the normal: n₁sin i = n₂sin r."
+    },
+    {
+      "id": "hec-phy-03",
+      "front": "For ideal SHM of amplitude A, where do kinetic and potential energies become equal, and where are speed and acceleration extreme?",
+      "back": "E = ½kA², K = ½k(A² − x²), U = ½kx². K = U = E/2 at x = ±A/√2. Speed is maximal (ωA) and acceleration zero at x = 0; at x = ±A, speed is zero and |a| = ω²A."
+    },
+    {
+      "id": "hec-phy-04",
+      "front": "A charge moves perpendicular to uniform B: derive its orbital radius and period, then predict the effect of doubling momentum.",
+      "back": "|q|vB = mv²/r gives r = mv/(|q|B) = p/(|q|B), while T = 2πm/(|q|B) (non-relativistic). Doubling p doubles r but leaves T unchanged."
+    },
+    {
+      "id": "hec-phy-05",
+      "front": "How is a galvanometer (resistance G, full-scale I_g) converted into an ammeter of range I and a voltmeter of range V?",
+      "back": "Ammeter: connect a LOW shunt in parallel, S = I_gG/(I − I_g). Voltmeter: connect a HIGH multiplier in series, R = V/I_g − G. Hence ideal ammeters have very low and voltmeters very high resistance."
+    },
+    {
+      "id": "hec-phy-06",
+      "front": "For two-input A = 1, B = 0, give AND, OR, NAND and NOR outputs—and which two gates are universal?",
+      "back": "AND = 0 (all inputs must be 1); OR = 1 (at least one 1); NAND = 1 (NOT AND); NOR = 0 (NOT OR). NAND and NOR are universal: either alone can build every logic function."
+    }
+  ]
+}

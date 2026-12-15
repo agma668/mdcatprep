@@ -1,0 +1,71 @@
+{
+  "test": "hec-usat-m",
+  "kind": "flashcards",
+  "deck": "hec-pre-med-bio",
+  "title": "HEC Pre-Medical: Biology Rapid Recall",
+  "subject": "Biology",
+  "description": "Twelve original cards weighted for BFAP Pre-Medical Biology (20 of 100 MCQs), distilled from clean section-5 notes and academically checked keyed first-party concepts.",
+  "count": 12,
+  "cards": [
+    {
+      "id": "hec-bio-01",
+      "front": "An enzyme’s protein part needs a helper before it becomes catalytically active: name the three enzyme-component terms.",
+      "back": "Apoenzyme = protein portion; cofactor = non-protein helper; apoenzyme + cofactor = active holoenzyme. Metal-ion cofactors are inorganic; coenzymes are organic, often vitamin-derived."
+    },
+    {
+      "id": "hec-bio-02",
+      "front": "In the textbook Michaelis–Menten model, how do competitive and pure non-competitive inhibition differ in K_m, V_max and substrate rescue?",
+      "back": "Competitive: apparent K_m rises, V_max is unchanged, and excess substrate can outcompete inhibitor at the active site. Pure non-competitive: V_max falls, K_m is unchanged, and extra substrate cannot restore full rate."
+    },
+    {
+      "id": "hec-bio-03",
+      "front": "Mitosis checkpoint: what distinguishes metaphase from anaphase, and where do animal-cell spindle asters originate?",
+      "back": "Metaphase aligns duplicated chromosomes at the equatorial plate with opposite-pole kinetochore attachment. Anaphase separates sister chromatids toward opposite poles; animal asters organise around centrioles (most higher plants lack them)."
+    },
+    {
+      "id": "hec-bio-04",
+      "front": "Contrast mature human and frog red blood cells—and what metabolic advantage does the human design provide?",
+      "back": "Mature human RBCs are enucleated, biconcave and lack mitochondria; frog RBCs are nucleated. Human RBCs gain haemoglobin space/surface area and use glycolysis, so they do not consume the oxygen they carry."
+    },
+    {
+      "id": "hec-bio-05",
+      "front": "Which photosystem oxidises water, what complex performs the chemistry, and why is “680 nm has more energy than 700 nm” an incomplete explanation?",
+      "back": "PSII’s oxygen-evolving Mn₄Ca complex uses the strong oxidant P680⁺ to strip electrons from water: 2H₂O → O₂ + 4H⁺ + 4e⁻. PSI instead re-energises electrons for NADP⁺ reduction; specialised reaction-centre redox chemistry, not wavelength alone, splits water."
+    },
+    {
+      "id": "hec-bio-06",
+      "front": "In C₄ photosynthesis, what is fixed onto PEP in mesophyll, and how does the four-carbon shuttle help Rubisco?",
+      "back": "PEP carboxylase fixes bicarbonate (from CO₂) onto PEP → oxaloacetate, commonly converted to malate. Malate carries CO₂ to bundle-sheath cells, concentrating it around Rubisco and suppressing photorespiration."
+    },
+    {
+      "id": "hec-bio-07",
+      "front": "Put morula, blastula, gastrula and neurula in order after cleavage, with one diagnostic feature of each.",
+      "back": "Morula = solid ball of blastomeres → blastula = hollow ball with blastocoel (blastocyst in mammals) → gastrula = ectoderm, mesoderm and endoderm form → neurula = neural tube/neural plate development."
+    },
+    {
+      "id": "hec-bio-08",
+      "front": "Red × white flowers give pink F₁, but IAIB blood gives both A and B antigens: distinguish the two inheritance patterns.",
+      "back": "Pink F₁ is incomplete dominance: an intermediate heterozygote, with 1 red : 2 pink : 1 white in F₂. AB blood is codominance: both alleles’ products are fully expressed, not blended."
+    },
+    {
+      "id": "hec-bio-09",
+      "front": "A dominant-phenotype plant is crossed with a homozygous recessive tester: what do recessive versus all-dominant offspring show?",
+      "back": "Any recessive offspring proves the unknown parent is heterozygous; a large 1:1 dominant:recessive sample fits Dd × dd. All-dominant offspring support DD (but a small finite sample cannot prove it)."
+    },
+    {
+      "id": "hec-bio-10",
+      "front": "Match hydrostatic skeleton, exoskeleton and endoskeleton to their physical support and a standard animal example.",
+      "back": "Hydrostatic: muscle acts on incompressible cavity fluid (earthworm/cnidarian). Exoskeleton: external chitinous covering, moulted for growth (arthropod). Endoskeleton: internal living bone/cartilage support (vertebrate)."
+    },
+    {
+      "id": "hec-bio-11",
+      "front": "Peripheral nerves: distinguish cranial from spinal nerves by origin, count and signal composition.",
+      "back": "Twelve cranial pairs arise from the brain/brainstem and may be sensory, motor or mixed. Thirty-one spinal pairs arise from the spinal cord (8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal) and are mixed."
+    },
+    {
+      "id": "hec-bio-12",
+      "front": "Why does the thick ascending limb of Henle dilute tubular fluid while increasing medullary interstitial osmolarity?",
+      "back": "It is impermeable to water but reabsorbs Na⁺, K⁺ and 2Cl⁻ through NKCC2: salt leaves without water following. The descending thin limb instead allows water loss; ADH acts later on collecting ducts."
+    }
+  ]
+}

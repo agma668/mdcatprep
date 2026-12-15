@@ -304,17 +304,29 @@ test("BFAP drill has no catch-all More Verbal / More Quantitative buckets", () =
   assert.ok(d.runs["bfap:bfap-group:Verbal:Parts of Speech"].orderedKeys.includes("usat-el-v-059"));
 });
 
-test("all 16 flashcard decks have chapter metadata and every unit reference is real", () => {
+test("all 22 flashcard decks have chapter metadata, real units and UI-consistent audience overlaps", () => {
   const d = getExamChapterData();
   const mdcatChapterIds = new Set(d.tracks.mdcat.subjects.flatMap((s) => s.chapters.map((c) => c.id)));
-  assert.equal(FLASHCARD_DECKS.length, 16);
-  assert.equal(new Set(DECK_CHAPTER_META.map((m) => m.deckId)).size, 16);
+  assert.equal(FLASHCARD_DECKS.length, 22);
+  assert.equal(FLASHCARD_DECKS.reduce((n, deck) => n + deck.cards.length, 0), 463);
+  assert.equal(DECK_CHAPTER_META.length, FLASHCARD_DECKS.length);
+  assert.equal(new Set(DECK_CHAPTER_META.map((m) => m.deckId)).size, FLASHCARD_DECKS.length);
   for (const deck of FLASHCARD_DECKS) {
     const meta = DECK_CHAPTER_META.find((m) => m.deckId === deck.id);
     assert.ok(meta, `deck ${deck.id} missing chapter meta`);
     for (const u of meta.unitIds) assert.ok(mdcatChapterIds.has(u), `${deck.id} references unknown unit ${u}`);
     if (meta.primaryUnitId) assert.ok(meta.unitIds.includes(meta.primaryUnitId));
+    for (const track of ["mdcat", "nums", "bfap"] as const) {
+      const fit = deckFitForTrack(deck.id, track);
+      assert.equal(fit.eligible, fit.overlaps.includes(track), `${deck.id}/${track} eligibility and overlap badges agree`);
+      assert.equal(new Set(fit.overlaps).size, fit.overlaps.length);
+    }
   }
+  assert.equal(FLASHCARD_DECKS.filter((deck) => deckFitForTrack(deck.id, "nums").fit === "partial").length, 7);
+  assert.equal(deckFitForTrack("hec-pre-med-bio", "mdcat").eligible, false);
+  assert.match(ineligibleDeckReason("hec-pre-med-bio", "mdcat") ?? "", /BFAP-specific extras/);
+  assert.equal(deckFitForTrack("hec-pre-med-bio", "nums").fit, "partial");
+  assert.deepEqual(deckFitForTrack("hec-pre-med-phys", "bfap").overlaps, ["nums", "bfap"]);
 });
 
 test("deckFitForTrack exposes shared FSc decks to HEC and holds PMDC-only decks back from NUMS", () => {
@@ -322,9 +334,9 @@ test("deckFitForTrack exposes shared FSc decks to HEC and holds PMDC-only decks 
     const eligible = FLASHCARD_DECKS.filter((d) => deckFitForTrack(d.id, track).eligible);
     return { decks: eligible.length, cards: eligible.reduce((n, d) => n + d.cards.length, 0) };
   };
-  assert.deepEqual(countFor("bfap"), { decks: 16, cards: 409 });
-  assert.deepEqual(countFor("mdcat"), { decks: 14, cards: 337 });
-  assert.deepEqual(countFor("nums"), { decks: 13, cards: 313 });
+  assert.deepEqual(countFor("bfap"), { decks: 22, cards: 463 });
+  assert.deepEqual(countFor("mdcat"), { decks: 18, cards: 373 });
+  assert.deepEqual(countFor("nums"), { decks: 19, cards: 367 });
   const d = getExamChapterData();
   for (const track of ["mdcat", "nums", "bfap"] as const) {
     assert.equal(d.tracks[track].totals.decks, countFor(track).decks);

@@ -24,7 +24,7 @@ import {
   type TopicChapter,
 } from "./topicals.ts";
 import { FLASHCARD_DECKS } from "./flashcards/flashcards-data.ts";
-import { DECK_CHAPTER_META } from "./flashcards/deck-chapters.ts";
+import { DECK_CHAPTER_META, deckFitForTrack } from "./flashcards/deck-chapters.ts";
 import { BFAP_FSC_EXTRA_CHAPTERS, bfapScienceTarget, type ExamTrackId } from "./exam-overlap.ts";
 import {
   buildExamCatalogs,
@@ -238,6 +238,9 @@ function buildCatalog(): CatalogBuildResult & {
       bfapSection: meta?.bfapSection,
       nums: meta?.nums ?? ("yes" as const),
       bfap: meta?.bfap ?? ("shared" as const),
+      eligibleTracks: (["mdcat", "nums", "bfap"] as const).filter(
+        (track) => deckFitForTrack(d.id, track).eligible,
+      ),
     };
   });
 

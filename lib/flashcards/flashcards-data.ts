@@ -29,6 +29,7 @@ export type FlashcardDeck = {
 }
 
 import { FLASHCARD_GAP_DECKS } from './flashcards-gap-decks.ts'
+import { FLASHCARD_RECALL_DECKS } from './flashcards-recall-decks.ts'
 
 export const FLASHCARD_DECKS: FlashcardDeck[] = [
   {
@@ -494,6 +495,7 @@ export const FLASHCARD_DECKS: FlashcardDeck[] = [
     ],
   },
   ...FLASHCARD_GAP_DECKS,
+  ...FLASHCARD_RECALL_DECKS,
 ]
 
 export const FLASHCARD_META = {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedOn": "2026-12-11",
-  "reconciliationGeneratedAt": "2026-12-14T01:29:30.102Z",
+  "reconciliationGeneratedAt": "2026-12-15T00:41:31.139Z",
   "sorterAsOfDate": "2026-12-11",
   "rows": [
     {
@@ -98,11 +98,11 @@
     {
       "id": "flashcards",
       "area": "Spaced-repetition flashcards",
-      "total": 409,
-      "totalLabel": "16 decks · 409 cards",
-      "complete": "409/409 cards carry provenance; stable deck & card IDs preserved",
-      "sorted": "All 16 decks mapped to PMDC units / BFAP sections · MDCAT 14 decks (337) · NUMS 13 (313) · HEC 16 (409)",
-      "needsSorting": "5 shared decks marked Partial NUMS fit with card-level scope notes",
+      "total": 463,
+      "totalLabel": "22 decks · 463 cards",
+      "complete": "463 cards preserve stable deck & card IDs · 120 queue-gated cards carry exact per-card source manifests (66 core + 54 recall)",
+      "sorted": "All 22 decks mapped to PMDC units / BFAP sections · MDCAT 18 decks (373) · NUMS 19 (367) · HEC 22 (463)",
+      "needsSorting": "7 decks marked Partial NUMS fit with explicit scope notes · 343 original base cards predate per-card manifests and retain deck-level syllabus mapping",
       "notReady": "Engineering & PMA decks not authored yet (not advertised)",
       "pastPapers": "N/A — concept & recall cards, not past-paper claims",
       "tone": "ready",
@@ -141,8 +141,8 @@
     "deterministicUnitSorted": 14098,
     "needsHumanSortOrAbstained": 10217,
     "autopsiesAuthored": 538,
-    "flashcardDecks": 16,
-    "flashcardCards": 409
+    "flashcardDecks": 22,
+    "flashcardCards": 463
   },
   "subjects": [
     {
@@ -158,7 +158,7 @@
       "publicRows": 1,
       "publicKeyed": 1,
       "publicUnkeyed": 0,
-      "cards": 117
+      "cards": 123
     },
     {
       "track": "mdcat",
@@ -173,7 +173,7 @@
       "publicRows": 2,
       "publicKeyed": 2,
       "publicUnkeyed": 0,
-      "cards": 110
+      "cards": 115
     },
     {
       "track": "mdcat",
@@ -188,7 +188,7 @@
       "publicRows": 5,
       "publicKeyed": 5,
       "publicUnkeyed": 0,
-      "cards": 80
+      "cards": 105
     },
     {
       "track": "mdcat",
@@ -233,7 +233,7 @@
       "publicRows": 1,
       "publicKeyed": 1,
       "publicUnkeyed": 0,
-      "cards": 117
+      "cards": 135
     },
     {
       "track": "nums",
@@ -248,7 +248,7 @@
       "publicRows": 2,
       "publicKeyed": 2,
       "publicUnkeyed": 0,
-      "cards": 110
+      "cards": 115
     },
     {
       "track": "nums",
@@ -263,7 +263,7 @@
       "publicRows": 5,
       "publicKeyed": 5,
       "publicUnkeyed": 0,
-      "cards": 56
+      "cards": 87
     },
     {
       "track": "nums",
@@ -293,7 +293,7 @@
       "publicRows": 1,
       "publicKeyed": 1,
       "publicUnkeyed": 0,
-      "cards": 117
+      "cards": 135
     },
     {
       "track": "bfap",
@@ -308,7 +308,7 @@
       "publicRows": 2,
       "publicKeyed": 2,
       "publicUnkeyed": 0,
-      "cards": 110
+      "cards": 115
     },
     {
       "track": "bfap",
@@ -323,7 +323,7 @@
       "publicRows": 5,
       "publicKeyed": 5,
       "publicUnkeyed": 0,
-      "cards": 80
+      "cards": 111
     },
     {
       "track": "bfap",
@@ -400,7 +400,7 @@
         "publicExactKeyed": 0,
         "publicExactHref": null,
         "notesHref": "/notes/biology#u3-biological-molecules",
-        "cards": 23,
+        "cards": 29,
         "gap": "Playable; no exact public unit drill linked"
       },
       {
@@ -582,7 +582,7 @@
         "publicExactKeyed": 0,
         "publicExactHref": null,
         "notesHref": "/notes/chemistry#u1-fundamental-concepts-moles-stoichiometry-yield-solutions-",
-        "cards": 18,
+        "cards": 23,
         "gap": "Playable; no exact public unit drill linked"
       },
       {
@@ -855,7 +855,7 @@
         "publicExactKeyed": 0,
         "publicExactHref": null,
         "notesHref": "/notes/physics#u2-force-motion",
-        "cards": 24,
+        "cards": 29,
         "gap": "Playable; no exact public unit drill linked"
       },
       {
@@ -1011,7 +1011,7 @@
         "publicExactKeyed": 0,
         "publicExactHref": null,
         "notesHref": "/notes/physics#u14-dawn-of-modern-physics",
-        "cards": 0,
+        "cards": 20,
         "gap": "Playable; no exact public unit drill linked"
       },
       {

@@ -54,7 +54,7 @@ export function PublicFlashcardsClient({
             {FLASHCARD_META.totalDecks} spaced-repetition decks · {FLASHCARD_META.totalCards}{' '}
             cards across Biology, Chemistry, Physics, English and Mathematics: shared PMDC-syllabus decks
             for MDCAT &amp; NUMS, plus HEC Balochistan &amp; ex-FATA Pre-Medical scholarship decks
-            (quantitative, verbal and chemistry). Rate each card honestly — Again, Hard, Good or
+            (quantitative, verbal, biology, chemistry and physics). Rate each card honestly — Again, Hard, Good or
             Easy — and weak cards come back sooner.
           </p>
           <p className="text-xs text-[var(--color-text-muted)] max-w-2xl mb-8 leading-relaxed">

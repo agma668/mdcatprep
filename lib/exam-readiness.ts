@@ -21,6 +21,9 @@ import { NUMS_PSYCH_BANK } from "./nums-psych-bank.ts";
 import { UHS_2025_PAPER } from "./uhs-2025-paper.ts";
 import { PAST_PAPERS } from "./past-papers.ts";
 import { FLASHCARD_DECKS } from "./flashcards/flashcards-data.ts";
+import { deckFitForTrack } from "./flashcards/deck-chapters.ts";
+import coreDeckProvenance from "../data/flashcards/deck-provenance.json" with { type: "json" };
+import recallDeckProvenance from "../data/flashcards/recall-deck-provenance.json" with { type: "json" };
 import { DISTRACTOR_AUTOPSIES } from "./distractor-autopsies.ts";
 import { PMDC_UNITS, lookupPmdcLabel } from "./pmdc-curriculum.ts";
 import { BFAP_SCIENCE_KEY_OVERRIDES, NUMS_CONTENT_AREAS } from "./exam-overlap.ts";
@@ -268,6 +271,11 @@ export function buildExamReadinessReport(): ExamReadinessReport {
 
   const autopsies = Object.keys(DISTRACTOR_AUTOPSIES).length;
   const totalCards = FLASHCARD_DECKS.reduce((n, d) => n + d.cards.length, 0);
+  const countManifestCards = (manifest: { decks: Record<string, { cards: Record<string, unknown> }> }) =>
+    Object.values(manifest.decks).reduce((n, deck) => n + Object.keys(deck.cards).length, 0);
+  const coreManifestCards = countManifestCards(coreDeckProvenance);
+  const recallManifestCards = countManifestCards(recallDeckProvenance);
+  const manifestCards = coreManifestCards + recallManifestCards;
   const keyTriage = reconciliation.keyConflicts.byTriage;
 
   const rows: ReadinessRow[] = [
@@ -367,9 +375,9 @@ export function buildExamReadinessReport(): ExamReadinessReport {
       area: "Spaced-repetition flashcards",
       total: totalCards,
       totalLabel: `${FLASHCARD_DECKS.length} decks · ${totalCards} cards`,
-      complete: `${totalCards}/${totalCards} cards carry provenance; stable deck & card IDs preserved`,
+      complete: `${totalCards} cards preserve stable deck & card IDs · ${manifestCards} queue-gated cards carry exact per-card source manifests (${coreManifestCards} core + ${recallManifestCards} recall)`,
       sorted: `All ${FLASHCARD_DECKS.length} decks mapped to PMDC units / BFAP sections · MDCAT ${data.tracks.mdcat.totals.decks} decks (${data.tracks.mdcat.totals.cards}) · NUMS ${data.tracks.nums.totals.decks} (${data.tracks.nums.totals.cards}) · HEC ${data.tracks.bfap.totals.decks} (${data.tracks.bfap.totals.cards})`,
-      needsSorting: "5 shared decks marked Partial NUMS fit with card-level scope notes",
+      needsSorting: `${FLASHCARD_DECKS.filter((d) => deckFitForTrack(d.id, "nums").fit === "partial").length} decks marked Partial NUMS fit with explicit scope notes · ${totalCards - manifestCards} original base cards predate per-card manifests and retain deck-level syllabus mapping`,
       notReady: "Engineering & PMA decks not authored yet (not advertised)",
       pastPapers: "N/A — concept & recall cards, not past-paper claims",
       tone: "ready",

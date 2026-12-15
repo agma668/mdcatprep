@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "queueVersion": "2026-12-10.t6-batch6",
+  "queueVersion": "2026-12-10.t7-recall-decks",
   "purpose": "Deterministic in-repo content execution queue (NOT a background daemon). `npm run content:next` lists the next actionable batch in MDCAT -> NUMS -> HEC order; after authoring into the declared first-party file/deck and recording provenance, flip status to `shipped` with a batchId and pass `npm run content:verify`, then regenerate content/ via scripts/build-content-library.mjs and refresh read-only audits.",
   "hardRules": [
     "Never rewrite, re-key, reorder or delete existing bank rows; new MCQs go in separate first-party addition arrays with new stable keys.",
     "No verbatim third-party paper, coaching or prep-site text; no KIPS / STEP / Nearpeer / MCQUniverse / Prep Titans / Medquack / prepdummy / AKU sourcing.",
     "Every MCQ batch needs four distinct non-empty options, a verified A-D key, a worked rationale (>=40 chars), balanced keys per unit (max-min <= 1), no pastPaper tag on original items, and an exact high-confidence PMDC crosswalk leaf for PMDC-unit tasks.",
-    "Flashcards come only from verified syllabus concepts, clean prose notes (lib/public-notes.ts / lib/usat-notes.ts), or bundled rows that carry a valid A-D key; unkeyed scans (hecsch-*, unkeyed runtime rows) and truncated lib/mcat-*-notes.ts deep bullets are forbidden.",
-    "Mainstream HEC USAT-M (75 MCQs + 2 essays) and BFAP Pre-Medical scholarship (100 MCQs / 100 min) are never conflated; NUMS-specific weightages or Paper-II claims wait for an official syllabus source."
+    "Flashcards come only from verified syllabus concepts, clean prose notes, or complete academically cleared keyed rows; unkeyed scans (hecsch-*, null-key runtime rows) and truncated lib/mcat-*-notes.ts deep bullets are forbidden. Every deck has exactly one honest subject. Multi-subject tasks declare per-deck counts/prefixes/units summing to targetCount. NUMS memory-based cards require the default-deny verified-anchor audit, exclude the full cross-source disagreement family, and rewrite rather than reproduce recall stems.",
+    "Mainstream HEC USAT-M (75 MCQs + 2 essays) and BFAP Pre-Medical scholarship (100 MCQs / 100 min) are never conflated. The SHA-pinned NUMS-2026 Paper-I TOS governs current shared placement; any next-cycle weightage change or populated Paper-II content claim waits for an official NUMS source."
   ],
   "tracks": {
     "mdcat": {
@@ -212,16 +212,31 @@
       "id": "q-mcat-atomic-nuclear-flashcards",
       "track": "mdcat",
       "kind": "flashcard_deck",
-      "status": "ready_to_author",
-      "title": "P-15 Atomic Spectra & P-16 Nuclear Physics concept + verified-key recall deck (shared MDCAT/NUMS)",
-      "plannedDeckId": "physics-atomic-nuclear",
+      "status": "shipped",
+      "title": "P-14 Modern Physics, P-15 Atomic Spectra & P-16 Nuclear Physics depth deck (shared MDCAT/NUMS)",
       "targetCount": 20,
       "unitIds": [
         "P-14",
         "P-15",
         "P-16"
       ],
-      "prerequisite": "Skip existing phy-el-07/08/16/17/18/19 and chem-atom-20 facts or go strictly deeper; cite only HW/runtime rows whose key is corroborated."
+      "batchId": "t7-recall-decks",
+      "deckId": "physics-atomic-nuclear",
+      "idPrefix": "phy-atn-",
+      "subject": "Physics",
+      "provenanceFile": "data/flashcards/recall-deck-provenance.json",
+      "expectedTests": null,
+      "allowedQuestionKeyPrefixes": [
+        "phy-p14-",
+        "phy-p15-",
+        "phy-p16-"
+      ],
+      "allowedQuestionKeys": [
+        "usat-el-p-002",
+        "usat-el-p-008",
+        "usat-el-p-029"
+      ],
+      "requireAcademicReview": true
     },
     {
       "id": "q-mcat-c03-c05-states-mcq",
@@ -302,19 +317,62 @@
       "id": "q-nums-recall-verified-cards",
       "track": "nums",
       "kind": "flashcard_deck",
-      "status": "ready_to_author",
+      "status": "shipped",
       "title": "Shared FSc recall cards from independently verified NUMS 2025 memory-based concepts (rewritten, never verbatim recall text)",
-      "plannedDeckId": "nums-shared-fsc-recall",
       "targetCount": 16,
-      "prerequisite": "Exclude all six source-key disagreements in lib/nums-2025-paper.ts and any item whose key is not independently verified; label deck shared FSc recall, not an official NUMS paper."
+      "batchId": "t7-recall-decks",
+      "decks": [
+        {
+          "deckId": "nums-shared-fsc-bio",
+          "idPrefix": "nums-bio-",
+          "subject": "Biology",
+          "targetCount": 6,
+          "unitIds": [
+            "B-03",
+            "B-07",
+            "B-10",
+            "B-11"
+          ]
+        },
+        {
+          "deckId": "nums-shared-fsc-chem",
+          "idPrefix": "nums-chem-",
+          "subject": "Chemistry",
+          "targetCount": 5,
+          "unitIds": [
+            "C-01",
+            "C-04",
+            "C-10",
+            "C-14",
+            "C-18"
+          ]
+        },
+        {
+          "deckId": "nums-shared-fsc-physics",
+          "idPrefix": "nums-phy-",
+          "subject": "Physics",
+          "targetCount": 5,
+          "unitIds": [
+            "P-02",
+            "P-03",
+            "P-06",
+            "P-09",
+            "P-10"
+          ]
+        }
+      ],
+      "provenanceFile": "data/flashcards/recall-deck-provenance.json",
+      "verificationFile": "data/flashcards/nums-recall-key-audit.json",
+      "expectedTests": null,
+      "requireAcademicReview": true
     },
     {
       "id": "q-nums-2026-syllabus-reconcile",
       "track": "nums",
       "kind": "syllabus_reconcile",
       "status": "blocked_external",
-      "title": "Reconcile a dedicated official NUMS syllabus (Paper-I weightages + Paper-II psychological specification)",
-      "blocker": "No verified official current NUMS syllabus / psych specification is stored in-repo. Until supplied from an official NUMS document, NUMS stays 'Content in progress', uses shared PMDC-family decks, and keeps Paper-II psych unadvertised."
+      "title": "Reconcile the next official NUMS syllabus cycle and a populated Paper-II psychological specification",
+      "blocker": "The official NUMS-2026 Paper-I TOS is SHA-pinned, but its Paper-II content page is blank and no official next-cycle NUMS syllabus or populated psych specification is stored in-repo. Until an official document is supplied, NUMS stays Content in progress, uses shared PMDC-family decks, and keeps Paper-II psych unadvertised."
     },
     {
       "id": "q-hec-flashcards-pre-med-chem",
@@ -335,11 +393,63 @@
       "id": "q-hec-flashcards-pre-med-bio-phys",
       "track": "hec",
       "kind": "flashcard_deck",
-      "status": "ready_to_author",
-      "title": "BFAP Pre-Medical Biology & Physics recall decks (20 Bio + 11 Physics section weightings, Batch-IV)",
-      "plannedDeckId": "hec-pre-med-bio",
+      "status": "shipped",
+      "title": "BFAP Pre-Medical Biology & Physics recall decks (12 Biology + 6 Physics, matching 20:11 section weighting)",
       "targetCount": 18,
-      "prerequisite": "Use only clean usat-notes sections 3 & 5 plus keyed usat-el-* / independently verified usat-hec3-* concepts; avoid textbook-figure traps (e.g. 500 ml/g ammonia) and keep tests: ['HEC USAT-M']."
+      "batchId": "t7-recall-decks",
+      "decks": [
+        {
+          "deckId": "hec-pre-med-bio",
+          "idPrefix": "hec-bio-",
+          "subject": "Biology",
+          "targetCount": 12,
+          "unitIds": [
+            "B-02",
+            "B-04",
+            "B-05",
+            "B-06",
+            "B-08",
+            "B-09",
+            "B-10",
+            "B-11",
+            "B-15"
+          ]
+        },
+        {
+          "deckId": "hec-pre-med-phys",
+          "idPrefix": "hec-phy-",
+          "subject": "Physics",
+          "targetCount": 6,
+          "unitIds": [
+            "P-06",
+            "P-09",
+            "P-10",
+            "P-13"
+          ]
+        }
+      ],
+      "provenanceFile": "data/flashcards/recall-deck-provenance.json",
+      "expectedTests": [
+        "HEC USAT-M"
+      ],
+      "allowedNotesSections": [
+        3,
+        5
+      ],
+      "allowedQuestionKeyPrefixes": [
+        "usat-el-"
+      ],
+      "requireAcademicReview": true,
+      "allowedQuestionKeys": [
+        "usat-hec3-515",
+        "usat-hec3-518",
+        "usat-hec3-526",
+        "usat-hec3-534",
+        "usat-hec3-546",
+        "usat-hec3-527",
+        "usat-hec3-508",
+        "usat-hec3-308"
+      ]
     },
     {
       "id": "q-hec-standard-usat-workflow",

@@ -83,6 +83,8 @@ export type DeckSummaryInput = {
   bfapSection?: "Quantitative" | "Verbal" | "Biology" | "Chemistry" | "Physics";
   nums: "yes" | "partial" | "no";
   bfap: "own" | "shared" | "no";
+  /** Supplied by the live deckFitForTrack seam; pure fixtures may use fallback rules. */
+  eligibleTracks?: readonly ExamTrackId[];
 };
 
 export type ChapterEntry = {
@@ -457,6 +459,13 @@ function uniquePublicDrills(drills: (PublicDrillSummary | null | undefined)[]): 
   return out;
 }
 
+function deckEligibleForTrack(d: DeckSummaryInput, track: ExamTrackId): boolean {
+  if (d.eligibleTracks) return d.eligibleTracks.includes(track);
+  if (track === "mdcat") return d.bfap !== "own" || (d.primaryUnitId !== null && d.nums === "yes");
+  if (track === "nums") return d.nums !== "no";
+  return d.bfap !== "no";
+}
+
 function decksForUnits(
   decks: readonly DeckSummaryInput[],
   track: ExamTrackId,
@@ -464,9 +473,7 @@ function decksForUnits(
   exactPrimaryOnly: boolean,
 ): DeckSummaryInput[] {
   return decks.filter((d) => {
-    if (track === "mdcat" && d.bfap === "own" && d.primaryUnitId === null) return false;
-    if (track === "nums" && d.nums === "no") return false;
-    if (track === "bfap" && d.bfap === "no") return false;
+    if (!deckEligibleForTrack(d, track)) return false;
     if (track === "bfap" && d.bfap === "own" && d.bfapSection && !SCIENCE_SUBJECTS.includes(d.bfapSection as (typeof SCIENCE_SUBJECTS)[number])) {
       return false;
     }
@@ -581,12 +588,7 @@ function finalizeTrack(
 
   const activeDecks = allDecks.filter((d) => trackDecks.has(d.id));
   // Decks that span several chapters are counted once at track level.
-  const multiDecks = allDecks.filter((d) => {
-    if (trackDecks.has(d.id)) return false;
-    if (track === "mdcat") return d.bfap !== "own" || d.primaryUnitId !== null;
-    if (track === "nums") return d.nums !== "no";
-    return d.bfap !== "no";
-  });
+  const multiDecks = allDecks.filter((d) => !trackDecks.has(d.id) && deckEligibleForTrack(d, track));
   const countedDecks = [...activeDecks, ...multiDecks];
   const allEntries = subjects.flatMap((s) => s.chapters);
   const publicDrills = uniquePublicDrills(

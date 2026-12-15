@@ -1,0 +1,36 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "nums-shared-fsc-physics",
+  "title": "Shared FSc Recall — Physics (NUMS-informed)",
+  "subject": "Physics",
+  "description": "Five original FSc derivation and concept cards from independently verified, non-overlapping NUMS-2025 memory-based anchors. Shared syllabus revision—not an official NUMS paper or key.",
+  "count": 5,
+  "cards": [
+    {
+      "id": "nums-phy-01",
+      "front": "An electric heater draws 2.0 kW for 30 minutes: how many kWh and joules are billed, and why is kWh not a power unit?",
+      "back": "Energy = 2.0 kW × 0.5 h = 1.0 kWh. Since 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ, the heater uses 3.6 MJ; power × time is energy."
+    },
+    {
+      "id": "nums-phy-02",
+      "front": "For a stationary double-source fringe pattern, which phase and path relations give maxima and minima, and what coherence condition is required?",
+      "back": "Sources need the same frequency and constant phase difference. Maxima: Δφ = 2πm or Δr = mλ. Minima: Δφ = (2m + 1)π or Δr = (m + ½)λ (m = 0, 1, 2, …)."
+    },
+    {
+      "id": "nums-phy-03",
+      "front": "A crate is dragged around a closed loop on a rough floor: why is kinetic-friction work nonzero over the loop, unlike gravity’s?",
+      "back": "Friction is non-conservative and path-dependent: W = −f_k s < 0 on every segment, converting mechanical energy to thermal energy. Gravity and ideal spring force give zero net work around a closed path."
+    },
+    {
+      "id": "nums-phy-04",
+      "front": "A proton is initially at rest in a region containing only uniform B: what is its magnetic acceleration, and what changes if it already moves perpendicular to B?",
+      "back": "At rest, F = qv × B = 0, so magnetic acceleration is zero. If already moving perpendicular to B, |F| = |q|vB bends it into uniform circular motion without changing speed or kinetic energy."
+    },
+    {
+      "id": "nums-phy-05",
+      "front": "At fixed launch speed on a flat field without drag, derive the angle for longest horizontal carry and name the angle sharing 30°’s carry.",
+      "back": "R = u²sin(2θ)/g is maximal when sin(2θ) = 1, so θ = 45° and R_max = u²/g. Complementary angles give equal range: 30° and 60°."
+    }
+  ]
+}

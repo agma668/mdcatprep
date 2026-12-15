@@ -94,13 +94,14 @@ test("real content queue passes every gate and canonical report is fresh (test n
     const { report, errors, queue } = await runContentQueueAudit();
     assert.deepEqual(errors, []);
     assert.equal(report.totals.tasks, 21);
-    assert.equal(report.totals.shipped, 16);
-    assert.equal(report.totals.ready_to_author, 3);
+    assert.equal(report.totals.shipped, 19);
+    assert.equal(report.totals.ready_to_author, 0);
     assert.equal(report.totals.blocked_external, 2);
     assert.equal(report.totals.shippedMcqs, 535); // prior 415 + 120 Batch-6 shared/FSc/BFAP/LR originals
-    assert.equal(report.totals.shippedFlashcards, 66);
-    assert.equal(report.totals.flashcardDecksTotal, 16);
-    assert.equal(report.totals.flashcardCardsTotal, 409);
+    assert.equal(report.totals.shippedFlashcards, 120); // 66 Batch-3 + 54 verified-recall originals
+    assert.equal(report.totals.verifiedRecallCards, 16);
+    assert.equal(report.totals.flashcardDecksTotal, 22);
+    assert.equal(report.totals.flashcardCardsTotal, 463);
 
     // Deterministic report: a second run must serialise identically to canonical.
     const again = await runContentQueueAudit();
@@ -114,8 +115,11 @@ test("real content queue passes every gate and canonical report is fresh (test n
     assert.equal(readFileSync(path.join(tmp, "content-batch-report.json"), "utf8"), canonical);
     const ranks = report.nextActions.map((a) => queue.tracks[a.track].rank);
     assert.deepEqual(ranks, [...ranks].sort((a, b) => a - b));
-    assert.ok(ranks.includes(1) && ranks.includes(2) && ranks.includes(3));
+    assert.deepEqual(report.nextActions, [], "all three previously ready recall tasks are now shipped");
+    const nextOut = execFileSync(process.execPath, ["--no-warnings", "scripts/content-batch-runner.mjs", "--next"], { cwd: ROOT, encoding: "utf8" });
+    assert.match(nextOut, /19 shipped · 0 ready · 2 blocked/);
     assert.equal(report.blocked.length, 2);
+    assert.deepEqual(report.blocked.map((b) => queue.tracks[b.track].rank), [2, 3]);
     assert.ok(report.blocked.every((b) => b.blocker.length > 30));
     assert.deepEqual(snapshotAudits(auditDir), before);
   } finally {
@@ -370,4 +374,227 @@ test("flashcard near-duplicate check is scoped to decks that share an audience",
   // HEC-only twin does not share an audience with PMDC-family decks -> not flagged.
   const hecTwin = { ...twin, tests: ["HEC USAT-M"] };
   assert.deepEqual(deckErrors(cloneProv(), [...FLASHCARD_DECKS, hecTwin]), []);
+});
+
+test("multi-deck flashcard spec parser enforces subject-clean counts and unique prefixes", async () => {
+  const { flashcardDeckSpecs } = await import("./content-batch-runner.mjs");
+  const good = {
+    id: "fixture",
+    targetCount: 3,
+    decks: [
+      { deckId: "fixture-bio", idPrefix: "fx-bio-", subject: "Biology", targetCount: 1, unitIds: ["B-03"] },
+      { deckId: "fixture-phys", idPrefix: "fx-phys-", subject: "Physics", targetCount: 2, unitIds: ["P-02"] },
+    ],
+  };
+  const parsed = flashcardDeckSpecs(good);
+  assert.deepEqual(parsed.errors, []);
+  assert.equal(parsed.specs.length, 2);
+  assert.equal(parsed.specs[1].targetCount, 2);
+  assert.equal(parsed.specs[1].taskTargetCount, 3);
+
+  const bad = flashcardDeckSpecs({
+    ...good,
+    deckId: "forbidden-parent-id",
+    targetCount: 99,
+    decks: [
+      { deckId: "fixture-bio", idPrefix: "same-", subject: "Biology", targetCount: 1, unitIds: ["B-03"] },
+      { deckId: "fixture-bio", idPrefix: "same-", subject: "Botany", targetCount: 0 },
+    ],
+  });
+  assert.ok(bad.errors.some((e) => e.includes("sum to 1, expected task targetCount 99")));
+  assert.ok(bad.errors.some((e) => e.includes("parent") || e.includes("inside each decks[] spec")));
+  assert.ok(bad.errors.some((e) => e.includes("duplicate deckId")));
+  assert.ok(bad.errors.some((e) => e.includes("duplicate idPrefix")));
+  assert.ok(bad.errors.some((e) => e.includes("invalid or missing subject")));
+  assert.ok(bad.errors.some((e) => e.includes("explicit unitIds")));
+});
+
+test("audience dedupe follows real chapter eligibility, including BFAP-authored partial-fit science", async () => {
+  const { auditFlashcardDeck } = await import("./content-batch-runner.mjs");
+  const { FLASHCARD_DECKS } = await import("../lib/flashcards/flashcards-data.ts");
+  const prov = JSON.parse(readFileSync(new URL("../data/flashcards/recall-deck-provenance.json", import.meta.url), "utf8"));
+  const sharedCard = FLASHCARD_DECKS.find((d) => d.id === "physics-atomic-nuclear").cards[0];
+  const collision = structuredClone(FLASHCARD_DECKS.find((d) => d.id === "hec-pre-med-phys"));
+  // BFAP-only `tests` must not hide a prompt from a shared deck: both appear to
+  // BFAP learners (and both are NUMS-eligible with an honest partial-fit badge).
+  collision.cards[0].front = `${sharedCard.front} Recheck.`;
+  const res = auditFlashcardDeck(
+    {
+      deckId: collision.id,
+      idPrefix: "hec-phy-",
+      subject: "Physics",
+      batchId: "t7-recall-decks",
+      targetCount: 6,
+      unitIds: ["P-06", "P-09", "P-10", "P-13"],
+      expectedTests: ["HEC USAT-M"],
+      provenanceFile: "fixture.json",
+    },
+    FLASHCARD_DECKS.map((d) => (d.id === collision.id ? collision : d)),
+    prov,
+    new Map(),
+    new Set(["P-06", "P-09", "P-10", "P-13"]),
+    6,
+  );
+  assert.ok(res.errors.some((e) => e.includes("same-audience near-duplicate prompt") && e.includes(sharedCard.id)));
+});
+
+test("default-deny NUMS recall gate rejects overlap keys, uncorroborated anchors and option/key tampering", async () => {
+  const { auditFlashcardDeck } = await import("./content-batch-runner.mjs");
+  const { FLASHCARD_DECKS } = await import("../lib/flashcards/flashcards-data.ts");
+  const { NUMS_2025_PAPERS } = await import("../lib/nums-2025-paper.ts");
+  const { MDCAT_QUESTIONS } = await import("../lib/mdcat.ts");
+  const { USAT_ELITE_BANK } = await import("../lib/usat-comprehensive-bank.ts");
+  const { PMDC_UNITS } = await import("../lib/pmdc-curriculum.ts");
+  const deck = FLASHCARD_DECKS.find((d) => d.id === "nums-shared-fsc-bio");
+  const prov = JSON.parse(readFileSync(new URL("../data/flashcards/recall-deck-provenance.json", import.meta.url), "utf8"));
+  const audit = JSON.parse(readFileSync(new URL("../data/flashcards/nums-recall-key-audit.json", import.meta.url), "utf8"));
+  const bank = new Map([...MDCAT_QUESTIONS, ...USAT_ELITE_BANK, ...NUMS_2025_PAPERS].map((q) => [q.key, q]));
+  const units = new Set(PMDC_UNITS.map((u) => u.unit_id));
+  const task = {
+    deckId: deck.id,
+    idPrefix: "nums-bio-",
+    subject: "Biology",
+    batchId: "t7-recall-decks",
+    targetCount: 6,
+    unitIds: ["B-03", "B-07", "B-10", "B-11"],
+    expectedTests: null,
+    provenanceFile: "provenance.json",
+    verificationFile: "audit.json",
+  };
+  const clone = (x) => structuredClone(x);
+
+  const overlapProv = clone(prov);
+  overlapProv.decks[deck.id].cards["nums-bio-01"].questionKeys = [audit.excludedOverlapFamily.keys[0]];
+  let res = auditFlashcardDeck(task, FLASHCARD_DECKS, overlapProv, bank, units, 6, audit);
+  assert.ok(res.errors.some((e) => e.includes("conservatively banned cross-source overlap/disagreement family")));
+
+  const unverifiedProv = clone(prov);
+  unverifiedProv.decks[deck.id].cards["nums-bio-01"].questionKeys = ["nums2025-solved-49"];
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, unverifiedProv, bank, units, 6, audit);
+  assert.ok(res.errors.some((e) => e.includes("not in the independently verified NUMS anchor allowlist")));
+
+  const copiedDeck = clone(deck);
+  copiedDeck.cards[0].front = bank.get("nums2025-solved-57").question_text;
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS.map((d) => (d.id === deck.id ? copiedDeck : d)), prov, bank, units, 6, audit);
+  assert.ok(res.errors.some((e) => e.includes("must rewrite the standard concept")));
+
+  const nearCopiedDeck = clone(deck);
+  nearCopiedDeck.cards[0].front = `${bank.get("nums2025-solved-57").question_text} Recheck.`;
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS.map((d) => (d.id === deck.id ? nearCopiedDeck : d)), prov, bank, units, 6, audit);
+  assert.ok(res.errors.some((e) => e.includes("must rewrite the standard concept")));
+
+  const noCorroboration = clone(audit);
+  delete noCorroboration.anchors["nums2025-solved-84"].corroboratingQuestionKeys;
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, prov, bank, units, 6, noCorroboration);
+  assert.ok(res.errors.some((e) => e.includes("explicit corroboratingQuestionKeys")));
+
+  const incompleteCorroborator = new Map(bank);
+  incompleteCorroborator.set("bio-b11-12", { ...bank.get("bio-b11-12"), correct_answer: null });
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, prov, incompleteCorroborator, units, 6, audit);
+  assert.ok(res.errors.some((e) => e.includes("corroborating key bio-b11-12 is missing, incomplete or unkeyed")));
+
+  const wrongOption = clone(audit);
+  wrongOption.anchors["nums2025-solved-57"].verifiedOption = "Glucose and galactose";
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, prov, bank, units, 6, wrongOption);
+  assert.ok(res.errors.some((e) => e.includes("printed correct option differs")));
+
+  const droppedOverlap = clone(audit);
+  droppedOverlap.excludedOverlapFamily.keys.pop();
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, prov, bank, units, 6, droppedOverlap);
+  assert.ok(res.errors.some((e) => e.includes("complete current keypdf overlap family")));
+});
+
+test("all 54 recall cards have exact provenance, 16 one-to-one NUMS anchors and honest track placement", async () => {
+  const { FLASHCARD_DECKS } = await import("../lib/flashcards/flashcards-data.ts");
+  const { DECK_CHAPTER_META, deckFitForTrack } = await import("../lib/flashcards/deck-chapters.ts");
+  const { runContentQueueAudit } = await import("./content-batch-runner.mjs");
+  const prov = JSON.parse(readFileSync(new URL("../data/flashcards/recall-deck-provenance.json", import.meta.url), "utf8"));
+  const numsAudit = JSON.parse(readFileSync(new URL("../data/flashcards/nums-recall-key-audit.json", import.meta.url), "utf8"));
+  const recall = FLASHCARD_DECKS.filter((d) => prov.decks[d.id]);
+  assert.equal(recall.length, 6);
+  assert.equal(recall.reduce((n, d) => n + d.cards.length, 0), 54);
+  assert.deepEqual(
+    Object.fromEntries(recall.map((d) => [d.id, d.cards.length])),
+    {
+      "physics-atomic-nuclear": 20,
+      "nums-shared-fsc-bio": 6,
+      "nums-shared-fsc-chem": 5,
+      "nums-shared-fsc-physics": 5,
+      "hec-pre-med-bio": 12,
+      "hec-pre-med-phys": 6,
+    },
+  );
+  for (const deck of recall) {
+    const meta = DECK_CHAPTER_META.find((m) => m.deckId === deck.id);
+    assert.ok(meta, `${deck.id} chapter metadata`);
+    const cardUnits = [...new Set(Object.values(prov.decks[deck.id].cards).flatMap((p) => p.unitIds ?? []))].sort();
+    assert.deepEqual([...meta.unitIds].sort(), cardUnits, `${deck.id} units match every card`);
+    if (deck.id.startsWith("hec-pre-med-") && deck.id !== "hec-pre-med-chem") {
+      assert.deepEqual(deck.tests, ["HEC USAT-M"]);
+      assert.equal(deckFitForTrack(deck.id, "bfap").fit, "own");
+      assert.equal(deckFitForTrack(deck.id, "nums").fit, "partial");
+      assert.equal(deckFitForTrack(deck.id, "mdcat").eligible, false);
+    }
+  }
+  const usedAnchors = recall
+    .filter((d) => d.id.startsWith("nums-shared-"))
+    .flatMap((d) => d.cards.map((c) => prov.decks[d.id].cards[c.id].questionKeys[0]));
+  assert.equal(usedAnchors.length, 16);
+  assert.equal(new Set(usedAnchors).size, 16);
+  assert.deepEqual([...usedAnchors].sort(), Object.keys(numsAudit.anchors).sort());
+  assert.ok(usedAnchors.every((key) => key.startsWith("nums2025-solved-") && !key.startsWith("nums2025-keypdf-")));
+
+  const { report, errors } = await runContentQueueAudit();
+  assert.deepEqual(errors, []);
+  assert.equal(report.totals.shippedFlashcards, 120);
+  assert.equal(report.totals.verifiedRecallCards, 16);
+  assert.equal(report.totals.flashcardDecksTotal, 22);
+  assert.equal(report.totals.flashcardCardsTotal, 463);
+  assert.equal(report.totals.ready_to_author, 0);
+  assert.equal(report.totals.blocked_external, 2);
+});
+
+test("recall deck gate rejects wrong subjects, dirty notes sections and unreviewed HEC recall anchors", async () => {
+  const { auditFlashcardDeck } = await import("./content-batch-runner.mjs");
+  const { FLASHCARD_DECKS } = await import("../lib/flashcards/flashcards-data.ts");
+  const { USAT_ELITE_BANK } = await import("../lib/usat-comprehensive-bank.ts");
+  const prov = JSON.parse(readFileSync(new URL("../data/flashcards/recall-deck-provenance.json", import.meta.url), "utf8"));
+  const task = {
+    deckId: "hec-pre-med-bio",
+    idPrefix: "hec-bio-",
+    subject: "Biology",
+    batchId: "t7-recall-decks",
+    requireAcademicReview: true,
+    targetCount: 12,
+    unitIds: ["B-02", "B-04", "B-05", "B-06", "B-08", "B-09", "B-10", "B-11", "B-15"],
+    expectedTests: ["HEC USAT-M"],
+    allowedNotesSections: [3, 5],
+    allowedQuestionKeyPrefixes: ["usat-el-"],
+    allowedQuestionKeys: ["usat-hec3-515", "usat-hec3-518", "usat-hec3-526", "usat-hec3-534", "usat-hec3-546", "usat-hec3-527", "usat-hec3-508"],
+    provenanceFile: "provenance.json",
+  };
+  const bank = new Map(USAT_ELITE_BANK.map((q) => [q.key, q]));
+  const units = new Set(task.unitIds);
+  const dirtyNotes = structuredClone(prov);
+  dirtyNotes.decks["hec-pre-med-bio"].cards["hec-bio-01"].notesSections = [4];
+  let res = auditFlashcardDeck(task, FLASHCARD_DECKS, dirtyNotes, bank, units, 6);
+  assert.ok(res.errors.some((e) => e.includes("outside allowed clean sections 3, 5")));
+
+  const rejected = structuredClone(prov);
+  rejected.decks["hec-pre-med-bio"].cards["hec-bio-01"].questionKeys = ["usat-hec3-513"];
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, rejected, bank, units, 6);
+  assert.ok(res.errors.some((e) => e.includes("academically rejected anchor usat-hec3-513")));
+
+  const unreviewed = structuredClone(prov);
+  unreviewed.decks["hec-pre-med-bio"].cards["hec-bio-01"].questionKeys = ["usat-hec3-519"];
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, unreviewed, bank, units, 6);
+  assert.ok(res.errors.some((e) => e.includes("outside the task's corroborated source allowlist")));
+
+  res = auditFlashcardDeck({ ...task, subject: "Chemistry" }, FLASHCARD_DECKS, prov, bank, units, 6);
+  assert.ok(res.errors.some((e) => e.includes("subject Biology != declared Chemistry")));
+
+  const noReview = structuredClone(prov);
+  delete noReview.decks["hec-pre-med-bio"].academicReview;
+  res = auditFlashcardDeck(task, FLASHCARD_DECKS, noReview, bank, units, 6);
+  assert.ok(res.errors.some((e) => e.includes("missing substantive independent academicReview")));
 });

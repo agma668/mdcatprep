@@ -1,0 +1,114 @@
+{
+  "test": "mdcat",
+  "kind": "flashcards",
+  "deck": "physics-atomic-nuclear",
+  "title": "Quantum, Atomic & Nuclear Depth (P-14 · P-15 · P-16)",
+  "subject": "Physics",
+  "description": "Deeper MDCAT/NUMS recall for modern physics, hydrogen spectra and nuclear physics: transformations, limits, worked relations and the traps behind the short base cards.",
+  "count": 20,
+  "cards": [
+    {
+      "id": "phy-atn-01",
+      "front": "How did Planck’s oscillator rule remove the ultraviolet catastrophe, beyond simply writing E = hf?",
+      "back": "Oscillators exchange energy in quanta Eₙ = nhf. When hf ≫ k_BT, high-frequency modes are thermally suppressed, so radiated power falls instead of diverging at short wavelength.",
+      "hint": "Discrete energy + Boltzmann occupation."
+    },
+    {
+      "id": "phy-atn-02",
+      "front": "Einstein photoelectric equation: connect work function φ, threshold frequency f₀, K_max and stopping potential V_s.",
+      "back": "K_max = hf − φ = eV_s, with f₀ = φ/h. Below f₀ no intensity causes emission; above f₀, greater intensity raises photoelectron count/current, not K_max or V_s."
+    },
+    {
+      "id": "phy-atn-03",
+      "front": "Which frames measure proper time τ₀ and proper length L₀, and how do moving-frame intervals compare?",
+      "back": "τ₀ uses one clock where both events co-occur; Δt = γτ₀ is longer. L₀ is measured in the object’s rest frame; length parallel to motion is L = L₀/γ, while transverse length is unchanged.",
+      "hint": "At 0.60c, γ = 1.25."
+    },
+    {
+      "id": "phy-atn-04",
+      "front": "Distinguish rest energy, total relativistic energy and kinetic energy for a particle of rest mass m.",
+      "back": "E₀ = mc², E = γmc² and K = (γ − 1)mc². At 0.60c, K = 0.25mc² (classical ½mv² gives 0.18mc²); reaching c would require infinite energy for m > 0."
+    },
+    {
+      "id": "phy-atn-05",
+      "front": "Compton scattering: why does scattered wavelength increase, and which angle gives the largest shift?",
+      "back": "The photon transfers energy and momentum to a recoiling quasi-free electron, so hf′ < hf and λ′ > λ. Δλ = [h/(m_e c)](1 − cos θ) is maximal at 180°: 2h/(m_e c) ≈ 4.86 pm."
+    },
+    {
+      "id": "phy-atn-06",
+      "front": "If an electron’s position uncertainty is reduced by a factor of ten, what happens to its minimum momentum uncertainty?",
+      "back": "The lower bound rises tenfold: Δp_x,min = ħ/(2Δx), because Δx Δp_x ≥ ħ/2 = h/(4π). This reciprocal spread is intrinsic to the quantum state, not merely an imperfect detector."
+    },
+    {
+      "id": "phy-atn-07",
+      "front": "Why does electron–positron pair production near a heavy nucleus require ≈1.02 MeV and the nucleus’s presence?",
+      "back": "Creating both rest masses needs at least 2m_ec² = 2(0.511 MeV) = 1.022 MeV. The heavy nucleus absorbs recoil so energy and momentum can both be conserved."
+    },
+    {
+      "id": "phy-atn-08",
+      "front": "In Bohr’s model, how do orbital angular momentum L_n and radius r_n scale with n and nuclear charge Z?",
+      "back": "L_n = mvr_n = nħ = nh/(2π), so L_n ∝ n. For a one-electron species, r_n = a₀n²/Z (a₀ = 0.529 Å); He⁺ at n = 2 has r₂ = 2a₀ = 1.058 Å."
+    },
+    {
+      "id": "phy-atn-09",
+      "front": "Hydrogen excitation versus ionisation: compare ground → n = 2 with ionisation from n = 1 and from n = 2.",
+      "back": "Using E_n = −13.6/n² eV: ground → n = 2 needs 10.2 eV; ground ionisation needs 13.6 eV; ionising an atom already at n = 2 needs only 3.40 eV (ionisation potential 3.40 V)."
+    },
+    {
+      "id": "phy-atn-10",
+      "front": "How does hydrogen-like energy scaling change the ground-state binding energy of He⁺ (Z = 2)?",
+      "back": "E_n = −13.6 Z²/n² eV, so He⁺ ground energy is −13.6 × 4 = −54.4 eV and its ionisation energy is +54.4 eV—four times hydrogen’s."
+    },
+    {
+      "id": "phy-atn-11",
+      "front": "Calculate the energy and approximate wavelength of hydrogen’s Hα line (n = 3 → n = 2).",
+      "back": "ΔE = 13.6(1/2² − 1/3²) = 1.89 eV. With hc ≈ 1240 eV·nm, λ = hc/ΔE ≈ 656 nm: the red Balmer line.",
+      "hint": "Energy gap first, then λ = hc/E."
+    },
+    {
+      "id": "phy-atn-12",
+      "front": "For any hydrogen series, which transitions give its longest-wavelength line and its series limit?",
+      "back": "Longest λ: (n_f + 1) → n_f (smallest gap). Series limit (shortest λ, highest f): ∞ → n_f. Thus Lyman’s longest line is 2 → 1 (122 nm), while Balmer’s limit is ∞ → 2 (3.40 eV); Paschen ends on n = 3 in infrared."
+    },
+    {
+      "id": "phy-atn-13",
+      "front": "Many hydrogen atoms are excited to n = 4: at most how many distinct lines can the ensemble emit, and how many photons can one atom emit?",
+      "back": "The ensemble can show C(4,2) = 4(4 − 1)/2 = 6 distinct wavelengths, one per level pair. One atom follows a single cascade: at most 3 photons (4 → 3 → 2 → 1), or as few as 1 directly."
+    },
+    {
+      "id": "phy-atn-14",
+      "front": "Why do 12.5 eV electrons excite hydrogen to n = 2 and n = 3, whereas a photon needs an exact line energy?",
+      "back": "A bound–bound photon absorption must match ΔE (within linewidth), producing dark absorption lines from white light. A colliding electron may donate 10.2 or 12.09 eV and keep the remainder, but 12.5 eV cannot reach n = 4 (12.75 eV) or ionise (13.6 eV)."
+    },
+    {
+      "id": "phy-atn-15",
+      "front": "How do α, β⁻ and γ emissions change A and Z—and what daughter follows ⁶⁰₂₇Co β⁻ decay then γ emission?",
+      "back": "α: A − 4, Z − 2. β⁻: A unchanged, Z + 1. γ: neither changes. Therefore ⁶⁰₂₇Co → ⁶⁰₂₈Ni* → ⁶⁰₂₈Ni; γ only releases excitation energy."
+    },
+    {
+      "id": "phy-atn-16",
+      "front": "Activity–half-life workflow: relate A, λ and T₁/₂, then find T₁/₂ when counts fall 520 → 100 min⁻¹ in 90 min with 40 min⁻¹ background.",
+      "back": "A = λN and T₁/₂ = ln2/λ. Subtract background first: 480 → 60 min⁻¹ is 1/8 = (1/2)³, so three half-lives elapsed and T₁/₂ = 90/3 = 30 min. Equal N with λ_P = 4λ_Q gives A_P:A_Q = 4:1 and T_P:T_Q = 1:4."
+    },
+    {
+      "id": "phy-atn-17",
+      "front": "An undecayed nucleus has already survived ten half-lives: is it more likely to decay in the next minute than a newly formed identical nucleus?",
+      "back": "No. Radioactive decay is memoryless: every undecayed nucleus of that isotope has the same probability λΔt in the next short interval, regardless of its previous survival time."
+    },
+    {
+      "id": "phy-atn-18",
+      "front": "Why can both heavy-nucleus fission and light-nucleus fusion release energy—and how is Q found from binding energies?",
+      "back": "Products move toward higher binding energy per nucleon near the iron/nickel peak. Q = BE_final − BE_initial; two deuterons (2.2 MeV each) forming He-4 (28.3 MeV) release 28.3 − 4.4 = 23.9 MeV."
+    },
+    {
+      "id": "phy-atn-19",
+      "front": "Absorbed dose versus equivalent dose: a 0.25 kg organ receives 0.010 J from α (w_R = 20) and 0.015 J from γ (w_R = 1).",
+      "back": "Absorbed dose D = E/m in gray: 0.04 Gy + 0.06 Gy = 0.10 Gy. Equivalent dose H = Σw_RD_R in sievert: 20(0.04) + 1(0.06) = 0.86 Sv. Gy measures energy; Sv weights biological effect."
+    },
+    {
+      "id": "phy-atn-20",
+      "front": "A point γ source gives dose rate D at 1 m: where is it D/9, and why is Tc-99m preferable to an implanted α tracer for imaging?",
+      "back": "At 3.0 m, because dose rate follows 1/r² (neglecting attenuation/scatter). Tc-99m’s γ photons escape for external detection and its ≈6 h half-life limits residual dose; α is short-range and highly damaging inside tissue."
+    }
+  ]
+}

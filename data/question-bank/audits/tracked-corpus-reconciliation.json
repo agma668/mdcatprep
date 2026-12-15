@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T01:29:30.102Z",
-  "duration_ms": 5710,
+  "generated_at": "2026-12-15T00:41:31.139Z",
+  "duration_ms": 6120,
   "mode": "read_only_dry_run_no_bank_or_db_writes",
   "curriculumVersion": "PMDC-2025",
   "canonicalRegistry": "data/question-bank/pmdc-2025-units.json",

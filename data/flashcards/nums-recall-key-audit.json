@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "reviewedOn": "2026-12-10",
+  "sourceBank": "lib/nums-2025-paper.ts",
+  "policy": "Default deny. The generator records 25 cross-source overlaps and six letter disagreements but does not persist the six keys, and the two original PDFs are not currently available. Conservatively exclude every nums2025-keypdf-* overlap row (strictly containing all six disagreements). Only the 16 solved-only anchors below are eligible, after an independent academic check of the printed option and underlying FSc relation. Source letters/options are preserved for audit and never silently re-keyed; card prompts must be rewritten.",
+  "officialStatus": "Third-party memory-based concept anchors only; never an official NUMS paper or answer key.",
+  "excludedOverlapFamily": {
+    "prefix": "nums2025-keypdf-",
+    "count": 25,
+    "keys": [
+      "nums2025-keypdf-2",
+      "nums2025-keypdf-3",
+      "nums2025-keypdf-4",
+      "nums2025-keypdf-5",
+      "nums2025-keypdf-6",
+      "nums2025-keypdf-7",
+      "nums2025-keypdf-8",
+      "nums2025-keypdf-9",
+      "nums2025-keypdf-10",
+      "nums2025-keypdf-11",
+      "nums2025-keypdf-12",
+      "nums2025-keypdf-13",
+      "nums2025-keypdf-14",
+      "nums2025-keypdf-15",
+      "nums2025-keypdf-16",
+      "nums2025-keypdf-17",
+      "nums2025-keypdf-20",
+      "nums2025-keypdf-22",
+      "nums2025-keypdf-23",
+      "nums2025-keypdf-24",
+      "nums2025-keypdf-27",
+      "nums2025-keypdf-28",
+      "nums2025-keypdf-29",
+      "nums2025-keypdf-30",
+      "nums2025-keypdf-31"
+    ]
+  },
+  "anchors": {
+    "nums2025-solved-57": {
+      "subject": "Biology",
+      "sourceLetter": "B",
+      "verifiedOption": "Glucose + Fructose",
+      "questionTextSha256": "d5f4371bae0196b58dacaef15a512ccd062c1aa312ffbcda9a20d1d82d1216c8",
+      "unitIds": [
+        "B-03"
+      ],
+      "derivation": "Complete sucrose hydrolysis gives glucose and fructose; the C1-to-C2 glycosidic linkage involves both anomeric carbons, independently confirming the printed monosaccharide pair.",
+      "corroboratingQuestionKeys": [
+        "chem-b6-c19-11",
+        "usat-hec3-540"
+      ]
+    },
+    "nums2025-solved-67": {
+      "subject": "Biology",
+      "sourceLetter": "C",
+      "verifiedOption": "Left atrium and left ventricle",
+      "questionTextSha256": "5fa6953b30bd7c6d00f7784f6674f782e05a7a746cd3cff68e0e3522bed6ac2c",
+      "unitIds": [
+        "B-11"
+      ],
+      "derivation": "The mitral/bicuspid valve is the left atrioventricular valve between left atrium and left ventricle; papillary-muscle/chordae mechanics corroborate its systolic role.",
+      "corroboratingQuestionKeys": [
+        "bio-b11-12"
+      ]
+    },
+    "nums2025-solved-70": {
+      "subject": "Biology",
+      "sourceLetter": "A",
+      "verifiedOption": "Fins of whales and forelimbs of birds",
+      "questionTextSha256": "505baeb62ff7503f537c32ecb5b1899f97a3f2870f2bd4dfcec587f76dcd1c9d",
+      "unitIds": [
+        "B-07"
+      ],
+      "derivation": "Whale flippers and avian forelimbs share the tetrapod pentadactyl developmental plan, so they are homologous despite functional divergence; insect wings provide the analogous contrast.",
+      "corroboratingQuestionKeys": [
+        "bio-b07-06"
+      ]
+    },
+    "nums2025-solved-78": {
+      "subject": "Biology",
+      "sourceLetter": "A",
+      "verifiedOption": "Bottleneck effect",
+      "questionTextSha256": "48586f1c808c11282c1e7fea2aee537ef65b99e3a7e97e298cbb997877f62659",
+      "unitIds": [
+        "B-07"
+      ],
+      "derivation": "A catastrophe-driven collapse in population size is a bottleneck: random survivor sampling reduces allelic diversity and intensifies drift, distinct from colonisation by a founder subset.",
+      "corroboratingQuestionKeys": [
+        "bio-b07-04"
+      ]
+    },
+    "nums2025-solved-84": {
+      "subject": "Biology",
+      "sourceLetter": "C",
+      "verifiedOption": "Anticodon loop (middle loop)",
+      "questionTextSha256": "551bd25b7911b8cb0ea7c304517f933c654dac2749d51444c4df36a1b976cd6a",
+      "unitIds": [
+        "B-10"
+      ],
+      "derivation": "Standard tRNA cloverleaf anatomy places the anticodon triplet on the anticodon loop, antiparallel to mRNA codons, while amino acids attach at the separate 3-prime CCA acceptor stem.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-95": {
+      "subject": "Biology",
+      "sourceLetter": "B",
+      "verifiedOption": "Fishes → Amphibians → Reptiles → Birds",
+      "questionTextSha256": "39c4e171cb512d656ae8abeb27279828add9166f74f191aca17ade6073d225f2",
+      "unitIds": [
+        "B-07"
+      ],
+      "derivation": "The conventional FSc first-appearance sequence of vertebrate grades is fishes, amphibians, reptiles, then birds; the card frames this as branching fossil history rather than modern linear descent.",
+      "corroboratingQuestionKeys": [
+        "bio-b07-12"
+      ]
+    },
+    "nums2025-solved-47": {
+      "subject": "Chemistry",
+      "sourceLetter": "A",
+      "verifiedOption": "6 × 10²³",
+      "questionTextSha256": "572fb3cd496703784a7035d05de5de1bb5fea01b33360bdda74a96359367d8e4",
+      "unitIds": [
+        "C-01"
+      ],
+      "derivation": "Balancing gives 2NaOH + H2SO4 -> Na2SO4 + 2H2O; 40/40 = 1 mol NaOH and 49/98 = 0.5 mol acid are exact 2:1 stoichiometry, yielding 1 mol water or about 6.022e23 molecules.",
+      "corroboratingQuestionKeys": [
+        "chem-c01-01"
+      ]
+    },
+    "nums2025-solved-56": {
+      "subject": "Chemistry",
+      "sourceLetter": "C",
+      "verifiedOption": "Amount of liquid",
+      "questionTextSha256": "b04be33787b4abce0bf89a83580f07fe70c30732e4b28f96547fd8e110593247",
+      "unitIds": [
+        "C-04"
+      ],
+      "derivation": "At fixed exposed area, temperature, humidity and airflow, the kinetic escape flux per unit area does not depend on total liquid volume; volume instead changes total drying time.",
+      "corroboratingQuestionKeys": [
+        "chem-c04-08"
+      ]
+    },
+    "nums2025-solved-87": {
+      "subject": "Chemistry",
+      "sourceLetter": "D",
+      "verifiedOption": "Hydrogen bonding",
+      "questionTextSha256": "f5f8cc65defb0d482f676de072463961692bcfcdd8dc4df2e47ec7034fc86b43",
+      "unitIds": [
+        "C-18"
+      ],
+      "derivation": "Carboxylic O-H donors and carbonyl acceptors form strong cyclic hydrogen-bonded dimers, independently explaining elevated boiling points and apparent doubled molar mass in inert benzene.",
+      "corroboratingQuestionKeys": [
+        "chem-c18-03"
+      ]
+    },
+    "nums2025-solved-89": {
+      "subject": "Chemistry",
+      "sourceLetter": "B",
+      "verifiedOption": "Half the difference between number of bonding and antibonding electrons",
+      "questionTextSha256": "a88fdef5d6257c91a9cc3b6f4a54f6de27cc9cefc8f0a0837d60b384dc136406",
+      "unitIds": [
+        "C-10"
+      ],
+      "derivation": "Molecular-orbital bond order is defined as half the excess of bonding over antibonding electrons; full O2 filling (10 bonding, 6 antibonding) checks the formula as (10-6)/2 = 2.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-90": {
+      "subject": "Chemistry",
+      "sourceLetter": "B",
+      "verifiedOption": "1,1-dibromoethane",
+      "questionTextSha256": "043e36cf6676f4fa75f11eeaed8b4302520cc2f234269867b819e01290cf374e",
+      "unitIds": [
+        "C-14"
+      ],
+      "derivation": "Successive Markovnikov additions to ethyne give CH2=CHBr then CH3-CHBr2; both bromines occupy C1, independently confirming 1,1-dibromoethane rather than the vicinal isomer.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-19": {
+      "subject": "Physics",
+      "sourceLetter": "A",
+      "verifiedOption": "3.6 MJ",
+      "questionTextSha256": "7ebe365e4708ad914ea991046964f72ae6ded4b43ac3144e6fe97332f0b532fb",
+      "unitIds": [
+        "P-09"
+      ],
+      "derivation": "SI dimensional conversion gives 1 kWh = (1000 J/s)(3600 s) = 3.6e6 J = 3.6 MJ; kilowatt-hour is therefore an energy unit, not a power unit.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-45": {
+      "subject": "Physics",
+      "sourceLetter": "A",
+      "verifiedOption": "Interference",
+      "questionTextSha256": "4d3880a5a5a0bb5f9868d95f6161eff86c19fc6947fccf092ce9ac1b9016ab8f",
+      "unitIds": [
+        "P-06"
+      ],
+      "derivation": "Superposition of two coherent waves produces interference: path/phase differences mλ/2πm give constructive maxima and (m+1/2)λ/(2m+1)π give destructive minima.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-59": {
+      "subject": "Physics",
+      "sourceLetter": "C",
+      "verifiedOption": "Frictional force",
+      "questionTextSha256": "3219a9913263a33f301f9738ba718a4a9d072726a84ac809312dc73e07a162f9",
+      "unitIds": [
+        "P-03"
+      ],
+      "derivation": "Kinetic friction opposes displacement along every segment, so its work is negative and path-length dependent even over a closed loop; this is the defining contrast with conservative forces.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-92": {
+      "subject": "Physics",
+      "sourceLetter": "B",
+      "verifiedOption": "Zero",
+      "questionTextSha256": "188f4e8a596486817b1a6ca32b96f024cd8cb5934e00d983aac383ed32abe336",
+      "unitIds": [
+        "P-10"
+      ],
+      "derivation": "The magnetic Lorentz force is F = q(v x B), so v = 0 gives exactly zero magnetic force; any initial acceleration of a stationary isolated charge would require another field or force.",
+      "corroboratingQuestionKeys": []
+    },
+    "nums2025-solved-94": {
+      "subject": "Physics",
+      "sourceLetter": "B",
+      "verifiedOption": "45°",
+      "questionTextSha256": "23847d585d7ad60d10471af33dee81817fe2077a1599baa91769ebee323de2ed",
+      "unitIds": [
+        "P-02"
+      ],
+      "derivation": "For level launch and landing without drag, R = u^2 sin(2theta)/g; sin(2theta) reaches its maximum 1 at theta = 45 degrees, with complementary angles giving equal range.",
+      "corroboratingQuestionKeys": [
+        "usat-el-p-022"
+      ]
+    }
+  },
+  "rejectedAnchors": {
+    "nums2025-solved-9": "Poor causal construction: racemisation requires planar carbocation geometry permitting two-face attack, not merely the words empty orbital.",
+    "nums2025-solved-13": "Temperature is unspecified although copper resistivity is temperature-dependent.",
+    "nums2025-solved-30": "Overbroad numerical generalisation about molecular-crystal melting points.",
+    "nums2025-solved-31": "Taxonomically defective: B lymphocytes are not a subtype of T lymphocyte.",
+    "nums2025-solved-32": "Uniform circular motion does not generally have average velocity equal to instantaneous velocity; over one period average velocity is zero.",
+    "nums2025-solved-35": "Sterilisation/food-treatment context is insufficient to distinguish UV surface treatment from penetrating radiation uniquely.",
+    "nums2025-solved-40": "Pepsinogen cleavage to pepsin is zymogen activation, not formation of an apoenzyme by cofactor removal.",
+    "nums2025-solved-42": "Sheet geometry/material is unspecified: an infinite non-conducting sheet gives sigma/(2 epsilon0), whereas just outside a conductor the field is sigma/epsilon0.",
+    "nums2025-solved-54": "No unique bond type: enzyme-substrate binding is usually non-covalent, while only particular mechanisms form transient covalent intermediates.",
+    "nums2025-solved-60": "Two valid chiral options: both 2-hydroxypropanoic acid (B) and 2-hydroxybutanedioic acid / malic acid (C) have a stereogenic carbon.",
+    "nums2025-solved-61": "Convention-dependent classification: 2- and 3-pentanone are variously drilled as position isomerism and ketone metamerism, so this is not a clean single-concept anchor.",
+    "nums2025-solved-74": "No reaction is specified; alkene/alkyne/alkane reactivity order is not universal across reaction types.",
+    "nums2025-solved-82": "Exact formalin composition is formulation-specific rather than a universal FSc invariant.",
+    "nums2025-solved-83": "Reagent and conditions are incomplete for a unique oily-layer test interpretation.",
+    "nums2025-solved-85": "Alternating voltage to direct voltage and alternating current to direct current both describe conventional rectification, so the options are not uniquely discriminating.",
+    "nums2025-solved-91": "Under standard rotating-coil convention, plane parallel to B has zero instantaneous flux but maximum flux-change rate/emf, not zero emf."
+  }
+}

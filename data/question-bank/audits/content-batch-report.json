@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
-  "queueVersion": "2026-12-10.t6-batch6",
-  "queueSha256": "4a95a672baaaea00007aa4530f32143a3218d97f9cc07878c28a221dcc1f7d55",
+  "queueVersion": "2026-12-10.t7-recall-decks",
+  "queueSha256": "85bf769932bee9fbd59f9e6780f6ceb5c2032a6f55f97f524c569a32d9cc2a2e",
   "totals": {
     "tasks": 21,
-    "shipped": 16,
-    "ready_to_author": 3,
+    "shipped": 19,
+    "ready_to_author": 0,
     "blocked_external": 2,
     "shippedMcqs": 535,
-    "shippedFlashcards": 66,
-    "flashcardDecksTotal": 16,
-    "flashcardCardsTotal": 409
+    "shippedFlashcards": 120,
+    "verifiedRecallCards": 16,
+    "flashcardDecksTotal": 22,
+    "flashcardCardsTotal": 463
   },
   "shippedBatches": [
     {
@@ -58,20 +59,24 @@
       "batchId": "t3-flashcards-core",
       "kind": "flashcard_deck",
       "deckId": "physics-vectors-ac",
+      "subject": "Physics",
       "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
       "count": 24,
       "keyedBankDerivedCards": 22,
-      "conceptCards": 2
+      "conceptCards": 2,
+      "verifiedRecallCards": 0
     },
     {
       "taskId": "q-mcat-flashcards-bioenergetics-immunity",
       "batchId": "t3-flashcards-core",
       "kind": "flashcard_deck",
       "deckId": "bio-bioenergetics-immunity",
+      "subject": "Biology",
       "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
       "count": 24,
       "keyedBankDerivedCards": 9,
-      "conceptCards": 15
+      "conceptCards": 15,
+      "verifiedRecallCards": 0
     },
     {
       "taskId": "q-mcat-p13-electronics-mcq",
@@ -279,6 +284,18 @@
       ]
     },
     {
+      "taskId": "q-mcat-atomic-nuclear-flashcards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "physics-atomic-nuclear",
+      "subject": "Physics",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 20,
+      "keyedBankDerivedCards": 20,
+      "conceptCards": 0,
+      "verifiedRecallCards": 0
+    },
+    {
       "taskId": "q-mcat-c03-c05-states-mcq",
       "batchId": "t5-batch1-gaps",
       "kind": "mcq_batch",
@@ -401,16 +418,87 @@
       ]
     },
     {
+      "taskId": "q-nums-recall-verified-cards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "nums-shared-fsc-bio",
+      "taskTargetCount": 16,
+      "subject": "Biology",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 6,
+      "keyedBankDerivedCards": 6,
+      "conceptCards": 0,
+      "verifiedRecallCards": 6
+    },
+    {
+      "taskId": "q-nums-recall-verified-cards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "nums-shared-fsc-chem",
+      "taskTargetCount": 16,
+      "subject": "Chemistry",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 5,
+      "keyedBankDerivedCards": 5,
+      "conceptCards": 0,
+      "verifiedRecallCards": 5
+    },
+    {
+      "taskId": "q-nums-recall-verified-cards",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "nums-shared-fsc-physics",
+      "taskTargetCount": 16,
+      "subject": "Physics",
+      "tests": "PMDC-family (MDCAT, NUMS & aligned boards)",
+      "count": 5,
+      "keyedBankDerivedCards": 5,
+      "conceptCards": 0,
+      "verifiedRecallCards": 5
+    },
+    {
       "taskId": "q-hec-flashcards-pre-med-chem",
       "batchId": "t3-flashcards-core",
       "kind": "flashcard_deck",
       "deckId": "hec-pre-med-chem",
+      "subject": "Chemistry",
       "tests": [
         "HEC USAT-M"
       ],
       "count": 18,
       "keyedBankDerivedCards": 18,
-      "conceptCards": 0
+      "conceptCards": 0,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-hec-flashcards-pre-med-bio-phys",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "hec-pre-med-bio",
+      "taskTargetCount": 18,
+      "subject": "Biology",
+      "tests": [
+        "HEC USAT-M"
+      ],
+      "count": 12,
+      "keyedBankDerivedCards": 12,
+      "conceptCards": 0,
+      "verifiedRecallCards": 0
+    },
+    {
+      "taskId": "q-hec-flashcards-pre-med-bio-phys",
+      "batchId": "t7-recall-decks",
+      "kind": "flashcard_deck",
+      "deckId": "hec-pre-med-phys",
+      "taskTargetCount": 18,
+      "subject": "Physics",
+      "tests": [
+        "HEC USAT-M"
+      ],
+      "count": 6,
+      "keyedBankDerivedCards": 5,
+      "conceptCards": 1,
+      "verifiedRecallCards": 0
     },
     {
       "taskId": "q-mcat-batch3-own-unit-depth-mcq",
@@ -896,41 +984,13 @@
       ]
     }
   ],
-  "nextActions": [
-    {
-      "id": "q-mcat-atomic-nuclear-flashcards",
-      "track": "mdcat",
-      "kind": "flashcard_deck",
-      "title": "P-15 Atomic Spectra & P-16 Nuclear Physics concept + verified-key recall deck (shared MDCAT/NUMS)",
-      "target": "physics-atomic-nuclear",
-      "crosswalkPreview": [],
-      "prerequisite": "Skip existing phy-el-07/08/16/17/18/19 and chem-atom-20 facts or go strictly deeper; cite only HW/runtime rows whose key is corroborated."
-    },
-    {
-      "id": "q-nums-recall-verified-cards",
-      "track": "nums",
-      "kind": "flashcard_deck",
-      "title": "Shared FSc recall cards from independently verified NUMS 2025 memory-based concepts (rewritten, never verbatim recall text)",
-      "target": "nums-shared-fsc-recall",
-      "crosswalkPreview": [],
-      "prerequisite": "Exclude all six source-key disagreements in lib/nums-2025-paper.ts and any item whose key is not independently verified; label deck shared FSc recall, not an official NUMS paper."
-    },
-    {
-      "id": "q-hec-flashcards-pre-med-bio-phys",
-      "track": "hec",
-      "kind": "flashcard_deck",
-      "title": "BFAP Pre-Medical Biology & Physics recall decks (20 Bio + 11 Physics section weightings, Batch-IV)",
-      "target": "hec-pre-med-bio",
-      "crosswalkPreview": [],
-      "prerequisite": "Use only clean usat-notes sections 3 & 5 plus keyed usat-el-* / independently verified usat-hec3-* concepts; avoid textbook-figure traps (e.g. 500 ml/g ammonia) and keep tests: ['HEC USAT-M']."
-    }
-  ],
+  "nextActions": [],
   "blocked": [
     {
       "id": "q-nums-2026-syllabus-reconcile",
       "track": "nums",
-      "title": "Reconcile a dedicated official NUMS syllabus (Paper-I weightages + Paper-II psychological specification)",
-      "blocker": "No verified official current NUMS syllabus / psych specification is stored in-repo. Until supplied from an official NUMS document, NUMS stays 'Content in progress', uses shared PMDC-family decks, and keeps Paper-II psych unadvertised."
+      "title": "Reconcile the next official NUMS syllabus cycle and a populated Paper-II psychological specification",
+      "blocker": "The official NUMS-2026 Paper-I TOS is SHA-pinned, but its Paper-II content page is blank and no official next-cycle NUMS syllabus or populated psych specification is stored in-repo. Until an official document is supplied, NUMS stays Content in progress, uses shared PMDC-family decks, and keeps Paper-II psych unadvertised."
     },
     {
       "id": "q-hec-standard-usat-workflow",
@@ -941,17 +1001,25 @@
   ],
   "inputHashes": {
     "data/flashcards/deck-provenance.json": "975794fbc9a9c247e26242698e0e20fe5b7bc9636296ece45896695916ab93f3",
-    "data/question-bank/content-queue.json": "4a95a672baaaea00007aa4530f32143a3218d97f9cc07878c28a221dcc1f7d55",
+    "data/flashcards/nums-recall-key-audit.json": "be376b5a03144b0e7142c5aa63dc3039658dcbd22909792a37cb6c8369aa2c6c",
+    "data/flashcards/recall-deck-provenance.json": "0a407bc1c6554a2a897006a299f2da65fc287e03b1021e20185d0db66ecb030b",
+    "data/question-bank/content-queue.json": "85bf769932bee9fbd59f9e6780f6ceb5c2032a6f55f97f524c569a32d9cc2a2e",
     "lib/bfap-own-expansion-b6-questions.ts": "8ea22c3f27dff148bc24edd670149140beb51c3c4713ef33136a61d4e0972583",
     "lib/chemistry-gap-questions.ts": "16a9a25bae46fd385e00f3ca4a6ae6266f4af2e6619bf400554e623858a8b514",
-    "lib/flashcards/flashcards-data.ts": "47e704b8f2a20bf72c75814012fcfd3745a6a31abd17280456bee5eb9401ec37",
+    "lib/flashcards/deck-chapters.ts": "e57b796c7ba68d1aa12e1e9be671c0b51fb993a16dff7895d752ebe0528c89b0",
+    "lib/flashcards/flashcards-data.ts": "46483528e6542f32aeb68070b3c391747c92ae09a9ab1a2c5930602bdd4aa34c",
     "lib/flashcards/flashcards-gap-decks.ts": "c273b048265970128fd2d55346ca07d3499a74a7a6a1da2d10f41e0c447847e9",
+    "lib/flashcards/flashcards-recall-decks.ts": "6f9cf0f12c2b299598aab88098b18b5c9ac8a54c1aa0c4f48ca789bf75a795e3",
     "lib/lr-gap-questions.ts": "7a7e9e3390c34cb664d60f210de86cd510e55818f0bc43f9b07d78af20ec9410",
     "lib/mdcat-own-depth-b3-questions.ts": "31c5a41906d9b663580f4e35419edbf085444d99a34d7b52533833ed2d591994",
     "lib/mdcat-own-depth-b4-questions.ts": "29eb09e54f730b46d1314523869b0b8772ae666fdf99d4a62a39cbdd020f7571",
     "lib/mdcat-own-depth-b5-questions.ts": "bc220b3d22370e87cf454f1a0d2a554b95c3735307440c2cff67bdbd91e92787",
     "lib/mdcat-own-depth-b6-questions.ts": "7a85097e4fb5eae58177e7a79c17eb641ec7c96395cc2876e83dbb0181ae97a6",
     "lib/mdcat-own-depth-questions.ts": "d758e3d1c37c1980d92b8667dbba4c0569cfd0c4c1efa620b8f7877065d06a79",
-    "lib/physics-gap-questions.ts": "f5620e971a35028defe448a1a189cc18d1c0afcbcfda87e5391bd22decd84c50"
+    "lib/mdcat.ts": "b474ece47b1a2c336a35c78bc4fdf97424b2eea27261149dac2a32c3b38cde40",
+    "lib/nums-2025-paper.ts": "23de13051b9b058c70cf21b65d7c0a850a9667d28598639cbd3d5b503d778fbc",
+    "lib/physics-gap-questions.ts": "f5620e971a35028defe448a1a189cc18d1c0afcbcfda87e5391bd22decd84c50",
+    "lib/usat-comprehensive-bank.ts": "920bcc0c70bac43fd1a23c0f1d58b9e293f6f9ecef561d362c25da0037941324",
+    "lib/usat-notes.ts": "18c8084c586a35bf64bd0136b4642057cd02f16465e10fb635248d255e2f9418"
   }
 }

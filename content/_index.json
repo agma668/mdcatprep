@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:29:23.395Z",
+  "generated_at": "2026-12-15T00:41:20.933Z",
   "generator": "node --experimental-strip-types scripts/build-content-library.mjs",
   "schema": {
     "question": {
@@ -26,11 +26,11 @@
     "medical_unfiled": 4448,
     "medical_past_paper_sets": 2663,
     "other_bank_questions": 730,
-    "flashcards": 409,
-    "flashcard_decks": 16,
+    "flashcards": 463,
+    "flashcard_decks": 22,
     "notes_units": 52,
-    "files": 168,
-    "bytes": 9264018
+    "files": 174,
+    "bytes": 9287465
   },
   "banks": [
     {
@@ -445,9 +445,11 @@
     "etea/README.md",
     "giki/README.md",
     "hec-usat-m/README.md",
+    "hec-usat-m/flashcards/biology/hec-pre-med-bio/cards.json",
     "hec-usat-m/flashcards/chemistry/hec-pre-med-chem/cards.json",
     "hec-usat-m/flashcards/english/usat-m-vocab/cards.json",
     "hec-usat-m/flashcards/mathematics/usat-m-core/cards.json",
+    "hec-usat-m/flashcards/physics/hec-pre-med-phys/cards.json",
     "hec-usat-m/mcqs/biology/questions.json",
     "hec-usat-m/mcqs/chemistry/questions.json",
     "hec-usat-m/mcqs/physics/questions.json",
@@ -468,11 +470,15 @@
     "mdcat/flashcards/biology/bio-genetics/cards.json",
     "mdcat/flashcards/biology/bio-molecules/cards.json",
     "mdcat/flashcards/biology/bio-physiology/cards.json",
+    "mdcat/flashcards/biology/nums-shared-fsc-bio/cards.json",
     "mdcat/flashcards/chemistry/chem-foundation/cards.json",
     "mdcat/flashcards/chemistry/chem-organic/cards.json",
     "mdcat/flashcards/chemistry/chem-reactions/cards.json",
+    "mdcat/flashcards/chemistry/nums-shared-fsc-chem/cards.json",
     "mdcat/flashcards/english/eng-vocab/cards.json",
     "mdcat/flashcards/english/english-grammar-vocab/cards.json",
+    "mdcat/flashcards/physics/nums-shared-fsc-physics/cards.json",
+    "mdcat/flashcards/physics/physics-atomic-nuclear/cards.json",
     "mdcat/flashcards/physics/physics-motion/cards.json",
     "mdcat/flashcards/physics/physics-vectors-ac/cards.json",
     "mdcat/flashcards/physics/physics-waves-electricity/cards.json",
