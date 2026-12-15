@@ -53,3 +53,6 @@ jobs:
 
       - name: Verify anti-leakage PMDC item sorter (30 pinned inputs)
         run: node --no-warnings scripts/propose-pmdc-item-units.mjs --check > /dev/null
+
+      - name: Build production bundle
+        run: npm run build
