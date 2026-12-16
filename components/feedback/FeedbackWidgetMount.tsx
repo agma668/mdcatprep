@@ -26,6 +26,7 @@ export default function FeedbackWidgetMount() {
   const path = pathname ?? "";
   const hideBelowDesktop =
     path === "/" ||
+    path.startsWith("/topicals/") ||
     [
       "/practice/session",
       "/practice/sample",
