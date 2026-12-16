@@ -1,0 +1,2602 @@
+{
+  "schema_version": 1,
+  "batch_id": "PHYS-MDCAT-REVIEW-2026-12-08-B007",
+  "created_at": "2026-12-08",
+  "base_ref": "main",
+  "base_commit": "5d6f0e7e47f1bcd3f4438c8838000a88f035f2da",
+  "source_path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+  "source_blob_sha": "bd6d72d127005a9d1d1a62711a9e807665b44b96",
+  "inventory_path": "data/question-bank/audits/mdcat-practice-bank-inventory.json",
+  "inventory_blob_sha": "f9b2b8ffa5cb7bd1dfa0745ade0f27716729c12d",
+  "crosswalk_path": "data/question-bank/mdcat-chapter-crosswalk.json",
+  "crosswalk_blob_sha": "22f6b6b916d87623ed2aa062e9acecbfb507ea17",
+  "crosswalk_status": "proposed_review_required",
+  "syllabus_version": "PMDC-2025-provisional",
+  "fingerprint_spec": "FNV-1a-64 over exact UTF-8 Markdown question block, from source occurrence line through the line before the next question or chapter heading.",
+  "scope": {
+    "subject": "Physics",
+    "selection": "all 91 remaining Physics occurrences with topic_classification_status=not_classified after excluding B005 and B006",
+    "prior_batches": [
+      "PHYS-MDCAT-REVIEW-2026-12-06-B005",
+      "PHYS-MDCAT-REVIEW-2026-12-07-B006"
+    ],
+    "selection_count": 91
+  },
+  "counts": {
+    "selected": 91,
+    "review": 91,
+    "hold": 0,
+    "mapped": 0,
+    "unique_occurrence_ids": 91,
+    "overlap_with_b005": 0,
+    "overlap_with_b006": 0
+  },
+  "distributions": {
+    "source_chapter": {
+      "Thermodynamics": 6,
+      "Waves": 85
+    },
+    "candidate_chapter": {
+      "Heat and Thermodynamics": 6,
+      "Oscillations and Waves": 81,
+      "Light and Optics": 3,
+      "Modern Physics": 1
+    },
+    "candidate_topic": {
+      "Heat and Thermodynamics": 6,
+      "Oscillations and Waves": 81,
+      "Light and Optics": 3,
+      "Modern Physics": 1
+    }
+  },
+  "records": [
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16410",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16410,
+        "question_number": 3408,
+        "source_chapter": "Thermodynamics"
+      },
+      "evidence": {
+        "stem_excerpt": "The enthalpy of a system is defined as:",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Thermodynamic state functions or free-energy concepts appear in the Physics source section; retain REVIEW because the source/crosswalk may need subject-boundary adjudication.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1074af8c2623e9dd"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16413",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16413,
+        "question_number": 3409,
+        "source_chapter": "Thermodynamics"
+      },
+      "evidence": {
+        "stem_excerpt": "The change in enthalpy is equal to the heat transferred at constant:",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Thermodynamic state functions or free-energy concepts appear in the Physics source section; retain REVIEW because the source/crosswalk may need subject-boundary adjudication.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "24089371b280ebf7"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16416",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16416,
+        "question_number": 3410,
+        "source_chapter": "Thermodynamics"
+      },
+      "evidence": {
+        "stem_excerpt": "The Gibbs free energy of a system is defined as:",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Thermodynamic state functions or free-energy concepts appear in the Physics source section; retain REVIEW because the source/crosswalk may need subject-boundary adjudication.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "810a14fc40cd1686"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16419",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16419,
+        "question_number": 3411,
+        "source_chapter": "Thermodynamics"
+      },
+      "evidence": {
+        "stem_excerpt": "A spontaneous process occurs at constant temperature and pressure if the change in Gibbs free energy is:",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Thermodynamic state functions or free-energy concepts appear in the Physics source section; retain REVIEW because the source/crosswalk may need subject-boundary adjudication.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "5b46f87eafde97cf"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16422",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16422,
+        "question_number": 3412,
+        "source_chapter": "Thermodynamics"
+      },
+      "evidence": {
+        "stem_excerpt": "A gas inside a piston expands from an initial volume of 0.2 m³ to a final volume of 0.5 m³ at a constant pressure of 150 kPa. How much work is done by the gas?",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem asks about pressure-volume work in a gas process; candidate follows the Physics thermodynamics source section.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "af8c9672b9c4dce4"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16425",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16425,
+        "question_number": 3413,
+        "source_chapter": "Thermodynamics"
+      },
+      "evidence": {
+        "stem_excerpt": "The Helmholtz free energy of a system is defined as:",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Heat and Thermodynamics",
+        "topic": "Heat and Thermodynamics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Thermodynamic state functions or free-energy concepts appear in the Physics source section; retain REVIEW because the source/crosswalk may need subject-boundary adjudication.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "325908b931dab558"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16432",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16432,
+        "question_number": 3414,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which of a following is a primary characteristic of a mechanical wave?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "8dbe560f965bac3c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16439",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16439,
+        "question_number": 3415,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In a transverse wave, the particles of the medium oscillate in which direction relative to the wave's direction of propagation?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "952b633e0a7220a9"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16446",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16446,
+        "question_number": 3416,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The relationship between wave speed (v), frequency (f), and wavelength (λ) is given by:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "0afbe6f490094fd2"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16453",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16453,
+        "question_number": 3417,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "When two waves meet at a point in a medium simultaneously, the resultant displacement is the vector sum of the individual displacements. This is known as the:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1c05d46a41c8f9f4"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16460",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16460,
+        "question_number": 3418,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Constructive interference occurs when two waves meet in phase, meaning their path difference is:",
+        "inventory_structural_status": "answer_only_no_options"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "ac797d17d2006219"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16463",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16463,
+        "question_number": 3419,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "When a wave is reflected from a denser medium, what is the phase change it undergoes?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "25d3b953248e3226"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16470",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16470,
+        "question_number": 3420,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Stationary waves are formed by the superposition of two identical waves traveling:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "e35ae11304fed4a5"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16477",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16477,
+        "question_number": 3421,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In a stationary wave, the points of zero amplitude are called:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "4c16153bf254ca6a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16484",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16484,
+        "question_number": 3422,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The distance between two consecutive nodes in a stationary wave is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "937e9541f6a71dd6"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16491",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16491,
+        "question_number": 3423,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "For a stretched string of length L fixed at both ends, the wavelength of the fundamental mode of vibration (first harmonic) is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1f412dbaa58db359"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16498",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16498,
+        "question_number": 3424,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "For an air column in a pipe closed at one end, which of the following is true for the resonant modes?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "9f68d6900b6e985a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16505",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16505,
+        "question_number": 3425,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "When a sound source moves towards a stationary observer, the apparent frequency heard by the observer:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "75bb59adb9bfa8c8"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16512",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16512,
+        "question_number": 3426,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which of the following is an application of the Doppler effect?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "84f91b8b4c063c1f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16519",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16519,
+        "question_number": 3427,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The compressions and rarefactions in a longitudinal wave are analogous to what features of a transverse wave?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "f397116fffafe23a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16526",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16526,
+        "question_number": 3428,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "What happens to the wavelength of a wave when it passes from a denser to a rarer medium?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "bb26118d3115dd9f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16533",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16533,
+        "question_number": 3429,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The energy of a wave is directly proportional to the square of its:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "37245bd230e3da5e"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16540",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16540,
+        "question_number": 3430,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In an open organ pipe (open at both ends), the fundamental frequency corresponds to a standing wave with:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "9a00144386ae508c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16547",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16547,
+        "question_number": 3431,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "For a given temperature, the speed of sound is greatest in which state of matter?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "b037dc7798f9122a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16554",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16554,
+        "question_number": 3432,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The effect of humidity on the speed of sound in air is that the speed:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "45eb9dde6a2c3603"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16561",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16561,
+        "question_number": 3433,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Two waves are said to be coherent if they have:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "2302cfa992e2f385"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16568",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16568,
+        "question_number": 3434,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The loudness of a sound is most closely related to its:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "2fffc5721f9b9e3e"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16575",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16575,
+        "question_number": 3435,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which phenomenon demonstrates that light waves are transverse?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Light and Optics",
+        "topic": "Light and Optics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem explicitly concerns a light-wave property or wave-optics principle; retain REVIEW because the source chapter is Waves and the crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "e955a1947d14a15a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16582",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16582,
+        "question_number": 3436,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "If the tension in a stretched string is quadrupled, its fundamental frequency of vibration becomes:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "b1ad299b12abeefc"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16589",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16589,
+        "question_number": 3437,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A wave pulse is a disturbance that is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "cfe9944f2bf485b0"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16596",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16596,
+        "question_number": 3438,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The time period of a simple pendulum is T. If its length is quadrupled, the new time period will be:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "36aed89aab48505c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16603",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16603,
+        "question_number": 3439,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A 'shock wave' or 'sonic boom' is produced when an object travels:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "11c1584e57216f48"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16610",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16610,
+        "question_number": 3440,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The quality or timbre of a musical sound depends on:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "b3ad12f617cde241"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16617",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16617,
+        "question_number": 3441,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The bending of waves as they pass through a narrow opening or around an obstacle is called:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "782064979de7b1db"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16624",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16624,
+        "question_number": 3442,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Two points on a wave are in the same phase if the distance between them is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "887409dd6f23390f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16631",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16631,
+        "question_number": 3443,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The speed of a transverse wave on a stretched string is given by v = √(T/μ). The term μ represents:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "6b79f7c97c9d1250"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16638",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16638,
+        "question_number": 3444,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "If the length of a pipe closed at one end is 0.25 m, what is the wavelength of its fundamental resonant frequency?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "532ecbb24200ea1a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16645",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16645,
+        "question_number": 3445,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "An observer is moving away from a stationary source of sound. The apparent pitch heard by the observer will be:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "a2c68cc5b726090f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16652",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16652,
+        "question_number": 3446,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which of the following does NOT change when a wave enters a new medium?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "a2a446e92ebaa5c5"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16659",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16659,
+        "question_number": 3447,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The intensity of a wave from a point source decreases with distance (r) from the source according to which relationship?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "a272111744c5eb18"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16666",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16666,
+        "question_number": 3448,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A string vibrates in 5 segments (loops). This corresponds to which harmonic?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "3fac9cd03ca37547"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16673",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16673,
+        "question_number": 3449,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "What is the phase difference between particles at a node and an adjacent antinode in a stationary wave?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "c653504068b65484"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16680",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16680,
+        "question_number": 3450,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The phenomenon of 'resonance' occurs when the frequency of an applied force is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "556239d2361a7787"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16687",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16687,
+        "question_number": 3451,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A sound wave has a frequency of 500 Hz and a speed of 340 m/s. What is its wavelength?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "9be62939003b8500"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16694",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16694,
+        "question_number": 3452,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "If a wave reflects from a 'free end' or a less dense medium, the reflected wave has a phase change of:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "410093784ec4fdb4"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16701",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16701,
+        "question_number": 3453,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In the equation for a progressive wave, y = A sin(kx - ωt), the term 'k' is known as the:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "127d22d870956942"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16708",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16708,
+        "question_number": 3454,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The energy in a stationary wave is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "b19abf07dad81c7a"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16715",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16715,
+        "question_number": 3455,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The second overtone of a closed organ pipe is equivalent to which harmonic?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1969d794382b09a6"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16722",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16722,
+        "question_number": 3456,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The maximum velocity of a particle in a simple harmonic wave (v\\_max = ωA) occurs when the particle is at:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "9f5aa7cf6d0e150f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16729",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16729,
+        "question_number": 3457,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "How does the speed of sound in air change if the absolute temperature is quadrupled?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "938e2177a8c7236d"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16736",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16736,
+        "question_number": 3458,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Two sound waves have frequencies of 400 Hz and 405 Hz. What is the time interval between successive beats?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "5560f3144ea0b699"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16743",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16743,
+        "question_number": 3459,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "What is the phase difference between two points on a progressive wave separated by a distance of λ/4?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "823d6bc450ec6382"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16750",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16750,
+        "question_number": 3460,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Red shift in the light from distant galaxies is an example of:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Modern Physics",
+        "topic": "Modern Physics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem identifies cosmological red shift; candidate is Modern Physics rather than a mechanical-wave topic, pending human syllabus review.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "e8ec4f8310e08417"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16757",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16757,
+        "question_number": 3461,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "When a longitudinal wave travels through a medium, what is transported?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "2382e7a6ca55728c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16764",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16764,
+        "question_number": 3462,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The second overtone of a vibrating string fixed at both ends corresponds to which harmonic?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "8b53d6178a2cbc7f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16771",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16771,
+        "question_number": 3463,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In a displacement-position graph of a wave, the amplitude is represented by the:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "d8b118216a5c6cb9"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16778",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16778,
+        "question_number": 3464,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In a resonance tube, if the first resonance is at length L₁ and the second is at L₂, the wavelength is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "42151785e1acb21d"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16785",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16785,
+        "question_number": 3465,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In the equation y = A sin(kx - ωt), the term ω represents the:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "f245835b6baabbff"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16792",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16792,
+        "question_number": 3466,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "If the density of a gas is quadrupled at constant pressure, the speed of sound will:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "b94b258142a3d0b6"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16799",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16799,
+        "question_number": 3467,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Destructive interference will be complete if the two interfering waves have:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "7628a37497e04b65"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16806",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16806,
+        "question_number": 3468,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "All particles in a stationary wave between two consecutive nodes vibrate:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "691b075e9149aae1"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16813",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16813,
+        "question_number": 3469,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The speed of light in a vacuum is 3×10⁸ m/s. What is its speed in a medium with a refractive index of 1.5?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Light and Optics",
+        "topic": "Light and Optics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem explicitly concerns a light-wave property or wave-optics principle; retain REVIEW because the source chapter is Waves and the crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "fe1077b0dc61f334"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16820",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16820,
+        "question_number": 3470,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A string of length L has frequency f. If length is halved and tension is doubled, the new frequency will be:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "acd5f5cead58d170"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16827",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16827,
+        "question_number": 3471,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The 'pitch' of a musical note is determined by its:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "4926e0ed89b9d470"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16834",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16834,
+        "question_number": 3472,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which of these is NOT a mechanical wave?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "8f1af8cdc794c678"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16841",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16841,
+        "question_number": 3473,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The SI unit of wave number (k) is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "ffbce3eb36319cde"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16848",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16848,
+        "question_number": 3474,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "At the crest of a transverse wave, the instantaneous acceleration of a particle is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "c1c8294d7ed2c12c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16855",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16855,
+        "question_number": 3475,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The wave velocity (v) is related to the maximum particle velocity (v\\_max) by:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "57a7a5e9ef3a9bb7"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16862",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16862,
+        "question_number": 3476,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Huygens' principle can be used to explain:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Light and Optics",
+        "topic": "Light and Optics"
+      },
+      "confidence": "medium",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem explicitly concerns a light-wave property or wave-optics principle; retain REVIEW because the source chapter is Waves and the crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "4f68d4ecdfabb48f"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16869",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16869,
+        "question_number": 3477,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A wave is described by y(x,t) = 0.05 sin(2πx - 4πt). What is its speed?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "c0ade998ece6b308"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16876",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16876,
+        "question_number": 3478,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Ultrasound has a frequency that is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "b9612d164d923044"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16883",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16883,
+        "question_number": 3479,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "When temperature increases, the frequency of a tuning fork:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1ea9cbce92fec58e"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16890",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16890,
+        "question_number": 3480,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "In stationary waves, the net transfer of energy is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "ec1a91d9934823ee"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16897",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16897,
+        "question_number": 3481,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A sonometer wire of length L vibrates in its fundamental mode. The standing wave has:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "bdcfa3e5c23b4dc6"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16904",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16904,
+        "question_number": 3482,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which of the following properties of a wave is independent of the others?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "89811419d28a676c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16911",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16911,
+        "question_number": 3483,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Earthquake waves are an example of:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "eddb2c996783c0af"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16918",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16918,
+        "question_number": 3484,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Two waves of equal amplitude and frequency interfere. The resultant amplitude is maximum when the phase difference is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "df86be7015f2466c"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16925",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16925,
+        "question_number": 3485,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A wave pulse on a string moves from a less dense to a more dense section. The pulse will be:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "18a61dd3ea77ea72"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16932",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16932,
+        "question_number": 3486,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The effect of loading a tuning fork with wax is to:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "209f4c01107e18dc"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16939",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16939,
+        "question_number": 3487,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Sound waves cannot be polarized because they:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "6b8a3868f141b9db"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16946",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16946,
+        "question_number": 3488,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Silence zones are created in an auditorium due to:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "ce790e4c7d3fa42e"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16953",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16953,
+        "question_number": 3489,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A simple pendulum has a time period T on Earth. If it is taken to the Moon (gravity is 1/6th of Earth's), its new time period will be:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "be6f315cf8d8de45"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16960",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16960,
+        "question_number": 3490,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which statement is true for both longitudinal and transverse waves?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "8464cbd01344b0e7"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16967",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16967,
+        "question_number": 3491,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The intensity of a sound wave is proportional to the square of:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "4d32b098db6f2232"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16974",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16974,
+        "question_number": 3492,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The phenomenon where a vibrating body causes another body to vibrate with the same frequency is called:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "dbd0f61693a94eeb"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16981",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16981,
+        "question_number": 3493,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Two cars move in opposite directions at the same speed. If one blows a horn, the pitch heard by the other driver will be:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1c40f92d48008195"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16988",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16988,
+        "question_number": 3494,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The distance between a node and the next antinode in a stationary wave is:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "8839a8b675ede854"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L16995",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 16995,
+        "question_number": 3495,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "The spreading of a wave passing through an aperture is more pronounced when the:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "aef99e6943148ab9"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L17002",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 17002,
+        "question_number": 3496,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "A progressive wave is represented by y = 5 sin(100πt - 2πx). What is the wavelength of the wave?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "1c6521467cfef7d5"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L17009",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 17009,
+        "question_number": 3497,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Which of the following is an essential condition for producing beats?",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "74bdb0a8e45d969e"
+      }
+    },
+    {
+      "occurrence_id": "MDCAT_Practice_Questions.md:L17016",
+      "source": {
+        "path": "knowledge-base/questions/MDCAT_Practice_Questions.md",
+        "line": 17016,
+        "question_number": 3498,
+        "source_chapter": "Waves"
+      },
+      "evidence": {
+        "stem_excerpt": "Water waves are an example of:",
+        "inventory_structural_status": "four_option_marked_candidate"
+      },
+      "candidate": {
+        "subject": "Physics",
+        "chapter": "Oscillations and Waves",
+        "topic": "Oscillations and Waves"
+      },
+      "confidence": "high",
+      "syllabus_version": "PMDC-2025-provisional",
+      "status": "REVIEW",
+      "reason": "Stem directly concerns mechanical waves, sound, oscillation, interference, standing waves, resonance, or wave propagation; retain REVIEW because the source chapter crosswalk is provisional.",
+      "source_record_fingerprint": {
+        "algorithm": "FNV-1a-64",
+        "encoding": "UTF-8",
+        "scope": "exact Markdown question block from source line to next question/chapter heading",
+        "value": "efce9da3992f45ac"
+      }
+    }
+  ]
+}
