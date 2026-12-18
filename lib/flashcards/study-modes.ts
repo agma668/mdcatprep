@@ -115,16 +115,29 @@ export function normaliseAnswer(text: string): string {
     .trim()
 }
 
+/** A partial answer must be at least this long to count as an abbreviation. */
+const MIN_ABBREVIATION_CHARS = 4
+/** …and must cover at least this share of the expected answer. */
+const MIN_ABBREVIATION_RATIO = 0.6
+
 /**
  * Grade a typed recall answer against the card's real back text. Exact match
- * after normalisation passes; otherwise the answer must contain the expected
- * key phrase (guards against a lucky single word). Deliberately forgiving about
- * wording, strict about content — the student must produce the idea.
+ * after normalisation passes; otherwise the student's answer must CONTAIN the
+ * expected key phrase. A shorter answer is accepted only as a substantial
+ * portion of the expected text (four-plus characters and at least 60% of it),
+ * so a single letter that merely occurs inside the answer is not a lucky pass.
+ * Deliberately forgiving about wording, strict about content — the student must
+ * produce the idea.
  */
 export function checkTypedAnswer(input: string, expected: string): boolean {
   const a = normaliseAnswer(input)
   const b = normaliseAnswer(expected)
   if (!a || !b) return false
   if (a === b) return true
-  return a.includes(b) || b.includes(a)
+  if (a.includes(b)) return true
+  return (
+    a.length >= MIN_ABBREVIATION_CHARS &&
+    b.includes(a) &&
+    a.length >= Math.ceil(b.length * MIN_ABBREVIATION_RATIO)
+  )
 }

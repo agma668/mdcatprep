@@ -83,3 +83,15 @@ test('typed answers reject wrong or empty answers', () => {
   assert.equal(checkTypedAnswer('', 'Mitochondria'), false)
   assert.equal(checkTypedAnswer('mitochondria', ''), false)
 })
+
+test('typed answers reject a fragment that merely occurs inside the answer', () => {
+  // Regression: the old rule also accepted `expected.includes(input)`, so a
+  // single letter found anywhere in the answer counted as correct.
+  assert.equal(checkTypedAnswer('m', 'Mitochondria'), false)
+  assert.equal(checkTypedAnswer('o', 'Mitochondria'), false)
+  assert.equal(checkTypedAnswer('mit', 'Mitochondria'), false)
+})
+
+test('typed answers accept a substantial portion of the answer', () => {
+  assert.equal(checkTypedAnswer('mitochondri', 'Mitochondria'), true)
+})

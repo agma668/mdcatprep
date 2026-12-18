@@ -5,10 +5,14 @@
 //   * new        — a card with no review row yet
 //   * learning   — FSRS lifecycle 'learning'
 //   * relearning — FSRS lifecycle 'relearning'
-//   * due        — reviewed, not suspended, due at/before now
+//   * due        — reviewed, due at/before now
 //   * upcoming   — reviewed, due in the next seven days, bucketed by UTC day
+// Suspended cards, and cards whose bury window is still open, are left out of
+// every queue bucket — they are not work to do right now — while still counting
+// toward totalCards and reviewedCount so the totals stay truthful.
 // Timezone-independent: days are UTC and comparisons are epoch milliseconds.
 
+import { isStudyable, type CardMeta } from './organization.ts'
 import type { ReviewRow } from './types'
 
 export interface UpcomingDay {
@@ -38,7 +42,8 @@ type AugmentedRow = ReviewRow & { fsrs_state?: string | null }
 export function summariseReviewState(
   cardIds: string[],
   byCard: Record<string, ReviewRow>,
-  now: Date = new Date()
+  now: Date = new Date(),
+  metaByCard: Record<string, CardMeta> = {}
 ): FlashcardSummary {
   const nowMs = now.getTime()
   const horizonMs = nowMs + 7 * 86_400_000
@@ -51,12 +56,16 @@ export function summariseReviewState(
   const upcomingMap = new Map<string, number>()
 
   for (const id of cardIds) {
+    // A suspended card, or one whose bury window has not expired, is not part
+    // of the study queue — but it still exists and may already have history.
+    const studyable = isStudyable(metaByCard[id], now)
     const row = byCard[id] as AugmentedRow | undefined
     if (!row) {
-      newCount += 1
+      if (studyable) newCount += 1
       continue
     }
     reviewedCount += 1
+    if (!studyable) continue
 
     if (row.fsrs_state === 'learning') learningCount += 1
     else if (row.fsrs_state === 'relearning') relearningCount += 1
