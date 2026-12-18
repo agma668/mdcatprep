@@ -17,11 +17,18 @@ import {
   papersByYear,
   papersByRegion,
   groupSittings,
+  papersByExam,
+  pastPaperBoardSlug,
 } from "@/lib/past-papers";
 import { BANK_BY_SECTION, BANK_TOTAL, formatStat } from "@/lib/stats";
 import { CalendarDays, KeyRound, MapPin, ShieldCheck, ArrowRight } from "lucide-react";
 
 const siteUrl = getSiteUrl();
+
+// Every board page that actually resolves. The hub used to be a dead end: a
+// student could see that we hold a sitting but had no way through to it, while
+// the board pages existed and were linked from nowhere except the sitemap.
+const BOARD_SLUGS = new Set(papersByExam().map((g) => pastPaperBoardSlug(g.key)));
 
 export const metadata: Metadata = {
   title: "MDCAT & NUMS Past Papers by Year — Official, Recreated & Mock, With Keys",
@@ -116,6 +123,9 @@ export default function PastPapersPage() {
                             // One card per sitting: the colour codes ride on it as chips
                             // instead of each becoming its own "paper".
                             const keyed = { kind: s.kind, hasKey: s.hasKey };
+                            // Only link boards that resolve, so no card can 404.
+                            const boardSlug = pastPaperBoardSlug(s.exam);
+                            const boardHref = BOARD_SLUGS.has(boardSlug) ? `/past-papers/${boardSlug}` : null;
                             return (
                               <div
                                 key={s.key}
@@ -174,6 +184,15 @@ export default function PastPapersPage() {
                                   <p className="mt-3 text-xs leading-relaxed text-white/40">
                                     {s.papers.find((p) => p.note)?.note}
                                   </p>
+                                )}
+                                {boardHref && (
+                                  <Link
+                                    href={boardHref}
+                                    className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[var(--color-primary-light)] hover:underline"
+                                    aria-label={`Open the ${s.exam}${s.year ? ` ${s.year}` : ""} board`}
+                                  >
+                                    Open board <ArrowRight className="h-3 w-3" />
+                                  </Link>
                                 )}
                               </div>
                             );
