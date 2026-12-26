@@ -94,7 +94,7 @@ The 2026-11-22 known-issues list incorrectly says sitemap `lastModified` uses `n
 That issue is resolved in current `main`:
 
 - `app/sitemap.ts` imports `CONTENT_REVIEWED_ON` from `lib/dated-claims.ts`.
-- Every sitemap entry uses `new Date(`\${CONTENT_REVIEWED_ON}T00:00:00Z`)`.
+- Every sitemap entry uses `new Date(`${CONTENT_REVIEWED_ON}T00:00:00Z`)`.
 - `lib/dated-claims.ts` currently sets `CONTENT_REVIEWED_ON = '2026-12-11'`.
 - The source comment explicitly rejects build-time `new Date()` because it falsely marks every URL as freshly modified.
 
