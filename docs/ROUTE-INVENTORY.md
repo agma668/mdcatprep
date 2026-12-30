@@ -103,3 +103,58 @@ This is source-code verification, not a fresh live crawl. Public inspection of t
 not retrieve those URLs. A current status/canonical/indexability count is therefore **not verified** in this
 addendum. Re-run `node scripts/audit-routes.mjs <current-production-origin>` and
 `node scripts/audit-links.mjs` against the current deployment before replacing the historical counts above.
+
+## Addendum — 2026-12-30 live production crawl
+
+A fresh read-only crawl was completed against the publicly accessible production alias
+`https://edweb-nine.vercel.app` on 2026-12-30 using the repository's own
+`node scripts/audit-routes.mjs https://edweb-nine.vercel.app` script.
+
+| Check | Live result |
+|---|---|
+| `/sitemap.xml` | **200** |
+| Unique sitemap URLs | **53** |
+| Sitemap URLs returning 200 | **53** |
+| Self-canonical URLs | **53** |
+| Duplicate titles | **0** |
+| Missing descriptions | **0** |
+| Private routes checked | **13** |
+| Private routes with `noindex, nofollow` | **13 of 13** |
+| Audit problems | **0** |
+| `/robots.txt` | **200** |
+
+All 53 sitemap entries use the single canonical host `https://edweb-nine.vercel.app`.
+The live sitemap includes `/exams`, `/pricing`, the dedicated portal routes and the current
+topic-drill URLs. The previous 94-URL count remains only a 2026-11-22 historical snapshot.
+
+Direct live checks also returned 200, self-canonical and `index, follow` for the homepage,
+`/exams` and `/portal/mdcat`.
+
+### Historical mixed-bank route re-check
+
+The 2026-11-22 note that `/topicals/biology/mixed-bank` served 3,716 questions in approximately
+1.7 MB of HTML is no longer an active route finding:
+
+- The live path returns **404** with `noindex`.
+- It is absent from the current 53-URL sitemap.
+- The live `/topicals` hub has no link to that path.
+- The current dynamic topical route only serves the subject/chapter or set paths enumerated by
+  `TOPICALS_SUBJECTS`; `dynamicParams = false` deliberately rejects unenumerated paths.
+
+Do not implement payload pagination for this removed path. The `Mixed Bank` label remains in
+historical/source bank data, but any decision to expose it again needs a separate product, rights
+and content-quality review.
+
+### Sitemap lastmod note
+
+All 53 current entries return the same `lastmod` value, `2026-12-11T00:00:00.000Z`, sourced from
+`CONTENT_REVIEWED_ON`. This is a deliberate reviewed-on date rather than a build timestamp, but it
+is not a per-URL modification date. A future improvement may introduce per-page reviewed/updated
+dates only when those dates can be maintained accurately; do not replace this with `new Date()`
+on every build.
+
+### Remaining verification boundary
+
+The live route audit above is complete and returned zero problems. A separate live internal-link
+audit was attempted on 2026-12-30 but the execution service returned an internal error before
+producing a result; no new link-integrity result is claimed.
