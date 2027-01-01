@@ -117,8 +117,9 @@ export function seoPageUrls(siteUrl: string): string[] {
  * The chapter-drill paths under /topicals/[subject]/[chapter], derived from
  * the same TOPICALS_SUBJECTS seam the drill route's generateStaticParams
  * uses — sitemap, IndexNow pings and the prerendered pages stay in lockstep
- * by construction (currently 43 chapter drills + 13 paper/mixed sets = 56;
- * derived from TOPICALS_SUBJECTS, never a hardcoded count).
+ * by construction. The public-rights manifest can change the generated
+ * count; use the production route audit for observed totals, never a stale
+ * hardcoded count in this source comment.
  */
 export function topicalDrillPaths(): string[] {
   const paths: string[] = [];
