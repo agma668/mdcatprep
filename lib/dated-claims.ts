@@ -69,10 +69,11 @@ export const DATED_CLAIMS: DatedClaim[] = [
   {
     id: 'mdcat-2027-unannounced',
     claim:
-      'Neither PMDC nor NUMS had published a date, a fee or a syllabus for a 2027 sitting.',
-    verifiedOn: '2026-12-10',
-    reviewBy: '2027-03-31',
-    source: 'pmdc.pk/Publication/Syllabus · numspak.edu.pk (2026 MDCAT schedule and TOS)',
+      'As of 2 January 2027, neither PMDC nor NUMS had published a date, a fee or a syllabus for a 2027 MDCAT sitting.',
+    verifiedOn: '2027-01-02',
+    reviewBy: '2027-01-31',
+    source:
+      'Official sources checked 2027-01-02: https://pmdc.pk/Publication/Syllabus · https://numspak.edu.pk/admissions-details.php · https://numspak.edu.pk/news-detail/nums-mdcat-2026-for-admissions-in-mbbs-bds-session-2026-27',
   },
 ]
 
